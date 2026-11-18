@@ -75,11 +75,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             setQuery(e.target.value);
             setShown(pageSize);
           }}
-          aria-describedby={`${statusId} ${inputId}-help`}
+          aria-describedby={statusId}
         />
-        <p id={`${inputId}-help`} className="text-tiny text-muted">
-          Søgningen sker i din browser og sendes ikke nogen steder hen.
-        </p>
       </div>
       <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
         {error
@@ -88,7 +85,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             ? "Henter enheder ..."
             : query && count === 0
               ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}.`}
+              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
       </p>
       {error && (
         <div className="rounded-md border border-rule bg-surface p-4" role="alert">

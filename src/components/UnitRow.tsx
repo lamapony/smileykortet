@@ -13,30 +13,34 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
         <p className="meta">
           {unit.address}
           {showPostcode ? `, ${unit.postcode} ${unit.city}` : ""}
-          {compact ? null : <span className="block">{unit.industry}</span>}
         </p>
+        {compact ? null : (
+          <div className="ind">
+            <p className="meta">{unit.industry}</p>
+              {earlier.length > 0 && (
+              <details className="more">
+                <summary>
+                  <span>
+                    Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
+                  </span>
+                </summary>
+                <ul className="meta">
+                  {earlier.map((i, k) => (
+                    <li key={k}>
+                      {date(i.date) ?? "Ingen dato"}: {resultText(i.result)}
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            )}
+          </div>
+        )}
       </div>
       <div className="block-area">
         <ResultBlock inspection={unit.inspections[0]} />
       </div>
       <div className="actions">
         <ReportLink url={unit.url} name={unit.name} />
-        {earlier.length > 0 && (
-          <details className="more">
-            <summary>
-              <span>
-                Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
-              </span>
-            </summary>
-            <ul className="meta">
-              {earlier.map((i, k) => (
-                <li key={k}>
-                  {date(i.date) ?? "Ingen dato"}: {resultText(i.result)}
-                </li>
-              ))}
-            </ul>
-          </details>
-        )}
       </div>
     </li>
   );

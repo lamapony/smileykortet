@@ -14,7 +14,7 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
   const segments = [...codes.map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
   return (
     <figure className="grid gap-3">
-      <div className="flex h-3 w-full overflow-hidden rounded-full bg-paper ring-1 ring-rule" aria-hidden="true">
+      <div className="flex h-3 w-full gap-px overflow-hidden rounded-sm bg-paper" aria-hidden="true">
         {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: 4 }} /> : null))}
       </div>
       <table className="w-full text-small">

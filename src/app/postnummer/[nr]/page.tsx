@@ -60,7 +60,7 @@ export default async function PostcodePage({ params }: Params) {
         </p>
       </header>
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,25rem)_minmax(0,1fr)] lg:gap-12">
+      <div className="mt-8 grid gap-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-12">
         <section aria-labelledby="fordeling" className="grid content-start gap-3">
           <h2 id="fordeling" className="text-title font-bold">
             Seneste kontrolresultat

@@ -18,7 +18,7 @@ export default function Home() {
     .map((p) => [p.postcode, p.city, p.units] as [string, string, number]);
   return (
     <Page>
-      <div className="grid gap-12 lg:grid-cols-[minmax(0,44rem)_minmax(0,1fr)] lg:gap-10">
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10">
         <div className="grid content-start gap-6">
           <div className="grid gap-3">
             <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Fødevarekontrol i dit postnummer</h1>

@@ -58,9 +58,8 @@ export default async function ChainPage({ params }: Params) {
         </p>
       </header>
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,25rem)_minmax(0,1fr)] lg:gap-12">
-        <div className="grid content-start gap-10">
-          <section aria-labelledby="fordeling" className="grid gap-3">
+      <div className="chain-grid mt-8">
+          <section aria-labelledby="fordeling" className="grid content-start gap-3 [grid-area:dist]">
             <h2 id="fordeling" className="text-title font-bold">
               Seneste kontrolresultat
             </h2>
@@ -69,7 +68,7 @@ export default async function ChainPage({ params }: Params) {
           </section>
 
           {c.industries.length > 1 && (
-            <section aria-labelledby="brancher" className="grid gap-3">
+            <section aria-labelledby="brancher" className="grid content-start gap-3 [grid-area:ind]">
               <h2 id="brancher" className="text-title font-bold">
                 Efter branche
               </h2>
@@ -77,9 +76,8 @@ export default async function ChainPage({ params }: Params) {
               <SourceLine extra={`CVR ${c.cvr}`} short />
             </section>
           )}
-        </div>
 
-        <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3">
+        <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3 [grid-area:units]">
           <h2 id="enheder-titel" className="text-title font-bold">
             Alle enheder, efter postnummer
           </h2>

@@ -92,8 +92,11 @@ h1, h2, h3 { text-wrap: balance; }
   .row > .info { grid-area: info; min-width: 0; }
   .row > .block-area { grid-area: block; }
   .row > .actions { grid-area: actions; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; column-gap: 16px; }
-  .row > .actions > .rl { max-width: 12.5rem; line-height: 1.25rem; }
-  .row > .actions > .more[open] { flex-basis: 100%; }
+  .row > .actions > .rl { white-space: nowrap; }
+  .row .ind { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; column-gap: 12px; }
+  .row .ind > .meta { flex: 1 1 12rem; padding-top: 0; }
+  .row .ind > .more { margin-top: -12px; }
+  .row .ind > .more[open] { flex-basis: 100%; margin-top: 0; }
   .more > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none;
     font-size: var(--text-small); color: var(--accent); }
   .more > summary::-webkit-details-marker { display: none; }
@@ -120,4 +123,12 @@ h1, h2, h3 { text-wrap: balance; }
     background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-small); line-height: var(--text-small--line-height);
     font-weight: 700; color: var(--muted); }
   .num { font-variant-numeric: tabular-nums; }
+}
+@layer components {
+  /* Chain page: phones read distribution, units, then industries; desktop puts the summary column on the left. */
+  .chain-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "ind"; }
+  @media (min-width: 1024px) {
+    .chain-grid { grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
+      grid-template-areas: "dist units" "ind units"; }
+  }
 }

@@ -5,7 +5,7 @@ const pf = new Intl.NumberFormat("da-DK", { minimumFractionDigits: 1, maximumFra
 export const num = (n: number) => nf.format(n);
 
 /** 97.9 -> "97,9 %"; null -> null (callers show "Ikke beregnet" instead of 0). */
-export const pct = (p: number | null) => (p == null ? null : `${pf.format(p)} %`);
+export const pct = (p: number | null) => (p == null ? null : `${pf.format(p)}\u00a0%`);
 
 /** "2026-11-12" -> "12.11.2026". null -> null. */
 export function date(iso: string | null | undefined): string | null {
