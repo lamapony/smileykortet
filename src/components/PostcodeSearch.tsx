@@ -6,26 +6,27 @@ import { loadJson } from "@/lib/client-data";
 import { fold } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
+import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Pc = [postcode: string, city: string, units: number];
 
 /** Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash. */
 export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const [index, setIndex] = useState<Pc[] | null>(null);
-  const [indexError, setIndexError] = useState(false);
+  const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
   const [chosen, setChosen] = useState<Pc | null>(null);
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
-    setIndexError(false);
+    setIndexError(null);
     return loadJson<Pc[]>("/data/postcodes.json")
       .then((d) => {
         setIndex(d);
         return d;
       })
-      .catch(() => {
-        setIndexError(true);
+      .catch((err) => {
+        setIndexError(failure(err));
         return null;
       });
   };
@@ -95,11 +96,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         </div>
       </form>
 
-      {indexError && (
-        <p role="alert" className="text-body">
-          Postnumrene kunne ikke hentes. Tjek din forbindelse og prøv igen.
-        </p>
-      )}
+      {indexError && <LoadError kind={indexError} what="Postnumrene" />}
       {notFound && !chosen && (
         <p className="text-body" data-testid="pc-notfound">
           Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.

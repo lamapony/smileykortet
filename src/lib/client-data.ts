@@ -20,14 +20,30 @@ export function decodeList(list: ClientList): Unit[] {
 /** Snapshot id of the data this build was made from (set in next.config.ts from data/manifest.json). */
 export const DATA_VERSION = process.env.NEXT_PUBLIC_DATA_VERSION ?? "";
 
-/** A public/data path with the snapshot id, e.g. /data/pc/2200.json?v=20261118131728. */
+/**
+ * The URL of a public/data file in this build's snapshot folder: /data/pc/2200.json -> /data/20261118131728/pc/2200.json.
+ * npm run data:build writes only the current snapshot's folder, so a page opened on an older snapshot can never receive
+ * newer rows: after a deploy its URLs return 404 (SnapshotGoneError) instead of another snapshot's data.
+ */
 export function dataUrl(path: string, version: string = DATA_VERSION): string {
-  return version ? `${path}?v=${encodeURIComponent(version)}` : path;
+  if (!/^\d{14}$/.test(version)) throw new Error(`Invalid data snapshot id "${version}"`);
+  if (!path.startsWith("/data/")) throw new Error(`Not a public/data path: ${path}`);
+  return `/data/${version}/${path.slice("/data/".length)}`;
 }
 
-/** Fetches a public/data file of the current snapshot. */
-export async function loadJson<T>(path: string): Promise<T> {
-  const res = await fetch(dataUrl(path));
+/** The snapshot this page was built from is no longer deployed. Retrying cannot help; reloading the page does. */
+export class SnapshotGoneError extends Error {
+  constructor(url: string) {
+    super(`Data snapshot no longer available: ${url}`);
+    this.name = "SnapshotGoneError";
+  }
+}
+
+/** Fetches a public/data file of the current snapshot. Throws SnapshotGoneError on 404. */
+export async function loadJson<T>(path: string, version: string = DATA_VERSION): Promise<T> {
+  const url = dataUrl(path, version);
+  const res = await fetch(url);
+  if (res.status === 404) throw new SnapshotGoneError(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.json()) as T;
 }

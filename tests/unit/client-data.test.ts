@@ -1,13 +1,14 @@
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
-import { dataUrl, decodeList, decodeShard, latestGate } from "@/lib/client-data";
+import { dataUrl, decodeList, decodeShard, latestGate, loadJson, SnapshotGoneError } from "@/lib/client-data";
 import { snapshotId } from "@/lib/smiley-core.mjs";
 import { allUnits, chains, manifest, postcode, postcodeDist, postcodes, recent, unitsOfChain } from "@/lib/data";
 import { sitemapEntries } from "@/lib/sitemap";
 import type { ClientList, ClientShard } from "@/lib/types";
 
-const PUB = path.resolve(__dirname, "../../public/data");
+const PUB_ROOT = path.resolve(__dirname, "../../public/data");
+const PUB = path.join(PUB_ROOT, snapshotId(manifest()));
 const read = <T,>(f: string) => JSON.parse(readFileSync(path.join(PUB, f), "utf8")) as T;
 
 describe("public/data (built by npm run data:build, which runs before tests)", () => {
@@ -85,16 +86,44 @@ describe("public/data (built by npm run data:build, which runs before tests)", (
   });
 });
 
-describe("client data URLs carry the snapshot id", () => {
-  it("two snapshots request different resources", () => {
+describe("client data URLs are pinned to the snapshot", () => {
+  it("two snapshots request different resources, the snapshot id is part of the path", () => {
     const a = snapshotId({ fetchedAt: "2026-11-18T13:17:15.011Z" });
     const b = snapshotId({ fetchedAt: "2026-11-25T06:02:41.900Z" });
     expect(a).toBe("20261118131715");
-    expect(dataUrl("/data/pc/2200.json", a)).toBe("/data/pc/2200.json?v=20261118131715");
-    expect(dataUrl("/data/pc/2200.json", a)).not.toBe(dataUrl("/data/pc/2200.json", b));
+    expect(dataUrl("/data/pc/2200.json", a)).toBe("/data/20261118131715/pc/2200.json");
+    expect(dataUrl("/data/pc/2200.json", b)).toBe("/data/20261125060241/pc/2200.json");
+  });
+  it("refuses to build an unpinned URL", () => {
+    expect(() => dataUrl("/data/pc/2200.json", "")).toThrow(/snapshot id/);
+    expect(() => dataUrl("/other/pc/2200.json", "20261118131715")).toThrow(/public\/data/);
   });
   it("the current snapshot id comes from the committed manifest", () => {
     expect(snapshotId(manifest())).toMatch(/^\d{14}$/);
+  });
+  it("public/data holds exactly one snapshot folder, the current one (older snapshots are gone after a deploy)", () => {
+    expect(readdirSync(PUB_ROOT)).toEqual([snapshotId(manifest())]);
+    expect(statSync(path.join(PUB, "postcodes.json")).isFile()).toBe(true);
+  });
+});
+
+describe("loadJson after the snapshot was replaced", () => {
+  afterEach(() => vi.unstubAllGlobals());
+  const A = "20261118131715";
+  it("a 404 for the open page's snapshot fails explicitly, it never falls back to another snapshot", async () => {
+    const requested: string[] = [];
+    vi.stubGlobal("fetch", async (url: string) => {
+      requested.push(url);
+      return new Response("Not found", { status: 404 });
+    });
+    await expect(loadJson("/data/pc/2200.json", A)).rejects.toBeInstanceOf(SnapshotGoneError);
+    expect(requested).toEqual([`/data/${A}/pc/2200.json`]);
+  });
+  it("other HTTP errors stay retryable network failures", async () => {
+    vi.stubGlobal("fetch", async () => new Response("", { status: 503 }));
+    const err = await loadJson("/data/pc/2200.json", A).catch((e) => e);
+    expect(err).toBeInstanceOf(Error);
+    expect(err).not.toBeInstanceOf(SnapshotGoneError);
   });
 });
 
