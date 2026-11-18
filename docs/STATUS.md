@@ -48,6 +48,18 @@ No prep note existed (`grok-prep/out/sm-data.md` missing). Differences between t
   privacy (no non-local request, typed text never sent or stored), static pages, headers, titles, "Data hentet" and
   source line on every page with figures.
 
+## Review fixes (2026-11-18, second-opinion review of #1)
+
+- Postcode distributions got an undefined total (`postcodes.json` has `units`, no `total`): bar widths and "I alt" were
+  NaN. Now `postcodeDist()`; `PostcodeEntry` no longer claims a `total`, so the old call fails typecheck.
+- Retail (`Detail`) units with code 2 or 3 show "Resultatkode N" and "Ordlyden står i kontrolrapporten"; the numbered
+  wording is FVST's wholesale list. Codes 1 and 4 read the same on both scales. Client files carry Virksomhedstype.
+  Aggregate distributions still label codes with the numbered wording (open product question).
+- Client data URLs carry `?v=<snapshot id>` (digits of `fetchedAt`), so cached rows from an older fetch are never reused.
+- `UnitList` ignores responses for an earlier source; chain name sort fixed (first click A-Z); `predev` builds
+  `public/data`; the dump tag check covers all four result/date positions; chain files compared by unit ID sets.
+- Unit tests 55, e2e 31 (4 new regression tests, each confirmed failing against the old behaviour).
+
 ## Design loop (2 rounds, limit reached)
 
 | Screen | Round 1 | Round 2 | After round-2 fixes (score only) |
