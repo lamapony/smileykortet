@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { resultText, tone, unitResultText } from "@/lib/labels";
+import { distributionText, isWholesaleOnly, resultText, tone, unitResultText } from "@/lib/labels";
 import { CHAIN_MIN_UNITS, RECENT_DAYS } from "@/lib/constants";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -32,6 +32,24 @@ describe("result wording per unit type (retail codes 2 and 3 are not verified)",
   it("an unknown type is treated like retail, and a missing result stays missing", () => {
     expect(unitResultText(2, "")).toBe("Resultatkode 2");
     expect(unitResultText(null, "Detail")).toBe("Intet kontrolresultat offentliggjort");
+  });
+});
+
+describe("distribution labels (aggregates follow the same rule as one unit)", () => {
+  it("mixed or retail populations show codes 2 and 3 as numbers only", () => {
+    expect(distributionText(1, false)).toBe("Ingen anmærkninger");
+    expect(distributionText(2, false)).toBe("Resultatkode 2");
+    expect(distributionText(3, false)).toBe("Resultatkode 3");
+    expect(distributionText(4, false)).toBe(resultText(4));
+  });
+  it("wholesale-only populations keep the numbered wording", () => {
+    for (const c of [1, 2, 3, 4] as const) expect(distributionText(c, true)).toBe(resultText(c));
+  });
+  it("a population is wholesale-only only if every unit is Engros and it is not empty", () => {
+    expect(isWholesaleOnly([{ type: "Engros" }, { type: "Engros" }])).toBe(true);
+    expect(isWholesaleOnly([{ type: "Engros" }, { type: "Detail" }])).toBe(false);
+    expect(isWholesaleOnly([{ type: "Engros" }, { type: "" }])).toBe(false);
+    expect(isWholesaleOnly([])).toBe(false);
   });
 });
 

@@ -1,15 +1,17 @@
 import type { Dist } from "@/lib/types";
 import { num, pct } from "@/lib/format";
 import { share } from "@/lib/smiley-core.mjs";
-import { resultText } from "@/lib/labels";
+import { distributionText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
 import type { ResultCode } from "@/lib/constants";
 
 /**
  * Latest-result distribution: one stacked bar plus a table with counts and shares. Shares are of the units with a
  * published result (n shown); units without a result are counted separately, never as 0 or as result 1.
+ * Codes 2 and 3 get the numbered (wholesale) wording only when `wholesaleOnly` is set; mixed or retail populations show
+ * "Resultatkode 2" and "Resultatkode 3" (see distributionText).
  */
-export function Distribution({ dist, caption }: { dist: Dist; caption: string }) {
+export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
   const codes: ResultCode[] = [1, 2, 3, 4];
   const segments = [...codes.map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
   return (
@@ -34,7 +36,7 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
                   <span className={`t-${"r" + c} !bg-transparent`}>
                     <ResultGlyph code={c} size={18} />
                   </span>
-                  {resultText(c)}
+                  <span data-figure={`label-${c}`}>{distributionText(c, wholesaleOnly)}</span>
                 </span>
               </th>
               <td className="py-2 pl-2 text-right font-bold whitespace-nowrap tabular-nums" data-figure={`count-${c}`}>

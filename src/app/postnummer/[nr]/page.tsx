@@ -10,6 +10,7 @@ import { UnitRow } from "@/components/UnitRow";
 import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
+import { isWholesaleOnly } from "@/lib/labels";
 import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
@@ -65,7 +66,7 @@ export default async function PostcodePage({ params }: Params) {
           <h2 id="fordeling" className="text-title font-bold">
             Seneste kontrolresultat
           </h2>
-          <Distribution dist={postcodeDist(p)} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} />
+          <Distribution dist={postcodeDist(p)} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} wholesaleOnly={isWholesaleOnly(units)} />
           <SourceLine extra={`postnummer ${p.postcode}`} />
         </section>
 
