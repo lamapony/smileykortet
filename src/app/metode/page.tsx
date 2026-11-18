@@ -74,16 +74,16 @@ export default function MethodPage() {
           <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet:</p>
           <ul className="grid gap-2">
             {codes.map((c) => (
-              <li key={c} className={`result t-r${c} flex items-start gap-2 rounded-r-md px-3 py-2`}>
+              <li key={c} className={`rb t-r${c}`}>
                 <ResultGlyph code={c} />
-                <span className="text-ink">
-                  <span className="font-bold">{c}:</span> {RESULT_TEXT[c]}
+                <span>
+                  <b>{c}:</b> {RESULT_TEXT[c]}
                 </span>
               </li>
             ))}
-            <li className="result t-none flex items-start gap-2 rounded-r-md px-3 py-2">
+            <li className="rb t-none">
               <ResultGlyph code={null} />
-              <span className="text-ink">
+              <span>
                 Intet kontrolresultat offentliggjort: enheden er registreret, men har ifølge findsmiley.dk &ldquo;enten endnu ikke fået kontrol,
                 eller også er virksomheden indplaceret i risikogruppe ultralav&rdquo;.
               </span>

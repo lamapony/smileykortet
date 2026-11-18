@@ -15,7 +15,7 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
   return (
     <figure className="grid gap-3">
       <div className="flex h-3 w-full overflow-hidden rounded-full bg-paper ring-1 ring-rule" aria-hidden="true">
-        {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: 3 }} /> : null))}
+        {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: 4 }} /> : null))}
       </div>
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>
@@ -57,7 +57,10 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
             <td className="py-2 pl-2 text-right font-bold tabular-nums" data-figure="count-none">
               {num(dist.none)}
             </td>
-            <td className="py-2 pl-3 text-right text-muted">Ikke med i andelen</td>
+            <td className="py-2 pl-3 text-right text-muted">
+              <span aria-hidden="true">&ndash;</span>
+              <span className="sr-only">Ikke med i andelen</span>
+            </td>
           </tr>
         </tbody>
       </table>

@@ -16,11 +16,11 @@ export function ChainPicker({ chains }: { chains: { cvr: string; label: string; 
       }}
     >
       <label htmlFor="chain" className="text-body font-bold">
-        Vælg en kæde
+        Kæde eller CVR-nummer
       </label>
       <div className="flex gap-2">
         <select id="chain" className="field min-w-0 flex-1 text-body" value={cvr} onChange={(e) => setCvr(e.target.value)}>
-          <option value="">{chains.length} kæder og CVR-numre</option>
+          <option value="">Vælg kæde</option>
           {chains.map((c) => (
             <option key={c.cvr} value={c.cvr}>
               {c.label} (CVR {c.cvr}, {c.units} enheder)

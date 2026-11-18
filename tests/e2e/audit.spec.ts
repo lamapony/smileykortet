@@ -25,7 +25,7 @@ test("30 random units: rendered result, date and report link equal the committed
     else await expect(result, label).toHaveText(RESULT_TEXT[u.r1]);
     const date = row.locator('[data-figure="date"]');
     if (u.d1) await expect(date, label).toHaveText(isoToDk(u.d1));
-    else await expect(date, label).toHaveText("Ingen kontroldato offentliggjort");
+    else await expect(date, label).toHaveCount(0);
     await expect(row.getByTestId("report-link"), label).toHaveAttribute("href", u.url);
     checked++;
   }

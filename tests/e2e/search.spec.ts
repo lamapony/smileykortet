@@ -13,7 +13,7 @@ test("search postcode 2200, see results with date and official report link, then
   const rows = result.getByTestId("unit");
   await expect(rows).toHaveCount(25);
   const first = rows.first();
-  await expect(first.getByTestId("result")).toContainText(/Kontrol \d{2}\.\d{2}\.\d{4}|Ingen kontroldato offentliggjort/);
+  await expect(first.getByTestId("result")).toContainText(/Kontrol \d{2}\.\d{2}\.\d{4}|Intet kontrolresultat offentliggjort/);
   const id = await first.getAttribute("data-unit-id");
   await expect(first.getByTestId("report-link")).toHaveAttribute("href", `https://findsmiley.dk/${id}`);
   await expect(first.getByTestId("report-link")).toContainText("Se kontrolrapporten på findsmiley.dk");

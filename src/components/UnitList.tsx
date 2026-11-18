@@ -49,6 +49,11 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   }, [load, pageSize]);
 
   const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
+  const groupCounts = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
+    return m;
+  }, [filtered]);
   const visible = (filtered ?? initial).slice(0, shown);
   const count = filtered ? filtered.length : total;
 
@@ -70,8 +75,11 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             setQuery(e.target.value);
             setShown(pageSize);
           }}
-          aria-describedby={statusId}
+          aria-describedby={`${statusId} ${inputId}-help`}
         />
+        <p id={`${inputId}-help`} className="text-tiny text-muted">
+          Søgningen sker i din browser og sendes ikke nogen steder hen.
+        </p>
       </div>
       <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
         {error
@@ -80,7 +88,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             ? "Henter enheder ..."
             : query && count === 0
               ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter navn.`}
+              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}.`}
       </p>
       {error && (
         <div className="rounded-md border border-rule bg-surface p-4" role="alert">
@@ -99,8 +107,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         {visible.map((u, i) => {
           const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
           return (
-            <Fragment key={u.id} header={header ? `${u.postcode} ${u.city}` : null}>
-              <UnitRow unit={u} showPostcode={showPostcode} />
+            <Fragment key={u.id} header={header ? `${u.postcode} ${u.city}` : null} count={groupCounts.get(u.postcode)}>
+              <UnitRow unit={u} showPostcode={showPostcode && !groupByPostcode} />
             </Fragment>
           );
         })}
@@ -114,12 +122,13 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   );
 }
 
-function Fragment({ header, children }: { header: string | null; children: React.ReactNode }) {
+function Fragment({ header, count, children }: { header: string | null; count?: number; children: React.ReactNode }) {
   return (
     <>
       {header && (
-        <li className="border-b border-rule bg-paper pt-6 pb-2" aria-hidden="false">
-          <h3 className="text-title font-bold">{header}</h3>
+        <li className="grp">
+          <h3>{header}</h3>
+          {count ? <span className="font-normal">{count === 1 ? "1 enhed" : `${num(count)} enheder`}</span> : null}
         </li>
       )}
       {children}

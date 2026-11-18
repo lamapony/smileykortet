@@ -15,14 +15,12 @@ export function ResultBlock({ inspection }: { inspection: Inspection | undefined
         <b data-figure="result" data-code={code ?? ""}>
           {resultText(code)}
         </b>
-        <br />
         {d ? (
           <>
+            <br />
             Kontrol <span data-figure="date">{d}</span>
           </>
-        ) : (
-          <span data-figure="date">Ingen kontroldato offentliggjort</span>
-        )}
+        ) : null}
       </span>
     </p>
   );

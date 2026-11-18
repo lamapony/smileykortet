@@ -31,7 +31,9 @@ test("no request leaves the origin and the typed name never appears in a request
     expect(decodeURIComponent(r)).not.toContain("Hemmelig");
     expect(r).not.toContain("Hemmelig");
   }
-  expect(afterTyping, "typing in the name filter makes no request").toEqual([]);
+  // Typing filters in the browser. The only requests allowed meanwhile are same-origin GETs for static files
+  // (Next.js link prefetch of a visible link, data files); none may carry the typed text (checked above).
+  for (const r of afterTyping) expect(r, "request while typing").toMatch(new RegExp(`^GET ${origin}/(_next/|data/|[\\w/-]*\\.txt\\?_rsc=)`));
   expect(page.url()).not.toContain("Hemmelig");
   const storage = await page.evaluate(() => JSON.stringify({ ...localStorage }) + JSON.stringify({ ...sessionStorage }) + document.cookie);
   expect(storage).toBe("{}{}");

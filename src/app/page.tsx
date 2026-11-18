@@ -3,9 +3,9 @@ import { Page } from "@/components/Site";
 import { PostcodeSearch } from "@/components/PostcodeSearch";
 import { ChainPicker } from "@/components/ChainPicker";
 import { SourceLine } from "@/components/SourceLine";
-import { chainLabel, chains, manifest, postcodes, recent } from "@/lib/data";
+import { chainLabel, chains, manifest, postcodes } from "@/lib/data";
+import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
-import { RECENT_DAYS } from "@/lib/constants";
 
 export default function Home() {
   const m = manifest();
@@ -18,7 +18,7 @@ export default function Home() {
     .map((p) => [p.postcode, p.city, p.units] as [string, string, number]);
   return (
     <Page>
-      <div className="grid gap-10 lg:grid-cols-[minmax(0,44rem)_1fr] lg:gap-16">
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,44rem)_minmax(0,1fr)] lg:gap-10">
         <div className="grid content-start gap-6">
           <div className="grid gap-3">
             <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Fødevarekontrol i dit postnummer</h1>
@@ -31,38 +31,23 @@ export default function Home() {
           <SourceLine />
         </div>
 
-        <aside className="grid content-start gap-8 lg:border-l lg:border-rule lg:pl-8" aria-label="Andre visninger">
-          <ChainPicker chains={list} />
-          <nav aria-label="Visninger" className="grid gap-4">
-            <div>
-              <Link href="/kaeder" className="tap text-body font-bold">
-                Kæder og CVR-numre
-              </Link>
-              <p className="text-small text-muted">
-                {num(list.length)} CVR-numre med mindst 10 enheder: resultater samlet pr. kæde.
-              </p>
-            </div>
-            <div>
-              <Link href="/seneste" className="tap text-body font-bold">
-                Seneste anmærkninger
-              </Link>
-              <p className="text-small text-muted">
-                {num(recent().units.length)} kontroller med anmærkninger de seneste {RECENT_DAYS} dage, efter dato.
-              </p>
-            </div>
-            <div>
-              <Link href="/kantiner" className="tap text-body font-bold">
-                Kantiner
-              </Link>
-              <p className="text-small text-muted">{num(m.rows.canteens)} enheder med &ldquo;kantine&rdquo; i navnet.</p>
-            </div>
-            <div>
-              <Link href="/metode" className="tap text-body font-bold">
-                Data og metode
-              </Link>
-              <p className="text-small text-muted">Hvad resultaterne betyder, og hvad siden ikke viser.</p>
-            </div>
-          </nav>
+        <aside className="grid content-start gap-10 lg:border-l lg:border-rule lg:pl-10" aria-label="Kæder og hele landet">
+          <div className="grid gap-2">
+            <ChainPicker chains={list} />
+            <p className="text-small text-muted">
+              Eller se <Link href="/kaeder">alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
+            </p>
+          </div>
+          <section aria-labelledby="landet" className="grid gap-3">
+            <h2 id="landet" className="text-title font-bold">
+              Hele landet
+            </h2>
+            <Distribution
+              dist={{ total: m.rows.units, rated: m.rows.withResult, none: m.rows.withoutResult, counts: m.rows.latestCounts }}
+              caption="Alle enheder, efter seneste offentliggjorte resultat"
+            />
+            <SourceLine short />
+          </section>
         </aside>
       </div>
     </Page>

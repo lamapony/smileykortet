@@ -36,10 +36,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     if (!m) return;
     loadIndex().then((d) => {
       const hit = d?.find((p) => p[0] === m[1]);
-      if (hit) {
-        setChosen(hit);
-        setQ(hit[0]);
-      }
+      if (hit) choose(hit);
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
@@ -52,10 +49,12 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     return index.filter((p) => fold(p[1]).startsWith(f)).slice(0, 8);
   }, [index, q, chosen]);
 
-  const choose = (p: Pc) => {
+  const choose = (p: Pc, scroll = true) => {
     setChosen(p);
     setQ(p[0]);
     history.replaceState(null, "", `#postnummer=${p[0]}`);
+    // Bring the list to the top of the screen on phones; instant, so reduced-motion users are not affected.
+    if (scroll) requestAnimationFrame(() => document.getElementById("pc-title")?.scrollIntoView({ block: "start" }));
   };
 
   const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
@@ -89,15 +88,11 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               setQ(e.target.value);
               if (chosen && e.target.value !== chosen[0]) setChosen(null);
             }}
-            aria-describedby="pc-help"
           />
           <button type="submit" className="btn min-h-[52px] bg-accent !text-surface">
             Vis
           </button>
         </div>
-        <p id="pc-help" className="text-small text-muted">
-          Vi henter listen for det postnummer, du vælger. Det du skriver i navnefilteret, bliver i din browser.
-        </p>
       </form>
 
       {indexError && (
@@ -147,9 +142,9 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
       )}
 
       {chosen && (
-        <section aria-labelledby="pc-title" className="grid gap-3" data-testid="pc-result">
+        <section aria-labelledby="pc-title" className="grid scroll-mt-2 gap-3" data-testid="pc-result">
           <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-            <h2 id="pc-title" className="text-title font-bold">
+            <h2 id="pc-title" className="scroll-mt-2 text-title font-bold">
               {chosen[0]} {chosen[1]}
             </h2>
             <Link href={`/postnummer/${chosen[0]}`} className="tap text-small">

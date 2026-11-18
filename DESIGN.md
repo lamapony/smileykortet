@@ -6,8 +6,9 @@ Studio family: calm, official-data, phone-first (sibling of Lønspænd), with it
 Phone-first single column. The search field *is* the hero on `/`: the first thing on screen is "which postcode?",
 because the one job is looking up a place. Results are a plain list of rows separated by hairlines, not cards: the
 list is long (up to ~1,300 units in a postcode) and rows scan faster than a grid of boxes. Each row ends with the
-**result block**, the one memorable element: a form-like field (left rule in the result tone, own geometric glyph,
-the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. Everything else stays quiet.
+**result block**, the one memorable element: an outlined form field (1px border and tint in the result tone, own
+geometric glyph, the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. A thick
+left rule was tried first and dropped (impeccable flagged it as the generic "side-tab" pattern). Everything else stays quiet.
 At >= 1024px the page becomes two columns: main content (max 44rem) plus a narrow side column with the other views
 and the data stamp, so the list line length stays under 80 characters.
 
@@ -44,8 +45,9 @@ was tried first and rejected: its slashed zero reads as the Danish letter Ø, so
 No all-caps labels, no monospace, no eyebrow labels.
 
 ## Icons
-Own glyphs (`src/components/ResultGlyph.tsx`), 20px: 1 = ring with check, 2 = ring with one bar, 3 = ring with two
-bars, 4 = filled diamond with bar, none = dashed ring. No faces, nothing resembling the official smiley symbols.
+Own glyphs (`src/components/ResultGlyph.tsx`), 20px: 1 = ring with check, 2 = ring with one bar, 3 = outlined
+triangle with bar, 4 = filled diamond with bar, none = dashed ring. Each code differs in shape, not only in colour
+(round 1 critic: two rings with bars were indistinguishable at 14px). No faces, nothing resembling the official smiley symbols.
 
 ## Wordmark
 "Smileykortet" in Public Sans 700 next to a 2x2 tile mark (one tile in accent) = a map sheet ("kortet").
