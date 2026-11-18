@@ -50,4 +50,15 @@ triangle with bar, 4 = filled diamond with bar, none = dashed ring. Each code di
 (round 1 critic: two rings with bars were indistinguishable at 14px). No faces, nothing resembling the official smiley symbols.
 
 ## Wordmark
-"Smileykortet" in Public Sans 700 next to a 2x2 tile mark (one tile in accent) = a map sheet ("kortet").
+"Smileykortet" as live text in Public Sans 700 next to the approved mark (Recraft direction A, "linked map tiles",
+approved 18.11.2026; it replaced the earlier 2x2 tile mark): two rounded tiles joined at one corner, one ink, one
+petrol = map sheets ("kortet") linked together. No faces, nothing resembling the official smiley symbols.
+- Source files: `docs/brand/` (copied unchanged from the approved pack). Path data for the header lives in
+  `src/components/mark-paths.ts`; the header uses a tight viewBox of the same paths so the mark fills 24px.
+- Header: fills use `--ink` and `--accent`, so in dark mode the tiles become `#e8eeec` and `#7cc4d2` (the pack's
+  on-dark twin keeps `#0b5563`, which is only about 2:1 on the dark surface).
+- Favicon: `src/app/icon.svg` = `A-favicon.svg` paths with a tighter viewBox (glyph about 2px larger at 16px) and a
+  `prefers-color-scheme: dark` rule that swaps the tiles to `#e8eeec` / `#7cc4d2` (same as the dark header). `icon1.png` (32), `icon2.png` (64) and
+  `apple-icon.png` (180) are the pack PNGs, wired by Next.js file conventions.
+- Social card: `public/og.png` is rendered by `scripts/render-og.mjs` (run after `npm run build` so it embeds Public Sans).
+- The outlined lockup `A-wordmark.svg` is reference only; the live header keeps real text so it follows the site font and dark mode.
