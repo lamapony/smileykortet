@@ -21,3 +21,4 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Every number sits in a block with a visible source line (`data-testid="source"`) and "Data hentet ...".
 - Percentages always with n next to them ("97,9 % af 1.007").
 - Danish number and date formats: 1.234 and 18.11.2026.
+- Logo: the approved Recraft direction A mark (two linked map tiles, one petrol) is the mark everywhere: header, favicons, OG. Live text beside it, never the outlined lockup.
