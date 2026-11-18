@@ -41,10 +41,31 @@ No prep note existed (`grok-prep/out/sm-data.md` missing). Differences between t
 - SEO: unique titles/descriptions, canonical from `SITE_URL`, sitemap (1,260 URLs, below the 5,000 split threshold),
   robots `noindex` until a real domain is configured, static OG image, `lang="da"`.
 - CI (`ci.yml`) and weekly/manual `data-refresh.yml` that opens a PR with a change summary (`scripts/data-changes.mjs`).
+- Build: 1,266 static pages in about 11 s locally; CI run about 3 to 4 minutes. `out/` is 3,814 files (about 216 MB on disk,
+  largest HTML 264 KB), within Cloudflare Pages limits (20,000 files, 25 MB per file).
 - E2E (27 tests): postcode search at 375 px, error state, hash restore, chain pages, canteens, latest remarks, method
   page, 30-unit audit against `data/units`, axe on 8 pages + dark mode, reflow at 320/375 px with tap targets,
   privacy (no non-local request, typed text never sent or stored), static pages, headers, titles, "Data hentet" and
   source line on every page with figures.
+
+## Design loop (2 rounds, limit reached)
+
+| Screen | Round 1 | Round 2 | After round-2 fixes (score only) |
+|---|---|---|---|
+| `/` | 6.8 | 7.9 | 8.3 |
+| `/kaede/35954716` | 6.0 | 7.2 | 8.2 |
+
+Screenshots (gitignored, local): `.orchestra/shots/r1-before/` (as first built), `.orchestra/shots/r1-after/`,
+`.orchestra/shots/r2-after/` (final). impeccable `detect` on the served pages: the side-rule result block and long text
+lines were fixed; no other findings on computed styles. axe: 0 violations of any severity on 9 checked states.
+
+Open design defects (not fixed, 2-round limit):
+- Desktop rows: about 40 px of space between the meta block and the report link; the link could sit in the left column at >= 1024 px.
+- Home sidebar distribution is narrow at 1440 px: the result 4 label wraps to several lines.
+- Home desktop zero state: left column ends well above the sidebar.
+- 375 px: "Tidligere (n)" beside industry names that wrap to two lines looks ragged.
+- Chain page on phones is long (about 8,500 px); a jump link to "Efter branche" under the distribution would help.
+- Industry table names wrap to three lines in the 420 px desktop column; "af 696" could read "n = 696".
 
 ## Known limits
 
