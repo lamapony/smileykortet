@@ -1,0 +1,941 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TEST FIXTURE: 43 real rows cut verbatim from Fødevarestyrelsen Smileydata.xml (https://pub.fvst.dk/publikationer/Smileydata.xml), fetched 2026-11-18. Used only by unit tests. -->
+<Root>
+  <Row>
+    <ID_nummer>505365</ID_nummer>
+    <CVR_nummer>34221510</CVR_nummer>
+    <P_nummer>1017453234</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Ny Asien Jyllinge ApS</Virksomhed>
+    <Adresse>Strandpromenaden 10</Adresse>
+    <Postnummer>4040</Postnummer>
+    <By>Jyllinge</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>08/30/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>08/23/2022</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>06/29/2021</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/07/2020</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505365</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505384</ID_nummer>
+    <CVR_nummer>30393708</CVR_nummer>
+    <P_nummer>1013271565</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.30.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Uden behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Nørregadeteatret</Virksomhed>
+    <Adresse>Banegårdspladsen 1</Adresse>
+    <Postnummer>4930</Postnummer>
+    <By>Maribo</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/08/2021</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>05/23/2016</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>03/19/2012</Tredjeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505384</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505400</ID_nummer>
+    <CVR_nummer>31783909</CVR_nummer>
+    <P_nummer>1014856656</P_nummer>
+    <Smileybranche>Fiske- og vildtforretninger og fiskeafdelinger</Smileybranche>
+    <FVST_branchenummer>DD.47.23.00</FVST_branchenummer>
+    <FVST_branche>Specialforretning - Fisk m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Fisken og Gemüsen</Virksomhed>
+    <Adresse>Kridthøjvej 6</Adresse>
+    <Postnummer>8270</Postnummer>
+    <By>Højbjerg</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>07/28/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>03/11/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>11/29/2023</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>12/01/2021</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505400</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505418</ID_nummer>
+    <CVR_nummer>29190909</CVR_nummer>
+    <P_nummer>1021893494</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Bihuset Bjerregårdsvej, Aflastningsafdeling</Virksomhed>
+    <Adresse>Bjerregårdsvej 12</Adresse>
+    <Postnummer>5000</Postnummer>
+    <By>Odense C</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/04/2021</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>10/03/2019</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/12/2017</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>03/13/2017</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505418</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505432</ID_nummer>
+    <CVR_nummer>31363497</CVR_nummer>
+    <P_nummer>1014331804</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Vinos Los Andes ApS</Virksomhed>
+    <Adresse>Amagerbrogade 18</Adresse>
+    <Postnummer>2300</Postnummer>
+    <By>København S</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>03/04/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>11/30/2023</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>07/13/2022</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>10/21/2021</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505432</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505449</ID_nummer>
+    <CVR_nummer>34085935</CVR_nummer>
+    <P_nummer>1017622842</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Asian Taste</Virksomhed>
+    <Adresse>Buchwaldsgade 65</Adresse>
+    <Postnummer>5000</Postnummer>
+    <By>Odense C</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>04/15/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>2</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>02/18/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>02/19/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>06/01/2023</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505449</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505465</ID_nummer>
+    <CVR_nummer>29189129</CVR_nummer>
+    <P_nummer>1016086815</P_nummer>
+    <Smileybranche>Hospitals- og institutionskøkkener</Smileybranche>
+    <FVST_branchenummer>DD.56.29.00</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Institutionskøkkener m.v. </FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Omsorgscenteret Pedershave Afd. C 13-24</Virksomhed>
+    <Adresse>Pedershave Alle 4</Adresse>
+    <Postnummer>3600</Postnummer>
+    <By>Frederikssund</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>09/14/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>03/10/2020</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>04/08/2019</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>12/14/2018</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505465</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505699</ID_nummer>
+    <CVR_nummer>24257703</CVR_nummer>
+    <P_nummer>1007210198</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>FC Nordsjælland D - grillen</Virksomhed>
+    <Adresse>Farum Park 2</Adresse>
+    <Postnummer>3520</Postnummer>
+    <By>Farum</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>11/09/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>02/23/2020</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>11/03/2019</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>05/09/2017</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505699</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505700</ID_nummer>
+    <CVR_nummer>24257703</CVR_nummer>
+    <P_nummer>1007210198</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>FC Nordsjælland Hjørnegrillen</Virksomhed>
+    <Adresse>Farum Park 2</Adresse>
+    <Postnummer>3520</Postnummer>
+    <By>Farum</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>04/26/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>11/15/2022</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>09/26/2021</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/30/2020</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505700</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505718</ID_nummer>
+    <CVR_nummer>31491401</CVR_nummer>
+    <P_nummer>1014501580</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Welcon A/S kantine</Virksomhed>
+    <Adresse>Vejlevej 270</Adresse>
+    <Postnummer>7323</Postnummer>
+    <By>Give</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>02/22/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>10/08/2021</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>03/18/2021</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>08/12/2020</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505718</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>500152</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1003016635</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Netto 7732</Virksomhed>
+    <Adresse>Teglporten 25</Adresse>
+    <Postnummer>3460</Postnummer>
+    <By>Birkerød</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>08/27/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>10/03/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>2</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>08/28/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>10/22/2024</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/500152</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>500587</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1017220035</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Netto 7871</Virksomhed>
+    <Adresse>Ringstedgade 225</Adresse>
+    <Postnummer>4700</Postnummer>
+    <By>Næstved</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>09/30/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>04/18/2024</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>11/16/2023</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>08/04/2023</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/500587</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>500772</ID_nummer>
+    <CVR_nummer>14983007</CVR_nummer>
+    <P_nummer>1017274054</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Geia Food A/S Kantine</Virksomhed>
+    <Adresse>Fuglevænget 9</Adresse>
+    <Postnummer>9000</Postnummer>
+    <By>Aalborg</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>09/26/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>04/23/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>05/14/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/21/2018</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/500772</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>500852</ID_nummer>
+    <CVR_nummer>20189576</CVR_nummer>
+    <P_nummer>1004175327</P_nummer>
+    <Smileybranche>Transportvirksomheder, engros</Smileybranche>
+    <FVST_branchenummer>EE.49.41.00</FVST_branchenummer>
+    <FVST_branche>Transportvirksomhed, engros</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>J D Transport</Virksomhed>
+    <Adresse>Slangerupvej 22</Adresse>
+    <Postnummer>3540</Postnummer>
+    <By>Lynge</By>
+    <URL>https://findsmiley.dk/500852</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>501253</ID_nummer>
+    <CVR_nummer>33061706</CVR_nummer>
+    <P_nummer>1016178957</P_nummer>
+    <Smileybranche>Transportvirksomheder, engros</Smileybranche>
+    <FVST_branchenummer>EE.49.41.00</FVST_branchenummer>
+    <FVST_branche>Transportvirksomhed, engros</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Michael Holm Transport og Flytning</Virksomhed>
+    <Adresse>Strandbakken 21</Adresse>
+    <Postnummer>2791</Postnummer>
+    <By>Dragør</By>
+    <URL>https://findsmiley.dk/501253</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>505819</ID_nummer>
+    <CVR_nummer>31117348</CVR_nummer>
+    <P_nummer>1014190593</P_nummer>
+    <Smileybranche>Lagre og grossister uden fremstilling</Smileybranche>
+    <FVST_branchenummer>EE.46.30.88</FVST_branchenummer>
+    <FVST_branche>Lager/lagerhotel og evt. engroshandel - Uden køl/frost</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Vesterled Frugtplantage I/S c/o Fejø Frugt</Virksomhed>
+    <Adresse>Skaløvej 1</Adresse>
+    <Postnummer>4944</Postnummer>
+    <By>Fejø</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/27/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>08/28/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/07/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>11/09/2023</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/505819</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>506052</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1017581488</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Netto 7475</Virksomhed>
+    <Adresse>Roskildevej 294</Adresse>
+    <Postnummer>4390</Postnummer>
+    <By>Vipperød</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>06/29/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>03/19/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>4</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>01/09/2026</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>02/23/2022</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/506052</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>506552</ID_nummer>
+    <CVR_nummer>11517498</CVR_nummer>
+    <P_nummer>1017576670</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>365discount Borup</Virksomhed>
+    <Adresse>Hovedgaden 58A</Adresse>
+    <Postnummer>4140</Postnummer>
+    <By>Borup</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/30/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>12/20/2023</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>01/25/2023</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>10/20/2022</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/506552</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>501741</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1017354864</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Netto 7412</Virksomhed>
+    <Adresse>Høje Gladsaxe Torv 2</Adresse>
+    <Postnummer>2860</Postnummer>
+    <By>Søborg</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>06/20/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>04/11/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>08/22/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>08/07/2024</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/501741</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>510228</ID_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Sandra Hylstrup Mouritzen</Virksomhed>
+    <Adresse>Ådalen 13</Adresse>
+    <Postnummer>4420</Postnummer>
+    <By>Regstrup</By>
+    <URL>https://findsmiley.dk/510228</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>507955</ID_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Ane Jacobsen</Virksomhed>
+    <Adresse>Horsensvej 525</Adresse>
+    <Postnummer>7120</Postnummer>
+    <By>Vejle Øst</By>
+    <URL>https://findsmiley.dk/507955</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>508460</ID_nummer>
+    <CVR_nummer>31493994</CVR_nummer>
+    <P_nummer>1015650091</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Midsona Danmark A/S Kantine</Virksomhed>
+    <Adresse>Benshøj Industrivej 20</Adresse>
+    <Postnummer>9500</Postnummer>
+    <By>Hobro</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>06/27/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>01/18/2019</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>11/21/2017</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>10/10/2016</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/508460</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>511832</ID_nummer>
+    <CVR_nummer>19438414</CVR_nummer>
+    <P_nummer>1003262984</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Egebjerg Plejehjem Cafekøkken/ kantine</Virksomhed>
+    <Adresse>Sognevej 3</Adresse>
+    <Postnummer>2820</Postnummer>
+    <By>Gentofte</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/14/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>06/13/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>09/19/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>08/21/2023</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/511832</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>509495</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1003624265</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Netto 7669</Virksomhed>
+    <Adresse>Vissevej 1</Adresse>
+    <Postnummer>9210</Postnummer>
+    <By>Aalborg SØ</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>09/20/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>05/11/2022</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>02/07/2020</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/21/2018</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/509495</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>511833</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1017562254</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>føtex 1390 Bagerudsalg</Virksomhed>
+    <Adresse>Ørbækvej 75</Adresse>
+    <Postnummer>5220</Postnummer>
+    <By>Odense SØ</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>02/14/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>2</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>12/16/2024</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/10/2023</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/06/2022</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/511833</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>511834</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1017562254</P_nummer>
+    <Smileybranche>Slagtere og slagterafdelinger</Smileybranche>
+    <FVST_branchenummer>DD.47.22.00</FVST_branchenummer>
+    <FVST_branche>Specialforretning - Slagter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>føtex 1390 Slagter og delikatesse</Virksomhed>
+    <Adresse>Ørbækvej 75</Adresse>
+    <Postnummer>5220</Postnummer>
+    <By>Odense SØ</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/10/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>01/19/2022</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>01/31/2019</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>03/14/2017</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/511834</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>511886</ID_nummer>
+    <CVR_nummer>35954716</CVR_nummer>
+    <P_nummer>1001095584</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Netto 7443</Virksomhed>
+    <Adresse>Ved Stationen 4</Adresse>
+    <Postnummer>2635</Postnummer>
+    <By>Ishøj</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>03/13/2023</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>09/23/2020</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>02/13/2019</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>05/20/2016</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/511886</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>512935</ID_nummer>
+    <CVR_nummer>27980244</CVR_nummer>
+    <P_nummer>1010698835</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Festkongen ApS Firma-catering.dk</Virksomhed>
+    <Adresse>Sønderskovvej 15 A</Adresse>
+    <Postnummer>8362</Postnummer>
+    <By>Hørning</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/06/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>01/14/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>2</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>11/26/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>05/23/2022</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/512935</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>513621</ID_nummer>
+    <CVR_nummer>13075980</CVR_nummer>
+    <P_nummer>1001652713</P_nummer>
+    <Smileybranche>Transportvirksomheder, engros</Smileybranche>
+    <FVST_branchenummer>EE.49.41.00</FVST_branchenummer>
+    <FVST_branche>Transportvirksomhed, engros</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Vognmand Henning Jensen</Virksomhed>
+    <Adresse>Jupitervej 4</Adresse>
+    <Postnummer>4500</Postnummer>
+    <By>Nykøbing Sj</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>08/28/2012</Seneste_kontrol_dato>
+    <URL>https://findsmiley.dk/513621</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>521075</ID_nummer>
+    <CVR_nummer>30754972</CVR_nummer>
+    <P_nummer>1013551762</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Dansk Nutidsmuseum</Virksomhed>
+    <Adresse>Støberivej 8</Adresse>
+    <Postnummer>9600</Postnummer>
+    <By>Aars</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/13/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>10/04/2023</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>09/04/2019</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>07/05/2017</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/521075</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>522447</ID_nummer>
+    <CVR_nummer>17062832</CVR_nummer>
+    <P_nummer>1010022882</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Ram's Nærbutik</Virksomhed>
+    <Adresse>Brøndbyøster Torv 55</Adresse>
+    <Postnummer>2605</Postnummer>
+    <By>Brøndby</By>
+    <Seneste_kontrol_resultat>3</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>09/29/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>2</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>06/23/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/06/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>03/21/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/522447</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>516047</ID_nummer>
+    <CVR_nummer>34506434</CVR_nummer>
+    <P_nummer>1017720631</P_nummer>
+    <Smileybranche>Fiske- og vildtforretninger og fiskeafdelinger</Smileybranche>
+    <FVST_branchenummer>DD.47.23.00</FVST_branchenummer>
+    <FVST_branche>Specialforretning - Fisk m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Favstrup Fisk</Virksomhed>
+    <Adresse>Favstrupvej 43</Adresse>
+    <Postnummer>6070</Postnummer>
+    <By>Christiansfeld</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>06/12/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>09/05/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/18/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/08/2023</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/516047</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>517735</ID_nummer>
+    <CVR_nummer>26955718</CVR_nummer>
+    <P_nummer>1018007491</P_nummer>
+    <Smileybranche>Delikatesseforretninger og takeaway uden servering</Smileybranche>
+    <FVST_branchenummer>DD.47.20.99</FVST_branchenummer>
+    <FVST_branche>Specialforretning - Delikatesse, specialiteter m.v. med behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Vaffelhuset</Virksomhed>
+    <Adresse>Hovedgaden 52</Adresse>
+    <Postnummer>4050</Postnummer>
+    <By>Skibby</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>11/03/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>3</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>09/17/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>3</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>05/29/2026</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>05/13/2024</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/517735</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>518419</ID_nummer>
+    <CVR_nummer>73628911</CVR_nummer>
+    <P_nummer>1002408147</P_nummer>
+    <Smileybranche>Lagre og grossister uden fremstilling</Smileybranche>
+    <FVST_branchenummer>EE.46.30.99</FVST_branchenummer>
+    <FVST_branche>Lager/lagerhotel og evt. engroshandel - Med køl/frost</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>THERMO-TRANSIT Danmark A/S</Virksomhed>
+    <Adresse>Omfartsvejen 1</Adresse>
+    <Postnummer>6330</Postnummer>
+    <By>Padborg</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>11/05/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>08/28/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>02/07/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>01/19/2024</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/518419</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>500627</ID_nummer>
+    <CVR_nummer>30737504</CVR_nummer>
+    <P_nummer>1013521278</P_nummer>
+    <Smileybranche>Emballagevirksomheder m.fl.</Smileybranche>
+    <FVST_branchenummer>EE.46.40.99</FVST_branchenummer>
+    <FVST_branche>Markedsføring af fødevarekontaktmaterialer, engros</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Prægel &amp; Co A/S</Virksomhed>
+    <Adresse>H P Christensens Vej 1</Adresse>
+    <Postnummer>3000</Postnummer>
+    <By>Helsingør</By>
+    <Seneste_kontrol_resultat>2</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/23/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>05/06/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/24/2024</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>10/19/2023</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/500627</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>501469</ID_nummer>
+    <CVR_nummer>28226438</CVR_nummer>
+    <P_nummer>1017282677</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Storehus Service Kiosk</Virksomhed>
+    <Adresse>Sadelmagerporten 2</Adresse>
+    <Postnummer>2650</Postnummer>
+    <By>Hvidovre</By>
+    <Seneste_kontrol_resultat>4</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>08/20/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>05/05/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>3</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>03/19/2026</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>05/27/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/501469</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>534505</ID_nummer>
+    <CVR_nummer>26213665</CVR_nummer>
+    <P_nummer>1029861818</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Bjerregrav Grill og Pizza</Virksomhed>
+    <Adresse>Bøgevej 4</Adresse>
+    <Postnummer>8920</Postnummer>
+    <By>Randers NV</By>
+    <Seneste_kontrol_resultat>4</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>09/02/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>05/28/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>2</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>03/27/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>03/16/2022</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/534505</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>525933</ID_nummer>
+    <CVR_nummer>11517498</CVR_nummer>
+    <P_nummer>1018462806</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>365discount Buddinge</Virksomhed>
+    <Adresse>Søborg Hovedgade 219</Adresse>
+    <Postnummer>2860</Postnummer>
+    <By>Søborg</By>
+    <Seneste_kontrol_resultat>4</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/23/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>05/18/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>10/13/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>06/20/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/525933</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>552425</ID_nummer>
+    <CVR_nummer>35089640</CVR_nummer>
+    <P_nummer>1018584413</P_nummer>
+    <Smileybranche>Dagligvareforretninger</Smileybranche>
+    <FVST_branchenummer>DD.47.10.99</FVST_branchenummer>
+    <FVST_branche>Dagligvareforretning uden/med begrænset behandling</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>TAXCONSULT</Virksomhed>
+    <Adresse>Eltangvej 49</Adresse>
+    <Postnummer>6000</Postnummer>
+    <By>Kolding</By>
+    <Seneste_kontrol_resultat>3</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>05/14/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>07/18/2019</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>11/08/2018</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>11/08/2017</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/552425</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>578125</ID_nummer>
+    <CVR_nummer>37361070</CVR_nummer>
+    <P_nummer>1021048654</P_nummer>
+    <Smileybranche>Restauranter, kantiner, takeaway, værtshuse m.fl.</Smileybranche>
+    <FVST_branchenummer>DD.56.10.99</FVST_branchenummer>
+    <FVST_branche>Serveringsvirksomhed - Restauranter m.v.</FVST_branche>
+    <Virksomhedstype>Detail</Virksomhedstype>
+    <Virksomhed>Ebisu Sushi</Virksomhed>
+    <Adresse>Smedelundsgade 22</Adresse>
+    <Postnummer>4300</Postnummer>
+    <By>Holbæk</By>
+    <Seneste_kontrol_resultat>3</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>10/30/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>09/24/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_resultat>1</Tredjeseneste_kontrol_resultat>
+    <Tredjeseneste_kontrol_dato>01/30/2026</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_resultat>1</Fjerdeseneste_kontrol_resultat>
+    <Fjerdeseneste_kontrol_dato>09/17/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/578125</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>663195</ID_nummer>
+    <CVR_nummer>37236330</CVR_nummer>
+    <P_nummer>1020905227</P_nummer>
+    <Smileybranche>Slagterier</Smileybranche>
+    <FVST_branchenummer>EB.10.10.99</FVST_branchenummer>
+    <FVST_branche>Slagterier</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Ejvang Øko Slagteri</Virksomhed>
+    <Adresse>Tingstedvej 38</Adresse>
+    <Postnummer>4350</Postnummer>
+    <By>Ugerløse</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>08/31/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>03/31/2026</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_dato>12/31/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_dato>11/30/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/663195</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>935603</ID_nummer>
+    <CVR_nummer>46994051</CVR_nummer>
+    <P_nummer>1004909445</P_nummer>
+    <Smileybranche>Slagterier</Smileybranche>
+    <FVST_branchenummer>EB.10.10.99</FVST_branchenummer>
+    <FVST_branche>Slagterier</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Techcollege Slagteri Slagteri</Virksomhed>
+    <Adresse>Struervej 70</Adresse>
+    <Postnummer>9220</Postnummer>
+    <By>Aalborg Øst</By>
+    <Seneste_kontrol_resultat>1</Seneste_kontrol_resultat>
+    <Seneste_kontrol_dato>02/28/2026</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_dato>12/31/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_dato>11/30/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_dato>10/31/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/935603</URL>
+    <Reklamebeskyttelse>0</Reklamebeskyttelse>
+  </Row>
+  <Row>
+    <ID_nummer>1252015</ID_nummer>
+    <CVR_nummer>43047000</CVR_nummer>
+    <P_nummer>1027990297</P_nummer>
+    <Smileybranche>Slagterier</Smileybranche>
+    <FVST_branchenummer>EB.10.10.99</FVST_branchenummer>
+    <FVST_branche>Slagterier</FVST_branche>
+    <Virksomhedstype>Engros</Virksomhedstype>
+    <Virksomhed>Hallegaard Pølsemageri og Gårdbutik Slagteri</Virksomhed>
+    <Adresse>Aspevej 3</Adresse>
+    <Postnummer>3751</Postnummer>
+    <By>Østermarie</By>
+    <Seneste_kontrol_dato>12/31/2025</Seneste_kontrol_dato>
+    <Næstseneste_kontrol_resultat>1</Næstseneste_kontrol_resultat>
+    <Næstseneste_kontrol_dato>11/30/2025</Næstseneste_kontrol_dato>
+    <Tredjeseneste_kontrol_dato>10/31/2025</Tredjeseneste_kontrol_dato>
+    <Fjerdeseneste_kontrol_dato>09/30/2025</Fjerdeseneste_kontrol_dato>
+    <URL>https://findsmiley.dk/1252015</URL>
+    <Reklamebeskyttelse>1</Reklamebeskyttelse>
+  </Row>
+</Root>
