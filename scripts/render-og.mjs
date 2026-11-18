@@ -5,7 +5,7 @@
 import { chromium } from "@playwright/test";
 import { readFile, readdir } from "node:fs/promises";
 
-const markSvg = (await readFile("docs/brand/A-mark.svg", "utf8")).replace(/width="512" height="512"/, 'width="88" height="88"');
+const markSvg = (await readFile("docs/brand/A-mark.svg", "utf8")).replace(/width="512" height="512"/, 'width="72" height="72"');
 
 // Basic-latin Public Sans faces (400 and 700) as next/font wrote them into the built CSS, inlined as data URLs.
 async function brandFontFace() {
@@ -30,7 +30,7 @@ async function brandFontFace() {
 
 const html = `<!doctype html><html><head><style>${await brandFontFace()}</style></head><body style="margin:0;width:1200px;height:630px;background:#f4f6f5;font-family:'Public Sans',system-ui,sans-serif;color:#16201f">
 <div style="padding:64px 80px 72px;display:flex;flex-direction:column;height:100%;box-sizing:border-box">
- <div style="display:flex;align-items:center;gap:12px;font-size:44px;font-weight:700;margin-left:-9px">
+ <div style="display:flex;align-items:center;gap:12px;font-size:44px;font-weight:700;margin-left:-7px">
   ${markSvg}
   Smileykortet</div>
  <div style="margin-top:64px;font-size:72px;line-height:1.1;font-weight:700;max-width:960px">Fødevarekontrol pr. postnummer, kæde og kantine</div>

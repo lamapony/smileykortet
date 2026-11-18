@@ -57,8 +57,8 @@ petrol = map sheets ("kortet") linked together. No faces, nothing resembling the
   `src/components/mark-paths.ts`; the header uses a tight viewBox of the same paths so the mark fills 24px.
 - Header: fills use `--ink` and `--accent`, so in dark mode the tiles become `#e8eeec` and `#7cc4d2` (the pack's
   on-dark twin keeps `#0b5563`, which is only about 2:1 on the dark surface).
-- Favicon: `src/app/icon.svg` = `A-favicon.svg` plus a `prefers-color-scheme: dark` rule that swaps the ink tile to
-  `#e8eeec` (the on-dark twin), so it stays visible on dark tab strips. `icon1.png` (32), `icon2.png` (64) and
+- Favicon: `src/app/icon.svg` = `A-favicon.svg` paths with a tighter viewBox (glyph about 2px larger at 16px) and a
+  `prefers-color-scheme: dark` rule that swaps the tiles to `#e8eeec` / `#7cc4d2` (same as the dark header). `icon1.png` (32), `icon2.png` (64) and
   `apple-icon.png` (180) are the pack PNGs, wired by Next.js file conventions.
 - Social card: `public/og.png` is rendered by `scripts/render-og.mjs` (run after `npm run build` so it embeds Public Sans).
 - The outlined lockup `A-wordmark.svg` is reference only; the live header keeps real text so it follows the site font and dark mode.
