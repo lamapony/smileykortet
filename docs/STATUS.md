@@ -54,11 +54,19 @@ No prep note existed (`grok-prep/out/sm-data.md` missing). Differences between t
   NaN. Now `postcodeDist()`; `PostcodeEntry` no longer claims a `total`, so the old call fails typecheck.
 - Retail (`Detail`) units with code 2 or 3 show "Resultatkode N" and "Ordlyden står i kontrolrapporten"; the numbered
   wording is FVST's wholesale list. Codes 1 and 4 read the same on both scales. Client files carry Virksomhedstype.
-  Aggregate distributions still label codes with the numbered wording (open product question).
-- Client data URLs carry `?v=<snapshot id>` (digits of `fetchedAt`), so cached rows from an older fetch are never reused.
 - `UnitList` ignores responses for an earlier source; chain name sort fixed (first click A-Z); `predev` builds
   `public/data`; the dump tag check covers all four result/date positions; chain files compared by unit ID sets.
 - Unit tests 55, e2e 31 (4 new regression tests, each confirmed failing against the old behaviour).
+
+## Review fixes, round 2 (2026-11-18, second-opinion review of #2)
+
+- Client data is written to `public/data/<snapshot id>/` (digits of `fetchedAt`) and `public/data/` is emptied on every
+  build, so a deploy holds one snapshot. A tab opened on an older snapshot gets 404 for files it has not loaded yet and
+  shows "Data er blevet opdateret ... Genindlæs siden", never rows from another fetch. (`?v=` alone did not pin the payload.)
+- Distributions (home, postcode, chain, canteens) label codes 2 and 3 "Resultatkode 2/3" unless every counted unit is
+  wholesale (8 chains and 16 small postcodes are), then the numbered wording. `/metode` and docs/DATA.md say so.
+- Tests: a jsdom component test drives `UnitList` itself (A then B, B answers first, late success/failure for A); the
+  retail e2e covers code 3 and its report note. Unit tests 65, e2e 33.
 
 ## Design loop (2 rounds, limit reached)
 
