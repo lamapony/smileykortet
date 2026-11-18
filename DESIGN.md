@@ -1,0 +1,51 @@
+# Smileykortet: design tokens
+
+Studio family: calm, official-data, phone-first (sibling of Lønspænd), with its own accent, typeface and wordmark.
+
+## Layout decision (one layout, no variants)
+Phone-first single column. The search field *is* the hero on `/`: the first thing on screen is "which postcode?",
+because the one job is looking up a place. Results are a plain list of rows separated by hairlines, not cards: the
+list is long (up to ~1,300 units in a postcode) and rows scan faster than a grid of boxes. Each row ends with the
+**result block**, the one memorable element: a form-like field (left rule in the result tone, own geometric glyph,
+the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. Everything else stays quiet.
+At >= 1024px the page becomes two columns: main content (max 44rem) plus a narrow side column with the other views
+and the data stamp, so the list line length stays under 80 characters.
+
+## Colour
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| `--paper` | `#f4f6f5` | `#0f1514` | page background (cool report paper, not cream) |
+| `--surface` | `#ffffff` | `#161e1d` | fields, result block |
+| `--ink` | `#16201f` | `#e8eeec` | text |
+| `--muted` | `#4f5b59` | `#a3b0ad` | secondary text (>= 7:1 on paper) |
+| `--rule` | `#d5dcda` | `#2a3533` | hairlines, borders |
+| `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
+| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm) |
+| `--r2` | `#7a4b00` on `#fbf0d9` | `#f0c46d` on `#2d2414` | result 2 |
+| `--r3` | `#8f3a0b` on `#fbe6d9` | `#f5a36f` on `#301c12` | result 3 |
+| `--r4` | `#981b1b` on `#fbe5e5` | `#ff9b9b` on `#341515` | result 4 |
+| `--none` | `#55605e` on `#eceeed` | `#a3b0ad` on `#1c2322` | no published result |
+Result tones always come with the official text and a glyph; colour is never the only signal.
+
+## Spacing scale (px)
+4, 8, 12, 16, 24, 32, 48, 64. Tap targets >= 44px.
+
+## Type (one family: Public Sans, 400 and 700, self-hosted at build time)
+A neutral, public-sector-born grotesque with plain digits for addresses, dates and CVR numbers. (Atkinson Hyperlegible
+was tried first and rejected: its slashed zero reads as the Danish letter Ø, so "2200" looked like "22ØØ".) Max 6 sizes:
+| Name | Size / line height | Use |
+|---|---|---|
+| display | 32/38 (40/46 at >= 1024px) | page title |
+| title | 22/28 | section headings |
+| lead | 18/27 | intro paragraph, search field |
+| body | 16/24 | rows, text |
+| small | 14/20 | meta, source lines |
+| tiny | 12/16 | legend only |
+No all-caps labels, no monospace, no eyebrow labels.
+
+## Icons
+Own glyphs (`src/components/ResultGlyph.tsx`), 20px: 1 = ring with check, 2 = ring with one bar, 3 = ring with two
+bars, 4 = filled diamond with bar, none = dashed ring. No faces, nothing resembling the official smiley symbols.
+
+## Wordmark
+"Smileykortet" in Public Sans 700 next to a 2x2 tile mark (one tile in accent) = a map sheet ("kortet").

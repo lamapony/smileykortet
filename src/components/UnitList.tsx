@@ -1,0 +1,128 @@
+"use client";
+
+import { useCallback, useEffect, useId, useMemo, useState } from "react";
+import type { ClientList, ClientShard, Unit } from "@/lib/types";
+import { decodeList, decodeShard, loadJson } from "@/lib/client-data";
+import { filterUnits } from "@/lib/search";
+import { num } from "@/lib/format";
+import { UnitRow } from "./UnitRow";
+
+type Props = {
+  /** public/data file to load, e.g. /data/pc/2200.json */
+  src: string;
+  kind: "shard" | "list";
+  /** first page rendered at build time, shown until the file has loaded */
+  initial?: Unit[];
+  total: number;
+  pageSize?: number;
+  showPostcode?: boolean;
+  groupByPostcode?: boolean;
+  filterLabel?: string;
+};
+
+const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
+
+/** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+  const [units, setUnits] = useState<Unit[] | null>(null);
+  const [error, setError] = useState(false);
+  const [query, setQuery] = useState("");
+  const [shown, setShown] = useState(pageSize);
+  const inputId = useId();
+  const statusId = useId();
+
+  const load = useCallback(() => {
+    setError(false);
+    loadJson<ClientShard | ClientList>(src)
+      .then((d) => {
+        const list = kind === "shard" ? decodeShard(d as ClientShard) : decodeList(d as ClientList);
+        list.sort(groupByPostcode ? (a, b) => a.postcode.localeCompare(b.postcode) || byName(a, b) : byName);
+        setUnits(list);
+      })
+      .catch(() => setError(true));
+  }, [src, kind, groupByPostcode]);
+
+  useEffect(() => {
+    setUnits(null);
+    setShown(pageSize);
+    load();
+  }, [load, pageSize]);
+
+  const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
+  const visible = (filtered ?? initial).slice(0, shown);
+  const count = filtered ? filtered.length : total;
+
+  return (
+    <div className="grid gap-3">
+      <div className="grid gap-1">
+        <label htmlFor={inputId} className="text-body font-bold">
+          {filterLabel}
+        </label>
+        <input
+          id={inputId}
+          className="field"
+          type="search"
+          autoComplete="off"
+          spellCheck={false}
+          value={query}
+          disabled={!units}
+          onChange={(e) => {
+            setQuery(e.target.value);
+            setShown(pageSize);
+          }}
+          aria-describedby={statusId}
+        />
+      </div>
+      <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
+        {error
+          ? ""
+          : !units
+            ? "Henter enheder ..."
+            : query && count === 0
+              ? ""
+              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter navn.`}
+      </p>
+      {error && (
+        <div className="rounded-md border border-rule bg-surface p-4" role="alert">
+          <p className="text-body">Listen kunne ikke hentes. Tjek din forbindelse og prøv igen.</p>
+          <button type="button" className="btn mt-2" onClick={load}>
+            Prøv igen
+          </button>
+        </div>
+      )}
+      {units && query && count === 0 && (
+        <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
+          Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+        </p>
+      )}
+      <ul className="border-t border-rule" data-testid="unit-list">
+        {visible.map((u, i) => {
+          const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
+          return (
+            <Fragment key={u.id} header={header ? `${u.postcode} ${u.city}` : null}>
+              <UnitRow unit={u} showPostcode={showPostcode} />
+            </Fragment>
+          );
+        })}
+      </ul>
+      {count > shown && (filtered || initial.length > 0) && (
+        <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
+          Vis {num(Math.min(pageSize, count - shown))} flere
+        </button>
+      )}
+    </div>
+  );
+}
+
+function Fragment({ header, children }: { header: string | null; children: React.ReactNode }) {
+  return (
+    <>
+      {header && (
+        <li className="border-b border-rule bg-paper pt-6 pb-2" aria-hidden="false">
+          <h3 className="text-title font-bold">{header}</h3>
+        </li>
+      )}
+      {children}
+    </>
+  );
+}
