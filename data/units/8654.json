@@ -1,0 +1,14 @@
+{"shard":"8654","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8654"],"rows":[
+["8654","42088","Den Selvejende Institution Vrads Købmandshandel","St Bredlundvej 6","Bryrup","18541203","DD.47.10.99",0,1,"2023-03-01",1,"2022-06-28",1,"2020-11-04",1,"2018-04-24","https://findsmiley.dk/42088"],
+["8654","44079","Brugsen","Hovedgaden 13","Bryrup","26259495","DD.47.10.99",0,1,"2022-09-13",1,"2022-06-24",2,"2022-05-31",1,"2020-11-04","https://findsmiley.dk/44079"],
+["8654","45149","Plejehjemmet Birkebo","Hovedgaden 60","Bryrup","29189641","DD.56.29.00",0,1,"2023-04-03",1,"2022-09-15",1,"2019-07-25",1,"2018-04-24","https://findsmiley.dk/45149"],
+["8654","46069","Lystruphave Efterskole","Lystruphavevej 10","Bryrup","25937295","DD.56.29.00",0,1,"2026-11-04",1,"2025-05-23",1,"2024-01-24",1,"2023-05-03","https://findsmiley.dk/46069"],
+["8654","47300","Fiskerøgeriet I/S","Vellingvej 55","Bryrup","25505255","EB.10.20.20",0,1,"2026-06-15",1,"2026-06-15",1,"2026-02-03",1,"2025-10-01","https://findsmiley.dk/47300"],
+["8654","697706","Bryrup Pizza og grill","Hovedgaden 23","Bryrup","37964646","DD.56.10.99",0,1,"2026-05-27",1,"2023-02-27",1,"2019-06-24",1,"2017-02-23","https://findsmiley.dk/697706"],
+["8654","714090","BETTER TEA & FOOD PRODUCTS ApS","Globevænget 1A","Bryrup","38818260","EB.20.16.99",0,1,"2025-01-16",1,"2023-01-04",1,"2021-02-24",1,"2019-01-31","https://findsmiley.dk/714090"],
+["8654","1116341","Bryrup Camping Dagligvarer","Hovedgaden 58","Bryrup","40841679","DD.47.10.99",0,1,"2023-07-07",1,"2022-10-18",1,"2022-07-27",2,"2022-06-28","https://findsmiley.dk/1116341"],
+["8654","1228324","BRYRUP CAMPING V/Krøier-Kvist ApS","Hovedgaden 58","Bryrup","40841679","DD.56.10.99",0,1,"2024-07-11",1,"2023-07-07",1,"2022-05-18",null,null,"https://findsmiley.dk/1228324"],
+["8654","1421214","Vrads Station /V . Peter Thormann","Lystrupmindevej 15","Bryrup","21194603","DD.56.10.99",0,1,"2026-07-28",2,"2026-07-08",1,"2025-07-10",1,"2024-05-15","https://findsmiley.dk/1421214"],
+["8654","1458417","Vradsgaarde","St Bredlundvej 14","Bryrup","36102543","DD.47.20.99",0,1,"2026-07-08",1,"2025-11-05",null,null,null,null,"https://findsmiley.dk/1458417"],
+["8654","1506988","Vrads Gaarde & Destilleri","St Bredlundvej 14","Bryrup","36102543","EB.11.00.00",0,1,"2026-10-14",1,"2026-10-02",2,"2026-07-08",1,"2025-11-25","https://findsmiley.dk/1506988"]
+]}

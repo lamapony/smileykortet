@@ -1,0 +1,9 @@
+{"shard":"1151","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1151"],"rows":[
+["1151","556537","Balderdash","Valkendorfsgade 11","København K","35851992","DD.56.30.99",0,1,"2026-08-21",1,"2025-04-24",1,"2020-11-17",1,"2019-10-31","https://findsmiley.dk/556537"],
+["1151","802955","VOODOO ApS","Valkendorfsgade 22","København K","36417935","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/802955"],
+["1151","1244643","La Posata","Valkendorfsgade 5 Kl","København K","43043668","DD.56.10.99",0,1,"2026-07-21",1,"2026-05-06",2,"2026-03-12",1,"2025-11-20","https://findsmiley.dk/1244643"],
+["1151","1357020","Teaterbørneinstitutionen, Afd. Hellig","Valkendorfsgade 36","København K","47731313","DD.56.29.00",0,1,"2026-06-08",1,"2024-01-18",1,"2023-09-19",2,"2023-08-22","https://findsmiley.dk/1357020"],
+["1151","1421843","Cafe Valkenborg","Valkendorfsgade 36 Kld","København K","44686848","DD.56.10.99",0,1,"2026-05-12",1,"2025-01-10",1,"2024-04-19",null,null,"https://findsmiley.dk/1421843"],
+["1151","1485440","SN INTERNATIONAL ApS","Valkendorfsgade 19 st","København K","44760657","DD.47.10.99",0,1,"2026-10-26",1,"2026-06-29",2,"2026-05-18",1,"2025-10-07","https://findsmiley.dk/1485440"],
+["1151","1521550","Missu","Valkendorfsgade 7A st","København K","45994368","DD.56.10.99",0,1,"2026-07-07",null,null,null,null,null,null,"https://findsmiley.dk/1521550"]
+]}

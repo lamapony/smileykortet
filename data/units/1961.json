@@ -1,0 +1,5 @@
+{"shard":"1961","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1961"],"rows":[
+["1961","1212596","Johannes Gade Christensen","J.M.Thieles Vej 1A","Frederiksberg C",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1212596"],
+["1961","1480018","Blomst & Bi ApS","J.M.Thieles Vej 7A","Frederiksberg C","40879536","EE.46.17.00",0,1,"2026-05-22",2,"2026-04-08",1,"2025-08-19",null,null,"https://findsmiley.dk/1480018"],
+["1961","1604016","Piola","J.M.Thieles Vej 2A kl","Frederiksberg C","42681962","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1604016"]
+]}

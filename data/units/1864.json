@@ -1,0 +1,4 @@
+{"shard":"1864","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1864"],"rows":[
+["1864","533114","Terrible","Grundtvigsvej 10A","Frederiksberg C","21456373","DD.10.71.20",0,1,"2026-08-24",1,"2024-04-18",1,"2022-12-05",1,"2020-09-29","https://findsmiley.dk/533114"],
+["1864","1238573","Mochitimecph ApS","Grundtvigsvej 25","Frederiksberg C","42875171","DD.56.30.99",0,1,"2023-06-08",1,"2022-06-10",null,null,null,null,"https://findsmiley.dk/1238573"]
+]}

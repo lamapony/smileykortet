@@ -1,0 +1,18 @@
+{"shard":"1453","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1453"],"rows":[
+["1453","111850","Sct. Peder´s Bageri","Sankt Peders Stræde 29","København K","25645782","DD.10.71.20",0,1,"2023-11-14",1,"2022-09-27",1,"2022-01-17",1,"2021-10-18","https://findsmiley.dk/111850"],
+["1453","113400","Hotel SP 34","Sankt Peders Stræde 34","København K","26994152","DD.56.10.99",0,1,"2025-11-05",1,"2025-09-10",4,"2025-08-28",2,"2025-07-09","https://findsmiley.dk/113400"],
+["1453","118998","Din nye ven - Bar & Spiseri","Sankt Peders Stræde 34","København K","30908155","DD.56.10.99",0,1,"2026-03-02",1,"2023-04-17",1,"2022-04-21",1,"2021-05-19","https://findsmiley.dk/118998"],
+["1453","557615","FANTASK A/S","Sankt Peders Stræde 18","København K","27621813","DD.47.10.99",0,1,"2017-04-04",null,null,null,null,null,null,"https://findsmiley.dk/557615"],
+["1453","561656","Väkst","Sankt Peders Stræde 34","København K","36696265","DD.56.10.99",0,1,"2025-11-05",1,"2024-03-04",1,"2018-07-05",1,"2017-10-10","https://findsmiley.dk/561656"],
+["1453","754278","Brøchner Service & Lab ApS","Sankt Peders Stræde 30C 2","København K","38295543","EE.46.17.00",0,1,"2018-08-28",null,null,null,null,null,null,"https://findsmiley.dk/754278"],
+["1453","951327","Gudrun's Goodies","Sankt Peders Stræde 35","København K","40795006","DD.56.10.99",0,1,"2025-03-21",2,"2025-01-24",1,"2023-10-04",1,"2021-03-11","https://findsmiley.dk/951327"],
+["1453","1221668","Gaia Cocktails","Sankt Peders Stræde 45","København K","42950254","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1221668"],
+["1453","1279960","Restaurant ONE TEN Providence","Sankt Peders Stræde 27 st","København K","32344925","DD.56.10.99",0,1,"2023-05-25",null,null,null,null,null,null,"https://findsmiley.dk/1279960"],
+["1453","1396767","Planet Nusa ApS","Sankt Peders Stræde 30A","København K","40088008","DD.56.10.99",0,1,"2024-08-19",1,"2023-12-18",null,null,null,null,"https://findsmiley.dk/1396767"],
+["1453","1450004","NOLO Collective ApS - Shop","Sankt Peders Stræde 39","København K","44985314","EE.46.17.00",0,1,"2026-09-14",1,"2025-10-23",2,"2025-08-28",1,"2024-09-05","https://findsmiley.dk/1450004"],
+["1453","1458439","Peders Bar","Sankt Peders Stræde 31 kl","København K","44767104","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1458439"],
+["1453","1472023","OURI restaurant","Sankt Peders Stræde 24A","København K","45394913","DD.56.10.99",0,2,"2026-11-04",1,"2025-04-15",null,null,null,null,"https://findsmiley.dk/1472023"],
+["1453","1484734","NOLO","Sankt Peders Stræde 39 st","København K","44985314","DD.47.20.99",0,1,"2025-07-28",null,null,null,null,null,null,"https://findsmiley.dk/1484734"],
+["1453","1492639","Signature coffee shop&bar ApS","Sankt Peders Stræde 31 st","København K","45587967","DD.56.10.99",0,1,"2026-10-08",4,"2026-08-27",1,"2026-05-27",4,"2026-04-09","https://findsmiley.dk/1492639"],
+["1453","1519115","Cafe Comicgarden","Sankt Peders Stræde 20 kl","København K","18443201","DD.56.10.99",0,1,"2026-04-07",null,null,null,null,null,null,"https://findsmiley.dk/1519115"]
+]}

@@ -1,0 +1,10 @@
+{"shard":"1870","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1870"],"rows":[
+["1870","112192","Daginstitution","Bülowsvej 20","Frederiksberg C","26409012","DD.56.29.00",0,1,"2024-08-15",1,"2024-05-29",2,"2024-04-17",1,"2024-01-12","https://findsmiley.dk/112192"],
+["1870","113050","A.V.F. - RÅD Studenter Forening","Dyrlægevej 7","Frederiksberg C","16275441","DD.56.30.99",0,1,"2018-05-14",1,"2017-08-17",2,"2017-06-20",1,"2016-03-04","https://findsmiley.dk/113050"],
+["1870","646575","Shabaz kaffebar & køkken","Bülowsvej 40 st.","Frederiksberg C","36950897","DD.56.10.99",0,1,"2026-06-26",1,"2026-04-14",1,"2025-02-13",2,"2025-01-30","https://findsmiley.dk/646575"],
+["1870","796308","Craft Production ApS","Bülowsvej 9 3","Frederiksberg C","40297650","EE.46.17.00",0,1,"2026-08-14",1,"2025-09-15",1,"2024-10-22",1,"2023-01-23","https://findsmiley.dk/796308"],
+["1870","1200801","Bülowsvejhallens Cafeteria","Bülowsvej 34","Frederiksberg C","26852498","DD.47.10.99",0,1,"2024-08-28",1,"2024-04-10",2,"2024-03-20",1,"2022-05-02","https://findsmiley.dk/1200801"],
+["1870","1208248","Compass Group DK A/S 5194 hos KU Science Gimle","Dyrlægevej 7","Frederiksberg C","81093628","DD.56.10.99",0,1,"2026-05-18",2,"2026-04-07",1,"2025-01-16",1,"2024-03-05","https://findsmiley.dk/1208248"],
+["1870","1244586","Compass Group DK A/S 519710 hos Café Væksthuset","Grønnegårdsvej 15","Frederiksberg C","81093628","DD.56.10.99",0,1,"2026-05-18",1,"2025-04-16",1,"2024-08-14",1,"2024-04-17","https://findsmiley.dk/1244586"],
+["1870","1578952","Kiln","Bülowsvej 45","Frederiksberg C","43080520","DD.10.71.20",0,1,"2026-05-18",null,null,null,null,null,null,"https://findsmiley.dk/1578952"]
+]}

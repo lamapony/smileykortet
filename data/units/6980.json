@@ -1,0 +1,8 @@
+{"shard":"6980","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6980"],"rows":[
+["6980","40131","Shell","Holstebrovej 148","Tim","27232817","DD.56.10.99",0,1,"2025-06-16",1,"2023-10-25",1,"2022-02-10",1,"2021-10-27","https://findsmiley.dk/40131"],
+["6980","40319","Brugsen","Hovedgaden 31","Tim","37337412","DD.47.10.99",0,1,"2026-02-04",1,"2025-11-06",2,"2025-10-01",1,"2024-04-26","https://findsmiley.dk/40319"],
+["6980","40480","Plejehjemmet H.Eskesens Minde Tim","Eskesensvej 2","Tim","29189609","DD.56.29.00",0,1,"2024-04-26",1,"2022-02-10",1,"2019-10-15",1,"2018-09-18","https://findsmiley.dk/40480"],
+["6980","572066","Tim Hallen","Åvænget 3","Tim","82658068","DD.56.10.99",0,1,"2025-11-06",1,"2023-08-30",1,"2022-10-04",1,"2018-09-26","https://findsmiley.dk/572066"],
+["6980","733184","Willer Keramiks Eftf. v/Diana Hald Nielsen","Grønbjergvej 4","Tim","39071304","DD.23.00.99",0,1,"2019-12-05",null,null,null,null,null,null,"https://findsmiley.dk/733184"],
+["6980","1212090","TIM SKOLE","Eskesensvej 1","Tim","29189609","DD.56.29.00",0,1,"2025-10-01",1,"2023-03-22",1,"2022-03-09",null,null,"https://findsmiley.dk/1212090"]
+]}

@@ -1,0 +1,6 @@
+{"shard":"1157","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1157"],"rows":[
+["1157","1276910","Statler & Waldorf ApS - Luke's","Klosterstræde 23 st","København K","42149837","DD.56.30.99",0,1,"2023-01-25",null,null,null,null,null,null,"https://findsmiley.dk/1276910"],
+["1157","1421751","Hooked Klosterstræde","Klosterstræde 20","København K","37306568","DD.56.10.99",0,1,"2026-04-30",1,"2025-08-05",1,"2024-08-20",1,"2024-04-17","https://findsmiley.dk/1421751"],
+["1157","1481629","Bæst Cocktailbar","Klosterstræde 23 kl","København K","45519104","DD.56.30.99",0,1,"2026-10-09",1,"2025-06-13",null,null,null,null,"https://findsmiley.dk/1481629"],
+["1157","1491726","Graven tattoo ApS","Klosterstræde 22 kl","København K","45649458","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1491726"]
+]}

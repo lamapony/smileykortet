@@ -1,0 +1,6 @@
+{"shard":"1152","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1152"],"rows":[
+["1152","117311","KALAALLIT ILLUUTAAT Det Grønlandske Hus","Løvstræde 6","København K","47337828","DD.56.10.99",0,1,"2025-11-25",1,"2022-04-06",1,"2020-11-11",1,"2018-02-13","https://findsmiley.dk/117311"],
+["1152","666955","Løvstræde Cph.","Løvstræde 4","København K","32141099","DD.56.30.99",0,1,"2024-05-17",1,"2022-04-20",1,"2021-12-08",2,"2021-10-05","https://findsmiley.dk/666955"],
+["1152","960850","Taste of Taiwan-R","Løvstræde 10","København K","38612778","DD.56.10.99",0,1,"2025-03-10",1,"2024-12-10",1,"2023-09-27",1,"2022-09-28","https://findsmiley.dk/960850"],
+["1152","1462483","Compass Group DK 675610 hos LEGO Løvstræde Kantine","Løvstræde 1 1","København K","81093628","DD.56.10.99",1,1,"2025-01-10",null,null,null,null,null,null,"https://findsmiley.dk/1462483"]
+]}

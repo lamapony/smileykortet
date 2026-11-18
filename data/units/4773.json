@@ -1,0 +1,14 @@
+{"shard":"4773","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4773"],"rows":[
+["4773","508483","REMA 1000","Vordingborgvej 51","Stensved","34218978","DD.47.10.99",0,1,"2023-01-26",1,"2022-11-24",1,"2021-02-05",1,"2019-10-04","https://findsmiley.dk/508483"],
+["4773","515915","Netto 7452","Skyttemarksvej 2","Stensved","35954716","DD.47.10.99",0,1,"2023-10-04",1,"2023-06-12",2,"2023-05-04",2,"2023-03-23","https://findsmiley.dk/515915"],
+["4773","518376","Christina Bernstein","Pilegårdsvej 5","Stensved","25953177","DD.47.10.99",0,1,"2020-06-10",null,null,null,null,null,null,"https://findsmiley.dk/518376"],
+["4773","553672","Stensved Slagtehus ApS Slagteri","Vådebjergvej 2","Stensved","37803227","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-07-31",1,"2026-06-30","https://findsmiley.dk/553672"],
+["4773","564911","STENSBYGAARD AKTIESELSKABET AF 18 MAJ 1956","Stensbyvej 52","Stensved","70933217","DD.47.10.99",0,1,"2023-03-07",1,"2022-08-03",1,"2019-03-01",1,"2017-11-13","https://findsmiley.dk/564911"],
+["4773","659596","Stensved Slagtehus ApS Detail","Vådebjergvej 2","Stensved","37803227","DD.47.22.00",0,1,"2025-11-21",1,"2024-09-27",1,"2023-07-06",1,"2022-10-06","https://findsmiley.dk/659596"],
+["4773","755103","Stensbyhus Restaurant og Selskabslokaler","Stensbyvej 13","Stensved","34466076","DD.56.10.99",0,1,"2023-08-15",1,"2022-11-14",1,"2019-11-26",1,"2019-08-16","https://findsmiley.dk/755103"],
+["4773","937406","ToBeHappy","Kastanievej 37","Stensved","40887830","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/937406"],
+["4773","1250810","Esther Katrine Keramik","Stensbyvej 26","Stensved","43493337","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1250810"],
+["4773","1463923","Sezar Pizzaria","Vordingborgvej 20A","Stensved","32804691","DD.56.10.99",0,1,"2026-11-10",4,"2026-09-29",2,"2026-08-04",1,"2025-02-04","https://findsmiley.dk/1463923"],
+["4773","1492890","Delicate Coffee ApS","Vestenbækvej 2","Stensved","40017887","EE.46.30.88",0,1,"2026-04-29",1,"2025-09-25",2,"2025-08-25",null,null,"https://findsmiley.dk/1492890"],
+["4773","1520873","Kim Kogemand","Vestenbækvej 2","Stensved","41222778","DD.56.10.99",0,1,"2026-05-20",2,"2026-04-27",null,null,null,null,"https://findsmiley.dk/1520873"]
+]}

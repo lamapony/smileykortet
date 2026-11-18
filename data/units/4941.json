@@ -1,0 +1,13 @@
+{"shard":"4941","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4941"],"rows":[
+["4941","85783","Susie Ris Jakobsen Kødformidling","Blanshovedvej 13","Bandholm","35620818","DD.47.10.99",0,1,"2021-10-07",1,"2013-09-05",null,null,null,null,"https://findsmiley.dk/85783"],
+["4941","88812","Svanevig Hospice","Lindstrømsvej 2","Bandholm","29732884","DD.56.29.00",0,1,"2023-06-27",1,"2023-02-23",1,"2022-04-01",1,"2020-03-09","https://findsmiley.dk/88812"],
+["4941","522432","Bandholm Børnehus","Birketvej 94D","Bandholm","24199037","DD.56.29.00",0,1,"2025-02-07",2,"2024-12-10",1,"2018-06-26",1,"2017-06-08","https://findsmiley.dk/522432"],
+["4941","565177","Albrechtsen transport aps","Koholtvej 81","Bandholm","30504224","EE.49.41.00",0,1,"2023-03-30",1,"2017-05-04",null,null,null,null,"https://findsmiley.dk/565177"],
+["4941","791026","DLG Bandholm","Havnepladsen 16","Bandholm","24246930","EE.46.30.88",0,1,"2025-11-18",1,"2024-01-12",1,"2023-04-27",1,"2019-09-04","https://findsmiley.dk/791026"],
+["4941","1431941","Lissi 2. Båd","Blans Havn 2","Bandholm","44514532","DD.47.23.00",0,1,"2024-06-04",null,null,null,null,null,null,"https://findsmiley.dk/1431941"],
+["4941","1458823","Letkøb Bandholm","Havnegade 1","Bandholm","45117847","DD.47.10.99",0,1,"2025-05-28",1,"2024-12-10",null,null,null,null,"https://findsmiley.dk/1458823"],
+["4941","1480119","Bandholm Badehotel","Havnegade 37","Bandholm","45431606","DD.56.10.99",0,1,"2026-07-13",1,"2025-08-14",2,"2025-08-05",1,"2025-05-12","https://findsmiley.dk/1480119"],
+["4941","1506519","jj-smed","Reersnæs Kirkevej 318","Bandholm","39286874","EB.20.16.99",0,1,"2026-10-05",1,"2025-11-27",null,null,null,null,"https://findsmiley.dk/1506519"],
+["4941","1514951","BM STEEL CONSTRUCTION A/S","Birketvej 13","Bandholm","64018418","EB.20.16.99",0,1,"2026-02-16",null,null,null,null,null,null,"https://findsmiley.dk/1514951"],
+["4941","1587187","Bandholm Kiosk og fastfood","Havnegade 1","Bandholm","25256220","00.00.02.A",0,1,"2026-07-22",2,"2026-07-13",null,null,null,null,"https://findsmiley.dk/1587187"]
+]}

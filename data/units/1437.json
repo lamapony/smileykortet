@@ -1,0 +1,7 @@
+{"shard":"1437","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1437"],"rows":[
+["1437","658489","DK Company CPH A/S","Kanonbådsvej 10","København K","14815376","DD.56.10.99",0,1,"2026-08-31",1,"2025-02-17",1,"2024-09-16",1,"2022-04-08","https://findsmiley.dk/658489"],
+["1437","1145733","Hart Mærsehuset","Galionsvej 41","København K","39311895","DD.56.10.99",0,1,"2026-10-14",1,"2025-09-08",1,"2023-09-25",1,"2022-06-16","https://findsmiley.dk/1145733"],
+["1437","1223367","Kantine 403","Leo Mathisens Vej 1","København K","10683548","DD.56.10.99",1,1,"2026-02-18",1,"2025-03-27",1,"2024-06-20",1,"2024-02-27","https://findsmiley.dk/1223367"],
+["1437","1223370","Kantine 404","Theodor Christensens Plads 1","København K","10683548","DD.56.10.99",1,1,"2026-02-18",1,"2025-03-27",1,"2023-10-19",1,"2022-12-09","https://findsmiley.dk/1223370"],
+["1437","1468277","Kontikibar","Takkelloftvej 31","København K","34086966","DD.56.10.99",0,1,"2025-06-11",null,null,null,null,null,null,"https://findsmiley.dk/1468277"]
+]}

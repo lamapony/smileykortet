@@ -1,0 +1,11 @@
+{"shard":"8586","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8586"],"rows":[
+["8586","44528","Nørre Djurs Skytteforening","Stenvad Bygade 55","Ørum Djurs",null,"DD.47.10.99",0,1,"2021-09-09",null,null,null,null,null,null,"https://findsmiley.dk/44528"],
+["8586","44864","Ejner Bomholt Salgsbod på Ingerslev Boulevard","Hovedvejen 77","Ørum Djurs","12467699","DD.47.10.99",0,1,"2019-09-04",1,"2017-06-28",1,"2015-08-19",1,"2013-04-15","https://findsmiley.dk/44864"],
+["8586","513582","Ørum Bo-og Aktivitetscenter","Dystrupvej 4","Ørum Djurs","29189986","DD.56.29.00",0,1,"2026-10-29",1,"2025-12-10",1,"2019-04-05",1,"2018-11-01","https://findsmiley.dk/513582"],
+["8586","699876","Brugsen ØRUM DJURS","Skolebakken 40","Ørum Djurs","17186612","DD.47.10.99",0,1,"2025-07-28",2,"2025-07-24",1,"2019-04-05",1,"2017-04-19","https://findsmiley.dk/699876"],
+["8586","709362","Det Lille Gartneri","Hovedvejen 60","Ørum Djurs","30461088","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/709362"],
+["8586","1253573","Stenvad Mosebrug, Café og Mødested.","Stendyssevej 14","Ørum Djurs","43128213","DD.56.10.99",0,1,"2024-05-06",1,"2022-11-10",null,null,null,null,"https://findsmiley.dk/1253573"],
+["8586","1433377","Engrosgaver ApS","Huldremosevej 17A","Ørum Djurs","44534223","DD.47.10.99",0,1,"2025-03-19",null,null,null,null,null,null,"https://findsmiley.dk/1433377"],
+["8586","1456238","Delle-Clausen","Huldremosevej 21A","Ørum Djurs",null,"DD.47.20.99",0,1,"2026-07-23",2,"2026-07-21",1,"2025-04-25",null,null,"https://findsmiley.dk/1456238"],
+["8586","1461019","Nimo Pizza & Grill","Åbrovej 29","Ørum Djurs","45097552","DD.56.10.99",0,1,"2026-06-02",1,"2025-01-10",null,null,null,null,"https://findsmiley.dk/1461019"]
+]}

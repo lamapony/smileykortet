@@ -1,0 +1,17 @@
+{"shard":"1363","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1363"],"rows":[
+["1363","112972","LA ROCCA ApS","Vendersgade 23","København K","25136721","DD.56.10.99",0,1,"2024-11-06",1,"2023-11-13",1,"2023-08-03",2,"2023-06-07","https://findsmiley.dk/112972"],
+["1363","116621","Kalaset","Vendersgade 16","København K","31167892","DD.56.10.99",0,1,"2026-04-20",1,"2026-04-07",2,"2026-03-11",1,"2025-04-02","https://findsmiley.dk/116621"],
+["1363","127487","Ibsens Hotel A/S","Vendersgade 23","København K","19749835","DD.56.10.99",0,1,"2026-01-29",1,"2023-09-06",1,"2019-11-29",1,"2019-11-12","https://findsmiley.dk/127487"],
+["1363","507966","Helsam City","Vendersgade 6","København K","17444387","DD.47.10.99",0,1,"2023-11-16",1,"2018-08-21",1,"2016-06-21",1,"2014-11-04","https://findsmiley.dk/507966"],
+["1363","540465","Mikropolis Vendersgade","Vendersgade 22 kld.","København K","25105583","DD.56.30.99",0,1,"2018-11-30",null,null,null,null,null,null,"https://findsmiley.dk/540465"],
+["1363","755637","Venato Funchs","Vendersgade 8 St","København K","38737635","DD.56.30.99",0,1,"2023-05-25",1,"2023-02-15",2,"2023-01-24",1,"2020-11-11","https://findsmiley.dk/755637"],
+["1363","793350","Vinho","Vendersgade 4 kl","København K","39759187","EE.46.17.00",0,1,"2026-07-01",1,"2026-06-19",1,"2025-03-10",1,"2024-06-19","https://findsmiley.dk/793350"],
+["1363","943976","Vinum Historia ApS","Vendersgade 13","København K","41284501","DD.56.30.99",0,1,"2021-06-16",1,"2020-07-22",null,null,null,null,"https://findsmiley.dk/943976"],
+["1363","987197","Wiine","Vendersgade 10 kl","København K","42269603","DD.56.10.99",0,1,"2026-08-07",1,"2025-08-06",1,"2025-03-12",4,"2025-01-22","https://findsmiley.dk/987197"],
+["1363","1340022","Søren geds garage","Vendersgade 13","København K","18525739","DD.56.30.99",0,1,"2024-03-20",1,"2023-09-04",1,"2023-06-22",2,"2023-05-10","https://findsmiley.dk/1340022"],
+["1363","1433422","Vinho","Vendersgade 4 kl","København K","39759187","DD.47.10.99",0,1,"2024-06-19",null,null,null,null,null,null,"https://findsmiley.dk/1433422"],
+["1363","1503370","VINO AL VINO ApS","Vendersgade 21 kld","København K","45223507","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1503370"],
+["1363","1592729","DA-ALDO ApS","Vendersgade 16 kl","København K","46633148","DD.56.10.99",0,1,"2026-09-15",null,null,null,null,null,null,"https://findsmiley.dk/1592729"],
+["1363","1602653","Amber Cocktails ApS","Vendersgade 16 4","København K","46732308","00.00.04.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602653"],
+["1363","1602654","Amber Cocktails ApS","Vendersgade 16 4","København K","46732308","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602654"]
+]}

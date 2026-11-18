@@ -1,0 +1,18 @@
+{"shard":"4672","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4672"],"rows":[
+["4672","84736","Klippinge Slagteren","Tværvej 5","Klippinge","25672429","DD.47.22.00",0,1,"2026-05-01",1,"2024-03-15",1,"2022-10-21",1,"2022-04-29","https://findsmiley.dk/84736"],
+["4672","85047","Gårdbutik - økologisk","Esagervej 8","Klippinge","20556277","DD.47.10.99",0,1,"2026-05-22",1,"2025-08-11",1,"2024-09-06",1,"2024-05-21","https://findsmiley.dk/85047"],
+["4672","85816","Gårdbutik, Klippingegård","Bjælkerupvej 165","Klippinge","17063278","DD.47.10.99",0,1,"2019-05-27",1,"2017-03-14",1,"2015-07-06",1,"2013-04-04","https://findsmiley.dk/85816"],
+["4672","87442","Bo tilbud Brohøj","Brohøj 27","Klippinge","29208654","DD.56.29.00",0,1,"2023-11-24",1,"2019-05-02",1,"2017-10-11",1,"2017-03-01","https://findsmiley.dk/87442"],
+["4672","570276","FONDEN HØJSKOLEN ELVERHØJ","Gammel Køgevej 1","Klippinge","16203203","DD.56.29.00",0,1,"2025-09-23",1,"2024-09-30",1,"2020-03-04",1,"2019-06-14","https://findsmiley.dk/570276"],
+["4672","574551","Den gule bil","Gammel Køgevej 9","Klippinge","21126403","DD.47.10.99",0,1,"2022-06-23",1,"2019-09-06",1,"2018-11-08",1,"2017-09-28","https://findsmiley.dk/574551"],
+["4672","735883","J jensen transport aps","Hesteskovej 6","Klippinge","29520291","EE.49.41.00",0,1,"2018-09-19",null,null,null,null,null,null,"https://findsmiley.dk/735883"],
+["4672","774201","Klippinge børnehus","Toftepladsen 2","Klippinge","29208654","DD.56.29.00",0,1,"2023-10-09",1,"2023-01-16",1,"2022-04-22",1,"2021-03-18","https://findsmiley.dk/774201"],
+["4672","933080","Dryk ApS","Skæppelundsvej 7","Klippinge","41099917","EE.46.30.88",0,1,"2026-10-28",1,"2025-12-11",1,"2024-10-15",1,"2023-11-02","https://findsmiley.dk/933080"],
+["4672","941055","STEFFEN BRIXTOFTE TRANSPORT ApS","Kirkevej 2","Klippinge","30274709","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/941055"],
+["4672","1359478","Mad og events","Gammel køgevej 26","Klippinge","28495420","DD.56.10.99",0,1,"2023-10-24",null,null,null,null,null,null,"https://findsmiley.dk/1359478"],
+["4672","1424953","Dig i Centrum v/Claus Olsen","Gammel Køgevej 26","Klippinge","30439562","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1424953"],
+["4672","1440732","Stråhatten - Markedshave","Kirkeskovvej 19","Klippinge","31793815","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1440732"],
+["4672","1452779","Habitushuset Maglebyvej","Maglebyvej 21","Klippinge","33254911","DD.56.29.00",0,1,"2024-09-30",null,null,null,null,null,null,"https://findsmiley.dk/1452779"],
+["4672","1588415","Broagergaard gårdbutik","Lykkebrovej 7","Klippinge",null,"DD.47.10.99",0,1,"2026-10-02",null,null,null,null,null,null,"https://findsmiley.dk/1588415"],
+["4672","1592816","HALKJAER","Smedevænget 10","Klippinge","45964140","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592816"]
+]}

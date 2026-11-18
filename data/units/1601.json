@@ -1,0 +1,4 @@
+{"shard":"1601","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1601"],"rows":[
+["1601","110436","Scandic Restaurant","Vester Søgade 6","København V","12596774","DD.56.10.99",0,1,"2026-10-23",1,"2026-08-31",1,"2023-11-22",1,"2022-12-20","https://findsmiley.dk/110436"],
+["1601","119033","Scandic Lobby Shop","Vester Søgade 6","København V","12596774","DD.47.10.99",0,1,"2023-11-22",1,"2019-03-04",1,"2017-02-22",1,"2015-02-05","https://findsmiley.dk/119033"]
+]}

@@ -1,0 +1,4 @@
+{"shard":"1903","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1903"],"rows":[
+["1903","747088","Ninja Amigo ApS","Sankt Knuds Vej 14 st","Frederiksberg C","39404184","EE.46.17.00",0,1,"2025-04-25",1,"2024-08-13",1,"2023-03-23",1,"2021-07-16","https://findsmiley.dk/747088"],
+["1903","758316","Jarritos Nordic Mobil Cykel","Sankt Knuds Vej 14 st","Frederiksberg C","39404184","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/758316"]
+]}

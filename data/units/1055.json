@@ -1,0 +1,16 @@
+{"shard":"1055","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1055"],"rows":[
+["1055","116731","Det Kongelige Teater Kostskolen, elevkøkken","August Bournonvilles Passage 3","København K","10842255","DD.56.10.99",0,1,"2023-12-04",1,"2022-10-10",1,"2020-10-26",1,"2018-11-13","https://findsmiley.dk/116731"],
+["1055","659508","Brønnum","August Bournonvilles Passage 1","København K","36544694","DD.56.10.99",0,1,"2026-02-18",1,"2025-10-22",3,"2025-10-21",4,"2025-10-13","https://findsmiley.dk/659508"],
+["1055","663797","We are One Denmark ApS","August Bournonvilles Passage 1","København K","37756741","DD.47.10.99",0,1,"2018-07-24",2,"2018-03-27",2,"2017-12-19",1,"2016-11-11","https://findsmiley.dk/663797"],
+["1055","717034","Hotel Sanders","Tordenskjoldsgade 15","København K","36945184","DD.56.10.99",0,1,"2025-09-26",1,"2024-04-30",1,"2023-09-29",1,"2023-06-12","https://findsmiley.dk/717034"],
+["1055","717035","Tata bar","Tordenskjoldsgade 15","København K","36945184","DD.56.10.99",0,1,"2026-06-02",1,"2025-09-26",1,"2024-06-06",1,"2023-11-23","https://findsmiley.dk/717035"],
+["1055","1015092","DET KONGELIGE TEATER OG KAPEL- AUGUST B","August Bournonvilles Passage 2","København K","10842255","DD.56.10.99",0,1,"2025-10-22",1,"2023-11-24",1,"2021-09-10",1,"2020-10-19","https://findsmiley.dk/1015092"],
+["1055","1109562","DET KONGELIGE TEATER- Gl.Scene Pausebar","August Bournonvilles Passage 2","København K","10842255","DD.56.30.99",0,1,"2025-12-12",1,"2023-01-31",1,"2021-09-10",null,null,"https://findsmiley.dk/1109562"],
+["1055","1340789","DET KONGELIGE TEATER Teaterbaren","August Bournonvilles Passage 2","København K","10842255","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1340789"],
+["1055","1394366","GainEntry Aps","August Bournonvilles Passage 1","København K","44383055","EE.46.17.00",0,1,"2026-10-21",1,"2025-10-29",1,"2024-12-02",1,"2023-12-11","https://findsmiley.dk/1394366"],
+["1055","1489523","3019 - DKT Gamle scene v. Jespers Torvekøkken","August Bournonvilles Passage 2","København K","24997189","DD.56.10.99",0,1,"2025-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1489523"],
+["1055","1507879","Centralrøgeriet A/S Julebod 1","Kongens Nytorv","København K","28839308","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1507879"],
+["1055","1600862","Henry","Tordenskjoldsgade 19","København K","42825093","00.00.02.T",0,1,"2026-11-18",null,null,null,null,null,null,"https://findsmiley.dk/1600862"],
+["1055","1601025","restaurant tonnerre","Tordenskjoldsgade 11","København K","46590066","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601025"],
+["1055","1603780","Excelwine v/Sven-Åge Sletbak","Kongens Nytorv 5","København K","31797233","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603780"]
+]}

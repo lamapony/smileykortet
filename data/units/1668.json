@@ -1,0 +1,5 @@
+{"shard":"1668","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1668"],"rows":[
+["1668","697930","Cafe Patina","Mysundegade 26","København V","38293605","DD.56.10.99",0,1,"2024-10-09",1,"2024-01-22",1,"2023-12-14",1,"2022-05-06","https://findsmiley.dk/697930"],
+["1668","760192","Mamemi Pizzaria Winebar","Mysundegade 28 st","København V","37512737","DD.56.10.99",0,1,"2026-09-03",1,"2025-12-03",1,"2023-10-19",1,"2023-03-29","https://findsmiley.dk/760192"],
+["1668","1460015","Johanne Næsby Fick","Mysundegade 3 1","København V","32716407","DD.47.10.99",0,1,"2025-01-24",null,null,null,null,null,null,"https://findsmiley.dk/1460015"]
+]}

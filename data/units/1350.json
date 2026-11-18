@@ -1,0 +1,7 @@
+{"shard":"1350","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1350"],"rows":[
+["1350","117600","Nyboder Skole EAT Skolebod","Øster Voldgade 15","København K","64942212","DD.56.10.99",0,1,"2023-02-07",1,"2022-06-13",1,"2021-08-17",1,"2018-12-17","https://findsmiley.dk/117600"],
+["1350","119299","Børnehaven i Kongens Have","Øster Voldgade 4B","København K","64115219","DD.56.29.00",0,1,"2023-02-07",1,"2022-06-13",1,"2018-02-15",1,"2017-05-18","https://findsmiley.dk/119299"],
+["1350","937789","Kongernes Samling","Øster Voldgade 4A","København K","17754114","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/937789"],
+["1350","1208190","Compass Group DK A/S 5196 KU Science Geocenter Danmark","Øster Voldgade 10","København K","81093628","DD.56.10.99",0,1,"2026-01-19",1,"2024-09-30",1,"2024-06-18",2,"2024-05-13","https://findsmiley.dk/1208190"],
+["1350","1512303","Gefion Gymnasium Kantine v/KKS","Øster Voldgade 10","København K","25066367","DD.56.10.99",1,1,"2026-01-19",null,null,null,null,null,null,"https://findsmiley.dk/1512303"]
+]}

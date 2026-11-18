@@ -1,0 +1,13 @@
+{"shard":"5871","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5871"],"rows":[
+["5871","79780","Kongshøj Strand Camping Butik","Kongshøjvej 5","Frørup","25835794","DD.47.10.99",0,1,"2025-09-08",1,"2024-06-13",1,"2023-06-27",1,"2021-09-10","https://findsmiley.dk/79780"],
+["5871","82097","Øksendrup Kro & Motel V/Marianne Meland Eriksen Aanes","Svendborg Landevej 30","Frørup","25011694","DD.56.10.99",0,1,"2025-06-12",1,"2021-11-18",1,"2019-07-30",1,"2018-11-27","https://findsmiley.dk/82097"],
+["5871","82357","Tårup Strand Camping","Lersey Alle 25","Frørup","18306034","DD.47.10.99",0,1,"2025-06-30",2,"2025-06-12",1,"2018-07-05",1,"2016-06-17","https://findsmiley.dk/82357"],
+["5871","570496","Frørup Vingård / Butikvinmark","Regissevej 3","Frørup","45349845","EE.46.40.99",0,1,"2026-09-28",1,"2019-10-25",1,"2018-10-03",1,"2016-03-07","https://findsmiley.dk/570496"],
+["5871","904519","Øksendrup vejbod","Trekanten 3","Frørup",null,"DD.47.10.99",0,1,"2019-07-18",2,"2019-07-04",null,null,null,null,"https://findsmiley.dk/904519"],
+["5871","944110","Landevejsboden","Svendborg Landevej 28","Frørup",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/944110"],
+["5871","1010567","Annikas","Svendborg Landevej 25","Frørup","31926599","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1010567"],
+["5871","1408824","Frørup Vingård","Regissevej 3","Frørup","71669610","DD.47.20.99",0,1,"2026-09-28",1,"2025-09-30",1,"2025-07-22",1,"2024-07-18","https://findsmiley.dk/1408824"],
+["5871","1506496","Egemose Økologi v/Mads Petersen","Egemosevej 3","Frørup","35128999","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1506496"],
+["5871","1515127","West Keramik","Lundevænget 9","Frørup","36361840","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1515127"],
+["5871","1583054","Fonden Livstræets Have","Frørupvej 17","Frørup","45929132","DD.56.29.00",0,1,"2026-09-07",null,null,null,null,null,null,"https://findsmiley.dk/1583054"]
+]}

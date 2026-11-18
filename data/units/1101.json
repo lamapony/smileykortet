@@ -1,0 +1,15 @@
+{"shard":"1101","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1101"],"rows":[
+["1101","114779","Café Victor A/S","Ny Østergade 8","København K","27977235","DD.56.10.99",0,1,"2026-09-23",1,"2023-01-26",1,"2022-03-22",1,"2020-07-13","https://findsmiley.dk/114779"],
+["1101","117720","Beau Marché ApS","Ny Østergade 32","København K","32834795","DD.56.10.99",0,1,"2026-04-29",2,"2026-03-18",1,"2025-03-24",1,"2024-03-18","https://findsmiley.dk/117720"],
+["1101","119706","L'Alsace","Ny Østergade 9","København K","30498402","DD.56.10.99",0,1,"2023-10-11",1,"2019-11-18",1,"2018-02-15",1,"2017-05-04","https://findsmiley.dk/119706"],
+["1101","511951","Lagkagehuset","Ny Østergade 12 st.","København K","20213094","DD.10.71.20",0,1,"2024-04-19",1,"2023-11-01",1,"2020-06-18",1,"2018-07-05","https://findsmiley.dk/511951"],
+["1101","514726","Balthazar Champagne Bar","Ny Østergade 6","København K","33368127","DD.56.10.99",0,1,"2019-04-03",1,"2017-02-23",1,"2015-06-23",1,"2014-06-16","https://findsmiley.dk/514726"],
+["1101","914175","Barfou ApS","Ny Østergade 9","København K","40782036","DD.56.10.99",0,1,"2020-07-13",1,"2020-02-05",null,null,null,null,"https://findsmiley.dk/914175"],
+["1101","950434","Holistic Beauty","Ny Østergade 5 2","København K","37381071","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/950434"],
+["1101","975881","OLIOLI - Ny Østergade","Ny Østergade 28","København K","38885081","DD.56.10.99",0,1,"2026-10-23",1,"2025-01-27",1,"2024-05-29",1,"2023-06-12","https://findsmiley.dk/975881"],
+["1101","1221450","Levi","Ny Østergade 24","København K","42417696","DD.56.10.99",0,1,"2026-09-23",1,"2024-02-21",1,"2023-04-14",1,"2022-04-05","https://findsmiley.dk/1221450"],
+["1101","1292633","Pasta La Pasta","Ny Østergade 5 kld.","København K","43924826","DD.56.10.99",0,1,"2026-01-28",1,"2025-04-30",2,"2025-03-04",1,"2024-06-17","https://findsmiley.dk/1292633"],
+["1101","1295318","Andersen & Maillard City","Ny Østergade 15","København K","41211342","DD.10.71.20",0,1,"2026-08-11",2,"2026-06-24",1,"2025-11-03",1,"2024-04-25","https://findsmiley.dk/1295318"],
+["1101","1361516","Locale 21","Ny Østergade 21","København K","43619969","DD.56.10.99",0,1,"2026-09-24",1,"2025-02-25",1,"2024-05-29",1,"2023-10-04","https://findsmiley.dk/1361516"],
+["1101","1477176","Mother (City)","Ny Østergade 14 st","København K","45290328","DD.56.10.99",0,1,"2026-01-12",1,"2025-04-25",null,null,null,null,"https://findsmiley.dk/1477176"]
+]}

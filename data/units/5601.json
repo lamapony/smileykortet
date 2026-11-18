@@ -1,0 +1,8 @@
+{"shard":"5601","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5601"],"rows":[
+["5601","905757","Oase Lyø ApS","Revvej 5","Lyø","38302841","DD.56.10.99",0,1,"2026-06-19",1,"2025-07-10",1,"2020-06-22",1,"2019-07-31","https://findsmiley.dk/905757"],
+["5601","1241008","Cafe Anneks`et v/Betina Heise","vestensvej 5A","Lyø","38837141","DD.56.10.99",0,1,"2025-07-10",1,"2023-07-19",1,"2022-06-28",null,null,"https://findsmiley.dk/1241008"],
+["5601","1444311","Lyø Havnegrill","Lyø Strandvej 4","Lyø","28560230","DD.56.10.99",0,1,"2025-07-10",1,"2024-07-10",null,null,null,null,"https://findsmiley.dk/1444311"],
+["5601","1480189","Café Lyø","Roestoftvej 8","Lyø","39875837","DD.56.10.99",0,1,"2026-06-19",1,"2025-06-10",null,null,null,null,"https://findsmiley.dk/1480189"],
+["5601","1488383","Lyø Ko","Søndengyden 1","Lyø","36064056","DD.47.10.99",0,1,"2025-07-10",null,null,null,null,null,null,"https://findsmiley.dk/1488383"],
+["5601","1514313","Lyø Købmand & Håndværk","Lyø Bygade 13","Lyø","45312585","DD.47.10.99",0,1,"2026-01-29",null,null,null,null,null,null,"https://findsmiley.dk/1514313"]
+]}

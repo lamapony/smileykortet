@@ -1,0 +1,4 @@
+{"shard":"1764","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1764"],"rows":[
+["1764","115238","Plejecentret Bryggergården","Alsgade 15","København V","24191095","DD.56.29.00",0,1,"2026-02-25",1,"2025-11-20",1,"2025-06-10",1,"2025-02-10","https://findsmiley.dk/115238"],
+["1764","1222647","Matkompagniet ApS","Alsgade 2 st","København V","40385924","EE.46.17.00",0,1,"2025-10-16",1,"2023-05-03",1,"2022-01-21",null,null,"https://findsmiley.dk/1222647"]
+]}

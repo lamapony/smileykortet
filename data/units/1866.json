@@ -1,0 +1,7 @@
+{"shard":"1866","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1866"],"rows":[
+["1866","573704","Cork Vinbar","Henrik Steffens Vej 2 st","Frederiksberg C","37082309","DD.56.10.99",0,1,"2026-04-23",2,"2026-04-07",1,"2025-02-04",2,"2024-12-18","https://findsmiley.dk/573704"],
+["1866","794661","VinVeto ApS","Henrik Steffens Vej 2","Frederiksberg C","39246082","DD.56.30.99",0,1,"2019-02-27",null,null,null,null,null,null,"https://findsmiley.dk/794661"],
+["1866","957803","Deliverybag","Henrik Steffens Vej 6 kld","Frederiksberg C","41691441","DD.56.30.99",0,1,"2021-03-22",null,null,null,null,null,null,"https://findsmiley.dk/957803"],
+["1866","980954","Kiddush","Henrik Steffens Vej 5 4","Frederiksberg C","41883723","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/980954"],
+["1866","1581141","The Social Markets ApS","Henrik Steffens Vej 4","Frederiksberg C","40951296","DE.46.39.99",0,1,"2026-07-10",null,null,null,null,null,null,"https://findsmiley.dk/1581141"]
+]}

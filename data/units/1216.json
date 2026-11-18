@@ -1,0 +1,4 @@
+{"shard":"1216","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1216"],"rows":[
+["1216","1223386","Kantine 408","Slotsholmsgade 12","København K","10683548","DD.56.10.99",1,2,"2026-11-09",1,"2025-08-13",1,"2025-04-29",4,"2025-03-31","https://findsmiley.dk/1223386"],
+["1216","1441501","Dansk Erhverv Kantine","Slotsholmsgade 3 kld.","København K","43232010","DD.56.10.99",1,1,"2026-06-24",1,"2025-05-05",1,"2024-09-20",null,null,"https://findsmiley.dk/1441501"]
+]}

@@ -1,0 +1,6 @@
+{"shard":"1871","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1871"],"rows":[
+["1871","1208252","Compass Group DK A/S 5193 hos KU Science Gumle","Thorvaldsensvej 40","Frederiksberg C","81093628","DD.56.10.99",0,1,"2026-11-05",1,"2025-11-26",1,"2023-05-08",1,"2020-02-26","https://findsmiley.dk/1208252"],
+["1871","1251842","Piola Aps","Thorvaldsensvej 2 st","Frederiksberg C","42681962","DD.56.10.99",0,1,"2025-11-19",1,"2023-01-19",null,null,null,null,"https://findsmiley.dk/1251842"],
+["1871","1388783","Marstrand Cafe & Vinbar","Thorvaldsensvej 2A","Frederiksberg C","40782869","DD.56.10.99",0,1,"2026-06-01",2,"2026-04-27",2,"2026-04-07",1,"2025-05-06","https://findsmiley.dk/1388783"],
+["1871","1592866","CÀNOVA DI VINI APS","Thorvaldsensvej 2C st","Frederiksberg C","41429631","EE.46.30.99",0,1,"2026-11-03",null,null,null,null,null,null,"https://findsmiley.dk/1592866"]
+]}

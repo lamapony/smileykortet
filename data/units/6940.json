@@ -1,0 +1,17 @@
+{"shard":"6940","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6940"],"rows":[
+["6940","41466","Brugsen","Bredgade 100","Lem St","26259495","DD.47.10.99",0,1,"2026-02-25",1,"2024-12-12",1,"2024-08-15",2,"2024-07-09","https://findsmiley.dk/41466"],
+["6940","41637","Lem Plejehjem, Rosenlunden","Lunden 1","Lem St","29189609","DD.56.29.00",0,1,"2025-05-28",1,"2024-04-11",1,"2021-09-02",1,"2019-09-25","https://findsmiley.dk/41637"],
+["6940","554305","BAETTR","Smed Hansens Vej 27","Lem St","35515046","DD.56.10.99",0,1,"2025-05-12",1,"2020-03-02",1,"2019-09-25",1,"2017-11-23","https://findsmiley.dk/554305"],
+["6940","698550","VST Industries A/S","Nylandsvej 36","Lem St","26670942","EB.20.16.99",0,1,"2025-09-26",1,"2023-09-20",1,"2021-09-27",1,"2019-10-24","https://findsmiley.dk/698550"],
+["6940","789332","Vestjyllands Andel A.M.B.A.","Adelvej 23","Lem St","61729615","EE.46.30.88",0,1,"2023-08-09",1,"2022-08-31",null,null,null,null,"https://findsmiley.dk/789332"],
+["6940","1010037","Blacksmith Wine","Bredgade 45","Lem St","40576363","DD.47.10.99",0,1,"2021-09-02",null,null,null,null,null,null,"https://findsmiley.dk/1010037"],
+["6940","1278870","Østre Gasværk af 2023 ApS","Bredgade 69","Lem St","41420375","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1278870"],
+["6940","1403081","Essentia Protein Solutions","Adelvej 11","Lem St","11423418","EB.10.20.20",0,1,"2026-10-01",1,"2026-08-20",1,"2026-03-12",1,"2026-01-20","https://findsmiley.dk/1403081"],
+["6940","1421090","4034 CBRE / Vestas, Lem Jespers Torvekøkken","Smed Hansens Vej 23","Lem St","24997189","DD.56.10.99",0,1,"2024-04-11",null,null,null,null,null,null,"https://findsmiley.dk/1421090"],
+["6940","1454640","Lem Pizzaria & Grill ApS","Bredgade 63","Lem St","45103137","DD.56.10.99",0,1,"2026-05-11",2,"2026-04-08",2,"2026-02-25",1,"2025-01-10","https://findsmiley.dk/1454640"],
+["6940","1468579","Hancock Depot 6940 I/S","Refstrup 5","Lem St","43594745","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1468579"],
+["6940","1483243","Gastro 41 ApS","Adelvej 41","Lem St","45596389","DD.56.10.99",0,1,"2026-02-25",1,"2025-05-28",null,null,null,null,"https://findsmiley.dk/1483243"],
+["6940","1488382","Wesushi","Bredgade 71","Lem St","45671895","DD.56.10.99",0,1,"2025-10-20",null,null,null,null,null,null,"https://findsmiley.dk/1488382"],
+["6940","1490997","Nisses BBQ og Catering","Jernbanegade 2","Lem St","33654847","DD.56.10.99",0,1,"2025-08-20",null,null,null,null,null,null,"https://findsmiley.dk/1490997"],
+["6940","1502973","DRYINGMATE ApS","Nylandsvej 36","Lem St","32317693","EE.46.40.99",0,1,"2025-12-17",null,null,null,null,null,null,"https://findsmiley.dk/1502973"]
+]}

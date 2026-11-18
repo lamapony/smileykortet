@@ -1,0 +1,5 @@
+{"shard":"1120","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1120"],"rows":[
+["1120","571889","Egmont A/S V/ Cheval Blanc Kantine","Vognmagergade 11","København K","26107911","DD.56.10.99",1,1,"2026-01-12",1,"2023-06-12",1,"2022-10-25",1,"2019-05-29","https://findsmiley.dk/571889"],
+["1120","763470","LOUISE ROE APS","Vognmagergade 9","København K","32933424","DD.56.10.99",0,1,"2026-01-12",1,"2024-11-28",1,"2024-08-12",1,"2024-06-27","https://findsmiley.dk/763470"],
+["1120","1514070","Cibus food ApS","Vognmagergade 8","København K","42679747","DD.56.10.99",0,1,"2026-02-05",null,null,null,null,null,null,"https://findsmiley.dk/1514070"]
+]}

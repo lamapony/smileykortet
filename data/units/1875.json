@@ -1,0 +1,4 @@
+{"shard":"1875","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1875"],"rows":[
+["1875","717825","Grannys House","Amalievej 23 st","Frederiksberg C","31262208","DD.10.71.20",0,1,"2026-02-23",1,"2025-02-27",2,"2025-02-10",1,"2024-10-03","https://findsmiley.dk/717825"],
+["1875","1520482","Nordic Bio Food ApS","Amalievej 20","Frederiksberg C","45605256","EE.46.17.00",0,1,"2026-10-21",2,"2026-08-24",null,null,null,null,"https://findsmiley.dk/1520482"]
+]}

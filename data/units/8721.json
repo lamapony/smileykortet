@@ -1,0 +1,9 @@
+{"shard":"8721","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8721"],"rows":[
+["8721","70442","Vejlefjordskolen Kantinen","Vejlefjordskolen 11","Daugård","44388618","DD.56.29.00",1,1,"2022-10-25",1,"2021-09-21",1,"2019-08-19",1,"2017-09-05","https://findsmiley.dk/70442"],
+["8721","524330","Multicafeen","Gl Vejlevej 47","Daugård","34843104","DD.56.10.99",0,1,"2023-10-05",1,"2022-11-08",1,"2020-09-25",1,"2018-08-30","https://findsmiley.dk/524330"],
+["8721","721951","Min Købmand Daugård","Gl Vejlevej 51","Daugård","39020203","DD.56.10.99",0,1,"2026-08-11",1,"2025-09-19",1,"2024-09-02",1,"2024-04-30","https://findsmiley.dk/721951"],
+["8721","992204","Hami Ristorante & Pizzaria","Gl Vejlevej 11","Daugård","42242586","DD.56.10.99",0,1,"2026-05-20",1,"2025-06-23",1,"2021-08-17",null,null,"https://findsmiley.dk/992204"],
+["8721","1483990","LM Unika Keramik","Gl Vejlevej 62","Daugård","26054842","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1483990"],
+["8721","1523794","WOBARG MASKINKONSTRUKTION ApS","Ndr Stationsvej 4","Daugård","30718534","EB.20.16.99",0,1,"2026-06-10",2,"2026-05-04",1,"2024-01-25",1,"2022-03-15","https://findsmiley.dk/1523794"],
+["8721","1588736","Hornsyld Købmandsgaard (Rohden) HORNSYLD KØBMANDSGAARD A/S","Juelsmindevej 381A","Daugård","45520811","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1588736"]
+]}

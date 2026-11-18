@@ -1,0 +1,8 @@
+{"shard":"1635","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1635"],"rows":[
+["1635","570781","Dexter's","Åboulevard 9 ab","København V","36990678","DD.56.30.99",0,1,"2023-12-13",1,"2018-01-17",1,"2016-09-15",1,"2015-10-21","https://findsmiley.dk/570781"],
+["1635","954464","Govinda Vegetar Catering","Åboulevard 7 st","København V","34357870","DD.56.10.99",0,1,"2026-11-02",1,"2025-12-17",1,"2024-08-06",1,"2024-04-02","https://findsmiley.dk/954464"],
+["1635","1205346","LEE'S KITCHEN ApS","Åboulevard 13","København V","42869112","DD.56.10.99",0,4,"2026-10-21",1,"2026-01-09",2,"2025-11-19",1,"2024-10-02","https://findsmiley.dk/1205346"],
+["1635","1395633","Restaurant Merlot","Åboulevard 11D","København V","44389460","DD.56.10.99",0,1,"2026-10-21",1,"2025-11-19",1,"2024-12-05",1,"2023-11-29","https://findsmiley.dk/1395633"],
+["1635","1447812","Anurag´s Kitchen","Åboulevard 7 st.","København V","44801604","DD.56.10.99",0,1,"2026-10-21",1,"2025-04-23",2,"2025-03-07",1,"2024-08-06","https://findsmiley.dk/1447812"],
+["1635","1514698","Ho Lee Bao","Åboulevard 7 st","København V","42869112","DD.56.10.99",0,1,"2026-01-30",null,null,null,null,null,null,"https://findsmiley.dk/1514698"]
+]}

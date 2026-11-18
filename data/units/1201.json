@@ -1,0 +1,10 @@
+{"shard":"1201","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1201"],"rows":[
+["1201","115066","Café Hoppes","Læderstræde 11","København K","31327334","DD.56.10.99",0,1,"2026-09-23",1,"2025-11-21",1,"2024-02-07",1,"2023-08-16","https://findsmiley.dk/115066"],
+["1201","519910","SpiS","Læderstræde 17","København K","27909264","DD.56.10.99",0,1,"2026-08-24",1,"2024-10-30",1,"2024-06-14",1,"2024-03-27","https://findsmiley.dk/519910"],
+["1201","660958","Cafe Zirup","Læderstræde 32A","København K","37933880","DD.56.10.99",0,1,"2026-09-01",1,"2026-04-20",2,"2026-03-16",1,"2025-06-23","https://findsmiley.dk/660958"],
+["1201","979558","Det Glade Vanvid København","Læderstræde 3","København K","34218056","DD.56.10.99",0,1,"2025-04-24",1,"2022-12-15",1,"2022-08-02",1,"2021-04-20","https://findsmiley.dk/979558"],
+["1201","1448001","Copenhagen souvenir","Læderstræde 5","København K","31499267","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1448001"],
+["1201","1464469","Super Kiosk","Læderstræde 36","København K","26357292","DD.47.10.99",0,1,"2025-01-24",2,"2025-01-14",null,null,null,null,"https://findsmiley.dk/1464469"],
+["1201","1478997","Kafe Kys Cafe & Bar ApS","Læderstræde 7 st","København K","45224341","DD.56.10.99",0,1,"2026-10-02",1,"2025-06-23",null,null,null,null,"https://findsmiley.dk/1478997"],
+["1201","1488450","Hoppes Cafe & Bar","Læderstræde 11A","København K","31327334","DE.56.20.00",0,2,"2026-10-15",1,"2026-06-22",1,"2026-02-25",1,"2025-11-10","https://findsmiley.dk/1488450"]
+]}

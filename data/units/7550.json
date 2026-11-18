@@ -1,0 +1,9 @@
+{"shard":"7550","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7550"],"rows":[
+["7550","29403","Sørvad Plejehjem Eget køkken","Langgade 16","Sørvad","29189919","DD.56.29.00",0,1,"2024-04-19",1,"2023-08-25",1,"2021-07-05",1,"2018-05-09","https://findsmiley.dk/29403"],
+["7550","40965","Sørvad Pizzaria & Grill","Langgade 38","Sørvad","30761820","DD.56.10.99",0,1,"2025-05-14",1,"2021-03-03",1,"2019-12-03",1,"2018-05-09","https://findsmiley.dk/40965"],
+["7550","42811","Brugsen","Langgade 30","Sørvad","22587110","DD.47.10.99",0,1,"2025-01-23",1,"2024-04-19",1,"2023-05-12",1,"2022-10-26","https://findsmiley.dk/42811"],
+["7550","559319","Sørvad Kultur og Idrætscenter","Vognstrupvej 11","Sørvad","81972818","DD.56.10.99",0,1,"2025-01-23",1,"2024-04-19",1,"2023-05-12",1,"2021-11-03","https://findsmiley.dk/559319"],
+["7550","780880","Vinding Øko Kartofler","Sigvej 1","Sørvad","10042585","DE.46.39.99",0,1,"2026-07-09",1,"2025-09-16",1,"2024-11-22",1,"2023-06-13","https://findsmiley.dk/780880"],
+["7550","904487","Fonagergaard","Klejnstrupvej 5","Sørvad","15298480","DD.56.10.99",0,1,"2021-07-05",1,"2019-07-02",null,null,null,null,"https://findsmiley.dk/904487"],
+["7550","1491235","Grøndt Boden","Møllevangen 14A","Sørvad","17006746","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1491235"]
+]}

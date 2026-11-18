@@ -1,0 +1,7 @@
+{"shard":"1718","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1718"],"rows":[
+["1718","755618","Green Island of Copenhagen","Sommerstedgade 10 5","København V","31219434","DD.56.10.99",0,1,"2021-06-29",1,"2020-07-14",1,"2019-08-28",2,"2019-06-24","https://findsmiley.dk/755618"],
+["1718","1216218","Fabrizio jose crimi","Sommerstedgade 5 1","København V",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1216218"],
+["1718","1216455","Molina Melina","Sommerstedgade 5A","København V",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1216455"],
+["1718","1418946","Powers Company","Sommerstedgade 5A 4","København V","42757462","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1418946"],
+["1718","1600624","kok.dk produktion","Sommerstedgade 14 kl.","København V","16687278","DE.56.20.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600624"]
+]}

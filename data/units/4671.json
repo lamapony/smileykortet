@@ -1,0 +1,14 @@
+{"shard":"4671","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4671"],"rows":[
+["4671","87859","Stevns Camping","Strandvejen 29","Strøby","25230272","DD.56.10.99",0,1,"2023-08-10",1,"2019-05-29",1,"2018-06-22",1,"2017-05-18","https://findsmiley.dk/87859"],
+["4671","88531","Brugsen","Strøby Bygade 26","Strøby","50017613","DD.47.10.99",0,1,"2025-09-09",1,"2024-02-05",1,"2023-11-16",1,"2019-09-26","https://findsmiley.dk/88531"],
+["4671","88936","Strøbyskolen","Lendrumvej 1","Strøby","29208654","DD.56.29.00",0,1,"2024-05-07",1,"2022-09-23",1,"2020-08-28",1,"2019-10-23","https://findsmiley.dk/88936"],
+["4671","733991","Strandkroen Strøby v/Martin Holm Schmidt","Kystvejen 240","Strøby","39148684","DD.56.30.99",0,1,"2022-07-01",1,"2022-03-22",2,"2022-01-25",1,"2021-05-21","https://findsmiley.dk/733991"],
+["4671","764340","Danish Food Service 2015 ApS","Strøbylille 7","Strøby","36689080","EE.46.17.00",0,1,"2018-11-06",null,null,null,null,null,null,"https://findsmiley.dk/764340"],
+["4671","774272","Lodbjerggård Børnehus","Lendrumvej 2","Strøby","29208654","DD.56.29.00",0,1,"2026-09-30",1,"2023-08-14",1,"2022-06-22",1,"2022-03-16","https://findsmiley.dk/774272"],
+["4671","774376","Strøby Børnehave","Strøby Bygade 38B","Strøby","29208654","DD.56.29.00",0,1,"2026-05-27",2,"2026-04-29",1,"2022-01-14",1,"2019-01-25","https://findsmiley.dk/774376"],
+["4671","945592","Udsigtens isbod","Kystvejen 240","Strøby","38182862","DD.47.10.99",0,1,"2026-09-15",2,"2026-08-10",1,"2023-05-15",1,"2021-08-11","https://findsmiley.dk/945592"],
+["4671","988255","Restaurant Udsigten Kystvejen ApS","Kystvejen 240","Strøby","41523794","DD.56.10.99",0,1,"2026-11-05",2,"2026-10-14",2,"2026-09-15",1,"2026-04-29","https://findsmiley.dk/988255"],
+["4671","1253194","Cafe Skov & Strand ApS","Kystvejen 356","Strøby","43516272","DD.56.10.99",0,1,"2026-10-14",2,"2026-09-30",1,"2025-06-26",1,"2023-05-26","https://findsmiley.dk/1253194"],
+["4671","1257608","DLO TRANSPORT ApS","Kystvejen 270 st","Strøby","42609269","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1257608"],
+["4671","1447363","Elbro Cafe","Lendrumvej 3","Strøby","44556146","DD.56.10.99",0,1,"2024-09-06",null,null,null,null,null,null,"https://findsmiley.dk/1447363"]
+]}

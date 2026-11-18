@@ -1,0 +1,20 @@
+{"shard":"7280","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7280"],"rows":[
+["7280","29182","Jeld Wen","Europavej","Sønder Felding","15134739","DD.56.10.99",0,1,"2026-03-25",1,"2025-10-10",1,"2024-01-11",1,"2023-05-03","https://findsmiley.dk/29182"],
+["7280","39862","Engholm Centret Produktionskøkken","Nørregade 11","Sønder Felding","29189919","DD.56.29.00",0,1,"2025-05-14",1,"2024-03-13",1,"2023-05-01",1,"2022-07-01","https://findsmiley.dk/39862"],
+["7280","40022","Åskov Rideklub","Bjergevej 73","Sønder Felding","69922716","DD.47.10.99",0,1,"2022-11-04",1,"2021-10-22",1,"2016-11-21",null,null,"https://findsmiley.dk/40022"],
+["7280","40143","Sdr.Felding Klubhus","Sønder Feldingvej 55","Sønder Felding","10950074","DD.47.10.99",0,1,"2023-08-30",1,"2019-09-17",1,"2017-10-25",1,"2015-09-21","https://findsmiley.dk/40143"],
+["7280","41755","Sdr.Felding Efterskole","Sdr. Feldingvej 32","Sønder Felding","28871996","DD.56.29.00",0,1,"2025-05-15",1,"2024-01-11",1,"2023-05-03",1,"2019-12-13","https://findsmiley.dk/41755"],
+["7280","124064","Danish Crown","Erhvervsparken 2","Sønder Felding","26121264","EB.10.10.13",0,1,"2026-06-22",1,"2026-05-07",1,"2025-12-05",2,"2025-09-05","https://findsmiley.dk/124064"],
+["7280","515082","Solsikken Sdr. Felding","Skolegade 13 B","Sønder Felding","29189919","DD.56.29.00",0,1,"2022-08-31",1,"2019-09-17",1,"2019-05-16",1,"2018-07-04","https://findsmiley.dk/515082"],
+["7280","706119","Restaurant Klods Hans I/S","Strøget 13","Sønder Felding","38573055","DD.56.10.99",0,1,"2026-09-16",1,"2025-04-29",1,"2024-01-11",1,"2023-01-27","https://findsmiley.dk/706119"],
+["7280","715269","H&P Transport","Skovbjergvej 8","Sønder Felding","36271655","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/715269"],
+["7280","749390","Bella Rosa pizza og grillbar","Strøget 7","Sønder Felding","26983592","DD.56.10.99",0,1,"2026-09-16",1,"2025-05-23",1,"2024-05-14",1,"2023-03-15","https://findsmiley.dk/749390"],
+["7280","754382","Brugsen","Bredgade 25","Sønder Felding","38402315","DD.47.10.99",0,1,"2025-03-07",1,"2023-03-15",1,"2022-12-14",1,"2022-01-06","https://findsmiley.dk/754382"],
+["7280","789336","Vestjyllands Andel A.M.B.A.","Kirsdalvej 2 A","Sønder Felding","61729615","EE.46.30.88",0,1,"2020-08-20",null,null,null,null,null,null,"https://findsmiley.dk/789336"],
+["7280","933266","EMTELLE SCANDINAVIA A/S","Vardevej 140","Sønder Felding","26156955","DD.56.30.99",0,1,"2026-09-28",1,"2020-05-26",1,"2018-07-04",1,"2017-06-22","https://findsmiley.dk/933266"],
+["7280","1112396","Helseservice","Høgsvigvej 4","Sønder Felding","42651869","DD.47.10.99",0,1,"2026-03-24",1,"2025-12-08",1,"2025-12-03",3,"2025-11-25","https://findsmiley.dk/1112396"],
+["7280","1236854","Danish Crown Foodtruck","Erhvervsparken 2","Sønder Felding","26121264","DD.56.10.99",0,1,"2026-05-28",1,"2023-03-16",1,"2022-06-30",null,null,"https://findsmiley.dk/1236854"],
+["7280","1483432","Det Legende Hus","Lupinvænget 2","Sønder Felding","28858612","DD.56.10.99",0,1,"2026-09-28",1,"2025-06-12",null,null,null,null,"https://findsmiley.dk/1483432"],
+["7280","1493853","Kjærs Helstegt Pattegris ApS","Bjergevej 26A","Sønder Felding","38412019","DD.56.10.99",0,2,"2026-09-25",1,"2026-06-15",1,"2025-09-08",null,null,"https://findsmiley.dk/1493853"],
+["7280","1509241","DanRoots A/S","Vesterbjergevej 1","Sønder Felding","14211241","EE.46.30.88",0,1,"2026-08-26",1,"2026-01-21",null,null,null,null,"https://findsmiley.dk/1509241"]
+]}

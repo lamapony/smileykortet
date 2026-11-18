@@ -1,0 +1,14 @@
+{"shard":"3782","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3782"],"rows":[
+["3782","119770","SuperBrugsen Dagligvarer","Lindevej 24","Klemensker","35241817","DD.47.10.99",0,1,"2024-03-06",1,"2023-07-27",1,"2023-03-29",2,"2023-03-13","https://findsmiley.dk/119770"],
+["3782","119878","Bornholms Andelsmejeri a.m.b.a.","Sct. Klemensgade 17","Klemensker","30220110","EB.10.50.00",0,1,"2026-10-19",2,"2026-09-15",1,"2026-06-29",1,"2026-05-20","https://findsmiley.dk/119878"],
+["3782","119913","Klemenskerhallens Cafeteria v/ Klemensker Idrætsforening","Stadionvej 4","Klemensker","32820514","DD.56.10.99",0,1,"2026-10-26",1,"2022-11-22",1,"2019-12-05",1,"2017-10-17","https://findsmiley.dk/119913"],
+["3782","120147","SuperBrugsen Slagter","Lindevej 24","Klemensker","35241817","DD.47.22.00",0,1,"2026-01-07",1,"2025-02-05",1,"2024-10-24",1,"2023-06-23","https://findsmiley.dk/120147"],
+["3782","523953","Løvstikken","Pihls Alle 10","Klemensker","26696348","DD.56.29.00",0,1,"2026-11-10",1,"2023-10-02",1,"2023-03-23",1,"2022-04-06","https://findsmiley.dk/523953"],
+["3782","713381","BAGEHUSET","Kuregårdsvej 7","Klemensker","17844148","DD.10.71.20",0,1,"2022-04-26",1,"2019-08-23",1,"2018-09-10",1,"2017-11-22","https://findsmiley.dk/713381"],
+["3782","719120","Klemensker Børnehus","Industrivej 6","Klemensker","26696348","DD.56.29.00",0,1,"2026-11-10",1,"2023-10-02",1,"2022-09-19",1,"2021-11-15","https://findsmiley.dk/719120"],
+["3782","1216912","Klemens Kro","Klemens Storegade 12 st","Klemensker","36166150","DD.56.10.99",0,1,"2022-03-28",null,null,null,null,null,null,"https://findsmiley.dk/1216912"],
+["3782","1221478","Bornholms Andelsmejeri, Kantine","Sct Klemensgade 17","Klemensker","30220110","DD.56.10.99",1,1,"2023-12-13",1,"2022-05-23",null,null,null,null,"https://findsmiley.dk/1221478"],
+["3782","1421301","Fredagsslik","Klemensker Torv 1","Klemensker","41991364","DD.47.10.99",0,1,"2025-10-10",null,null,null,null,null,null,"https://findsmiley.dk/1421301"],
+["3782","1482974","Pilegård Cideri ApS Detaillager","Sct Klemensgade 1","Klemensker","40698868","DD.47.10.99",0,1,"2026-04-15",null,null,null,null,null,null,"https://findsmiley.dk/1482974"],
+["3782","1580111","OPAL","Sct Klemensgade 17","Klemensker","30220110","DD.47.10.99",0,1,"2026-07-08",null,null,null,null,null,null,"https://findsmiley.dk/1580111"]
+]}

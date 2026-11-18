@@ -1,0 +1,4 @@
+{"shard":"1500","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1500"],"rows":[
+["1500","661789","Tante T Lager","Kødboderne 26A","København V","37943789","EE.46.30.88",0,1,"2026-05-04",1,"2025-05-28",1,"2024-11-14",1,"2024-09-16","https://findsmiley.dk/661789"],
+["1500","1428874","DSB 7-Eleven Butik 693","Carsten Niebuhrs Gade 32","København V","10882230","DD.56.10.99",0,1,"2024-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1428874"]
+]}

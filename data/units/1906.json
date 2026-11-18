@@ -1,0 +1,4 @@
+{"shard":"1906","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1906"],"rows":[
+["1906","111881","AMIGO BAR V/O SKJOLDSØGE","Schønbergsgade 4","Frederiksberg C","14951881","DD.56.30.99",0,1,"2019-10-31",1,"2018-03-22",2,"2017-12-21",1,"2015-05-06","https://findsmiley.dk/111881"],
+["1906","904787","SimpleTaste","Schønbergsgade 9","Frederiksberg C",null,"DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/904787"]
+]}

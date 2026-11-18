@@ -1,0 +1,14 @@
+{"shard":"5290","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5290"],"rows":[
+["5290","575057","KÆR Aps Selleberg Specialiteter","Kertemindevejen 23","Marslev","37158070","EB.10.30.99",0,1,"2026-06-30",1,"2025-12-18",1,"2025-08-21",2,"2025-06-03","https://findsmiley.dk/575057"],
+["5290","794650","Gårdbutikken","Kertemindevejen 23","Marslev","37158070","DD.47.10.99",0,1,"2019-02-18",null,null,null,null,null,null,"https://findsmiley.dk/794650"],
+["5290","794733","Sakata Ornamentals Europe A/S","Odensevej 82","Marslev","27192335","DD.56.10.99",0,1,"2023-10-24",1,"2022-12-13",1,"2022-08-26",2,"2022-07-07","https://findsmiley.dk/794733"],
+["5290","798181","HN Transport","Alléparken 126","Marslev","35135456","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/798181"],
+["5290","806298","Bodebjerg ApS","Vinkelvej 21","Marslev","40499784","EB.10.10.13",0,1,"2026-06-04",1,"2026-01-13",1,"2025-12-11",1,"2025-10-02","https://findsmiley.dk/806298"],
+["5290","908642","Multismedien","Birketvedvejen 35","Marslev","32254993","DD.47.10.99",0,1,"2024-09-20",1,"2022-07-22",null,null,null,null,"https://findsmiley.dk/908642"],
+["5290","993665","Æblegården Holev","Holevvej 27","Marslev","13426678","DD.47.10.99",0,1,"2022-11-23",1,"2021-07-13",null,null,null,null,"https://findsmiley.dk/993665"],
+["5290","1011248","Marslev Børnehus","Marslev Byvej 41","Marslev","29189706","DD.56.29.00",0,1,"2026-05-05",1,"2024-04-30",1,"2024-01-22",2,"2023-12-07","https://findsmiley.dk/1011248"],
+["5290","1449486","HÆVERIET Mikrobageri","Alléparken 22","Marslev","44986027","DD.10.71.20",0,1,"2024-11-01",null,null,null,null,null,null,"https://findsmiley.dk/1449486"],
+["5290","1488986","TAHA TRADING","Alléparken 14","Marslev","43273957","EE.46.17.00",0,1,"2026-09-17",1,"2026-08-19",1,"2025-08-28",null,null,"https://findsmiley.dk/1488986"],
+["5290","1511442","FGU Kerteminde","Marslev Byvej 35","Marslev","39815842","DD.56.29.00",0,1,"2025-12-18",null,null,null,null,null,null,"https://findsmiley.dk/1511442"],
+["5290","1601066","Marslev Grill Cafe","Odensevej 81A","Marslev","46780388","DD.56.10.99",0,1,"2026-10-29",null,null,null,null,null,null,"https://findsmiley.dk/1601066"]
+]}

@@ -1,0 +1,4 @@
+{"shard":"1857","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1857"],"rows":[
+["1857","111627","BØRNEHUSET ROSENHAVEN","Hortensiavej 11","Frederiksberg C","11259979","DD.56.29.00",0,1,"2023-01-10",1,"2021-06-09",1,"2019-10-03",1,"2019-05-01","https://findsmiley.dk/111627"],
+["1857","1588287","La Speciosa ApS","Hortensiavej 12 1.","Frederiksberg C","46475593","EE.46.17.00",0,1,"2026-09-14",null,null,null,null,null,null,"https://findsmiley.dk/1588287"]
+]}

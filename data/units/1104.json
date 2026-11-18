@@ -1,0 +1,12 @@
+{"shard":"1104","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1104"],"rows":[
+["1104","114375","Pølsevognsgarage Ø-Pølser v/ Jeanette Gaarn","Ny Adelgade 5","København K","60578613","DD.56.10.99",0,1,"2025-10-23",1,"2018-04-25",1,"2016-09-05",1,"2015-08-24","https://findsmiley.dk/114375"],
+["1104","526791","Palæ Bar","Ny Adelgade 5","København K","29732469","DD.56.10.99",0,1,"2023-05-15",1,"2022-12-16",1,"2022-05-20",1,"2022-01-27","https://findsmiley.dk/526791"],
+["1104","553261","Pølsevognsgarage v/Joan Bergmann Braktoft","Ny Adelgade 5","København K","20342684","DD.56.10.99",0,1,"2025-10-23",1,"2024-12-16",1,"2024-02-12",1,"2023-09-06","https://findsmiley.dk/553261"],
+["1104","636382","Pølsevognsgarage Rigtrups pølser","Ny Adelgade 5","København K","35015396","DD.56.10.99",0,1,"2023-12-13",1,"2023-09-06",2,"2023-06-28",2,"2023-05-16","https://findsmiley.dk/636382"],
+["1104","637594","Pølsevognsgarage Petersens pølser","Ny Adelgade 5 st.","København K","20764937","DD.56.10.99",0,1,"2021-12-02",1,"2020-09-30",1,"2019-11-27",1,"2017-11-28","https://findsmiley.dk/637594"],
+["1104","936628","Pølsevogn v/ Tina Jensen Pølsevognsgarage","Ny Adelgade 5","København K","26832195","DD.56.10.99",0,1,"2025-10-29",1,"2021-12-02",1,"2020-05-26",1,"2019-10-14","https://findsmiley.dk/936628"],
+["1104","1458464","Kongens Bar","Ny Adelgade 3","København K","45102912","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1458464"],
+["1104","1484269","Etta","Ny Adelgade 6 kl","København K","45523640","DD.56.10.99",0,1,"2026-08-06",2,"2026-06-24",1,"2025-12-05",1,"2025-07-07","https://findsmiley.dk/1484269"],
+["1104","1484987","Vininvestoren bar og butik","Ny Adelgade 4","København K","45502864","DD.56.10.99",0,1,"2025-06-27",null,null,null,null,null,null,"https://findsmiley.dk/1484987"],
+["1104","1516886","Magny","Ny Adelgade 3","København K","42825093","DD.56.10.99",0,1,"2026-04-29",null,null,null,null,null,null,"https://findsmiley.dk/1516886"]
+]}

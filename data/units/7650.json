@@ -1,0 +1,16 @@
+{"shard":"7650","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7650"],"rows":[
+["7650","28982","Bøvling Friskole og Børnehus","Høvsørevej 13","Bøvlingbjerg","45633918","DD.56.29.00",0,1,"2024-12-06",1,"2024-10-24",2,"2024-09-11",1,"2023-04-19","https://findsmiley.dk/28982"],
+["7650","29086","Brugsen","Tangsøgade 40","Bøvlingbjerg","45638014","DD.47.10.99",0,1,"2023-08-22",1,"2021-02-15",1,"2020-02-26",1,"2019-09-10","https://findsmiley.dk/29086"],
+["7650","40706","Sydområdet Bøvling Ældrecenter","Tangsøgade 67","Bøvlingbjerg","29189935","DD.56.29.00",0,1,"2022-08-12",1,"2019-08-07",1,"2019-02-15",1,"2018-01-23","https://findsmiley.dk/40706"],
+["7650","40752","A/S J.C. Løkkes Maskinfabrik","Brørupvænget 18","Bøvlingbjerg","10499542","DD.56.10.99",0,1,"2021-03-18",1,"2019-02-27",1,"2017-11-08",1,"2016-11-02","https://findsmiley.dk/40752"],
+["7650","42503","Bøvling Idræts- og Naturbørnehave og Vuggestue","Lillebjergvej 50","Bøvlingbjerg","30468945","DD.56.29.00",0,1,"2023-06-23",1,"2022-02-25",1,"2019-02-27",1,"2017-10-06","https://findsmiley.dk/42503"],
+["7650","42706","Bakkekroen","Tangsøgade 94","Bøvlingbjerg","30648080","DD.56.30.99",0,1,"2017-10-12",1,"2015-11-23",null,null,null,null,"https://findsmiley.dk/42706"],
+["7650","129946","Stjerne Pizza bulent akkaya","Tangsøgade 56","Bøvlingbjerg","33741049","DD.56.10.99",0,1,"2026-06-19",1,"2022-01-06",1,"2021-09-06",2,"2021-07-28","https://findsmiley.dk/129946"],
+["7650","551093","Bøvlingbjerg Apotek","Fårevej 143","Bøvlingbjerg","27187064","DD.47.10.99",0,1,"2017-09-22",null,null,null,null,null,null,"https://findsmiley.dk/551093"],
+["7650","794509","Bøvling ældrecenter Hyggekrogen","Tangsøgade 67","Bøvlingbjerg","29189935","DD.56.29.00",0,1,"2022-08-12",1,"2020-08-21",1,"2019-03-26",null,null,"https://findsmiley.dk/794509"],
+["7650","794510","Bøvling ældrecenter svalegangen","Tangsøgade 67","Bøvlingbjerg","29189935","DD.56.29.00",0,1,"2022-08-12",1,"2020-08-21",1,"2019-03-26",null,null,"https://findsmiley.dk/794510"],
+["7650","912230","J.C. LØKKES MASKINFABRIK A/S","Brørupvænget 18","Bøvlingbjerg","10499542","EB.20.16.99",0,1,"2025-06-04",1,"2023-02-16",1,"2022-03-17",1,"2020-03-11","https://findsmiley.dk/912230"],
+["7650","1465243","Rasmus Smed","Møllevanget 5","Bøvlingbjerg",null,"EB.10.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1465243"],
+["7650","1519883","Bøvling Idrætsefterskole S/I","Fasanvej 8","Bøvlingbjerg","45281531","DD.56.29.00",0,1,"2026-04-10",null,null,null,null,null,null,"https://findsmiley.dk/1519883"],
+["7650","1523337","Restaurant VÆR","Glarbjergbækvej 5","Bøvlingbjerg","34395861","DD.56.10.99",0,1,"2026-10-29",null,null,null,null,null,null,"https://findsmiley.dk/1523337"]
+]}

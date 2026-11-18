@@ -1,0 +1,4 @@
+{"shard":"1261","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1261"],"rows":[
+["1261","961959","Palægade 2.0 ApS","Palægade 8 st","København K","41308605","DD.56.10.99",0,1,"2026-07-07",1,"2026-04-27",1,"2023-11-30",1,"2022-11-16","https://findsmiley.dk/961959"],
+["1261","1450557","Sommersko","Palægade 6","København K","44112736","DD.56.10.99",0,1,"2026-03-18",1,"2024-10-03",null,null,null,null,"https://findsmiley.dk/1450557"]
+]}

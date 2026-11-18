@@ -1,0 +1,6 @@
+{"shard":"1309","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1309"],"rows":[
+["1309","112872","Rosenborgcentret Plejehjem Afdelingskøkken 1.sal","Rosengade 1","København K","25274679","DD.56.29.00",0,1,"2024-05-17",1,"2023-11-07",1,"2020-11-13",1,"2019-11-05","https://findsmiley.dk/112872"],
+["1309","114351","20 Afdelingskøkken 2.sal","Rosengade 1","København K","25274679","DD.56.29.00",0,1,"2023-06-30",1,"2022-11-17",1,"2019-11-05",1,"2018-01-22","https://findsmiley.dk/114351"],
+["1309","115283","Rosenborgcentret","Rosengade 1","København K","25274679","DE.56.20.00",0,1,"2026-11-02",1,"2026-03-19",1,"2026-01-30",1,"2025-12-11","https://findsmiley.dk/115283"],
+["1309","985784","Aktivitetscenter Indre by","Rosengade 1","København K","25274679","DD.56.30.99",0,1,"2023-11-07",1,"2021-05-27",null,null,null,null,"https://findsmiley.dk/985784"]
+]}

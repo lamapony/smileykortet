@@ -1,0 +1,20 @@
+{"shard":"6855","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6855"],"rows":[
+["6855","73508","Norlax A/S","Gartnervænget 31 og 42","Outrup","10702437","EB.10.20.20",0,1,"2026-10-13",1,"2026-08-26",1,"2026-06-23",1,"2026-04-09","https://findsmiley.dk/73508"],
+["6855","74147","KonditorBager","Storegade 21","Outrup","21530271","DD.10.71.20",0,4,"2026-10-23",1,"2025-12-11",1,"2025-08-20",4,"2025-06-24","https://findsmiley.dk/74147"],
+["6855","74414","Shell","Storegade 39","Outrup","16848875","DD.47.10.99",0,1,"2026-04-23",1,"2023-01-10",1,"2019-02-05",1,"2017-10-06","https://findsmiley.dk/74414"],
+["6855","74617","Outrup Golfbane ApS","Rottarpvej 40","Outrup","28891644","DD.56.30.99",0,1,"2018-05-03",1,"2016-06-02",1,"2014-07-09",1,"2012-05-22","https://findsmiley.dk/74617"],
+["6855","75127","Jørn Krogh","Nymindegabvej 147","Outrup",null,"DD.47.10.99",0,1,"2015-07-03",null,null,null,null,null,null,"https://findsmiley.dk/75127"],
+["6855","75143","Brugsen","Storegade 27","Outrup","37979317","DD.47.10.99",0,1,"2025-08-20",1,"2022-09-08",1,"2020-09-22",1,"2019-02-05","https://findsmiley.dk/75143"],
+["6855","75239","Axelgaard Universal ApS","Nymindegabvej 241","Outrup","26153514","DD.56.10.99",0,1,"2022-09-08",1,"2018-06-28",1,"2016-06-02",1,"2014-05-26","https://findsmiley.dk/75239"],
+["6855","76134","Hotel Outrup","Jernbanegade 2","Outrup","28907419","DD.56.10.99",0,1,"2026-01-20",1,"2025-10-08",4,"2025-09-11",2,"2025-08-07","https://findsmiley.dk/76134"],
+["6855","76749","PLR Transport ApS","Gartnervænget 29","Outrup","29614695","EE.49.41.00",0,1,"2022-11-10",1,"2021-11-23",1,"2021-05-20",1,"2016-06-01","https://findsmiley.dk/76749"],
+["6855","122120","Outrup Boldklub Klubhuset","Idrætsvænget 29","Outrup","25714318","DD.56.10.99",0,1,"2020-10-02",1,"2018-10-17",1,"2016-09-28",1,"2014-08-07","https://findsmiley.dk/122120"],
+["6855","575915","Plejecentret MØLLEGÅRDEN","Møllegården 2","Outrup","29189811","DD.56.29.00",0,1,"2025-08-21",1,"2022-09-08",1,"2019-10-20",1,"2018-11-05","https://findsmiley.dk/575915"],
+["6855","665418","Vognmand Jonas Leth","Gartnervænget 36","Outrup","37946435","EE.49.41.00",0,1,"2021-10-27",1,"2019-09-06",1,"2018-11-23",1,"2018-09-26","https://findsmiley.dk/665418"],
+["6855","981932","Slikpåvej ApS","Lundtangvej 80","Outrup","42207594","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/981932"],
+["6855","1394149","Outrup Pizza og Grill v/Marta Keshavarzshahvarani","Storegade 15","Outrup","44251744","DD.56.10.99",0,1,"2025-08-20",1,"2024-02-22",1,"2023-11-29",null,null,"https://findsmiley.dk/1394149"],
+["6855","1484401","REGION VARDE ELITESPORT ApS","Hennevej 35","Outrup","35529837","DD.56.10.99",0,1,"2025-09-17",2,"2025-08-20",null,null,null,null,"https://findsmiley.dk/1484401"],
+["6855","1484836","Outrup Kultur og Idrætscenter s/i","Idrætsvænget 29","Outrup","33438419","DD.56.10.99",0,1,"2025-07-01",null,null,null,null,null,null,"https://findsmiley.dk/1484836"],
+["6855","1513120","Orientalsk Gourmet ApS","Storegade 40A","Outrup","46145127","DD.56.10.99",0,1,"2026-07-21",null,null,null,null,null,null,"https://findsmiley.dk/1513120"],
+["6855","1587647","TORBEN KRAGH","Toftevej 60","Outrup","13549680","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1587647"]
+]}

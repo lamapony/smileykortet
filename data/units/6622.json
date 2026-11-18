@@ -1,0 +1,12 @@
+{"shard":"6622","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6622"],"rows":[
+["6622","74656","LINDECENTRET","Lindeparken 26","Bække","29189838","DD.56.29.00",0,1,"2026-02-10",1,"2023-01-17",1,"2021-12-07",1,"2020-02-04","https://findsmiley.dk/74656"],
+["6622","75142","Brugsen","Søndergade 8","Bække","37662410","DD.47.10.99",0,1,"2024-03-19",1,"2022-05-24",1,"2021-08-19",1,"2020-02-11","https://findsmiley.dk/75142"],
+["6622","708213","Bække Kro v. Zannie Nielsen","Søndergade 2","Bække","38619179","DD.56.10.99",0,1,"2024-08-15",1,"2023-07-11",1,"2022-09-07",1,"2019-10-26","https://findsmiley.dk/708213"],
+["6622","792898","DLG Kragelund","Hamborggårdvej 7","Bække","24246930","EE.46.30.88",0,1,"2026-10-06",1,"2025-09-03",1,"2024-09-30",1,"2023-08-15","https://findsmiley.dk/792898"],
+["6622","793393","Møllebo","Møllevænget 3","Bække","29189838","DD.56.29.00",0,1,"2024-10-22",1,"2024-08-13",2,"2024-06-27",1,"2023-07-05","https://findsmiley.dk/793393"],
+["6622","919840","METALSLIBERIET SLIB-A ApS","Dansebjergvej 2","Bække","33751907","EB.20.16.99",0,1,"2025-07-02",1,"2023-06-14",1,"2022-06-13",1,"2021-11-10","https://findsmiley.dk/919840"],
+["6622","992970","MIEL","Ribe-Vejle Landevej 24","Bække","38904159","DD.47.10.99",0,1,"2025-03-18",null,null,null,null,null,null,"https://findsmiley.dk/992970"],
+["6622","1346531","Bella Italia","Nørregade 5","Bække","39912945","DD.56.10.99",0,1,"2026-03-05",1,"2025-05-01",1,"2023-07-17",null,null,"https://findsmiley.dk/1346531"],
+["6622","1491165","Cafe Kragelund","Lunderskovvej 22","Bække","45768376","DD.56.10.99",0,1,"2026-03-05",1,"2025-08-26",null,null,null,null,"https://findsmiley.dk/1491165"],
+["6622","1584369","AB Desserts","Elmeallé 12","Bække","46567978","DD.47.20.99",0,1,"2026-10-20",2,"2026-08-27",null,null,null,null,"https://findsmiley.dk/1584369"]
+]}

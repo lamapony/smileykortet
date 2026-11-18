@@ -1,0 +1,6 @@
+{"shard":"5603","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5603"],"rows":[
+["5603","82188","Vandvejs Kiosken","Bjørnø 23","Bjørnø","83083050","DD.47.10.99",0,1,"2018-07-12",1,"2014-06-04",2,"2013-08-30",null,null,"https://findsmiley.dk/82188"],
+["5603","712620","Bjørnø Vingård Bjørnø-Vingård/ Bjørnø-Konsulenten","Bjørnø 14","Bjørnø","29493464","DD.47.20.99",0,1,"2023-09-21",1,"2019-12-02",1,"2017-08-18",null,null,"https://findsmiley.dk/712620"],
+["5603","1441158","Bjørnø Gårdbutik","Bjørnø 11","Bjørnø","43111345","DD.47.10.99",0,1,"2026-10-01",1,"2025-05-15",1,"2024-08-12",null,null,"https://findsmiley.dk/1441158"],
+["5603","1479146","Ma Kassen","Bjørnø 23","Bjørnø","43111345","DD.56.10.99",0,1,"2025-05-15",null,null,null,null,null,null,"https://findsmiley.dk/1479146"]
+]}

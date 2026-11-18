@@ -1,0 +1,8 @@
+{"shard":"8789","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8789"],"rows":[
+["8789","70436","Endelave Færgefart","Kongevejen 1","Endelave","29189889","DD.56.10.99",0,1,"2026-09-02",1,"2024-05-30",1,"2018-03-14",1,"2016-06-15","https://findsmiley.dk/70436"],
+["8789","503940","Henry Hansen","Kongevejen 17","Endelave","69746756","DD.47.10.99",0,1,"2026-11-03",2,"2026-09-02",1,"2026-07-03",4,"2026-06-26","https://findsmiley.dk/503940"],
+["8789","1415921","Kroen Endelave ApS","Kongevejen 15","Endelave","44628481","DD.56.10.99",0,1,"2026-09-02",1,"2025-04-24",1,"2024-05-30",null,null,"https://findsmiley.dk/1415921"],
+["8789","1478114","Udsigten Endelave","Endelave Havn 1A","Endelave","44583488","DD.56.10.99",0,1,"2026-06-26",1,"2025-06-13",1,"2025-04-29",4,"2025-04-24","https://findsmiley.dk/1478114"],
+["8789","1480188","Café Heden","Søndermølle 29","Endelave","45436675","DD.56.10.99",0,1,"2026-06-26",1,"2025-06-13",null,null,null,null,"https://findsmiley.dk/1480188"],
+["8789","1480674","Smagen af Endelave","Kongevejen 29","Endelave","44628481","DD.47.22.00",0,1,"2025-04-24",null,null,null,null,null,null,"https://findsmiley.dk/1480674"]
+]}

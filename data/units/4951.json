@@ -1,0 +1,6 @@
+{"shard":"4951","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4951"],"rows":[
+["4951","86613","Min Købmand","Koholtvej 1","Nørreballe","18416484","DD.47.10.99",0,1,"2024-07-23",1,"2023-05-30",1,"2023-03-15",2,"2023-02-21","https://findsmiley.dk/86613"],
+["4951","88432","Hotel Lolland","Vestre Landevej 110","Nørreballe","31254450","DD.56.10.99",0,1,"2021-07-20",1,"2020-09-15",1,"2018-09-17",1,"2016-09-02","https://findsmiley.dk/88432"],
+["4951","1472460","Richs Madvogn","Pårup Møllevej 200","Nørreballe","15304340","DD.56.10.99",0,1,"2026-10-26",1,"2025-04-07",2,"2025-02-26",null,null,"https://findsmiley.dk/1472460"],
+["4951","1483975","Østofte Landsbyordning","Østofte Gade 42","Nørreballe","29188572","DD.56.29.00",0,1,"2026-05-12",1,"2025-06-26",null,null,null,null,"https://findsmiley.dk/1483975"]
+]}

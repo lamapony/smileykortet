@@ -1,0 +1,8 @@
+{"shard":"1750","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1750"],"rows":[
+["1750","112910","Barndommens Gade","Vesterfælledvej 19","København V","64942212","DD.56.29.00",0,1,"2023-08-18",1,"2022-01-18",1,"2019-02-26",1,"2018-04-11","https://findsmiley.dk/112910"],
+["1750","119472","Spar 2 Pizza","Vesterfælledvej 15","København V","26745160","DD.56.10.99",0,1,"2026-03-23",2,"2026-03-13",1,"2021-06-28",1,"2019-09-18","https://findsmiley.dk/119472"],
+["1750","638840","Børnehuset Vesterbro","Vesterfælledvej 79","København V","64942212","DD.56.29.00",0,1,"2022-01-18",1,"2019-03-29",1,"2019-02-26",1,"2018-03-14","https://findsmiley.dk/638840"],
+["1750","794011","Café Bryggeriet v/Jan Ruff","Vesterfælledvej 73","København V","40108173","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/794011"],
+["1750","1238267","Madam Bum ApS","Vesterfælledvej 61","København V","41481625","DD.56.10.99",0,1,"2026-08-24",1,"2025-09-02",1,"2023-02-16",1,"2022-06-24","https://findsmiley.dk/1238267"],
+["1750","1587068","Hind Indisk Restaurant, Vesterbro","Vesterfælledvej 8","København V","44012820","DD.56.10.99",0,1,"2026-10-20",1,"2026-08-28",4,"2026-08-13",null,null,"https://findsmiley.dk/1587068"]
+]}

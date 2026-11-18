@@ -1,0 +1,17 @@
+{"shard":"4771","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4771"],"rows":[
+["4771","84480","Cipax Danmark ApS","Kalvehave Havnevej 3","Kalvehave","35021310","EB.20.16.99",0,1,"2026-02-04",1,"2024-01-23",1,"2022-01-27",1,"2020-02-12","https://findsmiley.dk/84480"],
+["4771","86561","Kalvehave Labyrintpark v/ Carsten Nøhr Larsen","Hovvejen 12","Kalvehave","27127533","DD.56.10.99",0,1,"2024-08-30",1,"2024-07-02",2,"2024-06-28",1,"2022-07-11","https://findsmiley.dk/86561"],
+["4771","86621","Fiskeriforeningen Ulvsund v/Preben Nielsen","Kalvehave Havnevej 26","Kalvehave","11230547","EE.46.30.99",0,1,"2021-06-28",1,"2020-07-02",1,"2018-06-26",1,"2016-07-07","https://findsmiley.dk/86621"],
+["4771","88044","DN Transport aps","Bygaden 24","Kalvehave","31174961","EE.49.41.00",0,1,"2022-04-29",1,"2020-06-26",1,"2017-05-04",1,"2016-10-26","https://findsmiley.dk/88044"],
+["4771","661884","J. MELIA ApS","Ny Vordingborgvej 49","Kalvehave","27983677","EE.46.17.00",0,1,"2025-12-19",1,"2024-10-01",1,"2023-07-11",1,"2018-02-22","https://findsmiley.dk/661884"],
+["4771","720958","Den lille vinkælder","Østervej 14","Kalvehave","18737841","DD.47.10.99",0,1,"2019-10-09",null,null,null,null,null,null,"https://findsmiley.dk/720958"],
+["4771","735272","Kubels Pølsevogn","Ny Vordingborgvej 49","Kalvehave","39105756","DD.56.10.99",0,1,"2023-08-31",1,"2019-10-09",1,"2019-01-30",1,"2018-02-23","https://findsmiley.dk/735272"],
+["4771","745455","Iskutteren","Kalvehave Havnevej 38","Kalvehave","28865600","DD.56.10.99",0,1,"2022-07-22",1,"2021-05-18",1,"2020-08-06",1,"2019-06-03","https://findsmiley.dk/745455"],
+["4771","1229231","Anni'kage & café","Kalvehave Havnevej 60","Kalvehave","42294810","DD.56.30.99",0,1,"2026-09-17",1,"2024-08-30",1,"2024-05-30",1,"2023-07-12","https://findsmiley.dk/1229231"],
+["4771","1342490","Min Købmand Kalvehave","Kalvehave Havnevej 41","Kalvehave","44083213","DD.47.10.99",0,1,"2025-08-22",1,"2023-07-12",null,null,null,null,"https://findsmiley.dk/1342490"],
+["4771","1429103","Den Gamle Pølsevogn","Skolesvinget 2","Kalvehave","25102940","DD.56.10.99",0,1,"2024-05-13",null,null,null,null,null,null,"https://findsmiley.dk/1429103"],
+["4771","1449664","Juicegalleriet","Kalvehave Havnevej 26","Kalvehave","14520791","DD.56.10.99",0,1,"2024-08-30",null,null,null,null,null,null,"https://findsmiley.dk/1449664"],
+["4771","1454066","Kalvehave pizza & grill","Kalvehave Havnevej 1","Kalvehave","28824122","DD.56.10.99",0,1,"2026-05-19",1,"2025-12-16",1,"2024-10-23",null,null,"https://findsmiley.dk/1454066"],
+["4771","1493515","Vognmand Henrik Urup","Solstien 6","Kalvehave","27646069","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1493515"],
+["4771","1605487","Marianne Nielsen","Engmarken 3","Kalvehave","44676168","DD.47.10.99",0,1,"2026-11-12",null,null,null,null,null,null,"https://findsmiley.dk/1605487"]
+]}

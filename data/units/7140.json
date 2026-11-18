@@ -1,0 +1,15 @@
+{"shard":"7140","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7140"],"rows":[
+["7140","69263","Hotel Vejlefjord A/S","Sanatorievej 26","Stouby","32769853","DD.56.10.99",0,2,"2026-10-29",2,"2026-09-17",1,"2026-03-10",1,"2024-06-25","https://findsmiley.dk/69263"],
+["7140","69975","3 X C","Idrætsvej 2","Stouby","17822691","DD.47.10.99",0,1,"2019-12-04",1,"2017-11-10",null,null,null,null,"https://findsmiley.dk/69975"],
+["7140","70115","Vrigsted Efterskole","Overvej 12","Stouby","19845249","DD.56.10.99",0,1,"2025-01-23",1,"2024-08-15",1,"2023-04-14",1,"2021-09-08","https://findsmiley.dk/70115"],
+["7140","71799","Vejlefjord rehabiliteringscenter A/S Kantinen","Sanatorievej 27 B","Stouby","32761682","DD.56.29.00",1,1,"2026-10-29",2,"2026-09-17",1,"2024-06-25",1,"2023-06-01","https://findsmiley.dk/71799"],
+["7140","72815","Vejlefjord Rehabiliteringscenter A/S 3. sal h.","Sanatorievej 27 B","Stouby","32761682","DD.56.10.99",0,1,"2026-04-27",1,"2024-06-25",1,"2023-05-26",1,"2022-04-05","https://findsmiley.dk/72815"],
+["7140","519492","Rosenvold Strand Camping","Rosenvoldvej 19","Stouby","34328633","DD.56.10.99",0,1,"2024-05-17",1,"2018-08-27",1,"2017-05-16",1,"2015-07-29","https://findsmiley.dk/519492"],
+["7140","757766","Boden Hyrup SE-nr. 39362856 v/Susanne Sørensen","Vejlevej 69","Stouby",null,"DD.47.10.99",0,1,"2019-07-17",null,null,null,null,null,null,"https://findsmiley.dk/757766"],
+["7140","923624","Kildebjerget bo- og beskæftigelse","Sanatorievej 1","Stouby","29189587","DD.56.29.00",0,1,"2025-01-23",1,"2020-09-16",1,"2019-12-18",null,null,"https://findsmiley.dk/923624"],
+["7140","957811","Passtheport aps","Bråskovvej 88","Stouby","36551933","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/957811"],
+["7140","981536","Løgballe Camping I/S","Løgballevej 12","Stouby","41951877","DD.47.10.99",0,1,"2023-07-14",1,"2022-06-09",1,"2021-04-09",1,"2017-06-08","https://findsmiley.dk/981536"],
+["7140","1011645","Min Købmand","Borgergade 21","Stouby","42449938","DD.47.10.99",0,1,"2025-06-02",2,"2025-05-23",1,"2023-06-01",1,"2021-09-08","https://findsmiley.dk/1011645"],
+["7140","1588465","mad og vin på hjul","idrætsvej 12","Stouby","25369688","DD.56.10.99",0,1,"2026-09-17",2,"2026-08-25",null,null,null,null,"https://findsmiley.dk/1588465"],
+["7140","1601554","Rugeægsproduktion Ægpakkeri","Hejreagervej 2","Stouby","42770833","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601554"]
+]}

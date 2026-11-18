@@ -1,0 +1,13 @@
+{"shard":"9574","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9574"],"rows":[
+["9574","20468","Bælum Hallens Cafeterie v/Christian Lassen","Skolevej 1 E","Bælum","29431019","DD.56.10.99",0,1,"2025-09-11",1,"2024-11-28",1,"2019-11-13",1,"2017-04-28","https://findsmiley.dk/20468"],
+["9574","22018","Bælum Ældrecenter, Øst","Møllevangen 1","Bælum","29189463","DD.56.29.00",0,1,"2026-09-16",2,"2026-08-19",1,"2021-09-21",1,"2020-10-28","https://findsmiley.dk/22018"],
+["9574","22019","Bælum Ældrecenter, Vest","Møllevangen 1","Bælum","29189463","DD.56.29.00",0,1,"2023-02-09",1,"2019-05-28",1,"2019-01-10",1,"2018-04-10","https://findsmiley.dk/22019"],
+["9574","22020","Bælum Ældrecenter, Regnbuen","Møllevangen 1","Bælum","29189463","DD.56.29.00",0,1,"2023-02-09",1,"2020-02-13",1,"2019-05-28",1,"2019-01-10","https://findsmiley.dk/22020"],
+["9574","22507","Bælum Ældrecenter, Udsigten","Møllevangen 1","Bælum","29189463","DD.56.29.00",0,1,"2024-11-27",1,"2019-05-28",1,"2019-01-10",1,"2018-04-10","https://findsmiley.dk/22507"],
+["9574","23360","Østhimmerlands Ungdomsskole","Skolevej 10","Bælum","17114719","DD.56.10.99",0,1,"2026-01-22",1,"2025-05-13",1,"2024-10-03",1,"2023-03-21","https://findsmiley.dk/23360"],
+["9574","23790","Bælum Ældrecenter Att.: Køkkenet","Møllevangen 1","Bælum","29189463","DD.56.29.00",0,1,"2025-01-08",1,"2022-06-28",1,"2019-05-28",1,"2019-01-10","https://findsmiley.dk/23790"],
+["9574","652211","SPAR Bælum","Vestergade 24E","Bælum","37646938","DD.47.10.99",0,1,"2026-02-05",2,"2026-01-22",1,"2021-02-03",1,"2020-07-29","https://findsmiley.dk/652211"],
+["9574","769250","Lagergaard transport","Udflyttervej 14","Bælum","36502525","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/769250"],
+["9574","1201116","Barnholdt Transport ApS","Wiffertsholmvej 28","Bælum","42388041","EE.49.41.00",0,1,"2023-01-27",null,null,null,null,null,null,"https://findsmiley.dk/1201116"],
+["9574","1280006","Bundgaardens Økologi og PJ Maskinservice","Lille Brøndum Byveje 12","Bælum","19386392","DD.47.10.99",0,1,"2024-09-19",1,"2023-03-14",null,null,null,null,"https://findsmiley.dk/1280006"]
+]}

@@ -1,0 +1,21 @@
+{"shard":"4983","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4983"],"rows":[
+["4983","85585","Brugsen","Bygaden 53","Dannemare","62220112","DD.47.10.99",0,1,"2026-08-20",1,"2024-06-28",1,"2023-03-06",1,"2021-09-09","https://findsmiley.dk/85585"],
+["4983","85609","Rønnebærparken","Rønnebærparken 1","Dannemare","29188572","DD.56.10.99",0,1,"2024-01-29",1,"2023-03-06",1,"2018-06-13",1,"2016-06-29","https://findsmiley.dk/85609"],
+["4983","86453","Den gamle Digegaard v/Johanne Nielsen","Diget 1","Dannemare","27745563","DD.56.10.99",0,1,"2026-06-26",1,"2021-11-19",1,"2019-12-12",1,"2018-04-18","https://findsmiley.dk/86453"],
+["4983","90402","LF Dinner","Gloslunde Gade 21","Dannemare","30334477","DD.56.10.99",0,1,"2026-07-01",1,"2023-10-03",1,"2022-04-29",1,"2022-01-25","https://findsmiley.dk/90402"],
+["4983","736467","Rif's Køkken","Stenvadsvej 23","Dannemare",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/736467"],
+["4983","761786","Restaurant Strandgården","Diget 7","Dannemare","38502468","DD.56.10.99",0,1,"2026-06-26",1,"2023-10-12",1,"2023-06-08",1,"2023-02-10","https://findsmiley.dk/761786"],
+["4983","763060","Kiosk Strandgården","Diget 7","Dannemare","38502468","DD.47.20.99",0,1,"2023-06-08",1,"2022-07-11",1,"2018-09-20",1,"2016-07-19","https://findsmiley.dk/763060"],
+["4983","771759","MH VINE I/S","Langholmvej 5","Dannemare","35912649","DD.47.10.99",0,1,"2019-05-29",null,null,null,null,null,null,"https://findsmiley.dk/771759"],
+["4983","955225","John Olsen","Sidager 4","Dannemare","34484651","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/955225"],
+["4983","1359403","Holmegaard","Øster Skovbyvej 20","Dannemare","39487187","DD.47.20.99",0,1,"2025-11-19",1,"2023-11-13",null,null,null,null,"https://findsmiley.dk/1359403"],
+["4983","1415236","Jmg service","Bygaden 51","Dannemare","43590677","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1415236"],
+["4983","1433639","Grevens Catering","Bygaden 53A","Dannemare","44841169","DD.56.10.99",0,1,"2026-07-01",1,"2024-06-28",null,null,null,null,"https://findsmiley.dk/1433639"],
+["4983","1449147","Maglehøj Strands Is Café","Maglehøj Strandvej 107","Dannemare",null,"DD.47.20.99",0,1,"2025-07-24",null,null,null,null,null,null,"https://findsmiley.dk/1449147"],
+["4983","1457875","Solbjerggaard","Embvej 9","Dannemare","14432280","DD.47.10.99",0,1,"2025-01-15",null,null,null,null,null,null,"https://findsmiley.dk/1457875"],
+["4983","1509535","Hummingen Camping","Pumpehusvej 1","Dannemare","27733298","DD.47.10.99",0,1,"2026-04-08",null,null,null,null,null,null,"https://findsmiley.dk/1509535"],
+["4983","1518443","Dannemare Pizza","Langholmvej 2","Dannemare","28406320","DD.56.10.99",0,1,"2026-05-13",2,"2026-03-17",null,null,null,null,"https://findsmiley.dk/1518443"],
+["4983","1518991","DALVANG - brasseriet","Arningevej 18","Dannemare","25537262","DD.56.10.99",0,1,"2026-04-10",null,null,null,null,null,null,"https://findsmiley.dk/1518991"],
+["4983","1518993","LOLLAND BRYGHUS","Arningevej 18","Dannemare","25537262","DD.47.20.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1518993"],
+["4983","1590011","KSJ_Kreamik","Gloslunde Gade 2","Dannemare","44246082","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1590011"]
+]}

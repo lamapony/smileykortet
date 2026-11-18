@@ -1,0 +1,7 @@
+{"shard":"1662","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1662"],"rows":[
+["1662","113013","Cafe Sonja","Saxogade 86","København V","18210851","DD.56.10.99",0,1,"2026-03-13",1,"2023-09-05",1,"2023-06-08",2,"2023-04-26","https://findsmiley.dk/113013"],
+["1662","115373","Restaurant Famo v/Famo ApS","Saxogade 3","København V","28507992","DD.56.10.99",0,1,"2024-09-05",1,"2022-03-14",1,"2021-10-27",2,"2021-08-25","https://findsmiley.dk/115373"],
+["1662","654472","LØS market Lager","Saxogade 85 st","København V","37457035","DD.47.10.99",0,1,"2020-09-11",1,"2018-02-02",1,"2016-09-09",null,null,"https://findsmiley.dk/654472"],
+["1662","940372","Saxoly børnehus","Saxogade 61 st","København V","43395718","DD.56.29.00",0,1,"2026-01-21",1,"2025-02-25",1,"2024-01-31",1,"2023-02-06","https://findsmiley.dk/940372"],
+["1662","969646","Oehlenschlægersgade Skole EAT boden","Saxogade 104A","København V","64942212","DD.56.29.00",0,1,"2025-11-17",1,"2023-02-06",1,"2022-03-15",1,"2021-04-22","https://findsmiley.dk/969646"]
+]}

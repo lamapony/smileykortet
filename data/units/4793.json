@@ -1,0 +1,9 @@
+{"shard":"4793","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4793"],"rows":[
+["4793","84530","Centralkøkkenet","Bogø Hovedgade 57","Bogø By","12186479","DD.56.29.00",0,1,"2025-08-26",1,"2023-02-23",1,"2021-08-05",1,"2020-02-27","https://findsmiley.dk/84530"],
+["4793","85370","Brugsen","Bogø Hovedgade 131","Bogø By","26259495","DD.47.10.99",0,1,"2025-08-15",2,"2025-07-01",1,"2023-09-14",1,"2021-03-17","https://findsmiley.dk/85370"],
+["4793","86405","Idrætsefterskolen Grønsund","Bogø Hovedgade 57","Bogø By","12186479","DD.56.10.99",0,1,"2025-08-26",1,"2023-02-23",1,"2021-05-28",1,"2019-03-18","https://findsmiley.dk/86405"],
+["4793","530496","Cafe Farø Vad","Farø Vad 5","Bogø By","20476834","DD.56.10.99",0,1,"2026-05-01",1,"2025-12-12",1,"2025-08-29",1,"2022-04-08","https://findsmiley.dk/530496"],
+["4793","745418","Nordic Bulk Solutions ApS","Bakkedraget 1","Bogø By","35839704","EE.46.40.99",0,1,"2018-05-09",null,null,null,null,null,null,"https://findsmiley.dk/745418"],
+["4793","903517","BogøBrød ApS","Grønsundvej 595","Bogø By","40494618","DD.56.10.99",0,1,"2026-10-23",2,"2026-09-09",1,"2026-06-16",2,"2026-05-01","https://findsmiley.dk/903517"],
+["4793","1399823","Arsfeldts foderbræt","Østerskovvej 4A","Bogø By","44383721","DD.56.10.99",0,1,"2023-12-21",null,null,null,null,null,null,"https://findsmiley.dk/1399823"]
+]}

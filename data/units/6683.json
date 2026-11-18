@@ -1,0 +1,7 @@
+{"shard":"6683","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6683"],"rows":[
+["6683","525347","RIBEHØJ ApS","Ribevej 34","Føvling","34217149","DD.56.10.99",0,1,"2026-10-01",1,"2024-03-12",1,"2022-04-21",1,"2020-06-12","https://findsmiley.dk/525347"],
+["6683","956877","Thomas S Kristensen","Skriverdalsvej 5","Føvling","17500007","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/956877"],
+["6683","1453396","Hausted Jersey","Gravlundvej 4","Føvling","40368302","DD.47.10.99",0,1,"2025-10-27",1,"2024-10-30",null,null,null,null,"https://findsmiley.dk/1453396"],
+["6683","1494520","Ribehøj Vingaard","Ribevej 34","Føvling","44588528","DD.47.20.99",0,1,"2025-12-01",null,null,null,null,null,null,"https://findsmiley.dk/1494520"],
+["6683","1512865","Gravlund Øko æg v/Sonja Knudsen Ægpakkeri","Gravlundvej 14","Føvling","41552565","EE.46.30.99",0,1,"2026-02-19",null,null,null,null,null,null,"https://findsmiley.dk/1512865"]
+]}

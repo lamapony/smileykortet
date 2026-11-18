@@ -1,0 +1,20 @@
+{"shard":"7260","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7260"],"rows":[
+["7260","73755","Omme Plejehjem","Rahbæksvej 18","Sønder Omme","29189765","DD.56.29.00",0,1,"2024-03-14",1,"2023-01-16",1,"2022-05-18",1,"2021-12-09","https://findsmiley.dk/73755"],
+["7260","74790","Statsfængslet ved Sønder Omme","Holdgårdsvej 142","Sønder Omme","53383211","DE.56.20.00",0,1,"2026-04-24",1,"2026-03-20",1,"2025-11-26",1,"2025-06-20","https://findsmiley.dk/74790"],
+["7260","74948","OK Plus","Vejlevej 5","Sønder Omme","10399696","DD.47.10.99",0,1,"2024-04-11",1,"2023-05-31",1,"2023-02-27",2,"2023-01-16","https://findsmiley.dk/74948"],
+["7260","75846","Sønder Omme Bageri","Hovedgaden 11","Sønder Omme","30592093","DD.10.71.20",0,1,"2025-03-21",1,"2024-07-17",1,"2022-08-23",1,"2020-02-17","https://findsmiley.dk/75846"],
+["7260","76247","Børnehuset Skovly","Skovvej 15","Sønder Omme","29189765","DD.56.29.00",0,1,"2025-02-21",1,"2022-07-07",1,"2018-05-23",1,"2017-05-05","https://findsmiley.dk/76247"],
+["7260","77892","Q8 8099","Hovedgaden 55","Sønder Omme","61082913","DD.56.10.99",0,1,"2024-04-11",1,"2023-09-08",1,"2021-09-20",1,"2019-10-30","https://findsmiley.dk/77892"],
+["7260","556127","Sdr. Omme Kro","Hovedgaden 1","Sønder Omme","36421894","DD.56.10.99",0,1,"2026-10-02",1,"2025-04-10",1,"2024-02-21",1,"2023-05-04","https://findsmiley.dk/556127"],
+["7260","795792","365discount Sønder Omme","Hovedgaden 3","Sønder Omme","11517498","DD.47.10.99",0,1,"2022-08-23",1,"2021-12-09",1,"2019-05-16",null,null,"https://findsmiley.dk/795792"],
+["7260","962625","Landsbygaarden IVS","Tolvalenvej 4","Sønder Omme","41693967","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/962625"],
+["7260","1218249","Yasmins","Hovedgaden 4","Sønder Omme","42539279","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1218249"],
+["7260","1223375","Conrad Transport Sdr. Omme","Enghaven 33","Sønder Omme","41630094","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1223375"],
+["7260","1275520","Sdr. Omme Multicenter","Stadion Alle 16","Sønder Omme","29232911","DD.56.10.99",0,1,"2026-01-20",1,"2025-03-05",1,"2024-04-11",1,"2023-05-31","https://findsmiley.dk/1275520"],
+["7260","1447532","Meny Sdr Omme","Vejlevej 8","Sønder Omme","44874024","DD.47.10.99",0,1,"2024-09-03",null,null,null,null,null,null,"https://findsmiley.dk/1447532"],
+["7260","1451340","Meny Sdr Omme Slagter","Vejlevej 8","Sønder Omme","44874024","DD.47.22.00",0,1,"2026-01-20",1,"2025-08-29",1,"2025-03-21",1,"2025-01-29","https://findsmiley.dk/1451340"],
+["7260","1459973","Pubben","Hovedgaden 32","Sønder Omme","45174301","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1459973"],
+["7260","1584975","The Jack ApS","Hovedgaden 6","Sønder Omme","46425146","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584975"],
+["7260","1592500","Sdr. Omme Pizza & Grill ApS","Hovedgaden 35","Sønder Omme","46181956","DD.56.10.99",0,1,"2026-08-27",2,"2026-08-18",null,null,null,null,"https://findsmiley.dk/1592500"],
+["7260","1599854","Brugsen Sønder Omme","Holdgårdsvej 142","Sønder Omme","66668118","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599854"]
+]}

@@ -1,0 +1,8 @@
+{"shard":"1118","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1118"],"rows":[
+["1118","112508","Wessels Kro ApS","Sværtegade 7","København K","28858396","DD.56.30.99",0,1,"2021-09-17",1,"2016-11-11",null,null,null,null,"https://findsmiley.dk/112508"],
+["1118","555264","Zoo Bar","Sværtegade 6","København K","34617775","DD.56.30.99",0,1,"2024-10-09",1,"2023-11-29",2,"2023-09-14",1,"2022-11-09","https://findsmiley.dk/555264"],
+["1118","903088","Banzo Sværtegade","Sværtegade 3 Kld","København K","40433546","DD.56.10.99",0,1,"2024-04-30",1,"2023-04-18",1,"2022-11-18",1,"2021-05-20","https://findsmiley.dk/903088"],
+["1118","921083","Pizza Klub ApS","Sværtegade 11","København K","40563350","DD.56.10.99",0,1,"2026-03-11",1,"2025-03-10",1,"2023-04-18",1,"2023-01-06","https://findsmiley.dk/921083"],
+["1118","1260181","The Moose","Sværtegade 5 Kl","København K","43370545","DD.56.30.99",0,1,"2023-08-30",1,"2023-05-15",4,"2023-03-23",1,"2022-12-16","https://findsmiley.dk/1260181"],
+["1118","1583342","SOHO 7","Sværtegade 7 kl","København K","42566438","DD.56.10.99",0,1,"2026-08-04",2,"2026-06-19",null,null,null,null,"https://findsmiley.dk/1583342"]
+]}

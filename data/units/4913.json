@@ -1,0 +1,12 @@
+{"shard":"4913","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4913"],"rows":[
+["4913","84615","HORSLUNDE BAGERI V/NIELS OVE OLSEN","Hovedgaden 6","Horslunde","20280646","DD.10.71.20",0,1,"2024-11-15",1,"2023-06-21",1,"2021-03-19",1,"2018-10-23","https://findsmiley.dk/84615"],
+["4913","85553","Brugsen Dagligvarer","Nylandsvej 12","Horslunde","26259495","DD.47.10.99",0,1,"2025-08-14",1,"2024-07-09",1,"2023-02-13",1,"2022-06-14","https://findsmiley.dk/85553"],
+["4913","86100","Den fuldkomne fisker","Byskovvej 42","Horslunde","42442674","DD.56.10.99",0,1,"2026-09-16",1,"2025-10-17",1,"2024-10-14",1,"2023-10-25","https://findsmiley.dk/86100"],
+["4913","88367","Den Gamle Møllegaard v/ Heidi Nielsen","Hovedgaden 63","Horslunde","32209580","DD.56.10.99",0,1,"2024-08-23",1,"2020-10-09",1,"2019-11-21",1,"2018-10-23","https://findsmiley.dk/88367"],
+["4913","89169","Bøgelunden Anretterkøkkener. Bøgen. Lunde. Oasen","Bøgelunden 1","Horslunde","29188572","DD.56.10.99",0,1,"2023-02-13",1,"2018-09-14",1,"2016-09-19",1,"2015-05-18","https://findsmiley.dk/89169"],
+["4913","1258093","Brugsen Delikatesse","Nylandsvej 12","Horslunde","26259495","DD.47.20.99",0,1,"2026-04-01",2,"2026-02-16",1,"2025-10-13",1,"2022-11-24","https://findsmiley.dk/1258093"],
+["4913","1482537","Restaurant Lev","Bøgetvej 138","Horslunde","40791361","DD.56.10.99",0,1,"2025-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1482537"],
+["4913","1503373","Horslunde Pizza","Hovedgaden 61","Horslunde","45883094","DD.56.10.99",0,1,"2025-10-13",null,null,null,null,null,null,"https://findsmiley.dk/1503373"],
+["4913","1592502","Keramik I Hønsehuset","Viboltvej 11","Horslunde","45381110","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592502"],
+["4913","1592654","Danholm Aps","Nordlundevej 62","Horslunde","46167953","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592654"]
+]}

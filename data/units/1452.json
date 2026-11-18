@@ -1,0 +1,9 @@
+{"shard":"1452","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1452"],"rows":[
+["1452","114658","Sabines Cafeteria V/Carl Johan Christensen","Teglgårdstræde 4","København K","29006784","DD.56.30.99",0,1,"2023-10-03",1,"2019-12-05",1,"2018-07-30",2,"2018-05-11","https://findsmiley.dk/114658"],
+["1452","116630","Naturpoteket v/Agathe Dorado","Teglgårdstræde 6","København K","26859581","DD.47.10.99",0,1,"2024-11-25",1,"2023-08-28",1,"2022-11-28",1,"2022-08-25","https://findsmiley.dk/116630"],
+["1452","906047","Men's Bar","Teglgårdstræde 3","København K","36898534","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/906047"],
+["1452","975586","Venner ApS","Teglgårdstræde 13 st","København K","42053813","DD.56.10.99",0,1,"2023-11-28",1,"2022-10-27",1,"2021-05-31",null,null,"https://findsmiley.dk/975586"],
+["1452","1284378","Bistro Gustav","Teglgårdstræde 5 kl","København K","25371933","DD.56.10.99",0,1,"2025-07-17",1,"2023-09-07",1,"2023-05-04",2,"2023-03-10","https://findsmiley.dk/1284378"],
+["1452","1482616","Restaurant Udtryk ApS","Teglgårdstræde 8A","København K","45344843","DD.56.10.99",0,1,"2025-06-03",null,null,null,null,null,null,"https://findsmiley.dk/1482616"],
+["1452","1491387","Det' Dan'sk","Teglgårdstræde 17","København K","34208166","DD.56.10.99",0,1,"2026-10-26",2,"2026-09-15",1,"2025-10-23",null,null,"https://findsmiley.dk/1491387"]
+]}

@@ -1,0 +1,10 @@
+{"shard":"5892","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5892"],"rows":[
+["5892","80921","GUDBJERG PLEJEHJEM","Byvej 27","Gudbjerg Sydfyn","29189730","DD.56.29.00",0,1,"2026-09-24",1,"2025-06-17",1,"2024-12-13",1,"2022-03-07","https://findsmiley.dk/80921"],
+["5892","81208","Brugsen Dagligvarer og Bake-off","Teglværksvej 3","Gudbjerg Sydfyn","56258728","DD.47.10.99",0,1,"2024-07-10",1,"2023-08-04",1,"2023-04-05",2,"2023-03-01","https://findsmiley.dk/81208"],
+["5892","501916","Johan's Landkøkken","Mullerup Hovvej 18","Gudbjerg Sydfyn","27153321","DD.56.10.99",0,1,"2026-09-24",1,"2021-08-25",1,"2018-05-07",1,"2017-09-15","https://findsmiley.dk/501916"],
+["5892","1144166","Nordic Wine & Spirits ApS","Kirkevej 23","Gudbjerg Sydfyn","42636983","EE.46.30.88",0,1,"2025-10-14",1,"2024-12-20",1,"2022-10-25",1,"2021-12-07","https://findsmiley.dk/1144166"],
+["5892","1393943","Brøndum Foodtech Solutions","Kirkevej 29","Gudbjerg Sydfyn","35006524","EB.20.16.99",0,1,"2026-09-15",1,"2025-09-11",1,"2024-05-23",1,"2023-12-11","https://findsmiley.dk/1393943"],
+["5892","1414950","Local Dining","Byvej 25","Gudbjerg Sydfyn","36621362","DD.56.10.99",0,1,"2024-04-17",null,null,null,null,null,null,"https://findsmiley.dk/1414950"],
+["5892","1476845","Østerlund I/S","Sortemosevej 7","Gudbjerg Sydfyn","38537385","DD.47.10.99",0,1,"2025-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1476845"],
+["5892","1509910","LaVA Keramik","Byvej 41","Gudbjerg Sydfyn","43003593","DD.23.00.99",0,1,"2025-12-15",null,null,null,null,null,null,"https://findsmiley.dk/1509910"]
+]}

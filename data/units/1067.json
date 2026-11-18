@@ -1,0 +1,9 @@
+{"shard":"1067","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1067"],"rows":[
+["1067","113780","H. Skjalm P Detail","Nikolaj Plads 9","København K","18619849","DD.47.10.99",0,1,"2023-09-05",1,"2022-08-19",1,"2019-10-22",2,"2019-09-26","https://findsmiley.dk/113780"],
+["1067","114298","Meyers, Nasdaq","Nikolaj Plads 6","København K","26631521","DD.56.10.99",0,1,"2026-09-09",1,"2025-10-23",1,"2023-10-02",1,"2023-06-22","https://findsmiley.dk/114298"],
+["1067","130771","Maven - Restaurant & Vinbar","Nikolaj Plads 10","København K","33782039","DD.56.10.99",0,1,"2025-10-23",1,"2024-05-07",1,"2024-02-06",1,"2023-02-20","https://findsmiley.dk/130771"],
+["1067","516373","Props & Pearls ApS","Nikolaj Plads 23","København K","27564194","DD.47.10.99",0,1,"2020-08-27",1,"2017-09-29",null,null,null,null,"https://findsmiley.dk/516373"],
+["1067","721172","H. Skjalm P. Engros","Nikolaj Plads 9","København K","18619849","EE.46.40.99",0,1,"2025-09-30",1,"2024-11-29",1,"2023-09-05",1,"2022-08-19","https://findsmiley.dk/721172"],
+["1067","925480","Las americas","Nikolaj Plads 24","København K","35807977","DD.56.10.99",0,1,"2026-06-08",2,"2026-05-04",1,"2025-07-01",1,"2025-03-27","https://findsmiley.dk/925480"],
+["1067","995746","Nikolaj Kunsthal","Nikolaj Plads 10","København K","64942212","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/995746"]
+]}

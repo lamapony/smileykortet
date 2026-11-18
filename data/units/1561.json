@@ -1,0 +1,15 @@
+{"shard":"1561","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1561"],"rows":[
+["1561","554692","Espresso House - Fisketorvet","Havneholmen 5","København V","10011663","DD.56.10.99",0,1,"2025-04-24",1,"2023-01-04",1,"2021-08-26",1,"2021-05-06","https://findsmiley.dk/554692"],
+["1561","722245","SILVAN Fisketorvet","Kalvebod Brygge 59","København V","38841297","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/722245"],
+["1561","1115910","ALLER MEDIA A/S","Havneholmen 33","København V","43325612","DD.56.10.99",0,1,"2026-11-11",2,"2026-11-05",1,"2024-11-25",1,"2024-07-31","https://findsmiley.dk/1115910"],
+["1561","1208203","Compass Group DK A/S 1337 hos Havneholmen Atrium","Havneholmen 29","København V","81093628","DD.56.10.99",0,1,"2026-11-11",1,"2026-02-03",1,"2021-07-22",1,"2019-03-08","https://findsmiley.dk/1208203"],
+["1561","1208224","Compass Group DK A/S 1388 hos Kantinelejerforeningen i Tower","Havneholmen 25","København V","81093628","DD.56.10.99",1,1,"2026-08-31",1,"2025-03-26",1,"2023-04-26",1,"2022-09-09","https://findsmiley.dk/1208224"],
+["1561","1420469","Søstrene Grene Fisketorvet","Havneholmen 5","København V","36954574","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1420469"],
+["1561","1423289","Bake my day","Havneholmen 5","København V","44335158","DD.56.10.99",0,1,"2025-10-23",1,"2024-04-29",null,null,null,null,"https://findsmiley.dk/1423289"],
+["1561","1456773","SERWIZ Pandora","Havneholmen 17","København V","34693919","DD.56.10.99",0,1,"2026-11-11",1,"2025-07-16",1,"2024-11-25",null,null,"https://findsmiley.dk/1456773"],
+["1561","1460792","Sweets to the Streets - Kaffebar","Havneholmen 17-19","København V","39804468","DD.56.30.99",0,1,"2025-07-16",2,"2025-06-10",2,"2024-11-25",null,null,"https://findsmiley.dk/1460792"],
+["1561","1484553","ZAZ Trading ApS","Havneholmen 3","København V","44984571","EE.46.17.00",0,1,"2026-01-22",null,null,null,null,null,null,"https://findsmiley.dk/1484553"],
+["1561","1520142","Madam B Kaffe","Havneholmen 29","København V","37889164","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1520142"],
+["1561","1602579","Loco Chicken (som är placerad i Kajen på Fisketorvet)","Havneholmen 5","København V","46820614","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602579"],
+["1561","1603785","Oakberry Fisketorvet","Havneholmen 5","København V","44330954","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603785"]
+]}

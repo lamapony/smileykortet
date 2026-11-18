@@ -1,0 +1,10 @@
+{"shard":"8570","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8570"],"rows":[
+["8570","131859","Vognmand Michael Pedersen","Fuglebækvej 10","Trustrup","26479592","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/131859"],
+["8570","531692","Toubrohallens Cafeteria","Lyngbyvej 40","Trustrup","26300312","DD.56.10.99",0,1,"2021-12-16",1,"2018-11-28",1,"2016-11-18",1,"2015-10-28","https://findsmiley.dk/531692"],
+["8570","790775","Danish Agro Lyngby","Obdrupvej 33","Trustrup","59789317","EE.46.30.88",0,1,"2024-12-03",1,"2021-12-16",1,"2019-12-05",null,null,"https://findsmiley.dk/790775"],
+["8570","803160","Jaca Pizza I/S","Stationsgade 14","Trustrup","40425497","DD.56.10.99",0,1,"2025-09-25",1,"2021-12-16",1,"2020-11-19",1,"2019-04-26","https://findsmiley.dk/803160"],
+["8570","1120304","Tangbutik.dk","Lykkesholmvej 2A","Trustrup","36336870","DD.47.10.99",0,1,"2025-10-15",1,"2022-07-29",1,"2021-12-20",null,null,"https://findsmiley.dk/1120304"],
+["8570","1229549","Trustrupgaard Ægpakkeri","Lykkesholmvej 2 A","Trustrup","36308001","EE.46.30.99",0,1,"2023-07-31",null,null,null,null,null,null,"https://findsmiley.dk/1229549"],
+["8570","1292888","Købmanden i Trustrup Aps","Århusvej 191A","Trustrup","43934929","DD.47.10.99",0,1,"2023-05-11",null,null,null,null,null,null,"https://findsmiley.dk/1292888"],
+["8570","1515167","ALLELEV TRANSPORT ApS","Fævejlevej 8","Trustrup","34204403","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1515167"]
+]}

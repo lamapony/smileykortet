@@ -1,0 +1,6 @@
+{"shard":"1095","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1095"],"rows":[
+["1095","701884","Lagkagehuset A/S","Kongens Nytorv 13","København K","20213094","DD.10.71.20",0,1,"2026-10-09",1,"2025-04-22",1,"2023-10-23",1,"2021-10-12","https://findsmiley.dk/701884"],
+["1095","806546","Østerlandsk the","Kongens Nytorv 13","København K","36671793","DD.47.10.99",0,1,"2019-07-10",2,"2019-05-03",null,null,null,null,"https://findsmiley.dk/806546"],
+["1095","1340993","Smagning.com ApS","Kongens Nytorv 13","København K","37942545","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1340993"],
+["1095","1387518","Coffee Industry","Kongens Nytorv 13","København K","43841548","DD.56.10.99",0,1,"2026-09-24",4,"2026-08-26",2,"2026-07-07",1,"2025-09-30","https://findsmiley.dk/1387518"]
+]}

@@ -1,0 +1,18 @@
+{"shard":"1436","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1436"],"rows":[
+["1436","112069","Netto 7407","Halvtolv 4","København K","35954716","DD.47.10.99",0,1,"2025-10-14",1,"2024-04-25",1,"2023-06-26",1,"2020-08-14","https://findsmiley.dk/112069"],
+["1436","1432507","Tom's Oyster Shack ApS","Trangravsvej 10","København K","27350313","DD.56.10.99",0,1,"2026-08-14",1,"2025-12-18",1,"2024-08-15",null,null,"https://findsmiley.dk/1432507"],
+["1436","1441352","p88","Papirøen 88 stuen","København K","44174391","DD.56.10.99",0,1,"2024-07-11",null,null,null,null,null,null,"https://findsmiley.dk/1441352"],
+["1436","1447336","Papirøen PU ApS","Papirøen 57 Stuen","København K","44738775","DD.56.30.99",0,1,"2024-07-11",null,null,null,null,null,null,"https://findsmiley.dk/1447336"],
+["1436","1449330","25 hours hotel","Papirøen 25","København K","44308290","DD.56.10.99",0,1,"2026-08-14",1,"2025-12-04",2,"2025-10-14",1,"2024-08-15","https://findsmiley.dk/1449330"],
+["1436","1450469","Victory ApS","Papirøen 25","København K","44757982","DD.56.10.99",0,1,"2024-08-23",null,null,null,null,null,null,"https://findsmiley.dk/1450469"],
+["1436","1483862","Prolog Coffee Bar Papirøen","Papirøen 87D3","København K","37459836","DD.56.30.99",0,1,"2025-07-15",null,null,null,null,null,null,"https://findsmiley.dk/1483862"],
+["1436","1486209","Café Niko","Papirøen 81","København K","45592588","DD.56.30.99",0,1,"2025-07-15",null,null,null,null,null,null,"https://findsmiley.dk/1486209"],
+["1436","1523253","papirkajen foodtrucks","Papirøen 65","København K","45988562","DD.56.30.99",0,1,"2026-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1523253"],
+["1436","1579131","Aurora Ismejeri","Papirøen 83","København K","44598078","DD.56.30.99",0,1,"2026-11-13",4,"2026-08-18",2,"2026-06-26",null,null,"https://findsmiley.dk/1579131"],
+["1436","1580343","papirkajen cafe","Papirøen 65","København K","45988562","DD.56.10.99",0,1,"2026-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1580343"],
+["1436","1581761","WULFF & KONSTALI Papirøen","Papirøen 37","København K","29225737","DD.56.10.99",0,1,"2026-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1581761"],
+["1436","1583077","Lilac ApS","Papirøen 53","København K","44606305","DD.56.10.99",0,1,"2026-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1583077"],
+["1436","1584553","ZURU Denmark ApS","Kuglegårdsvej 2 st","København K","42269026","EE.46.17.00",0,1,"2026-09-03",null,null,null,null,null,null,"https://findsmiley.dk/1584553"],
+["1436","1599582","Kant","Papirøen 53","København K","44606305","00.00.02.T",0,1,"2026-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1599582"],
+["1436","1603113","bistro du port","Papirøen 57","København K","45988562","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603113"]
+]}

@@ -1,0 +1,10 @@
+{"shard":"1203","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1203"],"rows":[
+["1203","119264","Ruby Cocktailbar V/ Ebony & Ivory ApS","Nybrogade 10","København K","32290140","DD.56.30.99",0,1,"2020-11-12",1,"2020-01-30",3,"2020-01-17",null,null,"https://findsmiley.dk/119264"],
+["1203","718261","Stâuan","Nybrogade 18 kl","København K","38970542","DD.56.10.99",0,1,"2024-05-30",1,"2022-11-04",1,"2021-09-09",1,"2019-02-13","https://findsmiley.dk/718261"],
+["1203","1223439","Kantine 415","Nybrogade 2","København K","10683548","DD.56.10.99",1,1,"2026-04-22",1,"2025-01-06",1,"2024-04-19",1,"2023-10-25","https://findsmiley.dk/1223439"],
+["1203","1290858","Lauras Bakery","Nybrogade 24 1","København K","19467384","EE.46.17.00",0,1,"2026-11-03",1,"2023-06-06",null,null,null,null,"https://findsmiley.dk/1290858"],
+["1203","1399117","Yonobi","Nybrogade 28 kl","København K","44024144","DD.47.50.99",0,1,"2025-01-14",1,"2024-08-30",2,"2024-01-30",2,"2023-12-21","https://findsmiley.dk/1399117"],
+["1203","1455034","Severin","Nybrogade 30 kl","København K","27754384","DD.56.10.99",0,1,"2025-08-15",1,"2024-11-20",null,null,null,null,"https://findsmiley.dk/1455034"],
+["1203","1462827","Nutramino Int. ApS","Nybrogade 12","København K","33386761","EE.46.17.00",0,1,"2025-02-20",null,null,null,null,null,null,"https://findsmiley.dk/1462827"],
+["1203","1483777","Restaurant 1733 ApS","Nybrogade 14","København K","25952065","DD.56.10.99",0,1,"2026-09-07",1,"2025-09-04",2,"2025-07-29",2,"2025-05-19","https://findsmiley.dk/1483777"]
+]}

@@ -1,0 +1,4 @@
+{"shard":"1129","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1129"],"rows":[
+["1129","1353270","Dante Vine","Sankt Gertruds Stræde 4 kælder","København K","38450743","DD.47.20.99",0,1,"2026-02-18",2,"2025-12-11",1,"2025-11-19",2,"2025-10-03","https://findsmiley.dk/1353270"],
+["1129","1477613","Solægget","Skt. Gertruds Stræde 5 kl","København K","45140261","DD.56.29.00",0,1,"2025-08-14",2,"2025-06-03",null,null,null,null,"https://findsmiley.dk/1477613"]
+]}

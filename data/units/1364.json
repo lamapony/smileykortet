@@ -1,0 +1,19 @@
+{"shard":"1364","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1364"],"rows":[
+["1364","114636","Uddannelsesforbundet, kantine","Nørre Farimagsgade 15 4","København K","31256968","DD.56.10.99",1,1,"2023-10-10",1,"2023-01-27",1,"2021-09-23",1,"2018-01-25","https://findsmiley.dk/114636"],
+["1364","114726","365discount Kbh. K, Nr. Farimagsgade","Nørre Farimagsgade 64","København K","11517498","DD.47.10.99",0,1,"2025-09-24",1,"2025-02-14",1,"2024-09-20",4,"2024-08-19","https://findsmiley.dk/114726"],
+["1364","501279","Panduro Hobby A/S","Nørre Farimagsgade 74","København K","31753112","DD.47.10.99",0,1,"2019-11-14",1,"2018-09-20",1,"2016-03-08",1,"2014-10-23","https://findsmiley.dk/501279"],
+["1364","516922","Restaurant Høst Aps","Nørre Farimagsgade 41","København K","34709254","DD.56.10.99",0,1,"2026-09-14",1,"2025-05-15",1,"2022-09-13",1,"2022-03-30","https://findsmiley.dk/516922"],
+["1364","521282","Barkowski Bar ApS","Nørre Farimagsgade 57","København K","34904693","DD.56.10.99",0,1,"2025-09-16",1,"2025-01-16",1,"2024-11-21",4,"2024-10-04","https://findsmiley.dk/521282"],
+["1364","540960","Pizzeria Imperia","Nørre Farimagsgade 68","København K","29188610","DD.56.10.99",0,1,"2024-08-14",1,"2022-05-04",1,"2018-04-12",1,"2016-06-08","https://findsmiley.dk/540960"],
+["1364","658921","Ørsted Ølbar","Nørre Farimagsgade 13","København K","36717009","DD.56.30.99",0,1,"2021-06-21",1,"2016-09-14",null,null,null,null,"https://findsmiley.dk/658921"],
+["1364","737260","ARK by souls","Nørre Farimagsgade 63","København K","39336189","DD.56.10.99",0,1,"2024-08-22",1,"2023-04-21",1,"2021-05-20",1,"2019-11-14","https://findsmiley.dk/737260"],
+["1364","803549","Flindt & Ørsted ApS","Nørre Farimagsgade 6","København K","40201645","DD.56.10.99",0,1,"2024-03-04",1,"2019-05-21",null,null,null,null,"https://findsmiley.dk/803549"],
+["1364","918150","Cafe munk","Nørre Farimagsgade 55 st","København K","40531408","DD.56.10.99",0,1,"2026-06-04",1,"2025-10-09",1,"2025-02-06",1,"2024-10-04","https://findsmiley.dk/918150"],
+["1364","960969","Little Brother ApS","Nørre Farimagsgade 57 st","København K","39216981","DD.56.10.99",0,1,"2026-06-11",2,"2026-06-02",1,"2024-10-25",1,"2020-11-18","https://findsmiley.dk/960969"],
+["1364","992941","Chums ApS","Nørre Farimagsgade 82 st","København K","42380156","DD.56.10.99",0,1,"2023-09-28",1,"2021-08-05",null,null,null,null,"https://findsmiley.dk/992941"],
+["1364","1461202","Truffle and Caviar Shop ApS","Nørre Farimagsgade 35 kl","København K","44968444","DD.47.10.99",0,1,"2025-01-24",null,null,null,null,null,null,"https://findsmiley.dk/1461202"],
+["1364","1491179","Uma","Nørre Farimagsgade 13 kl","København K","45407322","DD.56.10.99",0,1,"2026-07-20",2,"2026-06-15",1,"2025-08-26",null,null,"https://findsmiley.dk/1491179"],
+["1364","1512236","Boba Zone","Nørre Farimagsgade 61 st","København K","43325655","DD.56.10.99",0,1,"2026-03-19",null,null,null,null,null,null,"https://findsmiley.dk/1512236"],
+["1364","1523330","Café feel good","Nørre Farimagsgade 55 st","København K","43847821","DD.56.10.99",0,1,"2026-08-18",1,"2026-08-17",4,"2026-06-08",2,"2026-05-07","https://findsmiley.dk/1523330"],
+["1364","1592415","SKOVENS KAFFE Kbh K","Nørre Farimagsgade 82 st","København K","34601038","00.00.02.A",0,2,"2026-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1592415"]
+]}

@@ -1,0 +1,8 @@
+{"shard":"4296","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4296"],"rows":[
+["4296","924225","Mandelcyklen","Nyrupvej 34","Nyrup","30038851","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/924225"],
+["4296","937271","Grillcyklen.dk","Kannikevej 6","Nyrup","30038851","DD.56.10.99",0,1,"2025-04-08",1,"2024-09-25",1,"2021-10-19",1,"2020-07-27","https://findsmiley.dk/937271"],
+["4296","950674","Landevejsgaarden","Vanløsevej 26A","Nyrup","29431337","DD.47.10.99",0,1,"2026-04-30",1,"2023-12-07",1,"2023-03-29",1,"2020-09-02","https://findsmiley.dk/950674"],
+["4296","1225280","Wafflehouse","Vanløsevej 26A","Nyrup","29431337","DD.56.10.99",0,1,"2022-06-08",null,null,null,null,null,null,"https://findsmiley.dk/1225280"],
+["4296","1276675","Energinet","Merløsevej 1C","Nyrup","28980671","DD.56.10.99",0,1,"2026-04-15",1,"2023-03-21",1,"2023-01-25",2,"2023-01-20","https://findsmiley.dk/1276675"],
+["4296","1581751","Stenmaglehaven ApS","Mejerivej 23","Nyrup","43138286","DD.56.10.99",0,1,"2026-08-20",2,"2026-06-04",null,null,null,null,"https://findsmiley.dk/1581751"]
+]}

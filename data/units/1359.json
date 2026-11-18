@@ -1,0 +1,4 @@
+{"shard":"1359","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1359"],"rows":[
+["1359","111208","Pizzeria La Fiorita","Charlotte Ammundsens Plads 2 kld","København K","15025301","DD.56.10.99",0,1,"2026-08-07",1,"2025-06-25",1,"2025-01-21",1,"2024-09-25","https://findsmiley.dk/111208"],
+["1359","1509527","Bankeråt","Ahlefeldtsgade 27 st","København K","45911241","DD.56.10.99",0,1,"2026-01-20",null,null,null,null,null,null,"https://findsmiley.dk/1509527"]
+]}

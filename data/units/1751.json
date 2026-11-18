@@ -1,0 +1,6 @@
+{"shard":"1751","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1751"],"rows":[
+["1751","699132","Ludwigsen","Sundevedsgade 2 st","København V","33766653","DD.56.30.99",0,1,"2024-01-12",1,"2022-07-27",1,"2022-04-12",2,"2022-03-15","https://findsmiley.dk/699132"],
+["1751","953527","JOJO PROJECTS ApS","Sundevedsgade 4","København V","40652078","DD.56.30.99",0,1,"2025-09-30",1,"2024-07-04",1,"2021-07-21",1,"2020-10-08","https://findsmiley.dk/953527"],
+["1751","1356235","Høghs Bar I/S","Sundevedsgade 5 stuen","København V","44074427","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1356235"],
+["1751","1466577","Berlin Döner anno 2025 ApS","Sundevedsgade 38 st","København V","45327019","DD.56.10.99",0,1,"2025-03-28",null,null,null,null,null,null,"https://findsmiley.dk/1466577"]
+]}

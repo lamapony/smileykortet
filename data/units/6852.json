@@ -1,0 +1,11 @@
+{"shard":"6852","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6852"],"rows":[
+["6852","129328","Billum Kro 2011 ApS","Vesterhavsvej 25","Billum","33766726","DD.56.10.99",0,1,"2026-09-29",1,"2025-02-13",1,"2024-05-22",1,"2022-03-16","https://findsmiley.dk/129328"],
+["6852","697698","Enghavegård, Butik","Ho Bugt Vej 17","Billum","37970042","DD.47.22.00",0,1,"2025-05-01",1,"2024-12-11",1,"2023-11-08",1,"2022-12-06","https://findsmiley.dk/697698"],
+["6852","698306","Enghavegård","Ho Bugt Vej 17","Billum","37970042","EB.10.50.00",0,1,"2026-04-28",1,"2025-09-22",1,"2025-03-25",1,"2024-11-05","https://findsmiley.dk/698306"],
+["6852","792922","REMA 1000","Vesterhavsvej 40A","Billum","40056084","DD.47.10.99",0,1,"2022-09-16",1,"2022-08-18",1,"2022-02-11",1,"2021-03-20","https://findsmiley.dk/792922"],
+["6852","913672","Vognmandsfirmaet Svend Aage Jensen A/S","Vesterhavsvej 54","Billum","21771031","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/913672"],
+["6852","1292620","Frk. Grillen","Vesterhavsvej 40A","Billum","43953265","DD.56.10.99",0,1,"2026-06-16",2,"2026-05-19",1,"2024-11-28",1,"2024-09-03","https://findsmiley.dk/1292620"],
+["6852","1395438","Hansen og Lorenzen Vin I/S","Ho Bugt Vej 17","Billum","43871439","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1395438"],
+["6852","1506772","Fjordgård Vin ApS","Ho Bugt Vej 37","Billum","45150011","DD.47.20.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1506772"],
+["6852","1513122","Vognmand Anders S. Pihlman v/Anders Steen Pihlman","Kildegårdvej 39","Billum","33558619","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1513122"]
+]}

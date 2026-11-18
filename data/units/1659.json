@@ -1,0 +1,4 @@
+{"shard":"1659","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1659"],"rows":[
+["1659","116093","Vinbaren Vesterbro Torv","Svendsgade 1 st","København V","18050285","DD.56.10.99",0,1,"2025-05-19",1,"2022-06-27",1,"2022-02-08",2,"2021-12-02","https://findsmiley.dk/116093"],
+["1659","714866","Cafe Skammekrogen ApS","Svendsgade 1","København V","38853627","DD.56.30.99",0,1,"2019-10-14",null,null,null,null,null,null,"https://findsmiley.dk/714866"]
+]}

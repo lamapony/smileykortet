@@ -1,0 +1,4 @@
+{"shard":"1209","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1209"],"rows":[
+["1209","972964","Lille Norrlyst - Restaurant & Deli","Badstuestræde 6A","København K","41759879","DD.56.10.99",0,1,"2025-08-22",1,"2021-03-16",null,null,null,null,"https://findsmiley.dk/972964"],
+["1209","1484120","Københavner Caféen","Badstuestræde 10","København K","45480232","DD.56.10.99",0,1,"2026-05-11",1,"2025-07-03",null,null,null,null,"https://findsmiley.dk/1484120"]
+]}

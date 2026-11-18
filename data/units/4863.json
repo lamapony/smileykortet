@@ -1,0 +1,17 @@
+{"shard":"4863","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4863"],"rows":[
+["4863","87786","Børnehaven Børneland","Poppelvej 1","Eskilstrup","32506011","DD.56.29.00",0,1,"2026-08-28",1,"2025-09-03",1,"2023-01-19",1,"2022-03-07","https://findsmiley.dk/87786"],
+["4863","88413","Maglemosegård Gårdbutik","Gunslevmaglevej 5","Eskilstrup","27655327","DD.47.10.99",0,1,"2018-04-18",1,"2016-09-16",1,"2014-07-03",1,"2012-06-25","https://findsmiley.dk/88413"],
+["4863","90890","Let-Køb","Eskilstrup Vestergade 25","Eskilstrup","21306371","DD.47.10.99",0,1,"2025-03-26",1,"2024-08-07",1,"2024-06-07",1,"2024-04-19","https://findsmiley.dk/90890"],
+["4863","121690","Skovbørnehaven Søruphus","Sørupvej 23","Eskilstrup","29188599","DD.56.29.00",0,1,"2026-08-28",1,"2024-01-24",1,"2023-01-16",1,"2022-03-07","https://findsmiley.dk/121690"],
+["4863","130165","Eskilstruphallens Cafeteria v/Michael B. Skafte","Stødstrupvej 5","Eskilstrup","33672152","DD.56.10.99",0,1,"2018-07-11",1,"2016-11-21",1,"2014-09-17",1,"2013-12-13","https://findsmiley.dk/130165"],
+["4863","514120","Ravnstrup Gårdbutik","Ravnstrupvej 14","Eskilstrup","34159742","DD.47.10.99",0,1,"2018-06-26",1,"2016-06-03",1,"2014-07-09",1,"2012-09-24","https://findsmiley.dk/514120"],
+["4863","552149","Eskilstrup Grill og Bodega","Østergade 5","Eskilstrup","19308693","DD.56.10.99",0,1,"2021-10-08",1,"2021-05-20",2,"2020-10-09",1,"2019-11-20","https://findsmiley.dk/552149"],
+["4863","560028","Falster Golfklub","Virketvej 44","Eskilstrup","32968554","DD.56.10.99",0,1,"2025-09-16",1,"2022-08-09",1,"2021-10-08",1,"2019-03-06","https://findsmiley.dk/560028"],
+["4863","1210096","ESKILSTRUP MASKINSTATION V/BRØDRENE FREDSLUND I/S","Gundslevmaglevej 3","Eskilstrup","11923887","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1210096"],
+["4863","1253191","Aloeveraprodukter","Irisvej 10","Eskilstrup","36705949","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1253191"],
+["4863","1274716","Eskilstrup Pizza","Eskilstrup Jernbanegade 1A","Eskilstrup","34557829","DD.56.10.99",0,1,"2026-06-24",1,"2025-03-31",1,"2024-03-01",2,"2024-01-22","https://findsmiley.dk/1274716"],
+["4863","1450305","THE NOTORIOUS SERVICE","Rolighedsvej 6","Eskilstrup","43817493","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1450305"],
+["4863","1584545","ARNI MASKINFABRIK APS","Eskilstrup Vestergade 76","Eskilstrup","10311241","EB.20.16.99",0,1,"2026-07-16",null,null,null,null,null,null,"https://findsmiley.dk/1584545"],
+["4863","1587861","Højmølle Kro","Nykøbingvej 112","Eskilstrup","46371054","DD.56.10.99",0,1,"2026-07-29",null,null,null,null,null,null,"https://findsmiley.dk/1587861"],
+["4863","1601745","Brugshundeshoppen","Nykøbingvej 77","Eskilstrup","29292183","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601745"]
+]}

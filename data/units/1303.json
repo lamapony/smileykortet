@@ -1,0 +1,5 @@
+{"shard":"1303","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1303"],"rows":[
+["1303","940993","Bagt ApS Indre By","Hindegade 8 st","København K","34902143","DD.10.71.20",0,1,"2025-10-20",1,"2024-04-26",1,"2023-06-30",1,"2022-09-09","https://findsmiley.dk/940993"],
+["1303","955328","Sandwichclub.dk ApS","Hindegade 3","København K","33049412","DD.56.10.99",0,1,"2024-12-18",1,"2023-11-21",1,"2021-10-08",1,"2020-10-08","https://findsmiley.dk/955328"],
+["1303","1281720","Hk Aps","Hindegade 6","København K","40922784","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1281720"]
+]}

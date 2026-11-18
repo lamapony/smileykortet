@@ -1,0 +1,16 @@
+{"shard":"9362","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9362"],"rows":[
+["9362","23237","Mamma Mia Pizza v/Suat Yildiz","Borgergade 59 B","Gandrup","31742137","DD.56.10.99",0,1,"2026-08-11",1,"2025-11-28",1,"2025-03-31",1,"2024-11-20","https://findsmiley.dk/23237"],
+["9362","23514","Holtet Idrætsforenings Klubhus","Aalborgvej 212","Gandrup","27076610","DD.56.30.99",0,1,"2024-06-19",1,"2017-09-13",null,null,null,null,"https://findsmiley.dk/23514"],
+["9362","23791","SPAR Dagligvarer","Borgergade 84","Gandrup","30604687","DD.47.10.99",0,1,"2025-09-09",1,"2024-09-10",1,"2024-07-09",2,"2024-05-15","https://findsmiley.dk/23791"],
+["9362","23909","Gandrup Sportsklubs Klubhus","Teglværksvej 13","Gandrup","23448718","DD.56.30.99",0,1,"2024-05-21",1,"2024-02-27",2,"2024-01-16",2,"2023-11-08","https://findsmiley.dk/23909"],
+["9362","500122","Gandrup Element A/S - kantinen","Teglværksvej 35","Gandrup","13972648","DD.56.10.99",1,1,"2025-09-08",1,"2024-09-23",1,"2024-02-27",1,"2024-01-15","https://findsmiley.dk/500122"],
+["9362","525709","Sangwan Korsgaard","Hølundvej 22","Gandrup",null,"DD.47.10.99",0,1,"2017-07-11",null,null,null,null,null,null,"https://findsmiley.dk/525709"],
+["9362","571339","Niels transport BD 59503","Borgergade 7","Gandrup","36211296","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/571339"],
+["9362","737815","Gandrup skole","Bredgade 5","Gandrup","29189420","DD.47.10.99",0,1,"2024-03-08",1,"2024-01-15",2,"2023-11-08",1,"2019-08-28","https://findsmiley.dk/737815"],
+["9362","904995","Gæstgivergaarden","Stationsvej 9","Gandrup","40582223","DD.56.10.99",0,1,"2026-08-11",1,"2025-07-31",1,"2024-09-23",1,"2024-03-08","https://findsmiley.dk/904995"],
+["9362","948033","Føltved","Karl Johan Stræde 1","Gandrup","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/948033"],
+["9362","1460611","AKV AmbA Lager 1","Sønderskovvej 236B","Gandrup","34914311","EE.46.30.88",0,1,"2025-03-07",1,"2024-12-11",null,null,null,null,"https://findsmiley.dk/1460611"],
+["9362","1511537","Gandrup Plejehjem -Skovhaven","Poul Smeds Vej 3","Gandrup","29189420","DD.56.29.00",0,1,"2026-08-11",2,"2026-04-13",null,null,null,null,"https://findsmiley.dk/1511537"],
+["9362","1519675","Gandrup Plejehjem -Fjordhaven","Poul Smeds Vej 3","Gandrup","29189420","DD.56.29.00",0,1,"2026-08-11",2,"2026-04-13",null,null,null,null,"https://findsmiley.dk/1519675"],
+["9362","1602583","Plejeboliger Gandrup","Poul Smeds Vej 3","Gandrup","29189420","DD.56.29.00",0,1,"2026-10-23",null,null,null,null,null,null,"https://findsmiley.dk/1602583"]
+]}

@@ -1,0 +1,4 @@
+{"shard":"1706","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1706"],"rows":[
+["1706","547661","Baan Thai Isarn","Lille Istedgade 7","København V","27073549","DD.56.10.99",0,1,"2026-07-31",1,"2026-02-13",1,"2022-05-11",1,"2021-02-24","https://findsmiley.dk/547661"],
+["1706","1259772","Mændenes Hjem","Lille Istedgade 2","København V","40975160","DD.56.10.99",0,1,"2025-10-23",1,"2022-12-06",null,null,null,null,"https://findsmiley.dk/1259772"]
+]}

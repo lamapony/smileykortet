@@ -1,0 +1,5 @@
+{"shard":"1473","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1473"],"rows":[
+["1473","746035","Meyers, Blox Eats","Bryghuspladsen 14","København K","26631521","DD.56.10.99",0,1,"2026-05-27",2,"2026-03-06",1,"2025-07-29",1,"2024-11-28","https://findsmiley.dk/746035"],
+["1473","747061","Dac Cafe","Bryghuspladsen 10 3","København K","78805218","DD.56.10.99",0,1,"2026-06-24",1,"2025-08-05",1,"2024-10-16",1,"2023-08-23","https://findsmiley.dk/747061"],
+["1473","1249909","New Loop ApS","Bryghuspladsen 8 2","København K","41469021","EE.46.40.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1249909"]
+]}

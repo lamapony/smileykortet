@@ -1,0 +1,11 @@
+{"shard":"6541","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6541"],"rows":[
+["6541","503501","Bevtoft Kro","Krügersvej 30","Bevtoft","34005397","DD.56.30.99",0,1,"2023-11-30",1,"2022-07-15",1,"2022-03-18",4,"2022-01-07","https://findsmiley.dk/503501"],
+["6541","762308","Bevtoft hallen & sportscafe","Hyrupvej 1","Bevtoft","39729644","DD.56.10.99",0,1,"2025-11-12",2,"2025-09-29",1,"2019-01-28",1,"2018-09-10","https://findsmiley.dk/762308"],
+["6541","763855","K. Andresen ApS","Neder Jerstalvej 4","Bevtoft","39658194","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/763855"],
+["6541","989985","HRN-Trucking","Mellemvej 4","Bevtoft","18261103","EE.49.41.00",0,1,"2021-07-26",null,null,null,null,null,null,"https://findsmiley.dk/989985"],
+["6541","995373","ByMolly.dk","Mellemvej 6","Bevtoft","17365339","DD.47.10.99",0,1,"2022-03-04",1,"2021-07-12",2,"2021-06-29",null,null,"https://findsmiley.dk/995373"],
+["6541","1252002","Min Købmand Bevtoft ApS","Krügersvej 38","Bevtoft","43494465","DD.47.10.99",0,1,"2025-10-22",1,"2024-06-13",1,"2023-03-23",1,"2022-10-14","https://findsmiley.dk/1252002"],
+["6541","1358293","Delikatessen - Min Købmand Bevtoft ApS","Krügersvej 38","Bevtoft","43494465","DD.47.20.99",0,1,"2026-05-08",1,"2025-10-22",2,"2025-09-24",1,"2024-09-17","https://findsmiley.dk/1358293"],
+["6541","1491172","Nissen Jersey ApS","Hyrupvej 33","Bevtoft","40968121","EB.10.30.99",0,1,"2025-08-15",null,null,null,null,null,null,"https://findsmiley.dk/1491172"],
+["6541","1599909","Manzoyto Creations","Krügersvej 53","Bevtoft","46759486","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599909"]
+]}

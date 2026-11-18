@@ -1,0 +1,10 @@
+{"shard":"5943","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5943"],"rows":[
+["5943","80148","Strynø Gl. Mejeri","Nørrevej 6","Strynø","19741974","DD.56.10.99",0,1,"2024-09-12",1,"2024-07-19",1,"2023-08-22",2,"2023-08-16","https://findsmiley.dk/80148"],
+["5943","83300","Strynø Kro","Stjernegade 4","Strynø","19391892","DD.56.10.99",0,1,"2026-06-25",1,"2025-08-12",1,"2022-07-14",1,"2019-07-18","https://findsmiley.dk/83300"],
+["5943","83466","StrynØfrugthave","Korsvejen 9","Strynø","26582938","EB.10.30.99",0,1,"2026-10-07",1,"2025-09-22",1,"2024-10-22",1,"2023-11-02","https://findsmiley.dk/83466"],
+["5943","1387124","Strynø Hereford Kød","Strynø Brovej 5","Strynø","26095484","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1387124"],
+["5943","1441531","Øhavets Smakke- og Naturcenter S/I","Strynø Brovej 12","Strynø","16904392","DD.56.10.99",0,1,"2026-06-25",1,"2025-07-08",1,"2024-07-03",null,null,"https://findsmiley.dk/1441531"],
+["5943","1445862","Anh's Café","Møllevejen 13A","Strynø","43164791","DD.56.10.99",0,1,"2026-07-29",2,"2026-06-25",1,"2024-07-19",null,null,"https://findsmiley.dk/1445862"],
+["5943","1448273","Strynø Købmand","Stjernegade 2","Strynø","31702275","DD.47.10.99",0,1,"2025-07-08",1,"2024-08-27",null,null,null,null,"https://findsmiley.dk/1448273"],
+["5943","1511706","Birkholm","Korsvejen 8","Strynø","29434441","DD.47.20.99",0,1,"2026-02-09",null,null,null,null,null,null,"https://findsmiley.dk/1511706"]
+]}

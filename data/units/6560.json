@@ -1,0 +1,16 @@
+{"shard":"6560","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6560"],"rows":[
+["6560","77405","Elmegården v/Ryon Petersen","Damager 7","Sommersted","91028255","DD.47.10.99",0,1,"2023-07-26",1,"2018-09-20",1,"2018-05-14",1,"2016-09-19","https://findsmiley.dk/77405"],
+["6560","78987","Banehuset","Industrivej 17","Sommersted","19953270","DD.56.30.99",0,1,"2019-11-20",1,"2015-10-17",null,null,null,null,"https://findsmiley.dk/78987"],
+["6560","125243","Mølby Dinner v/Janne Junker","Tovskovvej 41","Sommersted","19102998","DD.56.10.99",0,1,"2026-09-24",2,"2026-07-24",1,"2024-04-29",1,"2023-06-02","https://findsmiley.dk/125243"],
+["6560","510239","Sommersted Plejehjem, Køkken","Kirkevej 6","Sommersted","52606616","DD.56.29.00",0,1,"2023-07-26",1,"2019-03-26",1,"2018-02-12",1,"2017-10-25","https://findsmiley.dk/510239"],
+["6560","529155","Sommersted Hotel, Krostue","Storegade 105","Sommersted","18824043","DD.56.30.99",0,1,"2024-02-08",1,"2021-09-15",1,"2015-08-17",1,"2014-11-25","https://findsmiley.dk/529155"],
+["6560","712400","Min Købmand","Storegade 2","Sommersted","38651463","DD.47.10.99",0,1,"2024-02-08",1,"2022-06-22",1,"2019-03-26",1,"2017-08-22","https://findsmiley.dk/712400"],
+["6560","789580","Danish Agro Sommersted","Ingeniørvej 1","Sommersted","59789317","EE.46.30.88",0,1,"2019-08-26",null,null,null,null,null,null,"https://findsmiley.dk/789580"],
+["6560","921403","Pizza House Sommersted","Storegade 115","Sommersted","40741356","DD.56.10.99",0,1,"2025-08-12",1,"2024-12-16",1,"2024-02-08",1,"2023-10-12","https://findsmiley.dk/921403"],
+["6560","1202313","Torben Rafn A/S","Ingeniørvej 11","Sommersted","38183265","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1202313"],
+["6560","1392194","Jensens Trucking ApS","Tovskovvej 9","Sommersted","44345064","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1392194"],
+["6560","1401834","JNS Group","Vodskovvej 4","Sommersted","42009385","DD.47.10.99",0,1,"2024-02-14",null,null,null,null,null,null,"https://findsmiley.dk/1401834"],
+["6560","1417053","Sommerstedet","Selskærvej 7","Sommersted","41202254","DE.46.39.99",0,1,"2024-04-29",null,null,null,null,null,null,"https://findsmiley.dk/1417053"],
+["6560","1505028","Postgården","Storegade 87A","Sommersted","45767043","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1505028"],
+["6560","1583516","Koeds kød","Ørstedvej 35","Sommersted","43549936","DD.47.22.00",0,1,"2026-08-14",null,null,null,null,null,null,"https://findsmiley.dk/1583516"]
+]}

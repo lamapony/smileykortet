@@ -1,0 +1,78 @@
+{
+  "sample": false,
+  "source": {
+    "publisher": "Fødevarestyrelsen",
+    "dataset": "Smiley-data (Smileydata.xml)",
+    "url": "https://pub.fvst.dk/publikationer/Smileydata.xml",
+    "alternateUrl": "https://pub.fvst.dk/publikationer/Smileydata.xlsx",
+    "lastModified": "Wed, 18 Nov 2026 13:03:28 GMT",
+    "etag": "0x8DF4574570875C2",
+    "bytes": 59932191,
+    "httpStatus": 200,
+    "page": "https://www.findsmiley.dk/om-smiley/statistik-og-data/hent-smileydata",
+    "licence": "Vilkår for videreanvendelse af offentlige data (Digitaliseringsstyrelsen), suppleret med Fødevarestyrelsens betingelser: Fødevarestyrelsen angives som kilde; Fødevarestyrelsens logo anvendes ikke; viste smileys skal til enhver tid svare til virksomhedens aktuelle smiley; designkravene til smileysymbolerne overholdes. Ingen navngiven licens (fx CC0) er angivet.",
+    "licenceUrl": "https://digst.dk/data/videreanvendelse-af-offentlige-data/",
+    "termsCheckedOn": "2026-11-18"
+  },
+  "fetchedAt": "2026-11-18T13:17:15.011Z",
+  "fetchDate": "2026-11-18",
+  "previousRows": 58909,
+  "rows": {
+    "units": 58909,
+    "withResult": 51979,
+    "withoutResult": 6930,
+    "latestCounts": {
+      "1": 50877,
+      "2": 919,
+      "3": 34,
+      "4": 149
+    },
+    "postcodes": 958,
+    "shards": 959,
+    "chains": 297,
+    "recent": 502,
+    "canteens": 1125,
+    "advertisingProtected": 23732
+  },
+  "fields": [
+    "ID_nummer",
+    "CVR_nummer",
+    "P_nummer",
+    "Smileybranche",
+    "FVST_branchenummer",
+    "FVST_branche",
+    "Virksomhedstype",
+    "Virksomhed",
+    "Adresse",
+    "Postnummer",
+    "By",
+    "Seneste_kontrol_resultat",
+    "Seneste_kontrol_dato",
+    "Næstseneste_kontrol_resultat",
+    "Næstseneste_kontrol_dato",
+    "Tredjeseneste_kontrol_resultat",
+    "Tredjeseneste_kontrol_dato",
+    "Fjerdeseneste_kontrol_resultat",
+    "Fjerdeseneste_kontrol_dato",
+    "URL",
+    "Reklamebeskyttelse"
+  ],
+  "keptFields": [
+    "ID_nummer",
+    "Virksomhed",
+    "Adresse",
+    "Postnummer",
+    "By",
+    "CVR_nummer",
+    "Smileybranche",
+    "FVST_branchenummer",
+    "FVST_branche",
+    "Virksomhedstype",
+    "4 x kontrol resultat + dato",
+    "URL"
+  ],
+  "droppedFields": [
+    "P_nummer",
+    "Reklamebeskyttelse"
+  ]
+}

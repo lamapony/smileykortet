@@ -1,0 +1,6 @@
+{"shard":"1554","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1554"],"rows":[
+["1554","653840","Børnebyen Vandværket","Studiestræde 54","København V","64942212","DD.56.29.00",0,1,"2024-09-03",1,"2023-09-19",1,"2022-11-25",1,"2021-03-18","https://findsmiley.dk/653840"],
+["1554","943750","Ascot Hotel","Studiestræde 61","København V","38881825","DD.56.10.99",0,1,"2020-03-05",null,null,null,null,null,null,"https://findsmiley.dk/943750"],
+["1554","1483497","YEERRO","Studiestræde 52","København V","43081276","DD.56.10.99",0,1,"2025-08-20",null,null,null,null,null,null,"https://findsmiley.dk/1483497"],
+["1554","1579145","Mr Ramen","Studiestræde 67 st","København V","46363779","DD.56.10.99",0,1,"2026-06-03",null,null,null,null,null,null,"https://findsmiley.dk/1579145"]
+]}

@@ -1,0 +1,5 @@
+{"shard":"1354","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1354"],"rows":[
+["1354","114428","Chabad Denmark","Ole Suhrs Gade 10","København K","20890495","DD.56.10.99",0,1,"2026-06-16",1,"2025-11-19",1,"2024-12-04",1,"2023-07-13","https://findsmiley.dk/114428"],
+["1354","737270","Palermo Foods ApS","Ole Suhrs Gade 17 4","København K","39236389","EE.46.17.00",0,1,"2026-06-04",1,"2021-03-26",1,"2018-04-25",1,"2017-08-31","https://findsmiley.dk/737270"],
+["1354","988698","Uncorked ApS","Ole Suhrs Gade 17 3","København K","41527544","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/988698"]
+]}

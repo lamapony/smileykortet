@@ -1,0 +1,4 @@
+{"shard":"1910","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1910"],"rows":[
+["1910","1205698","Rosa Maria del Valle Cavalli Ojeda","Danasvej 38","Frederiksberg C",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1205698"],
+["1910","1516776","Banzo Lab","Danasvej 40 st","Frederiksberg C","40433546","EB.10.30.99",0,2,"2026-10-21",1,"2026-05-18",1,"2026-03-09",null,null,"https://findsmiley.dk/1516776"]
+]}

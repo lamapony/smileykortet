@@ -1,0 +1,9 @@
+{"shard":"7150","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7150"],"rows":[
+["7150","70274","AARSTIDERNE A/S","Barritskovvej 34","Barrit","12542976","EE.46.30.99",0,2,"2026-10-23",1,"2026-08-11",1,"2026-02-26",1,"2025-11-07","https://findsmiley.dk/70274"],
+["7150","71151","Barrit Mejeri a.m.b.a.","Brølbæk 5","Barrit","16230219","EB.10.50.00",0,1,"2026-09-23",1,"2026-06-12",1,"2026-04-09",1,"2026-03-12","https://findsmiley.dk/71151"],
+["7150","73067","Måltiderne A/S","Barritskovvej 34","Barrit","12542976","DD.56.10.99",0,1,"2023-09-20",1,"2022-04-28",1,"2021-05-17",1,"2020-02-27","https://findsmiley.dk/73067"],
+["7150","1342825","Barrit let køb","Kirkebro 4","Barrit","42449938","DD.47.10.99",0,1,"2025-09-19",1,"2023-06-14",null,null,null,null,"https://findsmiley.dk/1342825"],
+["7150","1425967","Barrit Smørrebrød","Høkervej 2","Barrit","43098748","DD.47.20.99",0,1,"2026-11-09",1,"2025-09-12",1,"2024-05-17",null,null,"https://findsmiley.dk/1425967"],
+["7150","1460776","Ostehullet","Brølbæk 5","Barrit","45136256","DD.47.20.99",0,1,"2024-12-17",null,null,null,null,null,null,"https://findsmiley.dk/1460776"],
+["7150","1505005","Barritskov","Barritskovvej 36","Barrit","45520811","EE.46.30.88",0,1,"2025-10-23",null,null,null,null,null,null,"https://findsmiley.dk/1505005"]
+]}

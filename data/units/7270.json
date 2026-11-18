@@ -1,0 +1,5 @@
+{"shard":"7270","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7270"],"rows":[
+["7270","1354615","Håbets Haver","Sønderbyvej 6","Stakroge","43772147","DD.47.10.99",0,1,"2023-09-13",null,null,null,null,null,null,"https://findsmiley.dk/1354615"],
+["7270","1483479","MIDTJYSK GODSTRANSPORT ApS","Lillevej 16","Stakroge","26376173","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1483479"],
+["7270","1579354","Koglen","Timlundvej 44B","Stakroge","29190925","DD.56.29.00",0,1,"2026-06-17",null,null,null,null,null,null,"https://findsmiley.dk/1579354"]
+]}

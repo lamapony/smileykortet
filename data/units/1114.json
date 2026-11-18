@@ -1,0 +1,10 @@
+{"shard":"1114","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1114"],"rows":[
+["1114","110837","A.C. Perch's Thehandels Eftf. ApS","Kronprinsensgade 5","København K","89650410","DD.47.10.99",0,1,"2025-11-06",1,"2024-08-30",1,"2023-09-25",1,"2018-11-27","https://findsmiley.dk/110837"],
+["1114","503466","Nord og Syd Distribution ApS","Kronprinsensgade 13 3","København K","33166621","EE.49.41.00",0,1,"2012-03-07",null,null,null,null,null,null,"https://findsmiley.dk/503466"],
+["1114","1393391","P & T Paper & Tea ApS","Kronprinsensgade 10","København K","44184001","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1393391"],
+["1114","1452446","A C PERCHS THEHANDELS EFTF APS","Kronprinsensgade 5","København K","89650410","EE.46.17.00",0,1,"2026-02-19",2,"2025-12-05",1,"2025-11-06",1,"2024-08-30","https://findsmiley.dk/1452446"],
+["1114","1452659","Paloma Tea Company","Kronprinsensgade 4 0","København K","44846365","DD.47.10.99",0,1,"2025-07-02",1,"2025-06-12",2,"2025-03-03",2,"2024-12-03","https://findsmiley.dk/1452659"],
+["1114","1453123","Perchs Tea Room","Kronprinsensgade 7 st","København K","89650410","DD.56.10.99",0,1,"2025-04-25",1,"2024-10-09",null,null,null,null,"https://findsmiley.dk/1453123"],
+["1114","1484068","Hej! Bageri","Kronprinsensgade 12 2","København K","45298663","DD.56.10.99",0,1,"2025-08-06",null,null,null,null,null,null,"https://findsmiley.dk/1484068"],
+["1114","1494817","Kcal Indre By","Kronprinsensgade 9","København K","45722708","DD.56.10.99",0,1,"2025-10-23",null,null,null,null,null,null,"https://findsmiley.dk/1494817"]
+]}

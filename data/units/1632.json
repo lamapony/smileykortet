@@ -1,0 +1,4 @@
+{"shard":"1632","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1632"],"rows":[
+["1632","130223","Restaurant Radio","Julius Thomsens Gade 12","København V","33862679","DD.56.10.99",0,1,"2025-05-15",1,"2023-06-09",1,"2022-12-13",1,"2021-10-01","https://findsmiley.dk/130223"],
+["1632","1428864","Dóttir Skyr ApS","Julius Thomsens Gade 20 1","København V","44717697","EE.46.17.00",0,1,"2025-06-25",1,"2025-03-26",1,"2024-06-06",null,null,"https://findsmiley.dk/1428864"]
+]}

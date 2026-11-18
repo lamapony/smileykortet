@@ -1,0 +1,16 @@
+{"shard":"1119","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1119"],"rows":[
+["1119","114568","Netto 7874","Landemærket 11","København K","35954716","DD.47.10.99",0,1,"2026-05-18",1,"2019-10-09",1,"2019-01-08",4,"2018-11-12","https://findsmiley.dk/114568"],
+["1119","530931","City Vin","Landemærket 25","København K","30670884","DD.47.10.99",0,1,"2020-08-26",1,"2017-01-26",1,"2015-01-15",1,"2013-12-20","https://findsmiley.dk/530931"],
+["1119","531484","JOE & THE JUICE","Landemærket 3","København K","26589355","DD.56.10.99",0,1,"2025-01-22",1,"2024-01-08",1,"2023-06-27",1,"2023-03-13","https://findsmiley.dk/531484"],
+["1119","564194","La Perla","Landemærket 27 st","København K","17483676","DD.56.10.99",0,1,"2026-07-21",4,"2026-06-17",2,"2026-05-22",1,"2024-10-23","https://findsmiley.dk/564194"],
+["1119","990156","København Vaisenhus Apotek","Landemærket 5 3","København K","39447355","DD.47.10.99",0,1,"2022-02-28",null,null,null,null,null,null,"https://findsmiley.dk/990156"],
+["1119","1146345","Wolt Market - Mikkel Freiesleben","Landemærket 29","København K","42432016","DD.47.10.99",0,1,"2026-08-18",2,"2026-06-30",1,"2025-10-09",1,"2023-01-02","https://findsmiley.dk/1146345"],
+["1119","1251615","Impronta Denmark ApS","Landemærket 23 st","København K","37408913","DD.56.10.99",0,1,"2023-11-14",1,"2022-09-28",null,null,null,null,"https://findsmiley.dk/1251615"],
+["1119","1432470","Breto","Landemærket 7","København K","41014407","DD.56.10.99",0,1,"2024-06-27",null,null,null,null,null,null,"https://findsmiley.dk/1432470"],
+["1119","1433198","Entremasas","Landemærket 23 st","København K","42751537","DD.56.10.99",0,1,"2024-05-28",null,null,null,null,null,null,"https://findsmiley.dk/1433198"],
+["1119","1477182","Crepes Food Truck","Landemærket 7 st","København K","39455765","DD.56.10.99",0,1,"2025-04-07",null,null,null,null,null,null,"https://findsmiley.dk/1477182"],
+["1119","1521257","CASINO dal 2025 ApS","Landemærket 10 st","København K","46010604","DD.56.10.99",0,1,"2026-09-14",2,"2026-09-07",null,null,null,null,"https://findsmiley.dk/1521257"],
+["1119","1578060","Velsmag ApS","Landemærket 19 st","København K","46365046","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1578060"],
+["1119","1581726","Orsa Group ApS","Landemærket 21 st","København K","43851403","DD.56.10.99",0,1,"2026-06-17",2,"2026-06-03",null,null,null,null,"https://findsmiley.dk/1581726"],
+["1119","1583761","Compass Group DK A/S 683210 hos EAK Landemærket","Landemærket 11","København K","81093628","DD.56.10.99",0,1,"2026-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1583761"]
+]}

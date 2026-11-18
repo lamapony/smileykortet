@@ -1,0 +1,10 @@
+{"shard":"3150","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3150"],"rows":[
+["3150","95418","Hellebæk Børnehave","Hammermøllevej 17B","Hellebæk","67558928","DD.56.29.00",0,1,"2026-04-14",2,"2026-03-04",1,"2024-04-22",1,"2023-05-30","https://findsmiley.dk/95418"],
+["3150","98061","Soldana Emballage ApS","Nordre Strandvej 119F","Hellebæk","31064090","EE.46.40.99",0,1,"2017-11-24",1,"2016-03-09",1,"2014-04-03",2,"2014-01-27","https://findsmiley.dk/98061"],
+["3150","109950","Restaurant Sevel Hovedhuset","Nordre Strandvej 88A","Hellebæk","26704588","DD.56.10.99",0,1,"2021-09-03",1,"2019-07-23",1,"2018-10-19",1,"2017-10-06","https://findsmiley.dk/109950"],
+["3150","524624","Skorpeskolen","Nordre Strandvej 129","Hellebæk","34544581","DD.56.29.00",0,1,"2024-06-07",1,"2023-03-23",1,"2022-11-04",1,"2018-10-22","https://findsmiley.dk/524624"],
+["3150","1239834","Erling hansen","Hornbækvej 666a","Hellebæk","80580215","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1239834"],
+["3150","1247136","Cafeen på Hammermøllen","Bøssemagergade 21 st","Hellebæk","43409697","DD.56.10.99",0,1,"2024-04-22",1,"2023-05-22",1,"2022-09-09",null,null,"https://findsmiley.dk/1247136"],
+["3150","1433315","Tastefulness ApS","Nordre Strandvej 119G st","Hellebæk","44722496","DD.47.10.99",0,1,"2026-01-08",2,"2025-11-11",null,null,null,null,"https://findsmiley.dk/1433315"],
+["3150","1509101","Nabobageriet I/S","Turbinevej 1","Hellebæk","46023447","DD.10.71.20",0,1,"2026-05-22",null,null,null,null,null,null,"https://findsmiley.dk/1509101"]
+]}

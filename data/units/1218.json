@@ -1,0 +1,15 @@
+{"shard":"1218","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1218"],"rows":[
+["1218","116478","Folketingets Vin & Tobak","Christiansborg Slotsplads 1","København K","60765014","DD.47.10.99",0,1,"2021-08-30",1,"2020-06-02",1,"2019-06-24",1,"2017-03-01","https://findsmiley.dk/116478"],
+["1218","119471","Højesteret","Prins Jørgens Gård 13","København K","21659509","DD.56.10.99",0,1,"2022-11-22",1,"2021-08-30",1,"2019-06-27",1,"2017-03-01","https://findsmiley.dk/119471"],
+["1218","556383","Statsministeriets kantine v/ Cheval Blanc Servicerestauranter","Prins Jørgens Gård 11","København K","26107911","DD.56.10.99",1,1,"2026-09-07",1,"2024-08-16",1,"2023-09-06",1,"2023-05-12","https://findsmiley.dk/556383"],
+["1218","955528","Dansk Jødisk Museum","Proviantpassagen 6","København K","11611443","DD.47.10.99",0,1,"2022-12-21",null,null,null,null,null,null,"https://findsmiley.dk/955528"],
+["1218","1223385","Kantine 407","Christiansborg Slotsplads 1","København K","10683548","DD.56.29.00",1,1,"2026-04-20",1,"2025-02-11",1,"2024-01-18",1,"2023-09-19","https://findsmiley.dk/1223385"],
+["1218","1399082","Neals AB, Churros Julebod","Bertel Thorvaldsens Plads 1","København K",null,"DD.56.10.99",0,1,"2024-12-17",null,null,null,null,null,null,"https://findsmiley.dk/1399082"],
+["1218","1453624","Norrlyst i Tårnet ApS","Christiansborg Slotsplads 1","København K","45029611","DD.56.10.99",0,1,"2025-10-31",1,"2024-10-30",null,null,null,null,"https://findsmiley.dk/1453624"],
+["1218","1519537","Teatermuseet i Hofteatret","Christiansborg Ridebane 10","København K","25513819","DD.56.30.99",0,1,"2026-04-10",null,null,null,null,null,null,"https://findsmiley.dk/1519537"],
+["1218","1579444","Christiansborg Slot Drabantsalen","Prins Jørgens Gård 5","København K","17754114","DD.47.10.99",0,1,"2026-06-01",2,"2026-05-06",null,null,null,null,"https://findsmiley.dk/1579444"],
+["1218","1579446","Det Kongelige Festkøkken","Christiansborg Ridebane 27","København K","17754114","DD.47.10.99",0,1,"2026-06-01",2,"2026-05-06",null,null,null,null,"https://findsmiley.dk/1579446"],
+["1218","1579447","Ruinerne under Christiansborg Slot","Prins Jørgens Gård 5","København K","17754114","DD.47.10.99",0,1,"2026-06-01",2,"2026-05-06",null,null,null,null,"https://findsmiley.dk/1579447"],
+["1218","1583297","Compass Group DK A/S 683810 hos Folketinget","Rigsdagsgården 4","København K","81093628","DD.56.10.99",0,1,"2026-08-12",null,null,null,null,null,null,"https://findsmiley.dk/1583297"],
+["1218","1583298","Compass Group DK A/S 683910 hos Cafe Arkivgården","Christiansborg Slotsplads 1","København K","81093628","DD.56.10.99",0,1,"2026-08-12",null,null,null,null,null,null,"https://findsmiley.dk/1583298"]
+]}

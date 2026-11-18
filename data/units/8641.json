@@ -1,0 +1,10 @@
+{"shard":"8641","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8641"],"rows":[
+["8641","43061","Brugsen","Hovedgaden 16","Sorring","39133717","DD.47.10.99",0,1,"2025-11-05",1,"2023-12-08",1,"2023-09-07",1,"2022-04-28","https://findsmiley.dk/43061"],
+["8641","44365","Sorring Lervarefabrik, engros Berit og Lars Kristiansen","Hovedgaden 8","Sorring","75185413","EE.46.40.99",0,1,"2018-12-10",1,"2012-11-14",null,null,null,null,"https://findsmiley.dk/44365"],
+["8641","501670","Sorring Børnehus","Skolebakken 13","Sorring","29189641","DD.56.29.00",0,1,"2026-09-09",1,"2025-11-05",1,"2023-03-20",1,"2022-04-11","https://findsmiley.dk/501670"],
+["8641","513204","Sorring Borger - og Kulturhus","Hovedgaden 21","Sorring","14898093","DD.56.10.99",0,1,"2019-12-09",1,"2017-10-19",1,"2015-08-25",1,"2014-10-24","https://findsmiley.dk/513204"],
+["8641","714003","LANDMAND KNUD ERIK ENGMARKSGAARD","Terpvej 55","Sorring","96870159","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/714003"],
+["8641","1115544","Sorring Pizza & Grill","Hovedgaden 9A","Sorring","42634719","DD.56.10.99",0,1,"2026-04-16",1,"2023-09-07",1,"2022-09-23",1,"2022-03-25","https://findsmiley.dk/1115544"],
+["8641","1452191","Lars M Transport ApS","Haldgårdsvej 2","Sorring","36931698","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1452191"],
+["8641","1519674","STIF Hallens Cafeteria v/Jørgen Wachs","Skolebakken 16","Sorring","46271424","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1519674"]
+]}

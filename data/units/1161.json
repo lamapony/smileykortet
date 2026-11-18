@@ -1,0 +1,6 @@
+{"shard":"1161","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1161"],"rows":[
+["1161","112121","Espresso House - Vimmelskaftet","Vimmelskaftet 48","København K","10011663","DD.56.10.99",0,1,"2025-08-20",1,"2023-12-21",1,"2022-06-28",1,"2021-11-17","https://findsmiley.dk/112121"],
+["1161","538543","Espresso House Denmark A/S","Vimmelskaftet 43 4.","København K","10011663","EE.46.17.00",0,1,"2023-06-27",1,"2020-09-07",1,"2019-02-26",1,"2017-03-27","https://findsmiley.dk/538543"],
+["1161","950219","J&C Vimmelskaftet ApS","Vimmelskaftet 47","København K","41523417","DD.56.10.99",0,1,"2025-12-19",1,"2024-09-18",1,"2023-11-07",1,"2023-08-22","https://findsmiley.dk/950219"],
+["1161","1240186","The waffle house","Vimmelskaftet 39-41","København K","43246925","DD.56.10.99",0,1,"2025-08-20",1,"2024-09-06",1,"2023-02-13",1,"2022-07-07","https://findsmiley.dk/1240186"]
+]}

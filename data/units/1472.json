@@ -1,0 +1,6 @@
+{"shard":"1472","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1472"],"rows":[
+["1472","573583","GRUNDEJERNES INVESTERINGSFOND","Ny Kongensgade 15","København K","26092515","DD.56.10.99",0,1,"2024-01-22",1,"2022-12-05",1,"2021-09-23",1,"2018-08-02","https://findsmiley.dk/573583"],
+["1472","973158","Altinget v/ISS Facility Services","Ny Kongensgade 10","København K","14406042","DD.56.10.99",0,1,"2024-09-18",1,"2024-05-23",1,"2023-02-07",1,"2022-04-07","https://findsmiley.dk/973158"],
+["1472","1257753","Pods of Beans Butik","Ny Kongensgade 14 kld.","København K","37978728","DD.56.10.99",0,1,"2022-11-24",null,null,null,null,null,null,"https://findsmiley.dk/1257753"],
+["1472","1260352","Pods of Beans","Ny Kongensgade 14 kld.","København K","37978728","EB.10.30.99",0,1,"2026-09-08",1,"2025-06-26",1,"2025-03-27",1,"2024-11-07","https://findsmiley.dk/1260352"]
+]}

@@ -1,0 +1,9 @@
+{"shard":"6052","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6052"],"rows":[
+["6052","69982","GARTNERIET RØDMOSE V/ENDRIK MAAT","Rødmosevej 131","Viuf","12891806","DD.47.10.99",0,1,"2018-07-19",null,null,null,null,null,null,"https://findsmiley.dk/69982"],
+["6052","72371","Rydskovgård V/Anne Mette Riber og Lars Qvist Ibsen","Viuf Skovvej 86","Viuf","26146259","DD.47.10.99",0,1,"2022-12-13",1,"2022-08-11",2,"2022-06-08",1,"2018-07-11","https://findsmiley.dk/72371"],
+["6052","73171","Almind-Viuf Hallen","Storgaden 7","Viuf","35691847","DD.56.30.99",0,1,"2015-11-03",1,"2012-11-19",null,null,null,null,"https://findsmiley.dk/73171"],
+["6052","1348047","Jan Skov Christensen","Tiufkærvej 210","Viuf","28588496","EE.49.41.00",0,1,"2023-12-13",1,"2023-08-18",2,"2023-07-04",null,null,"https://findsmiley.dk/1348047"],
+["6052","1579677","REMA 1000","Storgaden 110","Viuf","45188493","DD.47.10.99",0,1,"2026-09-10",null,null,null,null,null,null,"https://findsmiley.dk/1579677"],
+["6052","1583766","Børnehuset Ådalen afdeling Valhalla","Storgaden 9A","Viuf","29189897","DD.56.29.00",0,1,"2026-09-10",null,null,null,null,null,null,"https://findsmiley.dk/1583766"],
+["6052","1590041","LA Kreamik","Storgaden 77","Viuf","46327845","00.00.04.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1590041"]
+]}

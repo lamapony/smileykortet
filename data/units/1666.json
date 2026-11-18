@@ -1,0 +1,11 @@
+{"shard":"1666","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1666"],"rows":[
+["1666","113176","Netto 7850","Matthæusgade 46","København V","35954716","DD.47.10.99",0,1,"2026-06-30",2,"2026-05-04",1,"2022-10-17",1,"2022-06-26","https://findsmiley.dk/113176"],
+["1666","115653","Børnehuset Badutski","Matthæusgade 3","København V","64942212","DD.56.29.00",0,1,"2026-07-08",1,"2025-02-24",1,"2024-05-21",1,"2023-09-21","https://findsmiley.dk/115653"],
+["1666","116907","Tove Ditlevsens Skole, Bod EAT Skolebod","Matthæusgade 33","København V","64942212","DD.56.29.00",0,1,"2026-09-21",1,"2023-09-14",1,"2022-09-07",1,"2022-03-15","https://findsmiley.dk/116907"],
+["1666","501734","SuperBrugsen Dagligvare","Matthæusgade 50","København V","26259495","DD.47.10.99",0,1,"2025-06-16",1,"2025-01-28",4,"2024-12-10",1,"2024-08-16","https://findsmiley.dk/501734"],
+["1666","503286","SuperBrugsen Slagterafdeling","Matthæusgade 50","København V","26259495","DD.47.22.00",0,1,"2024-06-10",1,"2024-02-28",1,"2022-04-13",1,"2021-03-09","https://findsmiley.dk/503286"],
+["1666","552914","Bodenhoffs Bageri","Matthæusgade 50 St","København V","21061883","DD.10.71.20",0,1,"2025-10-09",1,"2025-03-17",1,"2024-09-26",1,"2024-06-10","https://findsmiley.dk/552914"],
+["1666","990218","Liebe Vin","Matthæusgade 46","København V","35778187","DE.46.39.99",0,1,"2025-11-20",1,"2024-12-16",1,"2023-12-12",1,"2022-12-20","https://findsmiley.dk/990218"],
+["1666","1416538","PureGym Vesterbro","Matthæusgade 48B","København V","25652991","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1416538"],
+["1666","1483240","jem & fix City - Matthæusgade","Matthæusgade 46 st","København V","10360641","DD.47.10.99",0,1,"2026-05-04",null,null,null,null,null,null,"https://findsmiley.dk/1483240"]
+]}

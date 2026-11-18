@@ -1,0 +1,19 @@
+{"shard":"4591","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4591"],"rows":[
+["4591","85015","Transportvirksomhed Poul Jensen","Favrbovej 4","Føllenslev","63786616","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/85015"],
+["4591","88884","Brugsen","Havnevej 8","Føllenslev","26259495","DD.47.10.99",0,1,"2024-01-16",1,"2023-03-29",1,"2022-02-21",1,"2021-11-16","https://findsmiley.dk/88884"],
+["4591","89568","Strandgårdens Gårdbutik","Strandvej 2","Føllenslev","31442478","DD.47.10.99",0,1,"2019-10-04",1,"2017-07-04",1,"2015-07-30",1,"2013-04-23","https://findsmiley.dk/89568"],
+["4591","634340","Højskolen for Bevidsthedsudvikling","Havnevej 3","Føllenslev","62446013","DD.56.10.99",0,1,"2026-03-02",1,"2026-02-02",1,"2024-12-04",1,"2023-10-18","https://findsmiley.dk/634340"],
+["4591","721538","K-Salat","Havnevej 32","Føllenslev","42155918","EB.10.30.99",0,2,"2026-11-04",1,"2026-09-21",1,"2026-07-07",1,"2026-03-19","https://findsmiley.dk/721538"],
+["4591","722052","K-salat kantine","Havnevej 32","Føllenslev","42155918","DD.56.10.99",1,1,"2022-11-16",1,"2021-07-02",1,"2019-11-18",1,"2017-12-18","https://findsmiley.dk/722052"],
+["4591","991611","Mormor's kaffebar","Havnevej 11A","Føllenslev","34840679","DD.56.10.99",0,1,"2025-08-30",1,"2021-06-07",null,null,null,null,"https://findsmiley.dk/991611"],
+["4591","1242588","Havnsø Bryghus ApS","Paradisvej 8","Føllenslev","43275836","EE.46.17.00",0,1,"2025-08-07",1,"2025-04-16",3,"2025-03-26",4,"2025-03-18","https://findsmiley.dk/1242588"],
+["4591","1248630","Suveren Fisk H 36 ApS","Havnevej 2","Føllenslev","37215538","DD.47.23.00",0,1,"2024-08-02",1,"2023-03-29",1,"2022-09-07",null,null,"https://findsmiley.dk/1248630"],
+["4591","1250720","Havmågen","Havnevej 20","Føllenslev","43445006","DD.56.10.99",0,1,"2025-10-02",1,"2024-08-02",1,"2023-10-18",1,"2022-10-28","https://findsmiley.dk/1250720"],
+["4591","1286947","Cafe Havnsø","Havnevej 11C","Føllenslev","37756326","DD.56.10.99",0,1,"2026-04-11",1,"2025-08-20",1,"2023-05-02",null,null,"https://findsmiley.dk/1286947"],
+["4591","1293851","Lones pølsevogn","Havnsøvej 38","Føllenslev","26179874","DD.56.10.99",0,1,"2023-05-02",null,null,null,null,null,null,"https://findsmiley.dk/1293851"],
+["4591","1408415","Havnsø Fisk Ejendomme ApS","Havnepladsen 12","Føllenslev","44498308","DD.47.23.00",0,1,"2026-09-18",1,"2026-05-15",1,"2025-07-10",1,"2024-09-19","https://findsmiley.dk/1408415"],
+["4591","1420378","Havnsø Havnegill og ishus","Havnevej 22","Føllenslev","38354035","DD.56.10.99",0,1,"2025-08-20",1,"2024-04-19",null,null,null,null,"https://findsmiley.dk/1420378"],
+["4591","1478379","Havpavillonen","Havnevej 11","Føllenslev","38386174","DD.56.10.99",0,1,"2025-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1478379"],
+["4591","1488130","Vesterlyng Camping ApS","Ravnholtvej 3","Føllenslev","44952807","DD.56.10.99",0,1,"2026-07-30",1,"2025-06-24",null,null,null,null,"https://findsmiley.dk/1488130"],
+["4591","1489982","Sejerøfærgens Cafe","Havnevej 11D","Føllenslev","10167310","DD.56.10.99",0,1,"2025-07-23",null,null,null,null,null,null,"https://findsmiley.dk/1489982"]
+]}

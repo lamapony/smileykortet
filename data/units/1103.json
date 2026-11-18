@@ -1,0 +1,5 @@
+{"shard":"1103","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1103"],"rows":[
+["1103","117204","Zinzino ApS Kosttilskud","Hovedvagtsgade 6 5","København K","27266940","DD.47.10.99",0,1,"2025-11-21",4,"2025-09-11",1,"2025-06-30",2,"2025-04-21","https://findsmiley.dk/117204"],
+["1103","121555","Fishmarket","Hovedvagtsgade 2","København K","33248733","DD.56.10.99",0,1,"2026-09-23",1,"2026-03-18",1,"2026-02-03",1,"2024-05-29","https://findsmiley.dk/121555"],
+["1103","634443","Studio Eight","Hovedvagtsgade 8 st.","København K","36039698","DD.56.10.99",0,1,"2023-09-14",1,"2022-12-13",1,"2019-02-15",2,"2018-12-21","https://findsmiley.dk/634443"]
+]}

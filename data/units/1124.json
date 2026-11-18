@@ -1,0 +1,5 @@
+{"shard":"1124","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1124"],"rows":[
+["1124","940672","Rumænsk vin og delikatesse ApS","Åbenrå 20 st","København K","38502883","DD.47.10.99",0,1,"2026-11-06",1,"2026-07-23",2,"2026-05-05",2,"2026-03-10","https://findsmiley.dk/940672"],
+["1124","974545","Que Pasa Papi ApS","Åbenrå 23 st","København K","41419784","EE.46.17.00",0,1,"2026-03-02",2,"2025-12-01",1,"2023-08-21",1,"2021-08-23","https://findsmiley.dk/974545"],
+["1124","1461015","MediaBoxes","Åbenrå 10 3","København K","34417121","EE.46.40.99",0,1,"2025-01-15",null,null,null,null,null,null,"https://findsmiley.dk/1461015"]
+]}

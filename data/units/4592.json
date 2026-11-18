@@ -1,0 +1,14 @@
+{"shard":"4592","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4592"],"rows":[
+["4592","84852","Sejerø Kølehus","Havneplads 4","Sejerø","77794018","EB.10.20.20",0,1,"2022-12-09",1,"2022-09-02",4,"2020-07-08",2,"2019-07-23","https://findsmiley.dk/84852"],
+["4592","84922","Sejerø Ældrehjem","Mastrupvej 18","Sejerø","29189595","DD.56.29.00",0,1,"2025-10-16",1,"2024-08-13",1,"2023-06-27",1,"2022-09-02","https://findsmiley.dk/84922"],
+["4592","85782","Gårdbutik v/ Karin Thomsen","Gniben 4","Sejerø","25231309","DD.47.10.99",0,1,"2025-10-16",1,"2022-09-02",1,"2021-08-05",1,"2016-07-14","https://findsmiley.dk/85782"],
+["4592","86343","Brugsen","Sejerbyvej 39","Sejerø","44813211","DD.47.10.99",0,1,"2025-10-16",1,"2025-07-23",1,"2024-08-13",1,"2023-06-27","https://findsmiley.dk/86343"],
+["4592","87904","Sejerø-gæs Aps","Sejerøvej 28","Sejerø","30718364","DD.47.10.99",0,1,"2020-10-09",1,"2019-12-10",1,"2018-11-27",1,"2017-07-06","https://findsmiley.dk/87904"],
+["4592","555297","Hanne Harbou","Skansevej 9","Sejerø","34241279","DD.47.10.99",0,1,"2018-06-26",null,null,null,null,null,null,"https://findsmiley.dk/555297"],
+["4592","568130","Café Sejerø","Havneplads 3","Sejerø","28889356","DD.56.10.99",0,1,"2025-10-16",1,"2023-06-27",1,"2022-07-04",1,"2018-06-26","https://findsmiley.dk/568130"],
+["4592","656125","Sejerø minigolf","Vestervej 9B","Sejerø","10167310","DD.56.10.99",0,1,"2026-06-26",1,"2025-07-23",1,"2022-05-12",1,"2021-08-05","https://findsmiley.dk/656125"],
+["4592","708608","Øernes Højskole Sejerø","Kongstrupvej 40","Sejerø","36236078","DD.56.29.00",0,1,"2026-06-26",1,"2024-08-13",1,"2022-07-04",1,"2019-07-23","https://findsmiley.dk/708608"],
+["4592","992283","Event Grønnebjerg","Mastrupvej 39","Sejerø","42414859","DD.56.10.99",0,1,"2022-07-04",null,null,null,null,null,null,"https://findsmiley.dk/992283"],
+["4592","1222514","Sejerøfærgen Automat","Brovej 22","Sejerø","26306035","DD.47.10.99",0,1,"2022-07-04",null,null,null,null,null,null,"https://findsmiley.dk/1222514"],
+["4592","1516691","SejerØhuset","Brovej 37","Sejerø","44761637","DD.56.10.99",0,1,"2026-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1516691"]
+]}

@@ -1,0 +1,10 @@
+{"shard":"1458","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1458"],"rows":[
+["1458","110834","DOMHUSETS SMØRREBRØD V/ULLA LAURENBORG","Kattesundet 18","København K","20798947","DD.56.10.99",0,1,"2026-04-22",1,"2024-10-04",1,"2024-07-03",1,"2022-09-05","https://findsmiley.dk/110834"],
+["1458","122422","Billy Booze","Kattesundet 6","København K","33163193","DD.56.30.99",0,1,"2018-08-02",1,"2016-12-16",null,null,null,null,"https://findsmiley.dk/122422"],
+["1458","737577","Dorsia ApS","Kattesundet 4","København K","38544241","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/737577"],
+["1458","1215048","GPwineshop","Kattesundet 10 st","København K","37168645","DD.56.10.99",0,1,"2026-04-30",null,null,null,null,null,null,"https://findsmiley.dk/1215048"],
+["1458","1240578","Centralhjørnet ApS","Kattesundet 18","København K","42841781","DD.56.30.99",0,1,"2022-09-22",1,"2022-06-21",2,"2022-06-02",null,null,"https://findsmiley.dk/1240578"],
+["1458","1429107","Banh Banh","Kattesundet 8 st","København K","44772426","DD.56.10.99",0,1,"2026-04-22",1,"2025-07-01",2,"2025-05-02",1,"2025-01-07","https://findsmiley.dk/1429107"],
+["1458","1453935","The Dellie","Kattesundet 12 kl","København K","42433578","DD.56.10.99",0,1,"2024-11-25",1,"2024-09-23",2,"2024-09-19",null,null,"https://findsmiley.dk/1453935"],
+["1458","1481033","The Dellie Kaffevogn","Kattesundet 12 kl","København K","42433578","DD.56.30.99",0,1,"2025-06-11",null,null,null,null,null,null,"https://findsmiley.dk/1481033"]
+]}

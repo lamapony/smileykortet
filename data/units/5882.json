@@ -1,0 +1,9 @@
+{"shard":"5882","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5882"],"rows":[
+["5882","79806","Vejstrup Efterskole","Højskolevej 49","Vejstrup","23888912","DD.56.29.00",0,1,"2023-03-01",1,"2022-09-30",1,"2021-06-11",1,"2019-09-26","https://findsmiley.dk/79806"],
+["5882","80070","Svendborg Brakes A/S","Jernbanevej 9","Vejstrup","13256438","DD.56.10.99",0,1,"2023-03-01",1,"2022-05-03",1,"2018-08-22",1,"2017-03-29","https://findsmiley.dk/80070"],
+["5882","80922","Plejecenter Ådalen","Egemosevej 3","Vejstrup","29189730","DD.56.29.00",0,2,"2026-10-02",1,"2024-12-06",1,"2023-03-22",1,"2022-04-25","https://findsmiley.dk/80922"],
+["5882","81009","Idrætsskolerne i Oure, Vejstruplund Voksencafé","Vejstruplund 20B","Vejstrup","13182000","DD.56.30.99",0,1,"2019-09-09",1,"2015-08-12",null,null,null,null,"https://findsmiley.dk/81009"],
+["5882","567411","Skolerne I Oure Sport & Performing Arts","Vejstruplund 20B","Vejstrup","13182000","DD.56.10.99",0,1,"2026-09-21",1,"2024-04-16",1,"2023-03-22",1,"2022-04-25","https://findsmiley.dk/567411"],
+["5882","1014199","Oure Kostgymnasium","Vejstruplund 18B","Vejstrup","13182000","DD.56.29.00",0,1,"2023-12-04",1,"2022-03-31",1,"2021-08-20",null,null,"https://findsmiley.dk/1014199"],
+["5882","1213171","Konditogdat","Landevejen 70","Vejstrup","41396075","DD.10.71.20",0,1,"2022-11-23",1,"2022-10-27",1,"2022-03-31",null,null,"https://findsmiley.dk/1213171"]
+]}

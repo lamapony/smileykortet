@@ -1,0 +1,73 @@
+name: Data refresh
+
+# Weekly (and manual) re-fetch of Fødevarestyrelsen's smiley dump. If the file changed, every check runs on the new
+# data and a PR is opened with a summary of what changed (counts, not a raw diff). Nothing is deployed.
+on:
+  schedule:
+    - cron: "23 5 * * 1" # Mondays 05:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: |
+          cp data/manifest.json "$RUNNER_TEMP/manifest.old.json"
+          cp data/recent.json "$RUNNER_TEMP/recent.old.json"
+      - run: npm run data
+      - name: Compare with the committed data
+        id: diff
+        run: |
+          set +e
+          node scripts/data-changes.mjs "$RUNNER_TEMP/manifest.old.json" data/manifest.json "$RUNNER_TEMP/recent.old.json" data/recent.json > "$RUNNER_TEMP/summary.md"
+          code=$?
+          set -e
+          if [ "$code" = "3" ]; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          [ "$code" = "0" ] || exit "$code"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+      # A PR opened with GITHUB_TOKEN does not trigger CI, so the full gate runs here on the new data.
+      - name: Full checks on the new data
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          npm run data:build
+          npm run data:check
+          npm run typecheck
+          npm test
+          npm run build
+          npx playwright install --with-deps chromium
+          npm run e2e
+      - name: Open a pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="data-refresh/$(date -u +%Y-%m-%d)-${{ github.run_id }}"
+          title="Update smiley data ($(date -u +%Y-%m-%d))"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data
+          git commit -m "$title"
+          git push -u origin "$branch"
+          {
+            echo "Fødevarestyrelsen published a new Smileydata.xml. Summary of the change:"
+            echo
+            cat "$RUNNER_TEMP/summary.md"
+            echo
+            echo "All checks passed on the new data in [this run](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}): data check, typecheck, unit tests, build, e2e including the 30-unit audit."
+            echo
+            echo "Nothing is deployed by this workflow."
+          } > "$RUNNER_TEMP/body.md"
+          gh pr create --base main --head "$branch" --title "$title" --body-file "$RUNNER_TEMP/body.md"

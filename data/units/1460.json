@@ -1,0 +1,12 @@
+{"shard":"1460","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1460"],"rows":[
+["1460","112980","Grand Teatret A/S Café","Mikkel Bryggers Gade 8","København K","87813428","DD.56.10.99",0,1,"2025-01-03",1,"2023-11-17",1,"2022-06-02",1,"2022-04-21","https://findsmiley.dk/112980"],
+["1460","114140","Villa Vino ApS","Mikkel Bryggers Gade 11","København K","27509894","DD.56.10.99",0,1,"2023-11-17",1,"2021-08-24",1,"2020-01-28",1,"2018-01-09","https://findsmiley.dk/114140"],
+["1460","115506","Elite Købmand","Mikkel Bryggers Gade 10","København K","20185074","DD.47.10.99",0,1,"2026-06-24",1,"2026-06-02",4,"2026-05-05",2,"2026-03-19","https://findsmiley.dk/115506"],
+["1460","119705","Grand Teatret A/S Kiosk","Mikkel Bryggers Gade 8","København K","87813428","DD.47.10.99",0,1,"2022-01-17",1,"2020-06-09",1,"2015-05-29",1,"2012-03-12","https://findsmiley.dk/119705"],
+["1460","646932","My Fair Ladies ApS","Mikkel Bryggers Gade 11 st.","København K","37585483","DD.56.30.99",0,1,"2018-08-07",null,null,null,null,null,null,"https://findsmiley.dk/646932"],
+["1460","709711","LUST COPENHAGEN ApS","Mikkel Bryggers Gade 3A","København K","37234877","DD.47.10.99",0,1,"2019-11-11",1,"2018-06-26",1,"2017-10-25",null,null,"https://findsmiley.dk/709711"],
+["1460","1276578","Umi falafel","Mikkel Bryggers Gade 10 1","København K",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1276578"],
+["1460","1456234","Cafe Lili","Mikkel Bryggers Gade 5A kl","København K","40651225","DD.56.10.99",0,1,"2026-11-11",2,"2026-09-25",1,"2026-02-23",2,"2025-12-19","https://findsmiley.dk/1456234"],
+["1460","1486444","Shah's Halal Food","Mikkel Bryggers Gade 6","København K","45224619","DD.56.10.99",0,1,"2026-11-11",1,"2026-05-04",1,"2026-03-25",3,"2026-03-25","https://findsmiley.dk/1486444"],
+["1460","1509484","nordic hair glow","Mikkel Bryggers Gade 1 4","København K","41432357","DD.47.10.99",0,1,"2026-05-05",2,"2026-03-06",null,null,null,null,"https://findsmiley.dk/1509484"]
+]}

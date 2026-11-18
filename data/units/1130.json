@@ -1,0 +1,11 @@
+{"shard":"1130","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1130"],"rows":[
+["1130","113402","San Giorgio v/BUMEL APS","Rosenborggade 7","København K","77440712","DD.56.10.99",0,1,"2025-08-29",1,"2020-09-17",1,"2018-02-09",1,"2016-12-15","https://findsmiley.dk/113402"],
+["1130","117784","Kaffe - The - Vinkælderen","Rosenborggade 4","København K","28715242","DD.47.10.99",0,1,"2023-09-14",1,"2022-04-27",1,"2019-06-11",1,"2017-04-25","https://findsmiley.dk/117784"],
+["1130","131921","Epicurus","Rosenborggade 15-17","København K","33745958","DD.56.10.99",0,1,"2025-11-13",1,"2024-03-20",1,"2022-05-12",1,"2021-10-28","https://findsmiley.dk/131921"],
+["1130","903321","Osten ved Kultorvet ApS","Rosenborggade 2 st","København K","40537198","DD.47.20.99",0,1,"2026-10-06",1,"2026-04-24",2,"2026-03-11",1,"2023-07-21","https://findsmiley.dk/903321"],
+["1130","1211874","Pizza Party ApS","Rosenborggade 6","København K","42943339","DD.56.10.99",0,1,"2025-08-26",1,"2024-02-07",1,"2023-09-14",1,"2022-04-27","https://findsmiley.dk/1211874"],
+["1130","1397438","Uncle Grey","Rosenborggade 15 3","København K","25977564","DD.56.10.99",0,1,"2023-12-19",null,null,null,null,null,null,"https://findsmiley.dk/1397438"],
+["1130","1466252","Rosenborggade (Kantinen Cheval Blanc)","Rosenborggade 1A","København K","26107911","DD.56.10.99",1,1,"2026-06-25",1,"2025-05-12",null,null,null,null,"https://findsmiley.dk/1466252"],
+["1130","1481649","Epicurus II ApS","Rosenborggade 15","København K","45511995","DD.56.30.99",0,1,"2025-05-14",null,null,null,null,null,null,"https://findsmiley.dk/1481649"],
+["1130","1578150","BellaBrazil","Rosenborggade 10 kl","København K","43957880","DD.47.10.99",0,1,"2026-07-08",2,"2026-05-13",3,"2026-05-06",null,null,"https://findsmiley.dk/1578150"]
+]}

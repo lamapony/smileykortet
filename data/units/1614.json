@@ -1,0 +1,4 @@
+{"shard":"1614","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1614"],"rows":[
+["1614","534354","Retour Steak Vesterbro","Trommesalen 5 st.","København V","33883668","DD.56.10.99",0,1,"2025-01-24",2,"2024-12-05",1,"2023-05-10",1,"2021-11-18","https://findsmiley.dk/534354"],
+["1614","1516213","Veluv.it ApS","Trommesalen 3B 3","København V","43846337","EE.46.17.00",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1516213"]
+]}

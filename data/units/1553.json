@@ -1,0 +1,23 @@
+{"shard":"1553","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1553"],"rows":[
+["1553","113505","LUDV BJØRNS VINHANDEL A/S","H.C. Andersens Boulevard 42","København V","37970816","DD.47.10.99",0,1,"2025-09-10",1,"2024-11-15",1,"2023-06-13",1,"2022-12-15","https://findsmiley.dk/113505"],
+["1553","129081","Industriens Hus Kantine","H.C. Andersens Boulevard 18","København V","16077593","DD.56.10.99",1,1,"2024-11-20",1,"2023-08-22",1,"2019-10-21",1,"2019-05-22","https://findsmiley.dk/129081"],
+["1553","131831","Danhostel Copenhagen City Cafe","H.C. Andersens Boulevard 50","København V","33774141","DD.56.30.99",0,1,"2024-08-26",1,"2022-10-03",1,"2021-11-23",1,"2018-01-10","https://findsmiley.dk/131831"],
+["1553","501384","Danhostel Copenhagen City Morgenmadsbuffet","H.C. Andersens Boulevard 50","København V","33774141","DD.56.10.99",0,1,"2023-09-29",1,"2022-10-03",1,"2021-11-23",1,"2021-11-03","https://findsmiley.dk/501384"],
+["1553","562192","Carlsbergfonden","H.C. Andersens Boulevard 35","København V","60223513","DD.56.10.99",0,1,"2026-03-23",1,"2024-11-04",1,"2022-12-19",1,"2020-03-05","https://findsmiley.dk/562192"],
+["1553","764171","CitizenM Rådhuspladsen","H.C. Andersens Boulevard 12","København V","38158945","DD.56.10.99",0,1,"2023-08-24",1,"2022-10-05",1,"2021-08-25",1,"2019-09-13","https://findsmiley.dk/764171"],
+["1553","916079","Hotel Alexandra","H.C. Andersens Boulevard 8","København V","37627321","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/916079"],
+["1553","965375","Jagger Rådhuspladsen","H.C. Andersens Boulevard 12B","København V","37319627","DD.56.10.99",0,1,"2025-06-23",1,"2024-02-05",1,"2020-12-08",null,null,"https://findsmiley.dk/965375"],
+["1553","969462","Two Socks V","H.C. Andersens Boulevard 11","København V","41599251","DD.56.10.99",0,1,"2022-06-02",1,"2021-05-18",null,null,null,null,"https://findsmiley.dk/969462"],
+["1553","993441","Beerd ApS","H.C. Andersens Boulevard 41 st.","København V","42440027","EE.46.17.00",0,1,"2025-02-14",1,"2022-10-20",1,"2021-07-05",null,null,"https://findsmiley.dk/993441"],
+["1553","1245138","Ø12","H.C. Andersens Boulevard 8","København V","40561374","DD.56.10.99",0,1,"2026-11-06",2,"2026-08-17",1,"2025-12-12",1,"2025-03-10","https://findsmiley.dk/1245138"],
+["1553","1357641","Pizza Otto Rådhuspladsen","H.C. Andersens Boulevard 12A","København V","37319627","DD.56.10.99",0,1,"2025-07-16",1,"2024-10-09",1,"2023-09-15",null,null,"https://findsmiley.dk/1357641"],
+["1553","1400959","Starbucks Industriens Hus 1922","H.C. Andersens Boulevard 18","København V","35954716","DD.56.30.99",0,1,"2024-01-18",null,null,null,null,null,null,"https://findsmiley.dk/1400959"],
+["1553","1419992","Dhaba Indian kitchen København ApS","H.C. Andersens Boulevard 37 st","København V","44295989","DD.56.10.99",0,1,"2026-06-19",1,"2025-11-27",1,"2024-04-26",null,null,"https://findsmiley.dk/1419992"],
+["1553","1445624","Matas 14510","H.C. Andersens Boulevard 18","København V","27528430","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1445624"],
+["1553","1456561","DHABA COOKING ApS","H.C. Andersens Boulevard 37","København V","42437166","EE.46.17.00",0,1,"2026-02-26",1,"2025-09-08",2,"2025-06-11",1,"2024-12-04","https://findsmiley.dk/1456561"],
+["1553","1463793","Jade","H.C. Andersens Boulevard 33 st","København V","43511858","DD.56.10.99",0,1,"2025-03-20",null,null,null,null,null,null,"https://findsmiley.dk/1463793"],
+["1553","1482631","Ambassador","H.C. Andersens Boulevard 11 st","København V","36975636","DD.56.10.99",0,1,"2026-04-23",2,"2026-04-14",1,"2025-08-12",null,null,"https://findsmiley.dk/1482631"],
+["1553","1516283","ATP Ejendomme HG 14 V/ Cheval Blanc","H.C. Andersens Boulevard 2","København V","26107911","DD.56.10.99",0,1,"2026-04-24",null,null,null,null,null,null,"https://findsmiley.dk/1516283"],
+["1553","1580552","Origin Chef ApS","H.C. Andersens Boulevard 37","København V","46280563","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1580552"],
+["1553","1584669","Illums Bolighus Rådhuspladsen","H.C. Andersens Boulevard 18 st","København V","26573394","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584669"]
+]}

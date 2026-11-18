@@ -1,0 +1,9 @@
+{"shard":"4952","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4952"],"rows":[
+["4952","86098","Brugsen","Vestre Landevej 241","Stokkemarke","62104716","DD.47.10.99",0,1,"2023-11-16",1,"2020-05-18",1,"2019-02-06",1,"2017-02-06","https://findsmiley.dk/86098"],
+["4952","89040","Østergaard Vinmageri","Vestre Landevej 198","Stokkemarke","18794705","EB.11.00.00",0,1,"2025-10-20",1,"2023-11-20",1,"2021-10-25",1,"2020-06-15","https://findsmiley.dk/89040"],
+["4952","89194","Stokkemarkecentret Modtagekøkken","Toftevej 64","Stokkemarke","29188572","DD.56.10.99",0,1,"2023-07-12",1,"2021-07-20",1,"2019-02-06",1,"2017-06-08","https://findsmiley.dk/89194"],
+["4952","665661","Thorlins Spisested","Knuthenlundvej 6","Stokkemarke","34712093","DD.56.10.99",0,1,"2024-09-20",1,"2023-09-19",1,"2018-11-08",1,"2016-10-14","https://findsmiley.dk/665661"],
+["4952","915552","Vognmand Mike Mikkelsen Aps","Vestre Landevej 262","Stokkemarke","37874361","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/915552"],
+["4952","1481965","Stokkemarkebageren","Vestre Landevej 276","Stokkemarke","21662291","DD.10.71.20",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1481965"],
+["4952","1509374","Bagtang Keramik","Øltappervej 5","Stokkemarke","44872838","DD.47.50.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1509374"]
+]}

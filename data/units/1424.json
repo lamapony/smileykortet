@@ -1,0 +1,6 @@
+{"shard":"1424","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1424"],"rows":[
+["1424","115860","Anna Wulffs Børnehave","Christianshavns Voldgade 63","København K","61119418","DD.56.29.00",0,1,"2026-01-15",2,"2025-11-24",1,"2023-03-21",1,"2022-08-19","https://findsmiley.dk/115860"],
+["1424","745903","Coffee Roasted Beans","Christianshavns Voldgade 25","København K","27911692","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/745903"],
+["1424","1478781","Donna Vino Aps","Christianshavns Voldgade 52 kl","København K","45017567","DD.47.10.99",0,1,"2025-03-27",null,null,null,null,null,null,"https://findsmiley.dk/1478781"],
+["1424","1483316","Restaurant Lille Mølle ApS","Christianshavns Voldgade 52 st","København K","45495957","DD.56.10.99",0,1,"2025-11-27",1,"2025-07-03",null,null,null,null,"https://findsmiley.dk/1483316"]
+]}

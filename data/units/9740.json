@@ -1,0 +1,15 @@
+{"shard":"9740","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9740"],"rows":[
+["9740","19766","Rosengården Gruppe 1","Voldgade 69","Jerslev J","29189501","DD.56.29.00",0,1,"2025-10-10",1,"2024-11-20",1,"2023-12-18",1,"2020-09-08","https://findsmiley.dk/19766"],
+["9740","20373","Rosengården Gruppe 2","Voldgade 69","Jerslev J","29189501","DD.56.29.00",0,1,"2025-10-10",1,"2023-12-18",1,"2021-04-22",1,"2018-02-06","https://findsmiley.dk/20373"],
+["9740","25350","Brugsen","Boulevarden 19","Jerslev J","26259495","DD.47.10.99",0,1,"2023-08-24",1,"2022-10-19",1,"2022-06-29",1,"2021-04-09","https://findsmiley.dk/25350"],
+["9740","131614","Ole L. Jensen","Abildgårdsvej 7","Jerslev J","14850880","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/131614"],
+["9740","558860","Hybengaarden","Hummelhedevej 102","Jerslev J","35560351","EB.10.30.99",0,1,"2026-10-26",1,"2025-11-18",1,"2025-06-12",1,"2024-10-29","https://findsmiley.dk/558860"],
+["9740","572050","Jerslev Logistik og Kurerservice","Bygvangen 21","Jerslev J","32238254","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/572050"],
+["9740","1401897","Egebak","Egebakvej 119","Jerslev J","38508318","DD.47.22.00",0,1,"2026-06-24",1,"2024-02-22",null,null,null,null,"https://findsmiley.dk/1401897"],
+["9740","1451311","JSI Cafeteria","Sdr Ringgade 83","Jerslev J","44995360","DD.56.10.99",0,1,"2025-11-24",1,"2024-09-30",null,null,null,null,"https://findsmiley.dk/1451311"],
+["9740","1454622","Danish Cheese Company ApS","Palægade 24","Jerslev J","44875985","DD.47.20.99",0,2,"2026-11-06",1,"2025-02-07",2,"2024-12-12",null,null,"https://findsmiley.dk/1454622"],
+["9740","1458492","Det Bette Køkken","Sdr Ringgade 105","Jerslev J","44444216","DD.56.10.99",0,1,"2024-12-03",null,null,null,null,null,null,"https://findsmiley.dk/1458492"],
+["9740","1473346","Jerslev Pizza","Voldgade 3 st","Jerslev J","37283622","DD.56.10.99",0,1,"2025-03-31",null,null,null,null,null,null,"https://findsmiley.dk/1473346"],
+["9740","1509543","JSI Caferteria","Anlægsvej 23","Jerslev J","44995360","DD.56.10.99",0,1,"2025-11-24",null,null,null,null,null,null,"https://findsmiley.dk/1509543"],
+["9740","1516328","VOGNMAND PREBEN PEDERSEN","Mandøgade 14","Jerslev J","18248476","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1516328"]
+]}

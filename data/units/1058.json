@@ -1,0 +1,16 @@
+{"shard":"1058","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1058"],"rows":[
+["1058","115204","Copenhagen Strand","Havnegade 37","København K","54399219","DD.56.10.99",0,1,"2025-02-25",1,"2023-11-24",1,"2022-11-30",1,"2022-03-10","https://findsmiley.dk/115204"],
+["1058","119841","ISOBAR","Havnegade 51","København K","31373778","DD.47.20.99",0,1,"2023-04-27",1,"2021-06-15",1,"2020-07-23",1,"2019-06-25","https://findsmiley.dk/119841"],
+["1058","530990","Den Vandrette Vinbar ApS","Havnegade 53A","København K","35226532","DD.56.10.99",0,1,"2025-11-06",1,"2018-09-13",1,"2017-11-14",1,"2016-07-22","https://findsmiley.dk/530990"],
+["1058","699389","Copenhagen Sparkling Tea Company ApS","Havnegade 29 2","København K","38330837","EE.46.17.00",0,1,"2026-06-22",1,"2025-04-07",1,"2024-12-09",1,"2024-04-04","https://findsmiley.dk/699389"],
+["1058","749394","Tipsy Mermaid Craft Beer & Cider","Havnegade 50","København K","28712057","DD.56.30.99",0,1,"2021-10-28",1,"2020-09-29",1,"2020-08-17",2,"2020-07-23","https://findsmiley.dk/749394"],
+["1058","934514","Cafe Malmø","Havnegade 35","København K","36094257","DD.56.30.99",0,1,"2020-03-04",null,null,null,null,null,null,"https://findsmiley.dk/934514"],
+["1058","975425","Puori ApS","Havnegade 41","København K","32566731","EE.46.17.00",0,1,"2026-08-14",1,"2026-06-23",1,"2025-12-02",2,"2025-09-30","https://findsmiley.dk/975425"],
+["1058","1145439","The Sparkling Tea Company Aps","Havnegade 29 2","København K","42749702","EE.46.17.00",0,1,"2026-06-22",1,"2025-05-12",1,"2024-12-09",1,"2024-04-04","https://findsmiley.dk/1145439"],
+["1058","1239673","Soho House Copenhagen ApS","Havnegade 44","København K","42882410","DD.56.10.99",0,1,"2026-03-19",1,"2023-08-04",1,"2023-04-13",2,"2023-02-13","https://findsmiley.dk/1239673"],
+["1058","1287099","Kutteren","Havnegade 52","København K","43935720","DD.56.10.99",0,1,"2026-09-15",1,"2026-04-10",2,"2025-10-20",1,"2023-05-11","https://findsmiley.dk/1287099"],
+["1058","1294099","RHI Catering ApS","Havnegade 33","København K","43622587","DD.56.10.99",0,1,"2024-06-06",1,"2023-05-25",null,null,null,null,"https://findsmiley.dk/1294099"],
+["1058","1454171","Meyers, Jeudan Havnegade","Havnegade 23-27","København K","26631521","DD.56.10.99",0,1,"2026-03-31",null,null,null,null,null,null,"https://findsmiley.dk/1454171"],
+["1058","1454422","Tonys","Havnegade 47","København K","30069005","DD.56.10.99",0,1,"2026-03-19",1,"2024-10-24",null,null,null,null,"https://findsmiley.dk/1454422"],
+["1058","1581398","Saga","Havnegade 31Z","København K","39782987","DD.56.10.99",0,1,"2026-07-09",2,"2026-06-11",null,null,null,null,"https://findsmiley.dk/1581398"]
+]}

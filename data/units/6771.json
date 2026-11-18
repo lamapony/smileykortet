@@ -1,0 +1,16 @@
+{"shard":"6771","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6771"],"rows":[
+["6771","75929","Brugsen","Andelsgade 4","Gredstedbro","26259495","DD.47.10.99",0,1,"2025-02-21",1,"2024-02-23",1,"2023-06-29",1,"2023-03-27","https://findsmiley.dk/75929"],
+["6771","562597","OVE MATHIESEN","Hjortlundvej 52","Gredstedbro","10594790","DD.47.10.99",0,1,"2023-11-16",1,"2021-11-30",1,"2015-07-15",null,null,"https://findsmiley.dk/562597"],
+["6771","569775","Preben Nielsen Jensen","Ulkjærvej 24","Gredstedbro","21948446","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/569775"],
+["6771","792914","DLG/Land & Fritid Gredstedbro","Hjortlundvej 20","Gredstedbro","24246930","EE.46.30.88",0,1,"2025-10-21",1,"2022-08-16",1,"2019-09-27",null,null,"https://findsmiley.dk/792914"],
+["6771","1346042","Jernved Mejeri ApS","Jernvedvej 242","Gredstedbro","44097184","EB.10.50.00",0,1,"2026-03-18",1,"2025-11-11",1,"2025-06-17",1,"2025-01-28","https://findsmiley.dk/1346042"],
+["6771","1346537","Jernved Mejeri ApS Butik","Jernvedvej 242","Gredstedbro","44097184","DD.47.20.99",0,1,"2024-02-23",1,"2023-08-30",null,null,null,null,"https://findsmiley.dk/1346537"],
+["6771","1396518","Mark Andersen","Præstegårdsvej 9","Gredstedbro","21968404","EE.46.30.99",0,1,"2024-04-04",null,null,null,null,null,null,"https://findsmiley.dk/1396518"],
+["6771","1408200","Grosmann's","Kirkegade 8","Gredstedbro","44527146","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1408200"],
+["6771","1463790","San Marino Pizza og Gril","Vestergade 11","Gredstedbro","45233928","DD.56.10.99",0,1,"2026-09-17",1,"2025-01-31",null,null,null,null,"https://findsmiley.dk/1463790"],
+["6771","1465143","Gredstedbro Hotel Aps","Vestergade 2","Gredstedbro","45345483","DD.56.10.99",0,1,"2026-09-17",1,"2025-02-21",null,null,null,null,"https://findsmiley.dk/1465143"],
+["6771","1479651","Friplejehjemmet Karstensminde ApS","Hans Jensens Vej 1","Gredstedbro","45501531","DD.56.29.00",0,1,"2026-10-30",3,"2026-10-09",1,"2026-02-27",null,null,"https://findsmiley.dk/1479651"],
+["6771","1592600","Silly Sunday","Jedsted Klostervej 36","Gredstedbro","28961782","DD.47.20.99",0,1,"2026-10-09",null,null,null,null,null,null,"https://findsmiley.dk/1592600"],
+["6771","1600008","Kongeåhallens Cafe & Sportsbar","Gredsted Kjærvej 10","Gredstedbro","46716507","DD.56.10.99",0,1,"2026-10-09",null,null,null,null,null,null,"https://findsmiley.dk/1600008"],
+["6771","1602664","S/I Fonden Forbrovej","Forbrovej 11","Gredstedbro","43675257","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602664"]
+]}

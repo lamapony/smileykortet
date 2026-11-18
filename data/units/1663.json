@@ -1,0 +1,17 @@
+{"shard":"1663","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1663"],"rows":[
+["1663","113930","Vesterbro Børneliv","Oehlenschlægersgade 21B","København V","64942212","DD.56.29.00",0,1,"2026-07-08",1,"2025-02-24",1,"2023-10-20",1,"2022-03-23","https://findsmiley.dk/113930"],
+["1663","117982","Riesen Bar v/Riesen Bar ApS","Oehlenschlægersgade 36","København V","27931294","DD.56.30.99",0,1,"2019-11-14",1,"2018-12-21",1,"2016-12-22",2,"2016-10-06","https://findsmiley.dk/117982"],
+["1663","530939","BeviBevi vinbar","Oehlenschlægersgade 53A st","København V","35375791","DD.56.30.99",0,1,"2021-06-22",1,"2020-07-07",1,"2018-12-19",1,"2018-09-12","https://findsmiley.dk/530939"],
+["1663","563303","Italo Disco ApS","Oehlenschlægersgade 5 st","København V","36687363","DD.56.10.99",0,1,"2025-04-11",1,"2023-09-28",1,"2021-08-26",1,"2021-07-21","https://findsmiley.dk/563303"],
+["1663","635600","Madhuset","Oehlenschlægersgade 53 st.","København V","36378271","DD.56.10.99",0,1,"2026-03-19",1,"2024-06-06",1,"2023-09-05",1,"2023-06-08","https://findsmiley.dk/635600"],
+["1663","736512","Art and Colour - Kunst og Farver","Oehlenschlægersgade 6 st","København V","25528573","DD.56.10.99",0,1,"2026-03-10",1,"2021-12-07",1,"2020-12-03",1,"2018-05-23","https://findsmiley.dk/736512"],
+["1663","958384","Ancestrale","Oehlenschlægersgade 12 st","København V","41474068","DD.56.10.99",0,1,"2026-09-03",1,"2025-11-19",1,"2022-09-27",1,"2020-11-20","https://findsmiley.dk/958384"],
+["1663","989465","Mortens.nu ApS","Oehlenschlægersgade 5","København V","41481943","DD.47.10.99",0,1,"2021-06-21",null,null,null,null,null,null,"https://findsmiley.dk/989465"],
+["1663","1220935","Yonathan Gallardo","Oehlenschlægersgade 77","København V",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1220935"],
+["1663","1281633","Smag & Rum","Oehlenschlægersgade 50","København V","36357444","DD.56.10.99",0,1,"2025-10-22",1,"2023-09-13",null,null,null,null,"https://findsmiley.dk/1281633"],
+["1663","1473421","Hotellet","Oehlenschlægersgade 17","København V","64942212","DD.56.10.99",0,1,"2026-07-15",null,null,null,null,null,null,"https://findsmiley.dk/1473421"],
+["1663","1516503","Spirit of Moldova ApS","Oehlenschlægersgade 64 5","København V","43164821","EE.46.17.00",0,1,"2026-03-18",null,null,null,null,null,null,"https://findsmiley.dk/1516503"],
+["1663","1583093","Café Tokyo","Oehlenschlægersgade 2","København V","87491617","DD.56.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1583093"],
+["1663","1583791","Det lille Øresund","Oehlenschlægersgade 41 st","København V","46123670","DD.56.30.99",0,1,"2026-08-03",null,null,null,null,null,null,"https://findsmiley.dk/1583791"],
+["1663","1602850","ROAST Coffee - Vesterbro","Oehlenschlægersgade 1","København V","36055618","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602850"]
+]}

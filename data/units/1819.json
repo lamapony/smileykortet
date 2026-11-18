@@ -1,0 +1,14 @@
+{"shard":"1819","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1819"],"rows":[
+["1819","114477","Granola ApS","Værnedamsvej 5","Frederiksberg C","31328020","DD.56.10.99",0,1,"2025-01-21",1,"2024-10-03",1,"2023-09-13",1,"2022-06-22","https://findsmiley.dk/114477"],
+["1819","114790","Le Gourmand","Værnedamsvej 3A","Frederiksberg C","29012881","DD.47.20.99",0,1,"2026-05-18",4,"2026-03-19",2,"2026-01-21",2,"2025-11-12","https://findsmiley.dk/114790"],
+["1819","115041","Lagkagehuset","Værnedamsvej 1","Frederiksberg C","20213094","DD.10.71.20",0,1,"2025-02-06",1,"2024-03-27",1,"2019-11-29",1,"2017-01-25","https://findsmiley.dk/115041"],
+["1819","115360","Cafe Viggo","Værnedamsvej 15","Frederiksberg C","27541836","DD.56.10.99",0,1,"2026-01-21",2,"2025-11-12",1,"2023-05-02",1,"2023-01-19","https://findsmiley.dk/115360"],
+["1819","116150","Juul's Vin og Spiritus A/S","Værnedamsvej 15","Frederiksberg C","34581959","DD.47.10.99",0,1,"2019-01-28",1,"2017-06-14",1,"2015-10-06",null,null,"https://findsmiley.dk/116150"],
+["1819","119213","Cherry Kiosk","Værnedamsvej 17","Frederiksberg C","30312287","DD.47.10.99",0,1,"2024-08-15",1,"2024-05-13",2,"2024-04-29",1,"2024-02-21","https://findsmiley.dk/119213"],
+["1819","559837","HELGES OST","Værnedamsvej 9","Frederiksberg C","25928229","DD.47.20.99",0,1,"2025-03-10",1,"2023-09-15",1,"2022-11-23",1,"2021-01-26","https://findsmiley.dk/559837"],
+["1819","721441","Summerbird Chocolaterie","Værnedamsvej 9","Frederiksberg C","24209644","DD.47.10.99",0,1,"2024-08-07",1,"2023-06-29",1,"2022-10-20",1,"2020-03-05","https://findsmiley.dk/721441"],
+["1819","796635","Dal Forno","Værnedamsvej 9 st","Frederiksberg C","39980657","DD.56.10.99",0,1,"2026-01-08",1,"2025-01-21",1,"2023-09-15",1,"2022-12-07","https://findsmiley.dk/796635"],
+["1819","945479","LE GOURMAND ApS","Værnedamsvej 3A st","Frederiksberg C","29012881","EE.46.17.00",0,1,"2024-12-19",1,"2020-07-16",null,null,null,null,"https://findsmiley.dk/945479"],
+["1819","1350471","The Döner ApS","Frederiksberg Alle 41B st","Frederiksberg C","43980513","DD.56.10.99",0,1,"2026-05-27",1,"2026-04-22",1,"2025-12-12",1,"2025-06-11","https://findsmiley.dk/1350471"],
+["1819","1508431","And Now You Sleep ApS","Værnedamsvej 17","Frederiksberg C","41017414","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1508431"]
+]}

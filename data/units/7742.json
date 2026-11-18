@@ -1,0 +1,14 @@
+{"shard":"7742","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7742"],"rows":[
+["7742","26683","Brugsen","Aalborgvej 187","Vesløs","60460213","DD.47.10.99",0,1,"2023-11-16",1,"2021-05-11",1,"2019-05-03",1,"2017-11-20","https://findsmiley.dk/26683"],
+["7742","511001","Vesløs Vognmandsforretning","Gl. Feggesundvej 47","Vesløs","33657420","EE.49.41.00",0,1,"2022-02-23",1,"2019-04-25",1,"2017-12-04",1,"2016-03-16","https://findsmiley.dk/511001"],
+["7742","722273","Amtoft Købmand","Amtoftvej 22","Vesløs","39083183","DD.47.10.99",0,1,"2026-03-03",1,"2025-11-06",1,"2024-01-24",1,"2022-04-08","https://findsmiley.dk/722273"],
+["7742","932554","Vesløs Vognmandsforretning Vikarbureau ApS","Gl. Feggesundvej 47","Vesløs","40331964","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/932554"],
+["7742","947064","TTM Maskinfabrik","Gl. Feggesundvej 90","Vesløs","40940650","EB.20.16.99",0,1,"2026-08-27",1,"2024-10-02",1,"2022-02-23",1,"2020-08-20","https://findsmiley.dk/947064"],
+["7742","975632","Karlo Bundgård Transport","Arupvej 24","Vesløs","11334849","EE.49.41.00",0,1,"2023-05-09",1,"2023-03-24",null,null,null,null,"https://findsmiley.dk/975632"],
+["7742","989052","Bygholm Camping","Bygholmvej 23","Vesløs","41857544","DD.47.10.99",0,1,"2024-05-07",1,"2023-05-26",2,"2022-08-31",1,"2021-06-14","https://findsmiley.dk/989052"],
+["7742","1248622","HANNÆS HALLEN","Gl. Feggesundvej 29","Vesløs","45578518","DD.56.10.99",0,1,"2026-02-18",1,"2023-11-16",1,"2022-08-31",null,null,"https://findsmiley.dk/1248622"],
+["7742","1255625","Viben","Højstrupvej 112","Vesløs","33557418","DD.56.29.00",0,1,"2024-01-24",1,"2023-01-11",null,null,null,null,"https://findsmiley.dk/1255625"],
+["7742","1284610","ThyGourmet Go-Fish","Amtoftvej 22","Vesløs","31701538","DD.56.10.99",0,1,"2026-10-01",1,"2025-12-18",1,"2023-05-12",null,null,"https://findsmiley.dk/1284610"],
+["7742","1399268","Vesløs Pizzaria v/Jewan Ahmad Zebar","Vesløs Stationsvej 22B","Vesløs","42054704","DD.56.10.99",0,1,"2025-11-06",1,"2023-11-29",null,null,null,null,"https://findsmiley.dk/1399268"],
+["7742","1508059","Vesløs kro","Vesløs Stationsvej 25","Vesløs","21720291","DD.56.10.99",0,1,"2026-01-26",null,null,null,null,null,null,"https://findsmiley.dk/1508059"]
+]}

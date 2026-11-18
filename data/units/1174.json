@@ -1,0 +1,9 @@
+{"shard":"1174","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1174"],"rows":[
+["1174","114805","Den Kinesiske Butik","Rosengården 13","København K","75093810","DD.47.10.99",0,1,"2026-05-27",1,"2026-02-17",1,"2025-03-18",1,"2025-01-17","https://findsmiley.dk/114805"],
+["1174","646643","North Café","Rosengården 14","København K","37588814","DD.56.10.99",0,1,"2026-09-29",1,"2025-05-14",1,"2022-03-17",1,"2021-08-19","https://findsmiley.dk/646643"],
+["1174","906843","Bar Deco","Ny Adelgade 5 st.","København K","29732469","DD.56.30.99",0,1,"2023-05-15",1,"2022-05-20",1,"2021-12-15",1,"2020-06-15","https://findsmiley.dk/906843"],
+["1174","1221485","Rosengaardens vinstue","Rosengården 11 st","København K","31625246","DD.56.30.99",0,1,"2023-11-24",1,"2023-05-03",1,"2022-12-21",4,"2022-10-11","https://findsmiley.dk/1221485"],
+["1174","1388607","20 grams ApS","Rosengården 13","København K","43833154","DD.56.10.99",0,1,"2026-02-19",1,"2024-08-02",1,"2024-02-05",1,"2023-10-27","https://findsmiley.dk/1388607"],
+["1174","1588572","Cafeteria Lilo","Rosengården 12","København K","36708514","DD.56.10.99",0,1,"2026-09-10",null,null,null,null,null,null,"https://findsmiley.dk/1588572"],
+["1174","1603416","Loo.Koo.Mas","Rosengården 12 st.","København K","45935620","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603416"]
+]}

@@ -1,0 +1,9 @@
+{"shard":"1654","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1654"],"rows":[
+["1654","110650","Vuggestuen Abel","Abel Cathrines Gade 17","København V","64942212","DD.56.29.00",0,1,"2025-11-17",1,"2023-10-09",1,"2023-05-02",1,"2022-01-26","https://findsmiley.dk/110650"],
+["1654","114422","Cofoco","Abel Cathrines Gade 7","København V","29206600","DD.56.10.99",0,1,"2024-12-12",1,"2019-11-06",1,"2018-11-14",1,"2017-10-13","https://findsmiley.dk/114422"],
+["1654","117537","African House v/Samuel Asante-Jacobsen","Abel Cathrines Gade 3 kld","København V","27847781","DD.47.10.99",0,1,"2024-12-12",1,"2022-05-16",1,"2021-04-16",1,"2021-01-22","https://findsmiley.dk/117537"],
+["1654","947721","Capsule Hotel Copenhagen ApS","Abel Cathrines Gade 1 kl","København V","41403675","DD.56.10.99",0,1,"2025-12-01",1,"2024-10-15",1,"2024-08-05",1,"2024-04-10","https://findsmiley.dk/947721"],
+["1654","1413377","PAD THAI TAKE AWAY","Abel Cathrines Gade 23","København V","44351234","DD.56.10.99",0,1,"2024-03-13",null,null,null,null,null,null,"https://findsmiley.dk/1413377"],
+["1654","1600546","Ristorante Buono ApS","Abel Cathrines Gade 21A","København V","45501876","DD.56.10.99",0,1,"2026-10-09",null,null,null,null,null,null,"https://findsmiley.dk/1600546"],
+["1654","1602769","CCtaste Niuda","Abel Cathrines Gade 6","København V","39992027","DD.56.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1602769"]
+]}

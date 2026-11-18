@@ -1,0 +1,7 @@
+{"shard":"5370","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5370"],"rows":[
+["5370","82047","Nybro Frugt Gårdbutik","Lille Salbyvej 54","Mesinge","18756382","DD.47.20.99",0,1,"2025-11-18",1,"2025-11-10",1,"2025-03-19",2,"2025-01-30","https://findsmiley.dk/82047"],
+["5370","83348","Nybro Frugt","Lille Salbyvej 54","Mesinge","18756382","EB.10.30.99",0,1,"2026-11-11",1,"2025-11-10",1,"2025-01-30",1,"2024-12-03","https://findsmiley.dk/83348"],
+["5370","1416165","Min Købmand Mesinge","Mesinge Bygade 54","Mesinge","44613913","DD.47.10.99",0,1,"2026-09-11",1,"2025-12-10",2,"2025-10-22",1,"2025-02-19","https://findsmiley.dk/1416165"],
+["5370","1452850","Svalehøj Highlandcattel","Lille Salbyvej 54","Mesinge","34022305","DD.47.10.99",0,1,"2025-11-06",1,"2024-10-24",null,null,null,null,"https://findsmiley.dk/1452850"],
+["5370","1458447","Cafe Kirkeladen v/Bolette Wind Tofte","Mesinge Bygade 57","Mesinge","20958294","DD.56.10.99",0,1,"2026-08-05",1,"2024-11-13",null,null,null,null,"https://findsmiley.dk/1458447"]
+]}

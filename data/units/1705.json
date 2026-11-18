@@ -1,0 +1,6 @@
+{"shard":"1705","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1705"],"rows":[
+["1705","1285904","theset ApS","Ingerslevsgade 44","København V","42377953","DD.56.10.99",0,1,"2024-09-24",1,"2023-04-17",null,null,null,null,"https://findsmiley.dk/1285904"],
+["1705","1480801","Mad Med Mere","Ingerslevsgade 44","København V","44603934","DD.56.10.99",0,1,"2025-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1480801"],
+["1705","1494726","ReBite","Ingerslevsgade 174 1","København V","45658945","DD.47.20.99",0,1,"2025-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1494726"],
+["1705","1584232","runesmad","Ingerslevsgade 44","København V","26806844","DD.56.10.99",0,1,"2026-08-24",null,null,null,null,null,null,"https://findsmiley.dk/1584232"]
+]}

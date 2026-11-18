@@ -1,0 +1,7 @@
+{"shard":"8762","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8762"],"rows":[
+["8762","71351","Flemming Efterskole","Skolesvinget 1","Flemming","33766513","DD.56.10.99",0,1,"2025-04-25",1,"2023-05-03",1,"2021-09-22",1,"2018-08-22","https://findsmiley.dk/71351"],
+["8762","503236","Vognmand Thomas Nissen","Hvirringvej 36","Flemming","31350263","EE.49.41.00",0,1,"2013-06-21",1,"2012-08-10",null,null,null,null,"https://findsmiley.dk/503236"],
+["8762","751049","Aekvatorkaffe","Skovhusvej 4","Flemming","34393699","DE.46.39.99",0,1,"2026-06-11",1,"2025-02-27",1,"2024-11-07",1,"2023-10-31","https://findsmiley.dk/751049"],
+["8762","772729","Christianelund Vin","Flemmingvej 28","Flemming","31928826","DD.47.20.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/772729"],
+["8762","1466969","ENORM BioFactory A/S","Hedelundvej 15","Flemming","38847147","DD.56.10.99",0,1,"2025-03-11",null,null,null,null,null,null,"https://findsmiley.dk/1466969"]
+]}

@@ -1,0 +1,9 @@
+{"shard":"6392","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6392"],"rows":[
+["6392","76903","Kohberg Bakery Group A/S","Kernesvinget 1","Bolderslev","11326943","EB.10.30.99",0,1,"2026-11-06",1,"2026-10-26",1,"2026-10-23",1,"2026-09-25","https://findsmiley.dk/76903"],
+["6392","77951","P. Kristensen ApS","Bjolderupvej 3","Bolderslev","28113870","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/77951"],
+["6392","553267","Karl Ommen Maskin og Værktøjsfabrik v/ PS MASKINSERVICE ApS","Industrivej 1","Bolderslev","36056363","EB.20.16.99",0,1,"2026-01-07",1,"2024-05-23",1,"2022-03-09",1,"2021-05-03","https://findsmiley.dk/553267"],
+["6392","791083","DLG-Bolderslev","Ringvej 1","Bolderslev","24246930","EE.46.30.88",0,1,"2025-09-08",1,"2023-09-05",1,"2019-11-25",null,null,"https://findsmiley.dk/791083"],
+["6392","1200712","Eskeholm Ægpakkeri","Mellerup Bygade 2","Bolderslev","38951440","EE.46.30.99",0,1,"2025-12-18",1,"2024-11-18",1,"2023-12-14",1,"2022-03-01","https://findsmiley.dk/1200712"],
+["6392","1490181","Smart Shop 24-7, Bolderslev","Bolderslev Hovedgade 11","Bolderslev","44649667","DD.47.10.99",0,2,"2026-10-23",1,"2025-12-15",null,null,null,null,"https://findsmiley.dk/1490181"],
+["6392","1491191","Victor's gourmet specialiteter","Urnehovedvej 14","Bolderslev",null,"DD.47.22.00",0,1,"2025-08-29",null,null,null,null,null,null,"https://findsmiley.dk/1491191"]
+]}

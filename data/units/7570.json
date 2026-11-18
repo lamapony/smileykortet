@@ -1,0 +1,23 @@
+{"shard":"7570","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7570"],"rows":[
+["7570","28997","Brugsen","Nørregade 23","Vemb","30919211","DD.47.10.99",0,1,"2024-05-14",1,"2023-08-15",1,"2020-07-01",1,"2019-09-18","https://findsmiley.dk/28997"],
+["7570","39361","Krohaven","Krohaven 1","Vemb","29189927","DD.56.29.00",0,1,"2026-09-25",1,"2024-12-16",1,"2023-10-31",1,"2022-06-23","https://findsmiley.dk/39361"],
+["7570","39960","Vemb Slagter","Nørregade 3","Vemb","31607396","DD.56.10.99",0,1,"2026-06-23",1,"2025-10-03",1,"2024-04-05",1,"2023-02-24","https://findsmiley.dk/39960"],
+["7570","40876","Mariebjerg","Burvej 2","Vemb","29189927","DD.56.29.00",0,1,"2024-05-23",1,"2021-09-21",1,"2020-08-21",1,"2018-08-24","https://findsmiley.dk/40876"],
+["7570","524520","Vemb.Kultur og Forsamlingshus","Kjærsvej 3","Vemb","30414527","DD.56.10.99",0,1,"2026-09-25",1,"2024-12-06",1,"2024-01-25",1,"2023-11-10","https://findsmiley.dk/524520"],
+["7570","552513","Vemb Hallen-kantinen","Stadionalle 2","Vemb","29189927","DD.56.10.99",1,1,"2025-10-30",1,"2024-12-06",1,"2020-09-30",1,"2018-10-30","https://findsmiley.dk/552513"],
+["7570","665861","BJARKE BUNDESEN ApS","Kløvervænget 11","Vemb","36061421","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/665861"],
+["7570","666148","Natur og Anlæg","Skovvangvej 18","Vemb","83586710","DD.47.10.99",0,1,"2023-03-17",1,"2022-08-17",1,"2021-12-20",1,"2021-10-19","https://findsmiley.dk/666148"],
+["7570","792964","DLG Vemb","Nørgårdsvej 1","Vemb","24246930","EE.46.30.88",0,1,"2026-08-13",1,"2025-08-18",null,null,null,null,"https://findsmiley.dk/792964"],
+["7570","934255","B&H Grill","Stensigvej 12","Vemb","32203078","DD.47.20.99",0,1,"2026-04-24",1,"2024-05-03",1,"2022-04-21",1,"2020-07-01","https://findsmiley.dk/934255"],
+["7570","961565","Pejsestuen","Nørregade 16","Vemb","41067780","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/961565"],
+["7570","970923","Vium Vin ApS","Nr Viumvej 2","Vemb","41960914","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/970923"],
+["7570","1111328","Burtikken","Burvej 56","Vemb","42092851","DD.47.10.99",0,1,"2025-11-19",2,"2025-10-09",1,"2021-08-30",1,"2019-10-03","https://findsmiley.dk/1111328"],
+["7570","1115852","Bur Forsamlingshus v. B. Pedersen","Bygaden 19","Vemb","42675415","DD.56.10.99",0,1,"2026-09-23",1,"2026-02-05",1,"2025-03-07",1,"2023-08-25","https://findsmiley.dk/1115852"],
+["7570","1244854","Vemb pizza og grill","Stationsvej 4","Vemb","27808174","DD.56.10.99",0,1,"2026-03-16",1,"2026-01-16",2,"2025-12-02",1,"2023-06-01","https://findsmiley.dk/1244854"],
+["7570","1253429","Holstebro Golfcafé","Brandsbjergvej 4","Vemb","88676513","DD.56.10.99",0,1,"2024-12-16",1,"2023-08-22",1,"2023-03-03",1,"2022-11-03","https://findsmiley.dk/1253429"],
+["7570","1254183","Smedsgaard Agro ApS","Hvolbyvej 2","Vemb","43377531","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1254183"],
+["7570","1440739","Vemb Bryghus ApS","Nørregade 9 st","Vemb","44475073","DD.47.10.99",0,1,"2024-11-01",null,null,null,null,null,null,"https://findsmiley.dk/1440739"],
+["7570","1467092","Nørre Vosborg Hotel & Gastronomi A/S","Vembvej 35","Vemb","45225437","DD.56.10.99",0,1,"2026-04-24",2,"2026-03-03",1,"2025-03-06",2,"2025-02-05","https://findsmiley.dk/1467092"],
+["7570","1513794","Slagter Galsgaard","Koldsøvej 12","Vemb","45757617","EB.10.10.88",0,1,"2026-02-02",1,"2025-04-23",null,null,null,null,"https://findsmiley.dk/1513794"],
+["7570","1516059","Folkeuniversitetscenteret Skærum Mølle","Skærum Møllevej 2-4","Vemb","11786634","DD.56.10.99",0,1,"2026-03-03",null,null,null,null,null,null,"https://findsmiley.dk/1516059"]
+]}

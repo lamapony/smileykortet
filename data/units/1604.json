@@ -1,0 +1,6 @@
+{"shard":"1604","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1604"],"rows":[
+["1604","112642","Netto 7812","Kampmannsgade 1","København V","35954716","DD.47.10.99",0,1,"2023-06-09",1,"2023-04-24",1,"2021-03-01",1,"2020-10-01","https://findsmiley.dk/112642"],
+["1604","114877","3F Fagligt Fælles Forbund, Kantinen","Kampmannsgade 4 6","København V","31378028","DD.56.10.99",1,1,"2026-08-19",1,"2025-10-07",1,"2024-12-04",1,"2023-07-10","https://findsmiley.dk/114877"],
+["1604","654859","CIRCLE K KAMPMANNSGADE, KBH V","Kampmannsgade 2","København V","28142412","DD.56.10.99",0,1,"2026-06-01",2,"2026-04-27",2,"2026-03-03",1,"2024-05-03","https://findsmiley.dk/654859"],
+["1604","1516686","20 Grams - Specialty Coffee Shop","Kampmannsgade 1 st","København V","45019888","DD.56.10.99",0,1,"2026-04-27",2,"2026-03-18",2,"2026-03-05",null,null,"https://findsmiley.dk/1516686"]
+]}

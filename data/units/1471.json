@@ -1,0 +1,6 @@
+{"shard":"1471","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1471"],"rows":[
+["1471","119061","Ubbe's Vinhandel","Ny Vestergade 1","København K","60765014","DD.47.10.99",0,1,"2025-02-28",1,"2023-08-28",1,"2022-01-14",1,"2020-08-21","https://findsmiley.dk/119061"],
+["1471","732203","Café Daisy","Ny Vestergade 10","København K","39111241","DD.56.10.99",0,1,"2025-08-05",1,"2024-09-26",1,"2023-01-11",1,"2021-09-17","https://findsmiley.dk/732203"],
+["1471","1270907","Rote X Production / Wabisabi v/Joachim Randrup","Ny Vestergade 1","København K","25474031","DD.56.10.99",0,1,"2025-02-21",2,"2024-11-28",1,"2024-02-27",1,"2023-10-06","https://findsmiley.dk/1270907"],
+["1471","1294079","Restaurant Smör","Ny Vestergade 10","København K","39111241","DD.56.10.99",0,1,"2023-06-02",null,null,null,null,null,null,"https://findsmiley.dk/1294079"]
+]}

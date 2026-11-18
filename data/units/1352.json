@@ -1,0 +1,5 @@
+{"shard":"1352","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1352"],"rows":[
+["1352","1408453","Byens Smørrebrødsanretning V/Chuleerat Andersen","Rørholmsgade 4 kl","København K","44040484","DD.56.10.99",0,1,"2026-07-22",1,"2026-01-26",2,"2025-11-18",2,"2025-10-17","https://findsmiley.dk/1408453"],
+["1352","1409373","Veatery","Rørholmsgade 2B st","København K","41598913","DD.56.10.99",0,1,"2024-03-14",null,null,null,null,null,null,"https://findsmiley.dk/1409373"],
+["1352","1481190","SATO","Rørholmsgade 13 2","København K","45501078","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1481190"]
+]}

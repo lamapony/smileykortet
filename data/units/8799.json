@@ -1,0 +1,12 @@
+{"shard":"8799","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8799"],"rows":[
+["8799","1013035","Lise-Lotte & Hans I/S Tunø grønt","Revet 33","Tunø","34832390","DD.47.10.99",0,1,"2022-07-26",1,"2021-09-03",2,"2021-07-21",null,null,"https://findsmiley.dk/1013035"],
+["8799","1111773","Bo's Firma v/Bo Degn Olesen","Søndenom 7","Tunø","31148871","DD.47.10.99",0,1,"2022-07-26",1,"2022-04-20",2,"2021-09-03",null,null,"https://findsmiley.dk/1111773"],
+["8799","1350489","Tunø ø-ophold, Blåkærgård","Tunø Hovedgade 90","Tunø","43875507","DD.56.10.99",0,1,"2025-07-14",2,"2025-07-02",1,"2024-07-26",1,"2023-07-14","https://findsmiley.dk/1350489"],
+["8799","1420010","Stalden Tunø Minigolf ApS","Revet 5","Tunø","44635739","DD.56.10.99",0,1,"2025-07-14",1,"2024-07-26",null,null,null,null,"https://findsmiley.dk/1420010"],
+["8799","1427139","Tunø Det Gamle Posthus","Tunø Hovedgade 8","Tunø","35900772","DD.56.10.99",0,1,"2025-07-14",1,"2024-07-26",null,null,null,null,"https://findsmiley.dk/1427139"],
+["8799","1473202","Mejeriet Tunø ApS","Tunø Hovedgade 4","Tunø","45370828","DD.56.10.99",0,1,"2026-08-03",1,"2025-07-02",null,null,null,null,"https://findsmiley.dk/1473202"],
+["8799","1476767","Røgeriet Tunø Havn ApS","Tunø Hovedgade 1D","Tunø","45409244","DD.56.10.99",0,1,"2026-08-03",1,"2025-07-14",2,"2025-07-02",null,null,"https://findsmiley.dk/1476767"],
+["8799","1482047","Tunø Købmandsgård Butik","Tunø Hovedgade 31","Tunø","45552101","DD.47.10.99",0,1,"2025-07-02",null,null,null,null,null,null,"https://findsmiley.dk/1482047"],
+["8799","1488691","Tunø Købmandsgård Cafe","Tunø Hovedgade 31","Tunø","45552101","DD.56.30.99",0,1,"2025-07-14",2,"2025-07-02",null,null,null,null,"https://findsmiley.dk/1488691"],
+["8799","1583808","Øgaarden - Smag på Tunø","Revet 5","Tunø","46536649","DD.47.20.99",0,1,"2026-08-03",null,null,null,null,null,null,"https://findsmiley.dk/1583808"]
+]}

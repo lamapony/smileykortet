@@ -1,0 +1,5 @@
+{"shard":"1551","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1551"],"rows":[
+["1551","118789","Realdania, Kantinen","Jarmers Plads 2","København V","55542228","DD.56.10.99",1,1,"2026-11-04",1,"2026-08-20",1,"2022-11-16",1,"2022-10-31","https://findsmiley.dk/118789"],
+["1551","707813","Cocks & Cows SP34","Jarmers Plads 3","København V","32439292","DD.56.10.99",0,1,"2026-02-19",1,"2026-02-18",1,"2023-09-15",1,"2020-08-19","https://findsmiley.dk/707813"],
+["1551","1358434","Osteria La Baracca","Jarmers Plads 1","København V","42798762","DD.56.10.99",0,1,"2026-06-10",1,"2023-09-15",null,null,null,null,"https://findsmiley.dk/1358434"]
+]}

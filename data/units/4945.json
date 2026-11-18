@@ -1,0 +1,7 @@
+{"shard":"4945","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4945"],"rows":[
+["4945","979660","Femø Havnehøker fmba","Femø Havn 1","Femø","42139726","DD.47.10.99",0,1,"2021-04-20",null,null,null,null,null,null,"https://findsmiley.dk/979660"],
+["4945","1205125","Højriisgård","Askhavnsvej 64","Femø","43151088","DD.56.10.99",0,1,"2024-08-13",1,"2023-07-11",1,"2022-06-02",null,null,"https://findsmiley.dk/1205125"],
+["4945","1249303","Femø Bryghus","Gåsemosevej 1","Femø","42562408","DD.47.20.99",0,1,"2025-09-29",1,"2022-07-01",null,null,null,null,"https://findsmiley.dk/1249303"],
+["4945","1481165","Femø Havn Take Away K/S","Femø Havn 1","Femø","45474771","DD.56.10.99",0,1,"2025-06-02",null,null,null,null,null,null,"https://findsmiley.dk/1481165"],
+["4945","1484805","FEMØ KRO & FERIECENTER V/PIA CHRISTENSEN","Askhavnsvej 69","Femø","13081794","DD.56.10.99",0,1,"2026-10-01",1,"2025-07-03",null,null,null,null,"https://findsmiley.dk/1484805"]
+]}

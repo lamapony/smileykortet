@@ -1,0 +1,12 @@
+{"shard":"6752","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6752"],"rows":[
+["6752","74910","Åstruplund Ældrecenter Social- og Sundhed, Region 3","Borgergade 110","Glejbjerg","29189838","DD.56.10.99",0,1,"2020-07-06",1,"2019-02-13",1,"2017-10-27",1,"2016-04-27","https://findsmiley.dk/74910"],
+["6752","511840","VOGNMANDSFIRMAET HOLM & JENSEN A/S","Industrivej 3","Glejbjerg","15277505","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/511840"],
+["6752","512138","Vognmand Dennis Kirkegaard","Glejbjergvej 7","Glejbjerg","30867688","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/512138"],
+["6752","527710","Hotel Glejbjerg","Borgergade 76","Glejbjerg","28669372","DD.56.10.99",0,1,"2026-08-18",1,"2025-04-29",1,"2024-05-31",1,"2021-10-27","https://findsmiley.dk/527710"],
+["6752","546130","Glejbjerg Fritidscenters Cafeteria","Stadionvej 2 a","Glejbjerg","35734201","DD.56.10.99",0,1,"2018-09-26",1,"2016-10-21",1,"2015-10-16",1,"2014-09-05","https://findsmiley.dk/546130"],
+["6752","557289","Brugsen","Borgergade 11","Glejbjerg","42451916","DD.47.10.99",0,1,"2025-07-21",1,"2024-06-11",1,"2022-07-28",1,"2021-11-06","https://findsmiley.dk/557289"],
+["6752","909239","BEWi Denmark A/S","Tvilhovej 8","Glejbjerg","31867304","EB.20.16.99",0,1,"2025-03-04",1,"2023-02-03",1,"2021-06-22",1,"2019-08-19","https://findsmiley.dk/909239"],
+["6752","911687","BEWi Styropack A/S Kantine","Tvilhovej 8","Glejbjerg","31867304","DD.56.10.99",1,1,"2025-04-29",1,"2024-10-09",1,"2024-06-25",2,"2024-06-17","https://findsmiley.dk/911687"],
+["6752","1270560","Aalund Transport ApS","Stationsvej 4D","Glejbjerg","42538337","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1270560"],
+["6752","1797531","Vitalled","Ryttervænget 85","Glejbjerg","46873580","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797531"]
+]}

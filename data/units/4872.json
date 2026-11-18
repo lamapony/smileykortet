@@ -1,0 +1,20 @@
+{"shard":"4872","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4872"],"rows":[
+["4872","85249","Coma Idestrup","Møllevej 21","Idestrup","21332178","DD.47.10.99",0,1,"2025-05-26",1,"2023-02-01",1,"2022-05-23",1,"2021-06-22","https://findsmiley.dk/85249"],
+["4872","502299","Blomsterhaven-Distrik Syd","Kirkevej 21 K","Idestrup","29188599","DD.56.29.00",0,1,"2024-08-21",1,"2023-02-01",1,"2019-01-14",1,"2017-02-13","https://findsmiley.dk/502299"],
+["4872","511949","Møllerens Frugtbod","Møllevej 4","Idestrup",null,"DD.47.10.99",0,1,"2017-06-07",1,"2012-09-24",null,null,null,null,"https://findsmiley.dk/511949"],
+["4872","556522","Idestrup Børnehus","Vestergade 3","Idestrup","29188599","DD.56.29.00",0,1,"2026-03-02",1,"2023-08-21",1,"2023-05-30",2,"2023-05-15","https://findsmiley.dk/556522"],
+["4872","573734","Solsikken","Kirkevej 21","Idestrup","29188599","DD.56.29.00",0,1,"2024-11-18",1,"2018-03-20",1,"2017-02-13",1,"2016-08-19","https://findsmiley.dk/573734"],
+["4872","733162","Marielyst Ny Camping","Sildestrup Øvej 14A","Idestrup","39028395","DD.56.10.99",0,1,"2022-04-08",1,"2021-10-25",2,"2021-09-21",1,"2020-06-24","https://findsmiley.dk/733162"],
+["4872","749357","Café Pitstop Idestrup","Møllevej 20 B","Idestrup","39364425","DD.56.10.99",0,1,"2021-11-10",1,"2019-11-27",1,"2018-06-08",null,null,"https://findsmiley.dk/749357"],
+["4872","914025","Simply Courier ApS","Østersøvej 76","Idestrup","36418389","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/914025"],
+["4872","957216","Idestrup pizzeria","Vestergade 2","Idestrup","21577405","DD.56.10.99",0,1,"2024-08-22",1,"2020-10-19",null,null,null,null,"https://findsmiley.dk/957216"],
+["4872","1249473","Langholt ApS","Østersøvej 70","Idestrup","78507519","DD.56.29.00",0,1,"2024-01-24",1,"2023-02-01",1,"2022-09-22",null,null,"https://findsmiley.dk/1249473"],
+["4872","1273795","Idestrup Forsamlingshus","Kirkevej 19","Idestrup","39364425","DD.56.10.99",0,1,"2026-03-02",1,"2023-12-22",1,"2023-01-19",null,null,"https://findsmiley.dk/1273795"],
+["4872","1395713","Falster Asien Food","Østersøvej 15","Idestrup","44085747","DD.47.10.99",0,1,"2024-11-08",null,null,null,null,null,null,"https://findsmiley.dk/1395713"],
+["4872","1509177","Michaels fisk","jernbanevej 4","Idestrup","44179423","DD.47.23.00",0,1,"2026-10-12",1,"2026-05-11",null,null,null,null,"https://findsmiley.dk/1509177"],
+["4872","1510001","Michaels fisk DE28212","Jernbanevej 4","Idestrup","44179423","DD.47.23.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1510001"],
+["4872","1510003","MICHAELSFISK AN51599","JERNBANEVEJ 4","Idestrup","44179423","DD.47.23.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1510003"],
+["4872","1510004","Michaels FISK DN89288","JERNBANEVEJ 4","Idestrup","44179423","DD.47.23.00",0,1,"2026-06-19",null,null,null,null,null,null,"https://findsmiley.dk/1510004"],
+["4872","1510005","MICHAELSFISK AW81691","JERNBANEVEJ 4","Idestrup","44179423","DD.47.23.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1510005"],
+["4872","1510006","MICHAELSFISK EK7657","JERNBANEVEJ 4","Idestrup","44179423","DD.47.23.00",0,1,"2026-01-26",null,null,null,null,null,null,"https://findsmiley.dk/1510006"]
+]}

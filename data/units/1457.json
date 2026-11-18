@@ -1,0 +1,15 @@
+{"shard":"1457","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1457"],"rows":[
+["1457","500356","Fondsmæglerselskabet Maj Invest A/S Kantine","Gammeltorv 18","København K","28295499","DD.56.10.99",1,1,"2023-11-17",1,"2022-11-23",1,"2021-03-09",1,"2020-02-26","https://findsmiley.dk/500356"],
+["1457","516397","Max Burger","Gammeltorv 4 st.","København K","34613052","DD.56.10.99",0,1,"2024-09-19",1,"2024-05-29",1,"2023-11-17",1,"2022-03-28","https://findsmiley.dk/516397"],
+["1457","530741","Rigtrup's Pølser","Gammeltorv 1","København K","35015396","DD.56.10.99",0,1,"2024-06-19",1,"2020-01-10",1,"2019-11-11",1,"2018-09-12","https://findsmiley.dk/530741"],
+["1457","807546","Miami Bar ApS","Gammeltorv 16","København K","37060178","DD.56.30.99",0,1,"2023-04-03",1,"2022-08-10",1,"2022-02-23",2,"2021-11-18","https://findsmiley.dk/807546"],
+["1457","945745","Doner Kebab ApS","Gammeltorv 2","København K","40808590","DD.56.10.99",0,1,"2026-10-27",1,"2025-11-13",1,"2025-04-08",1,"2023-05-22","https://findsmiley.dk/945745"],
+["1457","1010747","Sukkerbageren","Gammeltorv 8","København K","40732195","DD.56.30.99",0,1,"2024-11-29",1,"2024-10-03",null,null,null,null,"https://findsmiley.dk/1010747"],
+["1457","1109577","Huset med det grønne træ ApS","Gammeltorv 20","København K","39684098","DD.56.10.99",0,1,"2026-02-27",1,"2024-10-04",1,"2024-05-23",1,"2022-08-31","https://findsmiley.dk/1109577"],
+["1457","1277164","7-Eleven Butik 90","Gammeltorv 6","København K","43716808","DD.56.10.99",0,1,"2026-04-20",1,"2025-01-07",1,"2023-05-08",1,"2023-02-20","https://findsmiley.dk/1277164"],
+["1457","1503233","The Döner","Gammeltorv 8","København K","45217191","DD.56.10.99",0,1,"2025-11-21",null,null,null,null,null,null,"https://findsmiley.dk/1503233"],
+["1457","1508524","mk service H.c Andersen julemarkede","Gammeltorv 1","København K","43573594","DD.47.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1508524"],
+["1457","1579339","Victoria Pub","Gammeltorv 26","København K","25576837","DD.56.30.99",0,1,"2026-06-01",null,null,null,null,null,null,"https://findsmiley.dk/1579339"],
+["1457","1599239","FreeTourCPH Julebod","Gammeltorv","København K","46389506","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599239"],
+["1457","1605489","Elis Kastanjer","Gammeltorv 0","København K","44224852","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605489"]
+]}

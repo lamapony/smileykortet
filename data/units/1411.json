@@ -1,0 +1,11 @@
+{"shard":"1411","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1411"],"rows":[
+["1411","113470","Mini Marked v/I.S.Ahmad","Langebrogade 17","København K","26615658","DD.47.10.99",0,1,"2026-08-04",2,"2026-06-02",1,"2026-03-03",3,"2025-11-26","https://findsmiley.dk/113470"],
+["1411","529862","Compass Group DK A/S 428 hos Kontorhus Langebrogade Kantine","Langebrogade 1","København K","81093628","DD.56.10.99",1,1,"2026-03-19",1,"2023-09-12",1,"2022-12-05",1,"2018-11-26","https://findsmiley.dk/529862"],
+["1411","907469","TheVan ApS","Langebrogade 1C","København K","40507477","DD.56.10.99",0,1,"2022-10-20",1,"2022-06-16",2,"2022-03-15",2,"2021-10-26","https://findsmiley.dk/907469"],
+["1411","927685","DII langebro","Langebrogade 2","København K","15759313","DD.56.29.00",0,1,"2025-11-24",1,"2024-10-25",1,"2023-04-25",1,"2022-10-27","https://findsmiley.dk/927685"],
+["1411","1447912","Mar-k Waterside","Langebrogade 1c","København K","44307987","DD.56.10.99",0,1,"2024-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1447912"],
+["1411","1480025","Restaurant VIVA","Langebrogade 1","København K","38867660","DD.56.10.99",0,1,"2026-08-20",1,"2025-05-14",null,null,null,null,"https://findsmiley.dk/1480025"],
+["1411","1505141","FINANSFORBUNDET","Applebys Plads 5","København K","15320613","DD.56.10.99",0,1,"2025-11-28",null,null,null,null,null,null,"https://findsmiley.dk/1505141"],
+["1411","1505796","West End Kitchen","Langebrogade 5 5","København K","26104629","DD.56.10.99",0,1,"2025-11-13",null,null,null,null,null,null,"https://findsmiley.dk/1505796"],
+["1411","1508522","Rabes Have ApS","Langebrogade 8A","København K","49693915","DD.56.10.99",0,1,"2026-05-12",2,"2026-03-12",1,"2025-11-13",null,null,"https://findsmiley.dk/1508522"]
+]}

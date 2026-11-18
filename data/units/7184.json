@@ -1,0 +1,10 @@
+{"shard":"7184","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7184"],"rows":[
+["7184","71295","Brugsen","Hans Thomsens Vej 103","Vandel","37221015","DD.47.10.99",0,1,"2023-07-06",1,"2021-02-22",1,"2020-11-17",2,"2020-09-22","https://findsmiley.dk/71295"],
+["7184","71343","Vandel Efterskole","Grindstedvej 37","Vandel","37232718","DD.56.10.99",0,1,"2025-02-20",1,"2024-10-31",4,"2024-10-02",1,"2024-02-22","https://findsmiley.dk/71343"],
+["7184","707523","JØRGEN PETER JØRGENSEN APS","Gødsbølvej 64","Vandel","21352241","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/707523"],
+["7184","969818","Roadhouse","Hans Thomsens Vej 101","Vandel","41945842","DD.56.10.99",0,1,"2026-05-04",1,"2024-11-04",1,"2024-09-02",2,"2024-07-24","https://findsmiley.dk/969818"],
+["7184","1241901","Elite Pizza & Kebab","Hans Thomsens Vej 97B","Vandel","43179683","DD.56.10.99",0,1,"2026-02-10",1,"2024-02-12",1,"2023-10-03",1,"2022-07-07","https://findsmiley.dk/1241901"],
+["7184","1286978","Vandel Gokart","Tårnvej 8","Vandel","42900443","DD.56.10.99",0,1,"2023-04-18",null,null,null,null,null,null,"https://findsmiley.dk/1286978"],
+["7184","1422090","Hedelykke Græsæg Ægpakkeri","Grindstedvej 80","Vandel","40186735","EE.46.30.99",0,1,"2025-09-12",1,"2024-07-01",null,null,null,null,"https://findsmiley.dk/1422090"],
+["7184","1454904","Vandel Idrætshal","Skolevej 8","Vandel","30141407","DD.56.10.99",0,1,"2024-10-31",2,"2024-10-01",null,null,null,null,"https://findsmiley.dk/1454904"]
+]}

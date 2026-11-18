@@ -1,0 +1,6 @@
+{"shard":"1402","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1402"],"rows":[
+["1402","545106","no. 2","Nicolai Eigtveds Gade 32 st.","København K","29817189","DD.56.10.99",0,1,"2026-08-20",2,"2026-07-06",1,"2024-05-02",1,"2023-10-31","https://findsmiley.dk/545106"],
+["1402","913364","SKM_Nicolai Eigtveds Gade 28 v/ISS FACILITY SERVICES A/S","Nicolai Eigtveds Gade 28","København K","14406042","DD.56.10.99",0,1,"2026-09-30",1,"2023-10-31",1,"2023-06-09",1,"2022-11-18","https://findsmiley.dk/913364"],
+["1402","1223436","Kantine 426","Asiatisk Plads 2","København K","10683548","DD.56.10.99",1,1,"2025-11-10",1,"2024-07-15",1,"2023-12-18",1,"2022-12-01","https://findsmiley.dk/1223436"],
+["1402","1580024","ATP Ejendomme NEG8 V/ Cheval Blanc","Nicolai Eigtveds Gade 8","København K","26107911","DD.56.10.99",0,1,"2026-07-06",null,null,null,null,null,null,"https://findsmiley.dk/1580024"]
+]}
