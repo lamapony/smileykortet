@@ -7,7 +7,7 @@ import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
-type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null];
+type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
 type Feed = { today: string; days: number; rows: Row[] };
 const STEP = 60;
 
@@ -69,7 +69,7 @@ export function RecentFeed() {
                   </p>
                 </div>
                 <div className="grid content-start gap-1">
-                  <ResultBlock inspection={{ result: r[5], date: r[6] }} />
+                  <ResultBlock inspection={{ result: r[5], date: r[6] }} type={r[8]} />
                   <ReportLink url={r[7] ?? reportUrl(r[0])} name={r[1]} />
                 </div>
               </li>

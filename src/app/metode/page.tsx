@@ -71,7 +71,7 @@ export default function MethodPage() {
 
         <section aria-labelledby="betyder">
           <h2 id="betyder">Hvad resultaterne betyder</h2>
-          <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet:</p>
+          <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet (den nummererede liste for engrosvirksomheder):</p>
           <ul className="grid gap-2">
             {codes.map((c) => (
               <li key={c} className={`rb t-r${c}`}>
@@ -91,8 +91,11 @@ export default function MethodPage() {
           </ul>
           <p>
             For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;,
-            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Smileykortet viser resultatkoden med den officielle tekst, ikke selve
-            smileyen. Den aktuelle smiley står i kontrolrapporten. Kilde:{" "}
+            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4, og
+            Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Har en detailvirksomhed kode 2 eller 3, viser Smileykortet
+            derfor kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. Kode 1 og 4 har samme tekst på begge skalaer. Vi viser
+            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode med teksten fra
+            listen ovenfor. Kilde:{" "}
             <a href={RESULT_TEXT_SOURCE} {...ext}>Det betyder ikonerne</a>.
           </p>
           <p>

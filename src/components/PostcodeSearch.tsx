@@ -151,7 +151,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
-          <UnitList src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
+          <UnitList key={chosen[0]} src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
         </section>
       )}
     </div>

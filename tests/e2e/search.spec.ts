@@ -43,7 +43,7 @@ test("a postcode in the URL hash is restored on load", async ({ page }) => {
 });
 
 test("shows an error with retry when the postcode file cannot load", async ({ page }) => {
-  await page.route("**/data/pc/2100.json", (r) => r.fulfill({ status: 500, body: "" }));
+  await page.route(/\/data\/pc\/2100\.json(\?|$)/, (r) => r.fulfill({ status: 500, body: "" }));
   await page.goto("/#postnummer=2100");
   await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();

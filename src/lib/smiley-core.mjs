@@ -62,6 +62,22 @@ export function isCanteen(name, industryCode) {
 }
 
 /**
+ * Tags the whole dump must contain (checked across all rows, so a single row may still omit a value). Includes the
+ * result and date tags for all four positions: an upstream rename must fail the fetch, not silently erase history.
+ */
+export const EXPECTED_TAGS = [
+  "ID_nummer", "CVR_nummer", "P_nummer", "Smileybranche", "FVST_branchenummer", "FVST_branche", "Virksomhedstype",
+  "Virksomhed", "Adresse", "Postnummer", "By", "URL", "Reklamebeskyttelse",
+  ...POSITIONS.flatMap((p) => [`${p}_kontrol_resultat`, `${p}_kontrol_dato`]),
+];
+
+/**
+ * Expected tags absent from the set of tags seen anywhere in the dump.
+ * @param {Set<string>} seen
+ */
+export const missingDumpTags = (seen) => EXPECTED_TAGS.filter((t) => !seen.has(t));
+
+/**
  * One raw <Row> (tag name -> text) from Smileydata.xml -> a normalised unit.
  * Only fields the site needs for the lookup purpose are kept: no P-number, no reklamebeskyttelse flag.
  * @param {Record<string, string>} row
@@ -249,6 +265,13 @@ export const ROW_FIELDS = /** @type {const} */ ([
  * @typedef {{ industry: string, text: string, type: string }} Industry
  * @typedef {(string | number | null)[]} UnitRow
  */
+
+/**
+ * Snapshot id for client data URLs (`?v=`): the fetch instant as digits, e.g. "20261118131728". A new fetch gives new
+ * URLs, so a browser can never mix cached rows from an older snapshot into a page built from a newer one.
+ * @param {{ fetchedAt: string }} manifest
+ */
+export const snapshotId = (manifest) => manifest.fetchedAt.replace(/\D/g, "").slice(0, 14);
 
 /** The standard report URL for a unit id, as the dump publishes it today. */
 export const reportUrl = (/** @type {string} */ id) => `https://findsmiley.dk/${id}`;

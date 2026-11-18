@@ -21,7 +21,7 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
     const out = [...rows];
     const dir = desc ? -1 : 1;
     out.sort((a, b) => {
-      if (sort === "name") return -dir * a.label.localeCompare(b.label, "da");
+      if (sort === "name") return dir * a.label.localeCompare(b.label, "da");
       if (sort === "share1") return dir * ((a.share1 ?? -1) - (b.share1 ?? -1)) || b.rated - a.rated;
       return dir * (a.units - b.units) || a.label.localeCompare(b.label, "da");
     });

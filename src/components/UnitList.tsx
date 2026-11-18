@@ -1,8 +1,8 @@
 "use client";
 
-import { useCallback, useEffect, useId, useMemo, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ClientList, ClientShard, Unit } from "@/lib/types";
-import { decodeList, decodeShard, loadJson } from "@/lib/client-data";
+import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
 import { filterUnits } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitRow } from "./UnitRow";
@@ -31,15 +31,21 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const inputId = useId();
   const statusId = useId();
 
+  // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
+  const gate = useRef(latestGate());
   const load = useCallback(() => {
+    const isCurrent = gate.current();
     setError(false);
     loadJson<ClientShard | ClientList>(src)
       .then((d) => {
+        if (!isCurrent()) return;
         const list = kind === "shard" ? decodeShard(d as ClientShard) : decodeList(d as ClientList);
         list.sort(groupByPostcode ? (a, b) => a.postcode.localeCompare(b.postcode) || byName(a, b) : byName);
         setUnits(list);
       })
-      .catch(() => setError(true));
+      .catch(() => {
+        if (isCurrent()) setError(true);
+      });
   }, [src, kind, groupByPostcode]);
 
   useEffect(() => {

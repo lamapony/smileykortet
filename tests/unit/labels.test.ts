@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { resultText, tone } from "@/lib/labels";
+import { resultText, tone, unitResultText } from "@/lib/labels";
 import { CHAIN_MIN_UNITS, RECENT_DAYS } from "@/lib/constants";
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -17,10 +17,32 @@ describe("result labels (official wording, findsmiley.dk 'Det betyder ikonerne',
   });
 });
 
+describe("result wording per unit type (retail codes 2 and 3 are not verified)", () => {
+  it("wholesale (Engros) units get the numbered wording for every code", () => {
+    for (const c of [1, 2, 3, 4] as const) expect(unitResultText(c, "Engros")).toBe(resultText(c));
+  });
+  it("retail (Detail) units with code 2 or 3 show the published number only", () => {
+    expect(unitResultText(2, "Detail")).toBe("Resultatkode 2");
+    expect(unitResultText(3, "Detail")).toBe("Resultatkode 3");
+  });
+  it("retail codes 1 and 4 keep their wording (identical on the three-smiley scale)", () => {
+    expect(unitResultText(1, "Detail")).toBe("Ingen anmærkninger");
+    expect(unitResultText(4, "Detail")).toBe(resultText(4));
+  });
+  it("an unknown type is treated like retail, and a missing result stays missing", () => {
+    expect(unitResultText(2, "")).toBe("Resultatkode 2");
+    expect(unitResultText(null, "Detail")).toBe("Intet kontrolresultat offentliggjort");
+  });
+});
+
 describe("constants stay in sync with the data script", () => {
   const script = readFileSync(path.resolve(__dirname, "../../scripts/fetch-smiley.mjs"), "utf8");
   it("chain threshold and recency window", () => {
     expect(script).toContain(`const CHAIN_MIN_UNITS = ${CHAIN_MIN_UNITS};`);
     expect(script).toContain(`const RECENT_DAYS = ${RECENT_DAYS};`);
+  });
+  it("npm run dev builds public/data first (a fresh checkout has no public/data)", () => {
+    const pkg = JSON.parse(readFileSync(path.resolve(__dirname, "../../package.json"), "utf8"));
+    expect(pkg.scripts.predev).toBe("npm run data:build");
   });
 });

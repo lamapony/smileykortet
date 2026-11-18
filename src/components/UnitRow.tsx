@@ -1,6 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { date } from "@/lib/format";
-import { resultText } from "@/lib/labels";
+import { unitResultText } from "@/lib/labels";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
 /** One unit: name, address, current result with date, official report link, earlier results on demand. */
@@ -27,7 +27,7 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
                 <ul className="meta">
                   {earlier.map((i, k) => (
                     <li key={k}>
-                      {date(i.date) ?? "Ingen dato"}: {resultText(i.result)}
+                      {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
                     </li>
                   ))}
                 </ul>
@@ -37,7 +37,7 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
         )}
       </div>
       <div className="block-area">
-        <ResultBlock inspection={unit.inspections[0]} />
+        <ResultBlock inspection={unit.inspections[0]} type={unit.type} />
       </div>
       <div className="actions">
         <ReportLink url={unit.url} name={unit.name} />
