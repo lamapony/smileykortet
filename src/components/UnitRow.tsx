@@ -22,20 +22,23 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
       <div className="actions">
         <ReportLink url={unit.url} name={unit.name} />
         {earlier.length > 0 && (
-          <details className="more">
-            <summary>
-              <span>
-                Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
-              </span>
-            </summary>
-            <ul className="meta">
+          <>
+            {/* The list is a sibling, shown by `.more[open] ~ .earlier`, so opening it never moves the toggle. */}
+            <details className="more">
+              <summary>
+                <span>
+                  Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
+                </span>
+              </summary>
+            </details>
+            <ul className="earlier meta" aria-label="Tidligere kontroller">
               {earlier.map((i, k) => (
                 <li key={k}>
                   {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
                 </li>
               ))}
             </ul>
-          </details>
+          </>
         )}
       </div>
     </li>

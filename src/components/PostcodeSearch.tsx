@@ -126,10 +126,10 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           <p className="text-small text-muted" id="largest-label">
             Postnumre med flest enheder:
           </p>
-          <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3" aria-labelledby="largest-label">
+          <ul className="grid grid-cols-2 gap-2 sm:max-w-[40rem] sm:grid-cols-3" aria-labelledby="largest-label">
             {largest.map((p) => (
               <li key={p[0]}>
-                <button type="button" className="btn w-full justify-start px-3 text-small font-normal" onClick={() => choose(p)}>
+                <button type="button" className="btn w-full justify-start bg-transparent px-3 text-small font-normal" onClick={() => choose(p)}>
                   <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
                 </button>
               </li>
