@@ -33,7 +33,7 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
             <tr key={c} className="border-t border-rule">
               <th scope="row" className="py-2 pr-2 text-left font-normal">
                 <span className="flex items-start gap-2">
-                  <span className={`t-${"r" + c} !bg-transparent`}>
+                  <span className={`t-${"r" + c} bg-transparent`}>
                     <ResultGlyph code={c} size={18} />
                   </span>
                   <span data-figure={`label-${c}`}>{distributionText(c, wholesaleOnly)}</span>
@@ -50,7 +50,7 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
           <tr className="border-t border-rule">
             <th scope="row" className="py-2 pr-2 text-left font-normal">
               <span className="flex items-start gap-2">
-                <span className="t-none !bg-transparent">
+                <span className="t-none bg-transparent">
                   <ResultGlyph code={null} size={18} />
                 </span>
                 Intet kontrolresultat offentliggjort

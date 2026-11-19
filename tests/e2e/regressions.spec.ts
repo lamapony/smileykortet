@@ -123,3 +123,28 @@ test("chain sort by name: first click A-Z as announced, second click Z-A", async
   expect(isSorted(desc, -1)).toBe(true);
   expect(desc[0]).toBe(asc.at(-1));
 });
+
+// Cascade: element defaults live in @layer base. An unlayered `a { color }` used to beat `text-ink`, so the header
+// wordmark and nav rendered in the accent colour. Body links must keep the accent.
+for (const scheme of ["light", "dark"] as const) {
+  test(`header links use ink, body links keep the accent (${scheme})`, async ({ page }) => {
+    await page.emulateMedia({ colorScheme: scheme });
+    await page.goto("/");
+    const token = (name: string) =>
+      page.evaluate((n) => {
+        const probe = document.createElement("span");
+        probe.style.color = `var(${n})`;
+        document.body.append(probe);
+        const c = getComputedStyle(probe).color;
+        probe.remove();
+        return c;
+      }, name);
+    const [ink, accent] = [await token("--ink"), await token("--accent")];
+    expect(ink).not.toBe(accent);
+    const header = page.locator("header a");
+    await expect(header).toHaveCount(5);
+    for (const color of await header.evaluateAll((els) => els.map((e) => getComputedStyle(e).color))) expect(color).toBe(ink);
+    await expect(page.locator("footer a").first()).toHaveCSS("color", accent);
+    await expect(page.getByTestId("source").first().locator("a").first()).toHaveCSS("color", accent);
+  });
+}

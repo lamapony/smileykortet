@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { MARK_ACCENT_PATH, MARK_INK_PATH, MARK_VIEWBOX } from "./mark-paths";
 
-// Approved mark: two linked map tiles. Fills use the --ink and --accent tokens (not currentColor: the link inherits the
-// global link colour), so the mark matches docs/brand/A-mark.svg in light mode and keeps its contrast in dark mode.
+// Approved mark: two linked map tiles. Fills use the --ink and --accent tokens (explicit, not currentColor), so the mark
+// matches docs/brand/A-mark.svg in light mode and keeps its contrast in dark mode.
 function Mark({ size }: { size: number }) {
   return (
     <svg width={size} height={size} viewBox={MARK_VIEWBOX} aria-hidden="true" focusable="false" data-testid="mark">

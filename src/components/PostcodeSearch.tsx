@@ -90,7 +90,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               if (chosen && e.target.value !== chosen[0]) setChosen(null);
             }}
           />
-          <button type="submit" className="btn min-h-[52px] bg-accent !text-surface">
+          <button type="submit" className="btn min-h-[52px] bg-accent text-surface">
             Vis
           </button>
         </div>
