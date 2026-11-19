@@ -16,7 +16,7 @@ test("search postcode 2200, see results with date and official report link, then
   await expect(first.getByTestId("result")).toContainText(/Kontrol \d{2}\.\d{2}\.\d{4}|Intet kontrolresultat offentliggjort/);
   const id = await first.getAttribute("data-unit-id");
   await expect(first.getByTestId("report-link")).toHaveAttribute("href", `https://findsmiley.dk/${id}`);
-  await expect(first.getByTestId("report-link")).toContainText("Se kontrolrapporten på findsmiley.dk");
+  await expect(first.getByTestId("report-link")).toContainText("Kontrolrapport på findsmiley.dk");
 
   await page.getByLabel("Filtrer på navn eller adresse").fill("noerrebrogade");
   await expect(result.getByTestId("list-status")).toContainText("der matcher");

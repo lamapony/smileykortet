@@ -51,7 +51,7 @@ export function Header() {
 
 export function Footer() {
   return (
-    <footer className="mt-16 border-t border-rule bg-surface">
+    <footer className="mt-12 border-t border-rule bg-surface">
       <div className="mx-auto grid max-w-6xl gap-2 px-4 py-8 text-small text-muted sm:px-6 [&>p]:max-w-[72ch]">
         <p className="text-ink">
           Uafhængigt værktøj baseret på Fødevarestyrelsens åbne data. Den officielle kilde er{" "}

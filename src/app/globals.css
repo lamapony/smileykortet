@@ -92,18 +92,18 @@
 
 /* Row classes: short names keep the static HTML (and its RSC copy) small on long lists. */
 @layer components {
-  .row { display: grid; grid-template-areas: "info" "block" "actions"; gap: 8px 24px; border-bottom: 1px solid var(--rule); padding: 14px 0 6px; }
+  .row { display: grid; grid-template-areas: "info" "block" "actions"; gap: 8px 24px; border-bottom: 1px solid var(--rule); padding: 12px 0 4px; }
   @media (min-width: 640px) {
-    .row { grid-template-columns: minmax(0, 1fr) 17rem; grid-template-areas: "info block" "actions block"; padding: 14px 0 8px; }
+    /* Report link and "Tidligere" sit on the line right under name/address/industry; the result block spans both rows. */
+    .row { grid-template-columns: minmax(0, 1fr) 17rem; grid-template-rows: auto 1fr; grid-template-areas: "info block" "actions block";
+      row-gap: 0; padding: 16px 0 4px; }
+    .row > .block-area { align-self: start; }
+    .row > .actions { column-gap: 24px; }
   }
   .row > .info { grid-area: info; min-width: 0; }
   .row > .block-area { grid-area: block; }
-  .row > .actions { grid-area: actions; display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; column-gap: 16px; }
+  .row > .actions { grid-area: actions; display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 16px; }
   .row > .actions > .rl { white-space: nowrap; }
-  .row .ind { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; column-gap: 12px; }
-  .row .ind > .meta { flex: 1 1 12rem; padding-top: 0; }
-  .row .ind > .more { margin-top: -12px; }
-  .row .ind > .more[open] { flex-basis: 100%; margin-top: 0; }
   .more > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none;
     font-size: var(--text-small); color: var(--accent); }
   .more > summary::-webkit-details-marker { display: none; }
@@ -115,10 +115,11 @@
   .row h3 { font-weight: 700; overflow-wrap: anywhere; }
   .meta { font-size: var(--text-small); line-height: var(--text-small--line-height); color: var(--muted); overflow-wrap: anywhere; }
   /* Result block: an outlined field, like a box on an inspection form (border in the result tone at reduced alpha). */
-  .rb { display: flex; align-items: flex-start; gap: 10px; border-radius: 6px; padding: 8px 12px;
+  .rb { display: flex; align-items: flex-start; gap: 12px; border-radius: 6px; padding: 8px 12px;
     border: 1px solid color-mix(in srgb, currentColor 45%, transparent);
     font-size: var(--text-small); line-height: var(--text-small--line-height); }
   .rb > span { color: var(--ink); }
+  .rb.t-r1 { background: var(--surface); }
   .rb b { font-weight: 700; }
   .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
 }

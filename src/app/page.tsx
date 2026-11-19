@@ -18,7 +18,7 @@ export default function Home() {
     .map((p) => [p.postcode, p.city, p.units] as [string, string, number]);
   return (
     <Page>
-      <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-10">
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-10">
         <div className="grid content-start gap-6">
           <div className="grid gap-3">
             <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Fødevarekontrol i dit postnummer</h1>
@@ -31,7 +31,7 @@ export default function Home() {
           <SourceLine />
         </div>
 
-        <aside className="grid content-start gap-10 lg:border-l lg:border-rule lg:pl-10" aria-label="Kæder og hele landet">
+        <aside className="grid content-start gap-10 lg:border-l lg:border-rule lg:pl-8" aria-label="Kæder og hele landet">
           <div className="grid gap-2">
             <ChainPicker chains={list} />
             <p className="text-small text-muted">

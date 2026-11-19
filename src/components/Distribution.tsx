@@ -42,7 +42,7 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
               <td className="py-2 pl-2 text-right font-bold whitespace-nowrap tabular-nums" data-figure={`count-${c}`}>
                 {num(dist.counts[c])}
               </td>
-              <td className="py-2 pl-3 text-right whitespace-nowrap tabular-nums text-muted" data-figure={`share-${c}`}>
+              <td className="py-2 pl-2 text-right whitespace-nowrap tabular-nums text-muted" data-figure={`share-${c}`}>
                 {pct(share(dist.counts[c], dist.rated)) ?? "Ikke beregnet"}
               </td>
             </tr>
@@ -59,7 +59,7 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
             <td className="py-2 pl-2 text-right font-bold tabular-nums" data-figure="count-none">
               {num(dist.none)}
             </td>
-            <td className="py-2 pl-3 text-right text-muted">
+            <td className="py-2 pl-2 text-right text-muted">
               <span aria-hidden="true">&ndash;</span>
               <span className="sr-only">Ikke med i andelen</span>
             </td>
