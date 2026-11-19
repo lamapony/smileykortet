@@ -106,7 +106,10 @@
   .row > .actions { grid-area: actions; display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 16px; margin-top: -4px; }
   .row > .actions > .rl { white-space: nowrap; }
   .row > .actions > .earlier { display: none; flex-basis: 100%; padding-bottom: 8px; }
-  .row > .actions > .more[open] ~ .earlier { display: block; }
+  .row > .actions > .more[open] ~ .earlier { display: grid; gap: 4px; }
+  /* Earlier results keep the glyph next to the official text, like the current result (colour is never the only signal). */
+  .earlier > li { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 8px; align-items: start; }
+  .earlier > li > span:first-child { padding-top: 2px; }
   .more > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none;
     font-size: var(--text-small); color: var(--accent); }
   .more > summary::-webkit-details-marker { display: none; }

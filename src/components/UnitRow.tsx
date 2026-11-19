@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { date } from "@/lib/format";
-import { unitResultText } from "@/lib/labels";
+import { tone, unitResultText } from "@/lib/labels";
+import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
 /** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
@@ -34,7 +35,12 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
             <ul className="earlier meta" aria-label="Tidligere kontroller">
               {earlier.map((i, k) => (
                 <li key={k}>
-                  {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
+                  <span className={`t-${tone(i.result)} bg-transparent`}>
+                    <ResultGlyph code={i.result} size={16} />
+                  </span>
+                  <span>
+                    {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
+                  </span>
                 </li>
               ))}
             </ul>
