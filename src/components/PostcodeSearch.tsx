@@ -59,9 +59,13 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   };
 
   const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
+  // A town (or partial number) that matches nothing: before, pressing "Vis" did nothing at all.
+  const noMatch = index && q.trim() !== "" && !/^\d{4}$/.test(q.trim()) && suggestions.length === 0 && !chosen;
 
   return (
     <div className="grid gap-4">
+      {/* Form and quick picks share one 40rem cap, so the grid's right edge lines up with the button. */}
+      <div className="grid max-w-[40rem] gap-4">
       <form
         className="grid gap-2"
         role="search"
@@ -97,9 +101,18 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
       </form>
 
       {indexError && <LoadError kind={indexError} what="Postnumrene" />}
+      <noscript>
+        <p className="text-body">Søgningen kræver JavaScript. Uden JavaScript kan du åbne et af postnumrene nedenfor eller se alle kæder.</p>
+      </noscript>
       {notFound && !chosen && (
         <p className="text-body" data-testid="pc-notfound">
           Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.
+        </p>
+      )}
+      {noMatch && (
+        <p className="text-body" data-testid="pc-nomatch">
+          Ingen postnumre eller byer begynder med &ldquo;{q.trim()}&rdquo;. Skriv et postnummer med fire cifre eller begyndelsen af et bynavn,
+          fx &ldquo;Odense&rdquo;.
         </p>
       )}
       {suggestions.length > 0 && (
@@ -126,17 +139,27 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           <p className="text-small text-muted" id="largest-label">
             Postnumre med flest enheder:
           </p>
-          <ul className="grid grid-cols-2 gap-2 sm:max-w-[40rem] sm:grid-cols-3" aria-labelledby="largest-label">
+          <ul className="grid grid-cols-2 gap-2 sm:grid-cols-3" aria-labelledby="largest-label">
             {largest.map((p) => (
               <li key={p[0]}>
-                <button type="button" className="btn w-full justify-start bg-transparent px-3 text-small font-normal" onClick={() => choose(p)}>
+                {/* A real link to the postcode page (works without JS); with JS it opens the list here, as before. */}
+                <a
+                  href={`/postnummer/${p[0]}`}
+                  className="btn w-full justify-start bg-transparent px-3 text-small font-normal"
+                  onClick={(e) => {
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                    e.preventDefault();
+                    choose(p);
+                  }}
+                >
                   <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
-                </button>
+                </a>
               </li>
             ))}
           </ul>
         </div>
       )}
+      </div>
 
       {chosen && (
         <section aria-labelledby="pc-title" className="grid scroll-mt-2 gap-3" data-testid="pc-result">
