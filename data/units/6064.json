@@ -1,0 +1,11 @@
+{"shard":"6064","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6064"],"rows":[
+["6064","70942","PLEJEHJEMMET TOFTEGÅRDEN","Hovedgaden 28","Jordrup","29189897","DD.56.29.00",0,1,"2023-07-12",1,"2021-04-22",1,"2019-05-16",1,"2018-10-23","https://findsmiley.dk/70942"],
+["6064","131123","Egholt Stalddørssalg","Egholt Byvej 30","Jordrup","35556680","DD.56.10.99",0,1,"2020-03-06",1,"2018-06-01",1,"2016-10-31",1,"2016-03-14","https://findsmiley.dk/131123"],
+["6064","549629","Fynslundhallens cafeteria","Fynslundvej 104","Jordrup","25105850","DD.56.10.99",0,1,"2024-10-25",1,"2022-04-04",1,"2019-10-09",1,"2018-09-26","https://findsmiley.dk/549629"],
+["6064","985479","Prydlig","Lejrskovvej 61","Jordrup","36310499","DD.47.50.99",0,1,"2025-09-09",1,"2024-08-08",1,"2023-10-26",1,"2022-11-07","https://findsmiley.dk/985479"],
+["6064","1296273","Sandholm's Farm Shop","Fynslundvej 41","Jordrup","42627704","DD.47.10.99",0,1,"2023-06-16",null,null,null,null,null,null,"https://findsmiley.dk/1296273"],
+["6064","1341292","Kolding Gårdbryggeri","Fynslundvej 41A","Jordrup","42895784","DD.47.20.99",0,1,"2026-04-01",1,"2023-06-16",null,null,null,null,"https://findsmiley.dk/1341292"],
+["6064","1399271","Min Købmand Jordrup","Hovedgaden 43","Jordrup","44435578","DD.47.10.99",0,1,"2026-09-09",1,"2025-05-01",1,"2023-12-05",null,null,"https://findsmiley.dk/1399271"],
+["6064","1446023","Vognmand Bjarne Dam","Fynslundvej 86","Jordrup","42321257","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1446023"],
+["6064","1587272","CoffeeHeaven2022","Skovvejen 51","Jordrup","45866092","00.00.02.T",0,1,"2026-09-16",null,null,null,null,null,null,"https://findsmiley.dk/1587272"]
+]}

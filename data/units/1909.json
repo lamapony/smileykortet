@@ -1,0 +1,4 @@
+{"shard":"1909","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1909"],"rows":[
+["1909","112101","Elverhøj","Vodroffs Tværgade 5C","Frederiksberg C","82025014","DD.56.29.00",0,1,"2026-02-26",1,"2024-02-19",1,"2020-09-09",1,"2019-02-20","https://findsmiley.dk/112101"],
+["1909","113008","Stenurten","Vodroffs Tværgade 5C","Frederiksberg C","82025111","DD.56.29.00",0,1,"2022-09-09",1,"2018-03-14",1,"2017-02-21",1,"2016-02-19","https://findsmiley.dk/113008"]
+]}

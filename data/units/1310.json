@@ -1,0 +1,6 @@
+{"shard":"1310","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1310"],"rows":[
+["1310","672474","Cocoon Tea Artisans ApS","Fredericiagade 14","København K","38258591","DD.47.10.99",0,1,"2026-07-03",1,"2026-05-20",1,"2025-11-19",1,"2025-09-16","https://findsmiley.dk/672474"],
+["1310","788590","Botega Barlie","Fredericiagade 78","København K","40066365","DD.56.10.99",0,1,"2026-02-16",1,"2020-09-01",1,"2019-03-05",null,null,"https://findsmiley.dk/788590"],
+["1310","1115360","Gosserier Aps","Fredericiagade 57 st","København K","42615366","DD.47.10.99",0,1,"2021-11-11",null,null,null,null,null,null,"https://findsmiley.dk/1115360"],
+["1310","1428294","a57 ApS","Fredericiagade 57","København K","44123215","DD.10.71.20",0,1,"2026-07-01",1,"2025-12-18",1,"2024-05-13",null,null,"https://findsmiley.dk/1428294"]
+]}

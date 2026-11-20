@@ -1,0 +1,4 @@
+{"shard":"1714","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1714"],"rows":[
+["1714","1268541","KB3","Kødboderne 3","København V","33588844","DD.56.30.99",0,1,"2026-04-16",1,"2026-02-05",4,"2026-01-23",2,"2025-11-22","https://findsmiley.dk/1268541"],
+["1714","1515382","KB1","Kødboderne 1","København V","33588844","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1515382"]
+]}

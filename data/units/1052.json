@@ -1,0 +1,9 @@
+{"shard":"1052","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1052"],"rows":[
+["1052","117473","Pølsevogn v/Peter Christiansen","Kultorvet","København K","26104904","DD.56.10.99",0,1,"2018-04-24",1,"2017-07-17",1,"2016-08-23",1,"2014-04-11","https://findsmiley.dk/117473"],
+["1052","711008","CPH Cooking Class ApS","Herluf Trolles Gade 9 1","København K","38606913","DD.56.10.99",0,1,"2024-04-17",1,"2021-08-20",1,"2020-10-14",1,"2020-06-09","https://findsmiley.dk/711008"],
+["1052","1350474","Judie","Nyhavn 26","København K","44012014","DD.56.10.99",0,1,"2025-10-01",1,"2023-08-10",null,null,null,null,"https://findsmiley.dk/1350474"],
+["1052","1425481","VIVE - Herluf Trolles Gade 11 v/ISS Facility Services","Herluf Trolles Gade 11","København K","14406042","DD.56.10.99",0,1,"2026-08-20",1,"2026-05-22",1,"2024-05-15",null,null,"https://findsmiley.dk/1425481"],
+["1052","1453330","Vinsdulevant","Herluf Trolles Gade 5","København K","44773163","DD.47.10.99",0,1,"2024-10-07",null,null,null,null,null,null,"https://findsmiley.dk/1453330"],
+["1052","1473158","Gastrounika","Herluf Trolles Gade 23 st","København K","20100338","EE.46.30.99",0,1,"2026-06-23",1,"2025-08-26",1,"2024-08-30",1,"2023-08-28","https://findsmiley.dk/1473158"],
+["1052","1584472","VESTEY FOODS DENMARK A/S","Herluf Trolles Gade 4 2.","København K","21151092","EE.46.17.00",0,1,"2026-08-14",null,null,null,null,null,null,"https://findsmiley.dk/1584472"]
+]}

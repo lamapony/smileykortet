@@ -1,0 +1,12 @@
+{"shard":"1660","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1660"],"rows":[
+["1660","113017","Rundskuedagens Plejehjem Afdelingskøkkener 1-4 sal","Dannebrogsgade 44 1","København V","21452912","DD.56.10.99",0,1,"2023-11-22",1,"2018-08-02",1,"2018-02-26",1,"2017-11-28","https://findsmiley.dk/113017"],
+["1660","113260","Rundskuedagens Plejehjem Centralkøkken","Dannebrogsgade 44","København V","21452912","DE.56.20.00",0,1,"2026-10-13",1,"2026-01-20",1,"2025-10-07",1,"2025-07-08","https://findsmiley.dk/113260"],
+["1660","113892","Stjerneskibet Valde S/I","Dannebrogsgade 1","København V","63306118","DD.56.29.00",0,1,"2026-08-17",1,"2022-11-21",1,"2022-09-19",2,"2022-08-10","https://findsmiley.dk/113892"],
+["1660","546493","Riga","Dannebrogsgade 53","København V","35828680","DD.56.10.99",0,1,"2025-05-19",1,"2024-09-05",1,"2021-06-28",1,"2020-06-24","https://findsmiley.dk/546493"],
+["1660","711909","Moldovin","Dannebrogsgade 46C 4","København V","38570609","DD.47.10.99",0,1,"2019-12-12",null,null,null,null,null,null,"https://findsmiley.dk/711909"],
+["1660","770970","Duck and Cover","Dannebrogsgade 6 kl","København V","34726965","DD.56.30.99",0,1,"2026-04-16",2,"2026-02-13",1,"2020-09-30",1,"2019-11-27","https://findsmiley.dk/770970"],
+["1660","798024","The Reception","Dannebrogsgade 8","København V","38509527","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/798024"],
+["1660","964710","PerVino","Dannebrogsgade 14 2.","København V","40711465","DD.47.10.99",0,1,"2023-05-11",null,null,null,null,null,null,"https://findsmiley.dk/964710"],
+["1660","974891","Quench and Tickle ApS","Dannebrogsgade 2C st.","København V","41470054","EE.46.17.00",0,1,"2026-10-29",1,"2025-12-02",1,"2022-09-08",1,"2021-12-02","https://findsmiley.dk/974891"],
+["1660","1443011","Anneks","Dannebrogsgade 2C st","København V","34726965","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1443011"]
+]}

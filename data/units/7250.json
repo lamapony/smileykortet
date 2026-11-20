@@ -1,0 +1,19 @@
+{"shard":"7250","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7250"],"rows":[
+["7250","72972","Hejnsvig Plejehjem","Kirkevej 8 A","Hejnsvig","29189765","DD.56.29.00",0,1,"2026-04-14",1,"2023-07-10",1,"2021-06-30",1,"2020-02-12","https://findsmiley.dk/72972"],
+["7250","73134","Brugsen","Klodhøjvej 2","Hejnsvig","31243017","DD.47.10.99",0,1,"2023-11-29",1,"2023-04-14",1,"2019-01-22",1,"2018-04-11","https://findsmiley.dk/73134"],
+["7250","73807","Torben Pedersen","Rungborgvej 1","Hejnsvig","20271299","EE.49.41.00",0,1,"2017-11-17",null,null,null,null,null,null,"https://findsmiley.dk/73807"],
+["7250","74146","HEJNSVIG HOTEL","Bredgade 61","Hejnsvig","21483346","DD.56.10.99",0,1,"2025-05-02",1,"2018-12-14",1,"2016-10-04",1,"2015-10-23","https://findsmiley.dk/74146"],
+["7250","76846","Michael Frahm ApS","Rungborgvej 13","Hejnsvig","32155375","EE.49.41.00",0,1,"2016-11-11",null,null,null,null,null,null,"https://findsmiley.dk/76846"],
+["7250","554518","Hejnsvig Børnehave","Bakkevej 9","Hejnsvig","29189765","DD.56.29.00",0,1,"2026-04-14",1,"2023-07-03",1,"2019-03-19",1,"2018-09-12","https://findsmiley.dk/554518"],
+["7250","557278","VEST TECH ApS","Egebjerg Landevej 93","Hejnsvig","27956505","EE.46.40.99",0,1,"2019-11-25",1,"2015-01-19",null,null,null,null,"https://findsmiley.dk/557278"],
+["7250","717850","DONSLUND SPECIALTRANSPORT A/S","Langgade 19","Hejnsvig","13527172","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/717850"],
+["7250","778765","BELLA ITALIA","Bredgade 59","Hejnsvig","39670682","DD.56.10.99",0,1,"2026-09-24",1,"2025-03-06",1,"2019-01-22",1,"2018-03-13","https://findsmiley.dk/778765"],
+["7250","792929","DLG Hejnsvig","Østre Ringvej 14","Hejnsvig","24246930","EE.46.30.88",0,1,"2026-10-07",1,"2024-11-28",1,"2022-08-22",1,"2021-12-14","https://findsmiley.dk/792929"],
+["7250","941820","Hejnsvig forsamlingshus","Bredgade 55","Hejnsvig","30387031","DE.56.20.00",0,1,"2026-10-22",2,"2026-09-24",1,"2025-01-15",1,"2023-04-14","https://findsmiley.dk/941820"],
+["7250","948199","Jørgen Junker","Høstvej 5","Hejnsvig","36135441","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/948199"],
+["7250","977355","Brian Rasmussen","Skovhøjen 11","Hejnsvig","40254048","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/977355"],
+["7250","1116020","Jesper Højrup","Ribe Landevej 53","Hejnsvig","34300208","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1116020"],
+["7250","1459679","Plantage caféen","Billundvej 43","Hejnsvig","45101142","DD.56.10.99",0,1,"2026-04-14",1,"2025-03-06",null,null,null,null,"https://findsmiley.dk/1459679"],
+["7250","1464545","Hancock Depot ApS","Mejerivej 12","Hejnsvig","40874755","DD.47.10.99",0,1,"2025-07-15",2,"2025-01-15",null,null,null,null,"https://findsmiley.dk/1464545"],
+["7250","1584372","Ørnsbjerggaard","Billundvej 42","Hejnsvig","39256754","DD.47.10.99",0,1,"2026-07-28",null,null,null,null,null,null,"https://findsmiley.dk/1584372"]
+]}

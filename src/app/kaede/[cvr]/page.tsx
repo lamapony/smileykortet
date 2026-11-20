@@ -1,0 +1,91 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Page } from "@/components/Site";
+import { openGraph } from "@/lib/seo";
+import { Distribution } from "@/components/Distribution";
+import { IndustryTable } from "@/components/IndustryTable";
+import { SourceLine } from "@/components/SourceLine";
+import { UnitList } from "@/components/UnitList";
+import { chain, chainLabel, chains, unitsOfChain } from "@/lib/data";
+import { num } from "@/lib/format";
+import { isWholesaleOnly } from "@/lib/labels";
+import { PAGE_SIZE } from "@/lib/constants";
+import type { Unit } from "@/lib/types";
+
+export const dynamicParams = false;
+export const generateStaticParams = () => chains().map((c) => ({ cvr: c.cvr }));
+
+type Params = { params: Promise<{ cvr: string }> };
+
+export async function generateMetadata({ params }: Params): Promise<Metadata> {
+  const { cvr } = await params;
+  const c = chain(cvr);
+  if (!c) return {};
+  const title = `${chainLabel(c)} (CVR ${c.cvr}): kontrolresultater for ${num(c.units)} enheder`;
+  return {
+    title,
+    description: `Fødevarestyrelsens seneste kontrolresultater for alle ${num(c.units)} enheder under CVR ${c.cvr} (${chainLabel(c)}), samlet og fordelt på branche og postnummer.`,
+    alternates: { canonical: `/kaede/${c.cvr}` },
+    openGraph: openGraph(title, `/kaede/${c.cvr}`),
+  };
+}
+
+export default async function ChainPage({ params }: Params) {
+  const { cvr } = await params;
+  const c = chain(cvr);
+  if (!c) notFound();
+  const units = (unitsOfChain(cvr) as Unit[]).sort(
+    (a, b) => a.postcode.localeCompare(b.postcode) || a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id),
+  );
+  return (
+    <Page>
+      <header className="grid max-w-[44rem] gap-2">
+        <p className="text-small text-muted">
+          <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
+        </p>
+        <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
+        <p className="text-lead text-muted">
+          CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
+        </p>
+        <p className="text-small text-muted">
+          Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
+          Datasættet har ikke et kædenavn, kun CVR-nummeret.
+        </p>
+        <p>
+          <a href="#enheder" className="tap font-bold">
+            Find en enhed blandt de {num(c.units)}
+          </a>
+        </p>
+      </header>
+
+      <div className="chain-grid mt-8">
+          <section aria-labelledby="fordeling" className="grid content-start gap-3 [grid-area:dist]">
+            <h2 id="fordeling" className="text-title font-bold">
+              Seneste kontrolresultat
+            </h2>
+            <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} />
+            <SourceLine extra={`CVR ${c.cvr}`} />
+          </section>
+
+          {c.industries.length > 1 && (
+            <section aria-labelledby="brancher" className="grid content-start gap-3 [grid-area:ind]">
+              <h2 id="brancher" className="text-title font-bold">
+                Efter branche
+              </h2>
+              <IndustryTable rows={c.industries} caption={`${num(c.industries.length)} brancher under CVR ${c.cvr}`} />
+              <SourceLine extra={`CVR ${c.cvr}`} short />
+            </section>
+          )}
+
+        <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3 [grid-area:units]">
+          <h2 id="enheder-titel" className="text-title font-bold">
+            Alle enheder, efter postnummer
+          </h2>
+          <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
+          <SourceLine extra={`CVR ${c.cvr}`} short />
+        </section>
+      </div>
+    </Page>
+  );
+}

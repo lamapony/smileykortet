@@ -1,0 +1,4 @@
+{"shard":"1357","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1357"],"rows":[
+["1357","1279608","Prego Deli","Øster Søgade 32","København K","43516604","DD.47.20.99",0,1,"2026-09-07",1,"2026-01-26",2,"2025-11-28",2,"2025-10-15","https://findsmiley.dk/1279608"],
+["1357","1461658","MA-DE Manufacturing & Design ApS","Øster Søgade 22","København K","37609366","EE.46.40.99",0,1,"2026-10-06",1,"2025-01-24",null,null,null,null,"https://findsmiley.dk/1461658"]
+]}

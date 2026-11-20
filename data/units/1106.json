@@ -1,0 +1,5 @@
+{"shard":"1106","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1106"],"rows":[
+["1106","635691","Kinyobi","Antonigade 2 st.","København K","37255181","DD.56.10.99",0,1,"2025-12-01",1,"2023-10-23",1,"2022-08-15",1,"2020-09-29","https://findsmiley.dk/635691"],
+["1106","635693","The Market Italian","Antonigade 8 st","København K","37255289","DD.56.10.99",0,1,"2026-03-13",1,"2024-02-21",1,"2021-08-23",1,"2018-02-02","https://findsmiley.dk/635693"],
+["1106","658334","Kaf' Bar 9","Antonigade 9 kl","København K","37792667","DD.56.10.99",0,1,"2023-01-16",1,"2022-02-14",1,"2021-08-16",1,"2019-12-10","https://findsmiley.dk/658334"]
+]}

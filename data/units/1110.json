@@ -1,0 +1,10 @@
+{"shard":"1110","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1110"],"rows":[
+["1110","113502","CAFE DET ELEKTRISKE HJØRNE","Store Regnegade 12","København K","59341316","DD.56.10.99",0,1,"2026-05-20",1,"2025-01-22",1,"2024-09-09",2,"2024-08-30","https://findsmiley.dk/113502"],
+["1110","119134","Basement Bar ApS","Store Regnegade 26B kld","København K","29838925","DD.56.30.99",0,1,"2026-04-29",1,"2025-12-10",4,"2025-10-01",1,"2025-06-11","https://findsmiley.dk/119134"],
+["1110","737259","Børnehuset ved Kongens Have","Store Regnegade 2 1","København K","64115219","DD.56.29.00",0,1,"2026-11-02",1,"2025-11-25",1,"2024-08-20",1,"2024-04-15","https://findsmiley.dk/737259"],
+["1110","945780","Cafe Dan Turell","Store Regnegade 3","København K","40786120","DD.56.10.99",0,1,"2024-02-09",1,"2023-11-15",1,"2021-05-07",1,"2020-07-21","https://findsmiley.dk/945780"],
+["1110","955224","The Sparkling Grape Company ApS","Store Regnegade 3","København K","41592656","DE.46.39.99",0,1,"2021-05-05",null,null,null,null,null,null,"https://findsmiley.dk/955224"],
+["1110","1361181","JAZZHUS MONTMARTRE ApS Køkken","Store Regnegade 19A","København K","32667716","DD.56.10.99",0,1,"2026-02-12",2,"2025-12-17",1,"2024-12-12",1,"2024-02-09","https://findsmiley.dk/1361181"],
+["1110","1481804","Bar Tatti ApS","Store Regnegade 24","København K","45559467","DD.56.10.99",0,1,"2025-09-25",null,null,null,null,null,null,"https://findsmiley.dk/1481804"],
+["1110","1483326","Velour Cocktailbar","Store Regnegade 26A st","København K","45396932","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1483326"]
+]}

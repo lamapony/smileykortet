@@ -1,0 +1,5 @@
+{"shard":"1555","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1555"],"rows":[
+["1555","719362","The Storm Inn","Stormgade 20 st","København V","38672746","DD.56.10.99",0,1,"2023-11-01",1,"2020-10-02",null,null,null,null,"https://findsmiley.dk/719362"],
+["1555","1248802","Café Spirrevippen","Stormgade 18","København V","43364936","DD.56.30.99",0,1,"2023-11-15",1,"2022-09-02",null,null,null,null,"https://findsmiley.dk/1248802"],
+["1555","1516742","Level Up Creatine ApS","Stormgade 35","København V","46220218","EE.46.17.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1516742"]
+]}

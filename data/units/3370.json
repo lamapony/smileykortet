@@ -1,0 +1,12 @@
+{"shard":"3370","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3370"],"rows":[
+["3370","93734","Børnehuset Melby","Melbyvej 150","Melby","29188416","DD.56.29.00",0,1,"2026-10-01",1,"2025-06-23",1,"2024-06-06",1,"2019-02-18","https://findsmiley.dk/93734"],
+["3370","511086","Solhjem Plejecenter Afsnit Solsikken","Solhjemsvej 7 1","Melby","29188416","DD.56.29.00",0,1,"2026-10-01",1,"2025-06-23",1,"2022-05-06",1,"2019-02-18","https://findsmiley.dk/511086"],
+["3370","511088","Solhjem Plejecenter Afsnit Orkideen","Solhjemsvej 7 st.","Melby","29188416","DD.56.29.00",0,1,"2026-10-01",1,"2025-06-23",1,"2024-10-25",1,"2021-05-28","https://findsmiley.dk/511088"],
+["3370","754467","Torndal Vinlager","Torndalsvej 2","Melby","39034255","DD.47.10.99",0,1,"2018-10-18",null,null,null,null,null,null,"https://findsmiley.dk/754467"],
+["3370","757077","Bofællesskabet Reinsholmgård","Melbyvej 63","Melby","38288563","DD.56.29.00",0,1,"2026-10-30",1,"2023-07-20",1,"2020-02-18",1,"2019-10-18","https://findsmiley.dk/757077"],
+["3370","943950","Melby-Liseleje IF","Tollerupvej 27B","Melby","18788918","DD.56.10.99",0,1,"2022-12-01",1,"2021-11-08",1,"2020-08-18",1,"2019-10-21","https://findsmiley.dk/943950"],
+["3370","953253","Sund Livsstil ved Maja Bendtsen","Anna Borgsvej 17","Melby",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/953253"],
+["3370","1240051","Liseleje camping","Lindebjergvej 13","Melby","42708291","DD.47.10.99",0,1,"2023-07-19",1,"2022-07-06",null,null,null,null,"https://findsmiley.dk/1240051"],
+["3370","1344658","Pétillant Vinimport","Rævebakkevej 18","Melby","14332901","EE.46.30.88",0,1,"2026-03-11",1,"2025-06-25",1,"2024-09-03",1,"2023-12-12","https://findsmiley.dk/1344658"],
+["3370","1506468","Melby Skole","Melbyvej 134B","Melby","29188416","DD.56.29.00",0,1,"2025-11-14",null,null,null,null,null,null,"https://findsmiley.dk/1506468"]
+]}

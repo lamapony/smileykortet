@@ -1,0 +1,12 @@
+{"shard":"9293","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9293"],"rows":[
+["9293","22725","Lykkesminde Kongerslev Plejecenter og Hjemmeplejekontor","Jernbanegade 11","Kongerslev","29189420","DD.56.29.00",0,1,"2023-09-14",1,"2023-07-27",2,"2023-07-05",1,"2022-10-04","https://findsmiley.dk/22725"],
+["9293","23018","Kongerslev Skole - Skolebod","Kongensgade 4","Kongerslev","29189420","DD.56.29.00",0,1,"2026-06-16",1,"2019-02-26",1,"2018-03-06",1,"2017-03-23","https://findsmiley.dk/23018"],
+["9293","23962","KONGERSLEV KRO APS","Danmarksgade 22","Kongerslev","11569803","DD.56.10.99",0,1,"2026-10-20",1,"2025-06-12",1,"2022-10-04",1,"2021-06-30","https://findsmiley.dk/23962"],
+["9293","24486","Brugsen Kongerslev Dagligvarer","Danmarksgade 21","Kongerslev","52075114","DD.47.10.99",0,1,"2025-02-19",1,"2024-10-10",1,"2024-03-11",1,"2022-10-04","https://findsmiley.dk/24486"],
+["9293","26049","Brugsen Slagter","Danmarksgade 21","Kongerslev","52075114","DD.47.22.00",0,1,"2025-03-21",1,"2024-10-10",1,"2024-02-15",1,"2023-07-27","https://findsmiley.dk/26049"],
+["9293","988342","Madmor v/Charlotte Bøgh Raal","Idrætsvej 3","Kongerslev","41525762","DD.56.10.99",0,1,"2026-06-16",1,"2024-10-03",1,"2023-07-05",1,"2022-10-04","https://findsmiley.dk/988342"],
+["9293","1357944","Kongerslev Pizza & Kebab House","N.P. Gravesensvej 14","Kongerslev","41343885","DD.56.10.99",0,1,"2026-07-17",1,"2025-08-05",2,"2025-06-24",1,"2024-10-10","https://findsmiley.dk/1357944"],
+["9293","1415866","Guldhammer","Baggesdamvej 5","Kongerslev",null,"DD.47.22.00",0,1,"2024-04-05",null,null,null,null,null,null,"https://findsmiley.dk/1415866"],
+["9293","1491976","Børnehaven Kongerslev Hurlumhejhus","Kongensgade 2","Kongerslev","29189420","DD.56.29.00",0,1,"2025-10-15",null,null,null,null,null,null,"https://findsmiley.dk/1491976"],
+["9293","1519007","Madvognen","Kongensgade 43","Kongerslev","43979590","DD.56.10.99",0,1,"2026-07-17",1,"2026-05-08",null,null,null,null,"https://findsmiley.dk/1519007"]
+]}

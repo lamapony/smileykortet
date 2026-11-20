@@ -1,0 +1,9 @@
+{"shard":"4261","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4261"],"rows":[
+["4261","84867","Brugsen","Lodsvej 1","Dalmose","42750328","DD.47.10.99",0,1,"2024-02-02",1,"2023-06-08",1,"2020-06-04",1,"2019-04-08","https://findsmiley.dk/84867"],
+["4261","85826","Cafe Time Out Dalmose Idræts- & Kulturcenter","Stationsvej 53","Dalmose","58228613","DD.56.10.99",0,1,"2026-10-09",2,"2026-09-23",1,"2023-12-08",1,"2022-10-07","https://findsmiley.dk/85826"],
+["4261","698988","Madservice Hashøj","Atkærvænget 27 D","Dalmose","29188505","DE.56.20.00",0,1,"2026-01-15",1,"2025-09-11",1,"2025-05-07",1,"2025-02-06","https://findsmiley.dk/698988"],
+["4261","789371","Danish Agro Dalmose","Lodsvej 10","Dalmose","59789317","EE.46.30.88",0,2,"2026-09-25",1,"2026-08-07",1,"2026-03-17",1,"2026-02-09","https://findsmiley.dk/789371"],
+["4261","1431386","Villumsen vin & viden","Næstved Landevej 408","Dalmose","42975818","DD.47.10.99",0,1,"2024-05-27",null,null,null,null,null,null,"https://findsmiley.dk/1431386"],
+["4261","1480677","Dalmose pizza","Hovedgaden 43A","Dalmose","42738425","DD.56.10.99",0,1,"2026-09-23",1,"2025-07-10",2,"2025-07-02",null,null,"https://findsmiley.dk/1480677"],
+["4261","1492969","DALMOSE VOGNMANDSFORRETNING APS","Lundsgårdsvej 5","Dalmose","14376941","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1492969"]
+]}

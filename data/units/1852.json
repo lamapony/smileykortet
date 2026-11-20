@@ -1,0 +1,4 @@
+{"shard":"1852","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1852"],"rows":[
+["1852","734132","DET GULE HUS","Amicisvej 9","Frederiksberg C","11259979","DD.56.29.00",0,1,"2024-08-19",1,"2023-11-28",1,"2020-02-12",1,"2019-07-03","https://findsmiley.dk/734132"],
+["1852","1477615","La Posata 2","Amicisvej 20","Frederiksberg C","43043668","DD.56.10.99",0,1,"2026-10-27",1,"2025-04-03",null,null,null,null,"https://findsmiley.dk/1477615"]
+]}

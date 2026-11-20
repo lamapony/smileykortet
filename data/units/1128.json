@@ -1,0 +1,4 @@
+{"shard":"1128","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1128"],"rows":[
+["1128","128447","7th Heaven","Hausergade 34","København K","25281225","DD.56.30.99",0,1,"2018-06-14",1,"2016-12-21",null,null,null,null,"https://findsmiley.dk/128447"],
+["1128","1459070","Restaurant 1899","Hausergade 38","København K","45105849","DD.56.10.99",0,1,"2026-04-22",2,"2026-03-31",1,"2025-06-03",2,"2025-05-26","https://findsmiley.dk/1459070"]
+]}

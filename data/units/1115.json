@@ -1,0 +1,5 @@
+{"shard":"1115","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1115"],"rows":[
+["1115","113043","Bobi Bar","Klareboderne 14","København K","27989136","DD.56.30.99",0,1,"2019-12-04",null,null,null,null,null,null,"https://findsmiley.dk/113043"],
+["1115","1350764","Perbacco Ristorante","Klareboderne 6","København K","43938061","DD.56.10.99",0,1,"2026-09-30",1,"2025-12-18",1,"2024-05-02",1,"2023-09-12","https://findsmiley.dk/1350764"],
+["1115","1399745","Gastro Kantiner ApS - Gyldendal","Klareboderne 3","København K","40943609","DD.56.10.99",1,1,"2026-08-14",1,"2025-11-25",2,"2025-09-26",1,"2024-06-18","https://findsmiley.dk/1399745"]
+]}

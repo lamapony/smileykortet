@@ -1,0 +1,5 @@
+{"shard":"1724","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1724"],"rows":[
+["1724","114857","Klatretræet på Vesterbro","Estlandsgade 4 1","København V","64942212","DD.56.29.00",0,1,"2026-04-22",1,"2025-11-06",1,"2024-02-12",1,"2023-06-08","https://findsmiley.dk/114857"],
+["1724","1356862","Basisdagplejen Søhesten","Estlandsgade 4 St","København V","64942212","DD.56.29.00",0,1,"2026-07-02",1,"2025-10-03",1,"2024-12-02",1,"2024-02-09","https://findsmiley.dk/1356862"],
+["1724","1603515","Høtoft - butik","Estlandsgade 20","København V","38671782","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603515"]
+]}

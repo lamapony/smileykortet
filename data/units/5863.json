@@ -1,0 +1,12 @@
+{"shard":"5863","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5863"],"rows":[
+["5863","79711","SuperBrugsen Dagligvarer","Lundsbjergvej 2","Ferritslev Fyn","49931816","DD.47.10.99",0,1,"2025-10-03",1,"2022-08-03",1,"2021-02-05",1,"2020-09-15","https://findsmiley.dk/79711"],
+["5863","79731","SuperBrugsen Slagter/delikatesse","Lundsbjergvej 2","Ferritslev Fyn","49931816","DD.47.22.00",0,1,"2026-02-17",1,"2025-04-30",1,"2024-08-06",1,"2023-04-27","https://findsmiley.dk/79731"],
+["5863","80568","Ferritslev Is og Pølse Kiosk","Lundsbjergvej 1","Ferritslev Fyn","25008979","DD.56.10.99",0,1,"2026-08-18",2,"2026-06-25",2,"2026-06-11",1,"2025-05-06","https://findsmiley.dk/80568"],
+["5863","533380","365discount Ferritslev Butik 837","Ørbækvej 920 - 926","Ferritslev Fyn","11517498","DD.47.10.99",0,1,"2026-02-10",1,"2025-09-09",1,"2020-03-03",1,"2018-01-15","https://findsmiley.dk/533380"],
+["5863","699776","DK Transportbånd ApS","Ørbækvej 893B","Ferritslev Fyn","31050081","EB.20.16.99",0,1,"2026-09-21",1,"2025-05-13",1,"2024-02-22",1,"2022-06-22","https://findsmiley.dk/699776"],
+["5863","927326","Udlejning-Fyn","Ørbækvej 840","Ferritslev Fyn","31469589","DD.56.10.99",0,1,"2025-03-03",2,"2025-02-07",1,"2024-02-02",1,"2022-12-01","https://findsmiley.dk/927326"],
+["5863","1387051","Mandala ApS","Fasanvej 31B","Ferritslev Fyn","37067059","EB.10.30.99",0,2,"2026-11-03",1,"2025-09-16",1,"2025-05-05",1,"2025-03-10","https://findsmiley.dk/1387051"],
+["5863","1507469","Pachamama","Fasanvej 31B","Ferritslev Fyn","45923010","DD.47.10.99",0,1,"2026-10-02",1,"2025-11-24",null,null,null,null,"https://findsmiley.dk/1507469"],
+["5863","1513012","Mad, Måltider & Ernæring, køkken Åhaven","Ådalen 3","Ferritslev Fyn","29188645","DD.56.29.00",0,1,"2026-01-15",null,null,null,null,null,null,"https://findsmiley.dk/1513012"],
+["5863","1603513","Ferritslev Pizza og Grill","Ørbækvej 930A","Ferritslev Fyn","46816641","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603513"]
+]}

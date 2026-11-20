@@ -1,0 +1,7 @@
+{"shard":"1070","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1070"],"rows":[
+["1070","733019","Kong Hans Kælder","Vingårdstræde 6","København K","39125943","DD.56.10.99",0,1,"2026-11-12",1,"2025-10-22",1,"2021-10-19",1,"2018-01-15","https://findsmiley.dk/733019"],
+["1070","909831","Cholon by Lâm Lê","Vingårdstræde 21","København K","40232990","DD.56.10.99",0,1,"2026-09-15",1,"2025-11-05",1,"2024-06-26",1,"2024-02-29","https://findsmiley.dk/909831"],
+["1070","992348","Segall's","Vingårdstræde 17","København K","42411140","DD.56.10.99",0,1,"2026-03-30",1,"2025-11-11",2,"2025-10-22",1,"2024-11-22","https://findsmiley.dk/992348"],
+["1070","1343020","Coffee Industry Sweden Magasin","Vingårdstræde 8","København K","43841548","DD.56.10.99",0,1,"2023-06-30",null,null,null,null,null,null,"https://findsmiley.dk/1343020"],
+["1070","1520326","Green&Yellow","Vingårdstræde 8","København K","43841548","DD.56.10.99",0,1,"2026-10-08",4,"2026-09-02",4,"2026-06-10",2,"2026-05-12","https://findsmiley.dk/1520326"]
+]}

@@ -1,0 +1,8 @@
+{"shard":"4245","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4245"],"rows":[
+["4245","88047","LetKøb","Omø Fyrvej 13","Omø","44243717","DD.47.10.99",0,1,"2025-07-03",1,"2024-11-08",1,"2023-07-12",1,"2022-07-13","https://findsmiley.dk/88047"],
+["4245","559105","OMØ TANG F.M.B.A.","Omø Havnevej 105B","Omø","36481269","EB.10.30.99",0,1,"2026-06-01",1,"2025-08-28",1,"2024-11-18",1,"2021-06-16","https://findsmiley.dk/559105"],
+["4245","985635","Omø bryghus ApS","Langeklinten 10","Omø","40805346","DD.47.20.99",0,1,"2026-05-26",2,"2026-04-14",1,"2022-12-09",1,"2021-06-18","https://findsmiley.dk/985635"],
+["4245","1475575","Omø Hos Marlene","Omø Havnevej 95","Omø","42588245","DD.56.10.99",0,1,"2026-05-26",1,"2025-07-03",null,null,null,null,"https://findsmiley.dk/1475575"],
+["4245","1477316","Omø Badehotel","Søvej 2","Omø","43587196","DD.56.10.99",0,1,"2025-07-10",null,null,null,null,null,null,"https://findsmiley.dk/1477316"],
+["4245","1523451","Fisk","Omø Havnevej 107","Omø","46302311","DD.47.23.00",0,1,"2026-08-07",null,null,null,null,null,null,"https://findsmiley.dk/1523451"]
+]}

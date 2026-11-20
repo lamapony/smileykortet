@@ -1,0 +1,8 @@
+{"shard":"6535","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6535"],"rows":[
+["6535","77401","Arla Foods Amba Branderup Mejeri","Engdraget 4","Branderup J","25313763","EB.10.50.00",0,1,"2026-11-11",1,"2026-08-25",1,"2026-05-08",1,"2025-11-04","https://findsmiley.dk/77401"],
+["6535","125091","Børnehuset Udeliv","Tingvej 3","Branderup J","32190790","DD.56.29.00",0,1,"2023-01-06",1,"2019-10-02",1,"2019-01-28",1,"2018-01-11","https://findsmiley.dk/125091"],
+["6535","745862","Lautrupsminde Vin","Bovlund Bjergvej 32","Branderup J","28712227","DD.47.10.99",0,1,"2020-10-09",1,"2019-12-05",1,"2018-09-11",null,null,"https://findsmiley.dk/745862"],
+["6535","794063","Roland Hahn ApS","Bålsted Mosevej 5","Branderup J","40244697","EE.49.41.00",0,1,"2023-10-02",1,"2023-09-19",1,"2023-02-23",1,"2022-10-17","https://findsmiley.dk/794063"],
+["6535","1490529","Helle Poulsen","Roostvej 21","Branderup J","37902128","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1490529"],
+["6535","1578521","Ott Transport ApS","Smedegade 23","Branderup J","44670313","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1578521"]
+]}

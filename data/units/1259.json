@@ -1,0 +1,16 @@
+{"shard":"1259","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1259"],"rows":[
+["1259","112241","Københavns By og Havn Kantine","Nordre Toldbod 7","København K","30823702","DD.56.10.99",1,1,"2024-04-11",1,"2023-12-15",2,"2023-11-28",1,"2021-04-08","https://findsmiley.dk/112241"],
+["1259","117954","Hammers A/S","Nordre Toldbod 19","København K","25348133","EE.46.17.00",0,1,"2026-03-30",1,"2025-12-08",1,"2024-11-13",1,"2023-11-29","https://findsmiley.dk/117954"],
+["1259","636684","Løgismose Vin & Delikatesser Kontor","Nordre Toldbod 16","København K","21924679","EE.46.17.00",0,1,"2026-09-23",1,"2026-03-23",2,"2026-01-26",1,"2025-10-14","https://findsmiley.dk/636684"],
+["1259","636687","Løgismose Vin og Delikatesser Køkken og Delikatesse","Nordre Toldbod 16","København K","21924679","DD.56.10.99",0,1,"2026-05-27",2,"2026-05-21",1,"2024-04-26",1,"2023-06-27","https://findsmiley.dk/636687"],
+["1259","803206","HC PACKAGING EUROPE APS","Nordre Toldbod 19","København K","40002529","EE.46.40.99",0,1,"2025-12-08",1,"2024-11-13",1,"2023-05-12",1,"2022-12-12","https://findsmiley.dk/803206"],
+["1259","985649","Projekt Raw ApS","Nordre Toldbod 18","København K","42114391","DD.56.10.99",0,1,"2025-10-31",1,"2024-10-11",1,"2023-03-16",1,"2021-05-25","https://findsmiley.dk/985649"],
+["1259","988804","Seaside Toldboden","Nordre Toldbod 18-24","København K","35658106","DD.56.10.99",0,1,"2025-10-31",1,"2024-10-11",1,"2023-04-24",1,"2023-01-26","https://findsmiley.dk/988804"],
+["1259","989201","Prepkøkken Toldboden","Nordre Toldbod 18","København K","26151821","DD.56.30.99",0,1,"2021-05-25",null,null,null,null,null,null,"https://findsmiley.dk/989201"],
+["1259","1217144","Dang Dang Asian Flavours ApS","Nordre Toldbod 18","København K","36412410","DD.56.10.99",0,1,"2024-10-14",1,"2023-04-24",1,"2022-03-22",null,null,"https://findsmiley.dk/1217144"],
+["1259","1217242","Terminalen kaffebar - Seaside Toldboden","Nordre Toldbod 18-24","København K","35658106","DD.56.30.99",0,1,"2022-03-22",null,null,null,null,null,null,"https://findsmiley.dk/1217242"],
+["1259","1274043","The Cookie Aisle","Nordre Toldbod 20 st.","København K","42779547","DD.10.71.20",0,1,"2023-01-26",null,null,null,null,null,null,"https://findsmiley.dk/1274043"],
+["1259","1342643","Ocean Bar Aps","Nordre Toldbod 18","København K","41215976","DD.56.10.99",0,1,"2024-10-14",1,"2023-06-27",null,null,null,null,"https://findsmiley.dk/1342643"],
+["1259","1493781","Patagonia Grill","Nordre Toldbod 18","København K","45444570","DD.56.10.99",0,1,"2025-10-09",null,null,null,null,null,null,"https://findsmiley.dk/1493781"],
+["1259","1503134","Nonna regina","Nordre Toldbod 18","København K","45630722","DD.56.10.99",0,1,"2026-07-28",1,"2025-10-30",null,null,null,null,"https://findsmiley.dk/1503134"]
+]}

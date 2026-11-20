@@ -1,0 +1,12 @@
+{"shard":"1415","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1415"],"rows":[
+["1415","111306","Oven Vande Café","Overgaden Oven Vandet 44","København K","29818193","DD.56.10.99",0,1,"2025-01-27",1,"2024-05-28",1,"2023-01-12",1,"2022-06-07","https://findsmiley.dk/111306"],
+["1415","119673","Sofiegårdens Vuggestue","Overgaden Oven Vandet 32B","København K","38136410","DD.56.29.00",0,1,"2026-09-15",1,"2025-11-24",1,"2024-04-22",1,"2023-03-23","https://findsmiley.dk/119673"],
+["1415","527332","SK København ApS Sofiekælderen","Overgaden Oven Vandet 32","København K","35141677","DD.56.10.99",0,1,"2026-09-15",1,"2025-07-03",1,"2023-11-17",1,"2021-06-08","https://findsmiley.dk/527332"],
+["1415","560648","Parterre","Overgaden Oven Vandet 90","København K","33747640","DD.56.10.99",0,1,"2026-09-15",1,"2025-12-10",1,"2024-10-11",1,"2024-07-22","https://findsmiley.dk/560648"],
+["1415","766082","Confecture Copenhagen","Overgaden Oven Vandet 40A","København K","39596016","DD.47.20.99",0,1,"2025-12-10",2,"2025-11-25",1,"2024-11-01",1,"2023-11-13","https://findsmiley.dk/766082"],
+["1415","930922","Kanalhuset ApS","Overgaden Oven Vandet 62A","København K","40967729","DD.56.10.99",0,1,"2026-09-30",1,"2026-01-26",1,"2024-08-15",1,"2023-12-07","https://findsmiley.dk/930922"],
+["1415","1343619","Kirkens Korshær Fedtekælderen","Overgaden Oven Vandet 6A","København K","41746661","DD.56.10.99",0,1,"2026-03-19",2,"2026-01-26",1,"2024-06-17",1,"2023-10-10","https://findsmiley.dk/1343619"],
+["1415","1408842","Simply Grapes ApS","Overgaden Oven Vandet 90 kl.","København K","41744391","DE.46.39.99",0,1,"2026-03-30",1,"2025-05-07",1,"2024-01-19",null,null,"https://findsmiley.dk/1408842"],
+["1415","1459993","Mamaka","Overgaden Oven Vandet 2A kl","København K","42056308","DD.47.10.99",0,1,"2025-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1459993"],
+["1415","1513046","Kanal Bodega","Overgaden Oven Vandet 36","København K","46096339","DD.56.30.99",0,1,"2026-01-26",null,null,null,null,null,null,"https://findsmiley.dk/1513046"]
+]}

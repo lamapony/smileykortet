@@ -1,0 +1,18 @@
+{"shard":"9382","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9382"],"rows":[
+["9382","19958","Byens Pizza v/Salatin Kilic","Tylstrupvej 37","Tylstrup","31352096","DD.56.10.99",0,1,"2026-09-10",1,"2025-08-04",2,"2025-06-03",2,"2025-03-31","https://findsmiley.dk/19958"],
+["9382","22317","Vrå Slots Restaurant","Gammel Vråvej 66","Tylstrup","12712685","DD.56.10.99",0,1,"2024-07-18",1,"2022-04-21",1,"2020-03-11",1,"2019-11-13","https://findsmiley.dk/22317"],
+["9382","25333","Brugsen","Klitgårdsvej 17","Tylstrup","42287318","DD.47.10.99",0,1,"2024-02-26",1,"2023-01-09",1,"2021-06-07",1,"2019-08-16","https://findsmiley.dk/25333"],
+["9382","25519","Solgården Boenheden - Stuen","Luneborgvej 16","Tylstrup","29189420","DD.56.29.00",0,1,"2026-07-28",1,"2026-03-03",4,"2026-01-09",1,"2024-08-02","https://findsmiley.dk/25519"],
+["9382","25600","Solgården Boenheden - 1. sal","Luneborgvej 16","Tylstrup","29189420","DD.56.29.00",0,1,"2026-01-09",1,"2024-11-19",1,"2024-08-02",1,"2024-04-16","https://findsmiley.dk/25600"],
+["9382","659224","SALIXIN A/S","Gammel Vråvej 31","Tylstrup","33776748","EB.10.30.99",0,1,"2026-02-06",1,"2025-10-10",1,"2024-06-06",1,"2024-04-22","https://findsmiley.dk/659224"],
+["9382","673023","Tylstrup Hallens Cafeteria","Vestergårdsgade 10","Tylstrup","21099384","DD.56.10.99",0,1,"2024-09-13",1,"2024-06-24",2,"2024-05-08",1,"2023-12-11","https://findsmiley.dk/673023"],
+["9382","711874","E&I Team","Hedensvej 7","Tylstrup","36137886","EE.49.41.00",0,1,"2022-10-31",1,"2021-09-21",null,null,null,null,"https://findsmiley.dk/711874"],
+["9382","932644","Restaurant og Motel Tylstrup Kro K/S","Tylstrupvej 36","Tylstrup","41140534","DD.56.10.99",0,1,"2026-09-10",1,"2025-08-21",1,"2024-11-19",1,"2024-09-13","https://findsmiley.dk/932644"],
+["9382","1353242","Memsa ApS","Tylstrupvej 12","Tylstrup","43681605","EE.46.40.99",0,1,"2024-12-02",1,"2023-11-03",null,null,null,null,"https://findsmiley.dk/1353242"],
+["9382","1440572","Frugt Mejeriet","Luneborgvej 272","Tylstrup","33916388","DD.47.10.99",0,1,"2025-08-19",2,"2025-08-06",1,"2024-08-30",null,null,"https://findsmiley.dk/1440572"],
+["9382","1503317","Kvisthuset","Luneborgvej 73","Tylstrup","25198174","DD.56.30.99",0,1,"2025-11-05",2,"2025-10-06",null,null,null,null,"https://findsmiley.dk/1503317"],
+["9382","1506761","Altiden Luneborg","Luneborgvej 310A","Tylstrup","27591507","DD.56.29.00",0,1,"2026-01-20",2,"2025-11-18",null,null,null,null,"https://findsmiley.dk/1506761"],
+["9382","1520902","Holmberg Handel ApS","Luneborgvej 78","Tylstrup","34714010","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1520902"],
+["9382","1523667","Street Food Piraterne","Gammel Skolevej 5","Tylstrup","42122351","DD.56.10.99",0,1,"2026-07-02",2,"2026-05-01",null,null,null,null,"https://findsmiley.dk/1523667"],
+["9382","1523912","Smovseriet ApS","Luneborgvej 69","Tylstrup","46328841","DD.56.10.99",0,1,"2026-07-10",null,null,null,null,null,null,"https://findsmiley.dk/1523912"]
+]}

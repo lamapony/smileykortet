@@ -1,0 +1,6 @@
+{"shard":"1368","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1368"],"rows":[
+["1368","112360","Turesen V/Mikkel Thorup","Turesensgade 6 st","København K","25371933","DD.56.10.99",0,1,"2026-05-21",1,"2025-01-21",2,"2024-11-06",1,"2023-08-31","https://findsmiley.dk/112360"],
+["1368","113995","Cafe Globen ApS","Turesensgade 2B","København K","28299346","DD.56.30.99",0,1,"2018-10-11",null,null,null,null,null,null,"https://findsmiley.dk/113995"],
+["1368","1432563","Lamfuz Kitchen","Turesensgade 6","København K","40706364","DD.56.10.99",0,1,"2026-06-15",1,"2025-10-27",1,"2024-09-27",null,null,"https://findsmiley.dk/1432563"],
+["1368","1464115","Foreningen Hugs & Food","Turesensgade 21 kl","København K","45163555","DD.56.10.99",0,1,"2026-05-21",1,"2025-02-19",null,null,null,null,"https://findsmiley.dk/1464115"]
+]}

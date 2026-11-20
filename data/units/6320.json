@@ -1,0 +1,9 @@
+{"shard":"6320","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6320"],"rows":[
+["6320","77255","AFLASTNINGSHJEMMET RENDBJERG","Rendbjergvej 9","Egernsund","24193195","DD.56.29.00",0,1,"2025-09-24",1,"2024-06-19",1,"2022-01-25",1,"2019-05-02","https://findsmiley.dk/77255"],
+["6320","79518","Esbjerg Kommunes Feriekoloni","Rendbjergvej 12","Egernsund","29189803","DD.56.29.00",0,1,"2023-07-07",1,"2020-07-10",1,"2019-10-07",1,"2019-05-02","https://findsmiley.dk/79518"],
+["6320","122873","Træfpunkt","Havnevej 1","Egernsund","33110502","DD.56.10.99",0,1,"2026-03-18",1,"2022-04-27",1,"2021-12-15",1,"2021-09-21","https://findsmiley.dk/122873"],
+["6320","763448","Sydslesvighjemmet Rendbjerg v/Dansk Skoleforening for Sydslesvig","Rendbjergvej 4","Egernsund","23309114","DD.56.29.00",0,1,"2025-09-24",1,"2022-08-15",1,"2019-06-04",1,"2018-09-27","https://findsmiley.dk/763448"],
+["6320","945292","Børnehuset Egernsund","Skovgade 13","Egernsund","29189773","DD.56.29.00",0,1,"2024-06-19",1,"2023-02-17",1,"2022-04-27",1,"2020-09-24","https://findsmiley.dk/945292"],
+["6320","1462862","Lars Justesen Transport ApS","Reefslagervænget 16","Egernsund","44761807","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1462862"],
+["6320","1480553","Værftet - Anker´s Restaurant","Marinavej 1","Egernsund","45367649","DD.56.10.99",0,1,"2026-10-29",4,"2026-08-05",1,"2026-04-23",1,"2025-10-16","https://findsmiley.dk/1480553"]
+]}

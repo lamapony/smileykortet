@@ -1,0 +1,10 @@
+{"shard":"5854","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5854"],"rows":[
+["5854","79872","SuperBrugsen Dagligvarer","Faaborgvej 5","Gislev","41287519","DD.47.10.99",0,1,"2024-03-12",1,"2021-02-09",1,"2020-03-03",1,"2019-05-03","https://findsmiley.dk/79872"],
+["5854","81222","Plejecentret Nørrevænget","Nørrevænget 1","Gislev","29188645","DD.56.29.00",0,1,"2025-02-21",1,"2024-10-09",1,"2023-11-27",1,"2021-09-02","https://findsmiley.dk/81222"],
+["5854","506505","Kantinerne FMK Faaborgvej","Fåborgvej 19","Gislev","29188645","DD.56.10.99",1,1,"2026-09-07",1,"2024-03-12",1,"2023-03-27",1,"2022-09-30","https://findsmiley.dk/506505"],
+["5854","737584","Lamdrupnaturkød","Lamdrupvej 23","Gislev","32428770","DD.47.10.99",0,1,"2025-05-20",1,"2024-10-24",1,"2018-04-04",null,null,"https://findsmiley.dk/737584"],
+["5854","987226","Zelected Foods ApS","Faaborgvej 14","Gislev","27970990","EB.10.30.99",0,1,"2026-10-07",1,"2026-06-24",1,"2026-03-09",1,"2025-09-02","https://findsmiley.dk/987226"],
+["5854","1115390","Pernille Damhave","Degnemarken 12","Gislev",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1115390"],
+["5854","1488594","Gislev Pizza Grill","Faaborgvej 2","Gislev","31668158","DD.56.10.99",0,1,"2026-04-30",1,"2025-08-18",null,null,null,null,"https://findsmiley.dk/1488594"],
+["5854","1580004","Kokkeriet Svensson ApS","Stenhuggervej 2","Gislev","46431685","DD.56.10.99",0,1,"2026-08-04",null,null,null,null,null,null,"https://findsmiley.dk/1580004"]
+]}

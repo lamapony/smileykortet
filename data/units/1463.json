@@ -1,0 +1,7 @@
+{"shard":"1463","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1463"],"rows":[
+["1463","111380","Grundtvigsk Forum","Farvergade 27","København K","56852417","DD.56.10.99",0,1,"2021-08-06",1,"2019-06-07",1,"2018-05-23",1,"2017-01-24","https://findsmiley.dk/111380"],
+["1463","117654","Vartov Børnehave","Farvergade 27F 1","København K","21247812","DD.56.29.00",0,1,"2026-06-03",2,"2026-04-13",1,"2024-09-12",1,"2024-05-29","https://findsmiley.dk/117654"],
+["1463","1240376","Meyers bistro, Jeudan - Farvergade","Farvergade 17","København K","26631521","DD.56.10.99",0,1,"2026-04-13",1,"2025-02-14",1,"2024-01-12",1,"2023-03-22","https://findsmiley.dk/1240376"],
+["1463","1523466","Salty Health ApS","Farvergade 17 2.","København K","45516172","DD.47.10.99",0,1,"2026-04-10",null,null,null,null,null,null,"https://findsmiley.dk/1523466"],
+["1463","1603392","Fred's ApS","Farvergade 2","København K","46836677","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603392"]
+]}

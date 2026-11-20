@@ -1,0 +1,6 @@
+{"shard":"1370","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1370"],"rows":[
+["1370","113452","Hotel Kong Arthur A/S, Baren","Nørre Søgade 11","København K","75612419","DD.56.30.99",0,1,"2023-02-13",1,"2021-10-13",1,"2020-10-01",1,"2019-10-24","https://findsmiley.dk/113452"],
+["1370","805558","HOTEL KONG ARTHUR A/S","Nørre Søgade 11","København K","75612419","DD.56.10.99",0,1,"2026-01-29",1,"2023-10-03",1,"2023-09-06",1,"2022-11-21","https://findsmiley.dk/805558"],
+["1370","1288695","Le Verre de Vin Denmark ApS","Nørre Søgade 21 kl","København K","40077510","EE.46.17.00",0,1,"2023-09-05",null,null,null,null,null,null,"https://findsmiley.dk/1288695"],
+["1370","1483808","Champagnekælderen ApS","Nørre Søgade 21 kl","København K","45187055","DD.47.10.99",0,1,"2025-07-02",null,null,null,null,null,null,"https://findsmiley.dk/1483808"]
+]}

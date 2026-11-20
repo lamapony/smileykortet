@@ -1,0 +1,15 @@
+{"shard":"1220","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1220"],"rows":[
+["1220","111382","BORUPS HØJSKOLE","Frederiksholms Kanal 24","København K","15239913","DD.56.10.99",0,1,"2026-10-05",1,"2025-10-06",1,"2024-11-25",1,"2023-11-28","https://findsmiley.dk/111382"],
+["1220","115241","Ministeriernes Vuggestue","Frederiksholms Kanal 28","København K","86223910","DD.56.29.00",0,1,"2024-09-26",1,"2023-11-28",1,"2022-12-05",1,"2021-04-13","https://findsmiley.dk/115241"],
+["1220","119202","Kanal Caféen","Frederiksholms Kanal 18","København K","31280338","DD.56.10.99",0,1,"2026-05-04",1,"2025-09-30",2,"2025-08-15",1,"2024-11-01","https://findsmiley.dk/119202"],
+["1220","119730","Arvid Nordquist Danmark ApS","Frederiksholms Kanal 4B","København K","26675774","EE.46.17.00",0,1,"2026-08-05",1,"2025-11-20",1,"2025-01-23",2,"2024-11-27","https://findsmiley.dk/119730"],
+["1220","507814","emmerys","Frederiksholms Kanal 1","København K","33388446","DD.10.71.20",0,1,"2026-06-19",1,"2025-11-25",1,"2024-12-03",1,"2023-09-06","https://findsmiley.dk/507814"],
+["1220","660703","Improv Comedy Copenhagen IVS","Frederiksholms Kanal 2","København K","37400742","DD.56.10.99",0,1,"2020-02-04",1,"2018-09-17",1,"2018-05-08",1,"2016-10-07","https://findsmiley.dk/660703"],
+["1220","670172","Zefside","Frederiksholms Kanal 4 kld.","København K","32768202","DD.56.30.99",0,1,"2023-11-17",1,"2022-11-04",1,"2018-01-05",1,"2016-12-16","https://findsmiley.dk/670172"],
+["1220","737200","NATIONALMUSEET Museumsbutik og webshop","Frederiksholms Kanal 12","København K","22139118","DD.47.10.99",0,1,"2023-04-25",1,"2023-01-04",2,"2022-11-22",1,"2022-08-17","https://findsmiley.dk/737200"],
+["1220","1200248","ELFI HOLDING ApS","Frederiksholms Kanal 4 st.","København K","31055393","EE.46.17.00",0,1,"2021-12-01",null,null,null,null,null,null,"https://findsmiley.dk/1200248"],
+["1220","1202826","Cafe Katz ApS","Frederiksholms Kanal 1","København K","39766744","DD.56.10.99",0,1,"2026-06-24",1,"2025-11-27",1,"2024-10-23",1,"2024-07-08","https://findsmiley.dk/1202826"],
+["1220","1217136","Boutique Emilia","Frederiksholms Kanal 4 kl","København K","42697761","DD.56.10.99",0,1,"2026-06-30",1,"2025-06-13",2,"2025-04-24",1,"2023-12-14","https://findsmiley.dk/1217136"],
+["1220","1223389","Kantine 409","Frederiksholms Kanal 25","København K","10683548","DD.56.10.99",1,1,"2026-11-09",1,"2026-06-18",1,"2026-04-09",2,"2026-01-16","https://findsmiley.dk/1223389"],
+["1220","1223394","Kantine 412","Frederiksholms Kanal 27F","København K","10683548","DD.56.10.99",1,1,"2026-06-24",1,"2025-11-28",1,"2024-11-04",1,"2023-11-28","https://findsmiley.dk/1223394"]
+]}

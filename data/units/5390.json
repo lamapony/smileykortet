@@ -1,0 +1,12 @@
+{"shard":"5390","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5390"],"rows":[
+["5390","525766","Kunst og Filosoficentret Solvognen","Langøvej 533","Martofte","12704887","DD.56.30.99",0,1,"2021-06-09",1,"2013-07-21",null,null,null,null,"https://findsmiley.dk/525766"],
+["5390","765938","Bøgebjerg Naturbørnehave og vuggestue / Bøgebjerg","Bøgebjergvej 307","Martofte","29189706","DD.56.29.00",0,1,"2026-02-23",1,"2023-11-09",1,"2021-08-10",1,"2020-07-02","https://findsmiley.dk/765938"],
+["5390","959843","Fridalund - Slagter","Enghavevej 60","Martofte","36354607","DD.47.22.00",0,1,"2025-09-09",1,"2024-07-25",1,"2023-12-07",1,"2021-12-16","https://findsmiley.dk/959843"],
+["5390","1112282","Fynshoved Cafe & Gaardbutik","Fynshovedvej 685","Martofte","37352365","DD.56.10.99",0,1,"2025-06-26",1,"2024-08-30",1,"2023-08-10",1,"2023-04-04","https://findsmiley.dk/1112282"],
+["5390","1339791","Klaus fisk","Fynshovedvej 842","Martofte",null,"DD.47.23.00",0,1,"2025-07-16",1,"2023-06-30",null,null,null,null,"https://findsmiley.dk/1339791"],
+["5390","1447461","Fridalund Café","Enghavevej 60","Martofte","36354607","DD.10.71.20",0,1,"2026-07-30",1,"2025-09-09",1,"2024-07-25",null,null,"https://findsmiley.dk/1447461"],
+["5390","1479713","Fynshoved Købmand","Fynshovedvej 748","Martofte","44613913","DD.47.10.99",0,1,"2025-04-22",null,null,null,null,null,null,"https://findsmiley.dk/1479713"],
+["5390","1516438","Hvedeverk","Æblehaven 30","Martofte","45149498","DD.56.10.99",0,1,"2026-02-23",null,null,null,null,null,null,"https://findsmiley.dk/1516438"],
+["5390","1584737","Fynshoved Grill og Minigolf","Fynshovedvej 748","Martofte","46024443","DD.56.10.99",0,2,"2026-08-05",null,null,null,null,null,null,"https://findsmiley.dk/1584737"],
+["5390","1599479","Fridalund, ægpakkeri","Enghavevej 60","Martofte","36354607","EE.46.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599479"]
+]}

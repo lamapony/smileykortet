@@ -1,0 +1,16 @@
+{"shard":"2942","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["2942"],"rows":[
+["2942","123113","Special inst. Jacob Michelsens Minde Central køkkenet","Aggershvile Alle 1","Skodsborg","64942212","DD.56.29.00",0,1,"2026-09-22",1,"2024-11-27",1,"2023-05-04",1,"2022-10-05","https://findsmiley.dk/123113"],
+["2942","123114","Special inst. Jacob Michelsens Minde Helenes Hjem","Aggershvile Alle 1","Skodsborg","64942212","DD.56.29.00",0,1,"2026-10-14",1,"2024-08-21",1,"2023-05-04",1,"2021-06-11","https://findsmiley.dk/123114"],
+["2942","128133","Special inst. Jacob Michelsens Minde Kærnehuset","Aggershvile Alle 1","Skodsborg","64942212","DD.56.29.00",0,1,"2026-10-14",2,"2026-09-08",1,"2023-05-04",1,"2021-10-21","https://findsmiley.dk/128133"],
+["2942","131452","Roligheden A. P. Møller Mærsk","Skodsborg Strandvej 303","Skodsborg","22756214","DD.56.10.99",0,1,"2026-11-17",1,"2025-11-06",1,"2021-06-11",1,"2019-05-01","https://findsmiley.dk/131452"],
+["2942","513530","HaliCare ApS Kosttilskud","Skodsborgparken 14 3","Skodsborg","25502191","EE.46.17.00",0,1,"2019-04-24",1,"2017-08-24",1,"2015-02-10",1,"2014-03-05","https://findsmiley.dk/513530"],
+["2942","576157","Specialinstitutionen Skodsborg","Skodsborg Strandvej 130","Skodsborg","64942212","DD.56.10.99",0,1,"2026-11-17",1,"2026-09-08",1,"2024-11-27",1,"2023-05-04","https://findsmiley.dk/576157"],
+["2942","980011","Café SNE & SNÖ","Skodsborgparken 21","Skodsborg","37996475","DD.47.10.99",0,1,"2024-04-09",1,"2021-11-04",null,null,null,null,"https://findsmiley.dk/980011"],
+["2942","1341718","AMAZING SPACE ApS","Skodsborg Strandvej 279","Skodsborg","26609356","DD.47.10.99",0,1,"2024-05-07",1,"2023-10-31",2,"2023-06-28",null,null,"https://findsmiley.dk/1341718"],
+["2942","1432244","Kurhotel Skodsborg","Skodsborg Strandvej 139","Skodsborg","15976543","DD.56.10.99",0,1,"2026-11-17",1,"2026-09-09",3,"2026-09-08",1,"2026-09-08","https://findsmiley.dk/1432244"],
+["2942","1441758","Forsyninger","Skodsborg Strandvej 288","Skodsborg","44876841","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1441758"],
+["2942","1579209","Skodsborg Ishus","Skodsborg Strandvej 226","Skodsborg","46431707","DD.56.10.99",0,1,"2026-05-21",null,null,null,null,null,null,"https://findsmiley.dk/1579209"],
+["2942","1587721","SCULPTURE by Trine Henriksen ApS","Skodsborg Strandvej 125A","Skodsborg","45095673","DD.56.29.00",0,1,"2026-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1587721"],
+["2942","1600631","Special inst. Jacob Michelsens Minde Rosenhuset","Aggershvile Alle 1","Skodsborg","64942212","DD.56.29.00",0,1,"2026-10-14",2,"2026-09-22",null,null,null,null,"https://findsmiley.dk/1600631"],
+["2942","1602372","Ready72","Aggersvej 10","Skodsborg","46805941","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602372"]
+]}

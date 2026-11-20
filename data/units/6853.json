@@ -1,0 +1,22 @@
+{"shard":"6853","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6853"],"rows":[
+["6853","73410","Vejers Storkøb Min købmand","Vejers Havvej 68 B","Vejers Strand","17943596","DD.47.10.99",0,1,"2026-03-10",1,"2024-12-03",1,"2021-11-04",1,"2018-01-08","https://findsmiley.dk/73410"],
+["6853","73629","Vejers Familie Camping","Vejers Havvej 15","Vejers Strand","19120503","DD.47.10.99",0,1,"2025-06-30",1,"2024-08-13",1,"2024-01-18",1,"2023-08-23","https://findsmiley.dk/73629"],
+["6853","74605","Dropsen","Vejers Havvej 68 A","Vejers Strand","27584276","DD.47.20.99",0,1,"2023-06-01",1,"2022-04-21",1,"2021-12-15",1,"2019-09-04","https://findsmiley.dk/74605"],
+["6853","75947","Stjerne Camping ApS","Vejers Havvej 7","Vejers Strand","32943691","DD.47.10.99",0,1,"2025-02-14",1,"2023-06-20",1,"2022-08-08",1,"2018-06-26","https://findsmiley.dk/75947"],
+["6853","721435","Vejers supermarked","Vejers Havvej 7","Vejers Strand","32943691","DD.47.10.99",0,1,"2025-02-14",1,"2023-06-01",1,"2022-04-05",1,"2021-12-15","https://findsmiley.dk/721435"],
+["6853","789596","Restaurant Vesterled","Vejers Havvej 70","Vejers Strand","39464462","DD.56.10.99",0,1,"2026-11-11",1,"2026-05-13",2,"2026-04-09",1,"2025-06-20","https://findsmiley.dk/789596"],
+["6853","933205","Vejers Strand Købmand","Vejers Sydstrand 3","Vejers Strand","78188812","DD.47.10.99",0,1,"2025-04-16",1,"2024-10-04",2,"2024-08-13",1,"2023-06-01","https://findsmiley.dk/933205"],
+["6853","933592","Vejers Strand Grill","Vejers Sydstrand 3","Vejers Strand","78188812","DD.56.10.99",0,1,"2026-08-14",1,"2025-07-09",1,"2024-08-13",1,"2024-02-01","https://findsmiley.dk/933592"],
+["6853","1285172","Dine & Wine","Vejers Havvej 19C","Vejers Strand","43515195","DD.56.10.99",0,1,"2026-04-09",1,"2025-02-14",1,"2023-04-14",null,null,"https://findsmiley.dk/1285172"],
+["6853","1290487","Batard Bakery ApS","Vejers Havvej 81B","Vejers Strand","43368532","DD.10.71.20",0,1,"2025-06-20",1,"2024-08-13",1,"2023-06-01",null,null,"https://findsmiley.dk/1290487"],
+["6853","1339921","Vejers Pizza ApS","Vejers Havvej 68A 1","Vejers Strand","43789090","DD.56.10.99",0,1,"2026-11-11",1,"2025-06-30",1,"2024-08-13",1,"2023-06-01","https://findsmiley.dk/1339921"],
+["6853","1479242","pølsevogn","vejers strand 1","Vejers Strand","41833971","DD.56.10.99",0,1,"2025-05-14",null,null,null,null,null,null,"https://findsmiley.dk/1479242"],
+["6853","1488440","Ppropp3n","Vejers Havvej 83","Vejers Strand","20084146","DD.56.30.99",0,1,"2025-08-26",2,"2025-07-23",null,null,null,null,"https://findsmiley.dk/1488440"],
+["6853","1488542","Strandhuset Vejers ApS","Vejers Havvej 60","Vejers Strand","27584276","DD.56.10.99",0,1,"2025-08-13",null,null,null,null,null,null,"https://findsmiley.dk/1488542"],
+["6853","1508406","Strand Hygge","Vejers havvej 81D","Vejers Strand","27547923","DD.56.10.99",0,1,"2026-06-08",null,null,null,null,null,null,"https://findsmiley.dk/1508406"],
+["6853","1509809","Cafe","Vejers Havvej 72","Vejers Strand","42678759","DD.56.10.99",0,1,"2026-03-20",null,null,null,null,null,null,"https://findsmiley.dk/1509809"],
+["6853","1523552","Cafe Tropic","Vejers Havvej 97","Vejers Strand","43515195","DD.56.10.99",0,1,"2026-05-13",null,null,null,null,null,null,"https://findsmiley.dk/1523552"],
+["6853","1579299","Pandekagehuset Vejers","Vejers Havvej 68A","Vejers Strand","42890979","DD.56.10.99",0,1,"2026-08-14",2,"2026-07-21",null,null,null,null,"https://findsmiley.dk/1579299"],
+["6853","1580341","Klithjem Badehotel","Nordvej 1","Vejers Strand","78188812","DD.56.10.99",0,1,"2026-07-21",null,null,null,null,null,null,"https://findsmiley.dk/1580341"],
+["6853","1580818","VEJERS GRILLBAR V/EVA LARSEN","Vejers Havvej 66","Vejers Strand","20084146","DD.56.10.99",0,1,"2026-09-11",4,"2026-07-21",2,"2026-06-08",null,null,"https://findsmiley.dk/1580818"]
+]}

@@ -1,0 +1,4 @@
+{"shard":"1913","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1913"],"rows":[
+["1913","508591","Special Foods ApS","Carl Plougs Vej 3 st","Frederiksberg C","28286414","EE.46.17.00",0,1,"2021-11-24",1,"2019-06-07",1,"2017-12-04",1,"2015-12-22","https://findsmiley.dk/508591"],
+["1913","1458162","Vognmand Tim Eriksen ApS","Carl Plougs Vej 7A","Frederiksberg C","37557633","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1458162"]
+]}

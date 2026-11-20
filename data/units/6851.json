@@ -1,0 +1,11 @@
+{"shard":"6851","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6851"],"rows":[
+["6851","74073","Janderup Sogns Aktivitetshus","Nybrovej 32","Janderup Vestj","20574097","DD.56.10.99",0,1,"2023-09-20",1,"2019-10-22",1,"2017-06-22",1,"2016-01-25","https://findsmiley.dk/74073"],
+["6851","74658","Brugsen","Vesterled 30","Janderup Vestj","43787411","DD.47.10.99",0,1,"2025-03-11",1,"2021-08-21",1,"2018-01-30",1,"2016-01-25","https://findsmiley.dk/74658"],
+["6851","74890","Bo Thestrup A/S","Adelengvej 5","Janderup Vestj","16334189","EE.49.41.00",0,1,"2018-11-23",1,"2017-09-21",null,null,null,null,"https://findsmiley.dk/74890"],
+["6851","909584","Højgård Mink ApS","Søviggårdvej 37","Janderup Vestj","37296171","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/909584"],
+["6851","1112660","VESTENS Mikrobryggeri","Vr Kærupvej 37","Janderup Vestj","26368030","DD.47.10.99",0,1,"2025-11-03",1,"2025-08-27",1,"2024-11-11",1,"2022-07-22","https://findsmiley.dk/1112660"],
+["6851","1113144","Food Team International ApS","Åkirkevej 47","Janderup Vestj","40694730","EE.46.17.00",0,1,"2025-08-15",1,"2024-10-03",1,"2023-11-29",1,"2021-12-07","https://findsmiley.dk/1113144"],
+["6851","1204404","Compass Group DK A/S 1400 hos Ørsted Nybro Gasbehandlingsanlæg","Nybrovej 185","Janderup Vestj","81093628","DD.56.10.99",0,1,"2026-07-21",1,"2025-03-19",1,"2023-05-17",1,"2022-10-11","https://findsmiley.dk/1204404"],
+["6851","1270973","Mammu","Adelengvej 17","Janderup Vestj","42164828","DD.47.50.99",0,1,"2025-04-28",1,"2024-02-16",1,"2023-01-13",null,null,"https://findsmiley.dk/1270973"],
+["6851","1457588","Madhjørnet ApS","Vesterled 34","Janderup Vestj","45149927","DD.56.10.99",0,1,"2026-06-16",2,"2026-05-19",1,"2025-04-02",1,"2024-11-26","https://findsmiley.dk/1457588"]
+]}

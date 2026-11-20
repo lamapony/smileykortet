@@ -1,0 +1,6 @@
+{"shard":"7970","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7970"],"rows":[
+["7970","26237","PULJEHUSET","Nøråvej 10","Redsted M","16620734","DD.56.29.00",0,1,"2026-04-14",1,"2021-11-10",1,"2018-10-05",1,"2016-11-03","https://findsmiley.dk/26237"],
+["7970","27400","Ingelise Larsen","Glomstrupvej 23","Redsted M",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/27400"],
+["7970","547796","Sindbjerg Vingård","Grå Stensvej 2","Redsted M","35764186","DD.47.20.99",0,1,"2025-06-24",1,"2024-06-17",1,"2023-07-05",1,"2022-06-10","https://findsmiley.dk/547796"],
+["7970","1480032","Tornly I/S","Tornhøj 3","Redsted M","45339092","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1480032"]
+]}

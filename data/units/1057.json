@@ -1,0 +1,15 @@
+{"shard":"1057","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1057"],"rows":[
+["1057","112879","Fuego Restaurant","Holbergsgade 14","København K","27199178","DD.56.10.99",0,1,"2026-06-10",1,"2025-10-29",1,"2024-11-14",1,"2021-10-19","https://findsmiley.dk/112879"],
+["1057","113245","RESTAURANT DONG YUAN V/XINRONG YE","Holbergsgade 17","København K","20980192","DD.56.10.99",0,1,"2026-06-11",2,"2026-06-04",1,"2025-10-02",1,"2024-03-05","https://findsmiley.dk/113245"],
+["1057","653993","Cafe Holberg no 19","Holbergsgade 19D","København K","37641251","DD.56.10.99",0,1,"2025-10-23",1,"2023-05-03",1,"2023-01-11",1,"2022-02-08","https://findsmiley.dk/653993"],
+["1057","665473","Cafe Mønten","Holbergsgade 28 kld.","København K","37975524","DD.56.30.99",0,1,"2020-03-04",1,"2017-08-31",null,null,null,null,"https://findsmiley.dk/665473"],
+["1057","696677","Les Voyageurs ApS","Holbergsgade 9 st","København K","37003107","DD.56.10.99",0,1,"2026-06-11",1,"2025-12-17",1,"2024-10-01",1,"2023-08-03","https://findsmiley.dk/696677"],
+["1057","936268","Lille Danmark Aps","Holbergsgade 15 st","København K","41216956","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/936268"],
+["1057","1223438","Kantine 427","Holbergsgade 6","København K","10683548","DD.56.10.99",1,1,"2026-04-08",1,"2024-08-30",1,"2024-08-02",1,"2023-04-27","https://findsmiley.dk/1223438"],
+["1057","1275945","City Bike Adventures ApS","Holbergsgade 12","København K","38738569","DD.47.10.99",0,1,"2023-03-10",null,null,null,null,null,null,"https://findsmiley.dk/1275945"],
+["1057","1359703","Maria Kiosk v/HHS","Holbergsgade 9","København K","44159317","DD.47.10.99",0,1,"2024-04-25",1,"2023-09-26",null,null,null,null,"https://findsmiley.dk/1359703"],
+["1057","1411888","The Elis ApS","Holbergsgade 22","København K","44224852","DD.56.10.99",0,1,"2026-05-06",1,"2025-09-25",1,"2024-02-27",null,null,"https://findsmiley.dk/1411888"],
+["1057","1451269","Filled Churros","Holbergsgade 22","København K","44224852","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1451269"],
+["1057","1475271","Uva Enoteca con Cucina","Holbergsgade 17","København K","45398986","DD.56.10.99",0,1,"2026-06-12",1,"2025-05-12",null,null,null,null,"https://findsmiley.dk/1475271"],
+["1057","1600004","Marias Kiosk","Holbergsgade 9 st","København K","37132179","DD.47.10.99",0,1,"2026-10-29",4,"2026-10-27",null,null,null,null,"https://findsmiley.dk/1600004"]
+]}

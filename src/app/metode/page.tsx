@@ -1,0 +1,154 @@
+import type { Metadata } from "next";
+import { Page } from "@/components/Site";
+import { openGraph } from "@/lib/seo";
+import { SourceLine } from "@/components/SourceLine";
+import { ResultGlyph } from "@/components/ResultGlyph";
+import { manifest } from "@/lib/data";
+import { dateTime, num } from "@/lib/format";
+import { CONSTANTS, RESULT_TEXT, RESULT_TEXT_SOURCE, RETAIL_SMILEY_TEXT, SOURCE, type ResultCode } from "@/lib/constants";
+
+export const metadata: Metadata = {
+  title: "Data og metode",
+  description: "Hvor data kommer fra, hvad de fire kontrolresultater betyder, hvordan man klager, og hvad Smileykortet ikke viser.",
+  alternates: { canonical: "/metode" },
+  openGraph: openGraph("Data og metode", "/metode"),
+};
+
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+
+export default function MethodPage() {
+  const m = manifest();
+  const codes: ResultCode[] = [1, 2, 3, 4];
+  return (
+    <Page>
+      <article className="mx-auto grid max-w-[44rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
+        <header className="grid gap-2">
+          <h1 className="text-display font-bold">Data og metode</h1>
+          <p className="text-lead text-muted">
+            Smileykortet er et uafhængigt værktøj. Alle resultater kommer fra Fødevarestyrelsens åbne smileydata. Den officielle kilde er{" "}
+            <a href={SOURCE.official} {...ext}>findsmiley.dk</a>.
+          </p>
+        </header>
+
+        <section aria-labelledby="kilde">
+          <h2 id="kilde">Kilde</h2>
+          <dl className="grid gap-2 sm:grid-cols-[12rem_1fr]" data-testid="manifest">
+            <dt className="font-bold">Udgiver</dt>
+            <dd>{m.source.publisher}</dd>
+            <dt className="font-bold">Datasæt</dt>
+            <dd>
+              <a href={SOURCE.page} {...ext}>Hent smileydata</a> (filen{" "}
+              <a href={m.source.url} {...ext} className="break-all">{m.source.url}</a>, også som{" "}
+              <a href={m.source.alternateUrl} {...ext}>Excel</a>)
+            </dd>
+            <dt className="font-bold">Data hentet</dt>
+            <dd data-testid="fetched">{dateTime(m.fetchedAt)}</dd>
+            <dt className="font-bold">Filen sidst ændret</dt>
+            <dd>{dateTime(m.source.lastModified)} (Last-Modified fra Fødevarestyrelsens server)</dd>
+            <dt className="font-bold">Enheder</dt>
+            <dd>
+              <span data-figure="units">{num(m.rows.units)}</span>, heraf {num(m.rows.withResult)} med et offentliggjort seneste resultat og{" "}
+              {num(m.rows.withoutResult)} uden
+            </dd>
+            <dt className="font-bold">Postnumre</dt>
+            <dd>{num(m.rows.postcodes)}</dd>
+            <dt className="font-bold">Kæder (10+ enheder)</dt>
+            <dd>{num(m.rows.chains)}</dd>
+            <dt className="font-bold">Kantiner</dt>
+            <dd>{num(m.rows.canteens)}</dd>
+            <dt className="font-bold">Vilkår</dt>
+            <dd>
+              {m.source.licence} Se <a href={m.source.licenceUrl} {...ext}>Digitaliseringsstyrelsen</a> og{" "}
+              <a href={SOURCE.page} {...ext}>betingelserne på findsmiley.dk</a> (læst {m.source.termsCheckedOn.split("-").reverse().join(".")}).
+            </dd>
+          </dl>
+          <p>
+            Datasættet hentes med <code>npm run data</code> og offentliggøres her uændret. Siden bygges ikke automatisk hver dag, så et
+            resultat kan være ændret, siden data blev hentet. Klik altid videre til kontrolrapporten.
+          </p>
+          <SourceLine />
+        </section>
+
+        <section aria-labelledby="betyder">
+          <h2 id="betyder">Hvad resultaterne betyder</h2>
+          <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet (den nummererede liste for engrosvirksomheder):</p>
+          <ul className="grid gap-2">
+            {codes.map((c) => (
+              <li key={c} className={`rb t-r${c}`}>
+                <ResultGlyph code={c} />
+                <span>
+                  <b>{c}:</b> {RESULT_TEXT[c]}
+                </span>
+              </li>
+            ))}
+            <li className="rb t-none">
+              <ResultGlyph code={null} />
+              <span>
+                Intet kontrolresultat offentliggjort: enheden er registreret, men har ifølge findsmiley.dk &ldquo;enten endnu ikke fået kontrol,
+                eller også er virksomheden indplaceret i risikogruppe ultralav&rdquo;.
+              </span>
+            </li>
+          </ul>
+          <p>
+            For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;,
+            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4, og
+            Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Har en detailvirksomhed kode 2 eller 3, viser Smileykortet
+            derfor kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. Kode 1 og 4 har samme tekst på begge skalaer. Vi viser
+            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode. Er der
+            detailvirksomheder blandt dem, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og &ldquo;Resultatkode 3&rdquo;; teksten fra listen
+            ovenfor bruges kun, når alle enhederne er engrosvirksomheder. Kilde:{" "}
+            <a href={RESULT_TEXT_SOURCE} {...ext}>Det betyder ikonerne</a>.
+          </p>
+          <p>
+            Ikonerne her er Smileykortets egne. Vi bruger ikke Fødevarestyrelsens logo eller de officielle smileysymboler, fordi en smiley for
+            en enkelt virksomhed til enhver tid skal svare til dens aktuelle smiley, og vores data er et øjebliksbillede.
+          </p>
+        </section>
+
+        <section aria-labelledby="klage">
+          <h2 id="klage">Resultater kan påklages og ændres</h2>
+          <p>
+            Fødevarestyrelsen offentliggør kontrolresultater, før klagemulighederne er udtømte. En virksomhed kan klage over fx indskærpelser,
+            påbud og forbud til Miljø- og Fødevareklagenævnet; et bødeforlæg eller en politianmeldelse er ikke en afgørelse, der kan klages
+            over hos Fødevarestyrelsen. Læs mere hos{" "}
+            <a href={SOURCE.appeal} {...ext}>Fødevarestyrelsen om klager</a>. Et resultat kan derfor blive ændret eller fjernet. Den officielle
+            og aktuelle kilde er altid <a href={SOURCE.official} {...ext}>findsmiley.dk</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="ikke">
+          <h2 id="ikke">Hvad Smileykortet ikke viser, og hvorfor</h2>
+          <ul className="grid list-disc gap-2 pl-5">
+            <li>Ingen lister over de &ldquo;værste&rdquo; steder. Enkelte navngivne virksomheder rangeres ikke; kun kæder (CVR med mindst 10 enheder) og samlede tal for postnumre og områder.</li>
+            <li>Ingen telefonnumre, e-mails eller kontaktfunktioner. Mange enheder er enkeltmandsvirksomheder, og mange er reklamebeskyttede. Data må ikke bruges til markedsføring eller henvendelser.</li>
+            <li>Kun felter, der skal bruges til opslag: navn, adresse, postnummer, by, CVR-nummer, branche, de fire seneste resultater med dato og link til rapporten. P-nummer og reklamebeskyttelsesfeltet bruges ikke.</li>
+            <li>Ingen vurderinger af virksomheder. Resultaterne står med Fødevarestyrelsens ord.</li>
+            <li>Ingen historik ud over de fire seneste kontroller, som datasættet indeholder. Kontroller før 24. januar 2012 vises heller ikke på findsmiley.dk.</li>
+            <li>Ingen cookies, ingen statistik-scripts og ingen forespørgsler til andre sider. Søgninger efter navn sker i din browser.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="valg">
+          <h2 id="valg">Smileykortets egne valg</h2>
+          <p>Værdier, der ikke står i datasættet:</p>
+          <ul className="grid gap-3" data-testid="constants">
+            {CONSTANTS.map((c) => (
+              <li key={c.name} className="border-l-2 border-rule pl-3">
+                <p className="font-bold">{c.name}</p>
+                <p>{c.value}</p>
+                <p className="text-small text-muted">
+                  Kilde: {c.sourceUrl ? <a href={c.sourceUrl} {...ext}>{c.source}</a> : c.source}. Kontrolleret{" "}
+                  {c.verifiedOn.split("-").reverse().join(".")}.
+                </p>
+              </li>
+            ))}
+          </ul>
+          <p>
+            Andele er altid af enheder med et offentliggjort seneste resultat (n står ved siden af). Enheder uden resultat tælles for sig og
+            aldrig som 0 eller som &ldquo;ingen anmærkninger&rdquo;.
+          </p>
+        </section>
+      </article>
+    </Page>
+  );
+}

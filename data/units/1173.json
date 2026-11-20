@@ -1,0 +1,4 @@
+{"shard":"1173","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1173"],"rows":[
+["1173","115640","Gunnar Kjems ApS Kosttilskud","Peder Hvitfeldts Stræde 12","København K","52893119","EE.46.17.00",0,1,"2026-08-13",1,"2026-03-27",1,"2025-08-20",1,"2020-06-08","https://findsmiley.dk/115640"],
+["1173","1285164","Melo Wine Bar","Peder Hvitfeldts Stræde 17","København K","43624997","DD.56.10.99",0,1,"2023-05-04",null,null,null,null,null,null,"https://findsmiley.dk/1285164"]
+]}

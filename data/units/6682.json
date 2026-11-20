@@ -1,0 +1,6 @@
+{"shard":"6682","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6682"],"rows":[
+["6682","74649","Hovborg Kro ApS","Holmeåvej 2","Hovborg","20962887","DD.56.10.99",0,1,"2026-10-09",2,"2026-09-25",1,"2026-03-05",1,"2024-09-24","https://findsmiley.dk/74649"],
+["6682","1285118","Hovborg Fiskeri v. Jøker ApS","Holmeåvej 23","Hovborg","43751263","DD.47.23.00",0,1,"2026-10-09",1,"2025-07-10",1,"2024-12-13",1,"2023-10-25","https://findsmiley.dk/1285118"],
+["6682","1425330","Holme Å Familie Camping , I/S","Torpet 6","Hovborg","44366932","DD.47.10.99",0,1,"2024-05-22",null,null,null,null,null,null,"https://findsmiley.dk/1425330"],
+["6682","1506343","Min købmand Hovborg","Holmeåvej 15","Hovborg","45893553","DD.47.10.99",0,1,"2026-03-05",1,"2025-11-25",null,null,null,null,"https://findsmiley.dk/1506343"]
+]}

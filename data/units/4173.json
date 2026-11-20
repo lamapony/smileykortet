@@ -1,0 +1,14 @@
+{"shard":"4173","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4173"],"rows":[
+["4173","85963","Slaglille Plejeboliger","Ringstedvej 129-131","Fjenneslev","29189994","DD.56.10.99",0,1,"2024-03-13",1,"2023-08-11",1,"2019-08-14",1,"2018-08-08","https://findsmiley.dk/85963"],
+["4173","87922","Woller's Biavl","Alstedvej 77","Fjenneslev","28388608","DD.47.20.99",0,1,"2018-07-18",1,"2016-09-21",1,"2014-11-04",1,"2013-11-14","https://findsmiley.dk/87922"],
+["4173","645938","K.L.Plast ApS","Sorøvej 168A","Fjenneslev","30570006","EB.20.16.99",0,1,"2026-01-14",1,"2024-02-13",1,"2022-01-12",1,"2020-08-18","https://findsmiley.dk/645938"],
+["4173","670336","Woller's Biavl","Alstedvej 77","Fjenneslev","28388608","EE.46.30.88",0,1,"2018-07-18",1,"2017-07-27",null,null,null,null,"https://findsmiley.dk/670336"],
+["4173","700804","CP Transport","Stokholtvej 23","Fjenneslev","31667240","EE.49.41.00",0,1,"2017-04-19",2,"2017-04-03",null,null,null,null,"https://findsmiley.dk/700804"],
+["4173","737303","Jan Hansen Ægpakkeri","Stokholtsvej 66","Fjenneslev","18528185","EE.46.30.99",0,1,"2025-06-30",1,"2022-12-07",1,"2019-03-29",1,"2018-06-20","https://findsmiley.dk/737303"],
+["4173","741585","Foskjær Vin","Skelbækvej 7","Fjenneslev","27827926","DD.47.10.99",0,1,"2019-09-16",null,null,null,null,null,null,"https://findsmiley.dk/741585"],
+["4173","758925","Gyrstinge Skovkro","Gyrstinge Skovhuse 33","Fjenneslev","39721805","DD.56.10.99",0,1,"2026-09-27",1,"2023-08-11",1,"2022-12-01",1,"2019-10-31","https://findsmiley.dk/758925"],
+["4173","1011074","Humlegård","Skelbækvej 14","Fjenneslev","35606297","DD.47.10.99",0,1,"2025-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1011074"],
+["4173","1113044","Mohsin Afzal Khan","Ringstedvej 124","Fjenneslev",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1113044"],
+["4173","1486030","Fjenneslev Pizzahus","Ringstedvej 124","Fjenneslev","41808489","DD.56.10.99",0,1,"2026-03-17",1,"2025-07-11",null,null,null,null,"https://findsmiley.dk/1486030"],
+["4173","1599682","Danish Plast","Grønagervej 11","Fjenneslev","20068000","00.00.03.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599682"]
+]}

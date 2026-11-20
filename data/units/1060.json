@@ -1,0 +1,6 @@
+{"shard":"1060","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1060"],"rows":[
+["1060","1221333","Forsvarsministeriet Materiel- og Indkøbsstyrelsen ved FMN","Holmens Kanal 9","København K","16287180","DD.56.10.99",0,1,"2025-07-01",1,"2024-11-22",1,"2023-01-05",1,"2022-05-05","https://findsmiley.dk/1221333"],
+["1060","1223393","Kantine 411","Holmens Kanal 20","København K","10683548","DD.56.10.99",1,1,"2026-08-19",1,"2025-07-01",1,"2023-03-23",1,"2022-12-13","https://findsmiley.dk/1223393"],
+["1060","1223401","Kantine 413","Holmens Kanal 22","København K","10683548","DD.56.10.99",1,1,"2026-08-19",1,"2024-03-20",1,"2023-03-23",1,"2022-12-13","https://findsmiley.dk/1223401"],
+["1060","1223402","Kantine 414","Holmens Kanal 42","København K","10683548","DD.56.10.99",1,1,"2025-07-01",1,"2023-03-27",1,"2022-12-13",1,"2022-05-02","https://findsmiley.dk/1223402"]
+]}

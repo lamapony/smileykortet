@@ -1,0 +1,4 @@
+{"shard":"1435","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1435"],"rows":[
+["1435","1445985","3102 DKA v/ Jespers Torvekøkken","Philip De Langes Allé 10","København K","24997189","DD.56.10.99",0,1,"2026-11-16",2,"2026-08-31",1,"2025-10-14",1,"2024-08-15","https://findsmiley.dk/1445985"],
+["1435","1445996","3102 DKA Café","Philip De Langes Allé 10","København K","24997189","DD.56.10.99",0,1,"2024-11-01",1,"2024-08-15",null,null,null,null,"https://findsmiley.dk/1445996"]
+]}

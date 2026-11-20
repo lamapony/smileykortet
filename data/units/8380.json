@@ -1,0 +1,23 @@
+{"shard":"8380","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8380"],"rows":[
+["8380","41581","Folkehuset Trige Cafe Bjørnshøj","Gartnerparken 1-5","Trige","55133018","DD.56.10.99",0,1,"2025-01-27",1,"2024-05-28",1,"2023-01-25",1,"2022-08-23","https://findsmiley.dk/41581"],
+["8380","44588","Spørring Børnehus Idrætscertificeret, integreret institution","Gammel Landevej 29","Trige","55133018","DD.56.29.00",0,1,"2025-01-27",1,"2024-05-17",1,"2023-02-08",1,"2022-04-04","https://findsmiley.dk/44588"],
+["8380","45426","BAADER FOOD SYSTEMS A/S Kantinen","Vestermøllevej 9","Trige","19189511","DD.56.10.99",1,1,"2026-10-28",1,"2023-07-14",1,"2022-08-22",1,"2019-09-04","https://findsmiley.dk/45426"],
+["8380","46078","Bakkegårdsskolens Kantine","Bjørnshøjvej 1","Trige","55133018","DD.56.10.99",1,1,"2026-11-18",1,"2024-12-16",1,"2023-09-12",1,"2022-05-17","https://findsmiley.dk/46078"],
+["8380","48476","Plejehjemmet Bjørnshøj","Gartnerparken 2","Trige","55133018","DD.56.10.99",0,1,"2025-01-27",1,"2024-05-17",1,"2023-07-14",1,"2023-01-25","https://findsmiley.dk/48476"],
+["8380","121754","BAADER Food System A/S","Vestermøllevej 9","Trige","19189511","EB.20.16.99",0,1,"2025-01-27",1,"2023-04-18",1,"2021-08-30",1,"2019-09-25","https://findsmiley.dk/121754"],
+["8380","653473","MULTI WINE ApS","Vestermøllevej 236","Trige","31417333","EE.46.30.88",0,1,"2026-10-08",1,"2024-11-06",1,"2023-11-15",1,"2022-10-07","https://findsmiley.dk/653473"],
+["8380","715767","JF Trans/Jan Frandsen","Langagervej 4","Trige","15087889","EE.49.41.00",0,1,"2023-04-12",null,null,null,null,null,null,"https://findsmiley.dk/715767"],
+["8380","738265","Allan Holst Transport","Kærhusevej 9","Trige","28010079","EE.49.41.00",0,1,"2020-09-09",null,null,null,null,null,null,"https://findsmiley.dk/738265"],
+["8380","923381","DCS ApS","Høgemosevænget 1","Trige","26686091","EE.46.40.99",0,1,"2023-12-21",1,"2022-03-07",1,"2021-04-07",1,"2020-11-03","https://findsmiley.dk/923381"],
+["8380","924899","Trige-Spørring Fritidsklub","Smedebroen 21B","Trige","55133018","DD.56.29.00",0,1,"2026-09-18",2,"2026-08-18",1,"2025-12-18",1,"2024-12-16","https://findsmiley.dk/924899"],
+["8380","1216272","Black : Cotton ApS","Hæstvej 46C 1","Trige","37584061","EE.46.40.99",0,1,"2025-09-19",1,"2025-01-09",1,"2024-10-29",1,"2023-11-14","https://findsmiley.dk/1216272"],
+["8380","1280201","Den lille pandekagevogn Arhus","Trige Møllevej 264","Trige","43838288","DD.56.10.99",0,1,"2024-11-28",1,"2023-06-02",null,null,null,null,"https://findsmiley.dk/1280201"],
+["8380","1431877","ReFresh Juice","Trige Centervej 14","Trige","44767619","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1431877"],
+["8380","1461438","DII Bakketoppen","Bjørnshøjvej 1C","Trige","55133018","DE.56.20.00",0,1,"2026-03-20",1,"2026-02-10",1,"2025-12-08",1,"2025-10-09","https://findsmiley.dk/1461438"],
+["8380","1462834","Spørring Pizza","Gammel Landevej 46D st","Trige","45163237","DD.56.10.99",0,1,"2026-09-29",1,"2025-02-07",null,null,null,null,"https://findsmiley.dk/1462834"],
+["8380","1475437","Det Danske Madhus A/S Aarhus","Vestermøllevej 7A","Trige","27385354","DE.56.20.00",0,1,"2026-08-20",1,"2026-04-13",1,"2026-03-24",1,"2025-11-20","https://findsmiley.dk/1475437"],
+["8380","1508441","Trige grill house og pizzaria","Smedebroen 17","Trige","26790751","DD.56.10.99",0,1,"2025-12-18",null,null,null,null,null,null,"https://findsmiley.dk/1508441"],
+["8380","1509328","K k Consulting","Randersvej 589","Trige","18595591","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1509328"],
+["8380","1510170","Trige Pakkeshop ApS","Smedebroen 14","Trige","46052161","DD.47.10.99",0,1,"2026-06-30",2,"2026-04-14",1,"2026-01-29",null,null,"https://findsmiley.dk/1510170"],
+["8380","1601803","REMA 1000","Lergravvej 1","Trige","34691231","00.00.02.G",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601803"]
+]}

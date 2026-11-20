@@ -1,0 +1,10 @@
+{"shard":"1960","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1960"],"rows":[
+["1960","116806","Benvenuti","Åboulevard 31","Frederiksberg C","17215884","DD.56.10.99",0,1,"2026-10-21",1,"2024-04-12",1,"2023-08-18",2,"2023-08-16","https://findsmiley.dk/116806"],
+["1960","559394","Temporada TapasBodega","Åboulevard 23 st.","Frederiksberg C","25878744","DD.56.10.99",0,1,"2023-08-16",1,"2021-05-19",1,"2019-07-05",1,"2018-04-05","https://findsmiley.dk/559394"],
+["1960","574675","Himmeriget","Åboulevard 27 st","Frederiksberg C","35859659","DD.56.30.99",0,1,"2023-03-02",1,"2022-02-02",1,"2021-10-08",2,"2021-08-12","https://findsmiley.dk/574675"],
+["1960","698056","Niche Champagne I/S","Åboulevard 31 1.","Frederiksberg C","36324309","DD.47.10.99",0,1,"2018-12-10",1,"2017-07-07",2,"2017-03-24",null,null,"https://findsmiley.dk/698056"],
+["1960","712789","Satang Thai Bistro","Åboulevard 51 st","Frederiksberg C","38506676","DD.56.10.99",0,1,"2023-10-18",1,"2021-02-03",1,"2019-02-04",1,"2018-04-06","https://findsmiley.dk/712789"],
+["1960","1010189","Kami Sushi","Åboulevard 27 st","Frederiksberg C","35225013","DD.56.10.99",0,1,"2025-04-25",1,"2025-04-02",2,"2025-03-10",1,"2024-11-27","https://findsmiley.dk/1010189"],
+["1960","1269768","Lounge 39","Åboulevard 39","Frederiksberg C","39235188","DD.56.10.99",0,1,"2022-12-16",null,null,null,null,null,null,"https://findsmiley.dk/1269768"],
+["1960","1494973","Hotel Hans A/S","Åboulevard 29","Frederiksberg C","37345849","DD.56.10.99",0,1,"2026-09-03",1,"2025-11-17",null,null,null,null,"https://findsmiley.dk/1494973"]
+]}

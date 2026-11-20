@@ -1,0 +1,13 @@
+{"shard":"8882","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8882"],"rows":[
+["8882","43591","OK Plus","Viborgvej 15","Fårvang","25791711","DD.56.10.99",0,1,"2026-07-29",1,"2026-03-25",4,"2026-02-10",2,"2025-12-17","https://findsmiley.dk/43591"],
+["8882","69236","Børnehuset Fårvang","Thorsøvej 9","Fårvang","29189641","DD.56.29.00",0,1,"2026-09-22",1,"2024-10-24",1,"2023-04-25",1,"2023-01-05","https://findsmiley.dk/69236"],
+["8882","736530","Fårvang ældrecenter","Lærkevej 19","Fårvang","29189641","DD.56.29.00",0,1,"2025-09-01",1,"2021-07-16",1,"2019-03-06",1,"2018-03-12","https://findsmiley.dk/736530"],
+["8882","803112","Søhøjlandets Camping I/S","Sørkelvej 12","Fårvang","40247769","DD.47.10.99",0,1,"2026-05-06",1,"2023-06-20",1,"2021-07-16",1,"2020-07-17","https://findsmiley.dk/803112"],
+["8882","1224803","Skovhuset v/Cater-Solution","Hedevej 1","Fårvang","29242704","DD.56.10.99",0,2,"2026-09-07",1,"2022-04-25",null,null,null,null,"https://findsmiley.dk/1224803"],
+["8882","1490252","LCA Elementer ApS","Erhvervsparken 20","Fårvang","45331059","DD.56.10.99",0,1,"2026-02-10",1,"2025-10-07",null,null,null,null,"https://findsmiley.dk/1490252"],
+["8882","1504871","Tvilum Cafe og Gårdbutik ApS","Sølvstensvej 21","Fårvang","45701794","DD.56.10.99",0,1,"2026-02-04",null,null,null,null,null,null,"https://findsmiley.dk/1504871"],
+["8882","1519208","Kim Skov Aaborg Transport","Nylandsvej 55","Fårvang","44576260","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1519208"],
+["8882","1580698","FP Pizza ApS","Nylandsvej 2C","Fårvang","46123794","DD.56.10.99",0,1,"2026-09-03",null,null,null,null,null,null,"https://findsmiley.dk/1580698"],
+["8882","1587090","COCOON COMPANY ApS","Erhvervsparken 1","Fårvang","33599994","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1587090"],
+["8882","1600532","Brugsen Fårvang","Lærkevej 15","Fårvang","42256110","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600532"]
+]}

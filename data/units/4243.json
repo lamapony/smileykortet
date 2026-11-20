@@ -1,0 +1,9 @@
+{"shard":"4243","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4243"],"rows":[
+["4243","84362","BISSERUP FISK V/LARS BIRGER NIELSEN","Bisserup Havnevej 39","Rude","17473832","DD.47.23.00",0,4,"2026-10-13",4,"2026-06-23",2,"2026-04-30",2,"2025-09-19","https://findsmiley.dk/84362"],
+["4243","84627","Brugsen","Bisserup Byvej 3","Rude","42715115","DD.47.10.99",0,1,"2024-05-15",1,"2024-02-13",2,"2023-11-20",1,"2019-06-06","https://findsmiley.dk/84627"],
+["4243","86537","Enhed for Rusmiddel og Socialpsykiatri-Botilbud-Østervej 34A","Østervej 34 A","Rude","29188505","DD.56.29.00",0,1,"2026-11-11",1,"2021-09-06",1,"2020-11-03",1,"2019-06-26","https://findsmiley.dk/86537"],
+["4243","570540","Forever Wellness","Bisserup Havnevej 50","Rude","33018541","DD.47.10.99",0,1,"2021-11-01",1,"2015-09-18",null,null,null,null,"https://findsmiley.dk/570540"],
+["4243","1445350","Bisserup is & Grillhus","Voldstien 7","Rude","44635925","DD.56.10.99",0,1,"2026-06-26",1,"2025-06-13",1,"2024-10-14",1,"2024-07-11","https://findsmiley.dk/1445350"],
+["4243","1450408","Bisserup strand kro","Bisserup Havnevej 67","Rude","35819894","DD.56.10.99",0,1,"2026-10-09",1,"2024-09-25",null,null,null,null,"https://findsmiley.dk/1450408"],
+["4243","1510201","Bisserup Camping Kiosk","Skafterupvej 182","Rude","26465877","DD.47.10.99",0,1,"2026-04-20",null,null,null,null,null,null,"https://findsmiley.dk/1510201"]
+]}

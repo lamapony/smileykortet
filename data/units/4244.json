@@ -1,0 +1,10 @@
+{"shard":"4244","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4244"],"rows":[
+["4244","543221","Ankerpladsen Agersø","Agersø Møllevej 9","Agersø","27655114","DD.56.10.99",0,1,"2024-07-25",1,"2023-05-12",1,"2022-08-19",1,"2019-06-27","https://findsmiley.dk/543221"],
+["4244","760664","Agersø Røgeri","Agersø Møllevej 9B","Agersø","27655114","DD.47.23.00",0,1,"2023-06-25",1,"2022-04-22",1,"2019-06-27",1,"2018-08-15","https://findsmiley.dk/760664"],
+["4244","966234","Buddhi Café","Egholmvej 23","Agersø","39440377","DD.56.10.99",0,1,"2021-07-23",1,"2019-06-27",1,"2018-08-03",1,"2017-08-10","https://findsmiley.dk/966234"],
+["4244","995762","Agersø Købmandshandel v/Carsten R.","Helholmvej 8","Agersø","42442259","DD.47.10.99",0,1,"2025-07-01",1,"2022-04-22",1,"2021-07-23",1,"2020-06-15","https://findsmiley.dk/995762"],
+["4244","1217531","Agersø Kro","Egholmvej 2","Agersø","42732842","DD.56.10.99",0,1,"2025-10-01",1,"2023-05-12",1,"2022-04-22",null,null,"https://findsmiley.dk/1217531"],
+["4244","1580653","Havhexens Grillerier","Storegade 10","Agersø","27905722","DD.56.10.99",0,1,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1580653"],
+["4244","1581337","Lum Terrace","Agersø Møllevej 13","Agersø","43540165","DD.56.10.99",0,1,"2026-08-26",2,"2026-08-05",2,"2026-06-24",null,null,"https://findsmiley.dk/1581337"],
+["4244","1584636","Havblik Agersø","Agersø Møllevej 9A","Agersø","26279453","DD.56.10.99",0,1,"2026-08-26",2,"2026-08-05",null,null,null,null,"https://findsmiley.dk/1584636"]
+]}

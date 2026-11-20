@@ -1,0 +1,20 @@
+{"shard":"8981","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8981"],"rows":[
+["8981","43046","SuperBrugsen Dagligvarer","Stationsvej 2","Spentrup","17165518","DD.47.10.99",0,1,"2025-07-08",1,"2025-01-30",1,"2024-10-18",3,"2024-10-17","https://findsmiley.dk/43046"],
+["8981","43107","HVIDSTEN KRO","Mariagervej 450","Spentrup","21420735","DD.56.10.99",0,1,"2026-07-16",1,"2023-08-30",1,"2021-09-23",1,"2021-07-29","https://findsmiley.dk/43107"],
+["8981","43778","SuperBrugsen Slagter","Stationsvej 2","Spentrup","17165518","DD.47.22.00",0,1,"2026-02-18",1,"2025-11-12",1,"2025-07-09",1,"2024-10-17","https://findsmiley.dk/43778"],
+["8981","43987","SPENTRUP ÆLDRECENTER","Præstevænget 2","Spentrup","29189668","DD.56.29.00",0,1,"2026-01-14",1,"2025-01-13",1,"2024-06-20",1,"2023-02-20","https://findsmiley.dk/43987"],
+["8981","68971","J. H. Stålindustri A/S","Industrivej 39","Spentrup","19370437","EB.20.16.99",0,1,"2026-10-07",1,"2025-04-14",2,"2025-03-03",1,"2023-01-11","https://findsmiley.dk/68971"],
+["8981","534567","Børnehuset i Gassum","Østervænget 15","Spentrup","29189668","DD.56.29.00",0,1,"2025-01-13",1,"2024-10-29",1,"2023-03-21",1,"2022-06-09","https://findsmiley.dk/534567"],
+["8981","549580","Børnehuset Spentrup","Tjørnesvinget 4","Spentrup","29189668","DD.56.29.00",0,1,"2025-02-24",2,"2025-01-09",1,"2024-06-24",1,"2023-02-20","https://findsmiley.dk/549580"],
+["8981","575961","AKTIV CONTAINER ApS","Mariagervej 492D","Spentrup","35257810","EE.49.41.00",0,1,"2022-02-16",null,null,null,null,null,null,"https://findsmiley.dk/575961"],
+["8981","700072","OBA Transport","Grønkærvej 1","Spentrup","32713904","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/700072"],
+["8981","734603","Pizza Antalya","Frejasvej 1D","Spentrup","39191997","DD.56.10.99",0,1,"2025-11-12",1,"2024-12-12",1,"2022-10-27",1,"2021-12-21","https://findsmiley.dk/734603"],
+["8981","761022","Mad med Smag.","Lindevej 27","Spentrup","39688212","DD.56.10.99",0,1,"2024-08-12",1,"2022-04-05",1,"2021-12-13",2,"2021-11-18","https://findsmiley.dk/761022"],
+["8981","769248","Netto 7138","Birke Alle 15","Spentrup","35954716","DD.47.10.99",0,1,"2024-03-06",1,"2019-05-21",1,"2018-12-06",null,null,"https://findsmiley.dk/769248"],
+["8981","793087","Vognmand Ejner Hjortkjær Hjortvald","Stabelsvej 51","Spentrup","26040167","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/793087"],
+["8981","953843","RBA Transport","Grønkærvej 1","Spentrup","41505788","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/953843"],
+["8981","1284710","Winen ApS","Niels Bruusvej 3","Spentrup","43562894","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1284710"],
+["8981","1454508","Linde-Mellerup Vognmandsforretning","Lindegårdsvej 49","Spentrup","30884108","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1454508"],
+["8981","1494991","TacoBoy.Shop","Frejasvej 1B","Spentrup","45847233","DD.56.10.99",0,1,"2026-03-20",1,"2025-10-15",null,null,null,null,"https://findsmiley.dk/1494991"],
+["8981","1515617","Min Købmand Gassum","Amtsvejen 31 st","Spentrup","45885682","DD.47.10.99",0,1,"2026-08-03",1,"2026-03-02",null,null,null,null,"https://findsmiley.dk/1515617"]
+]}

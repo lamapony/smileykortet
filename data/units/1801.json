@@ -1,0 +1,9 @@
+{"shard":"1801","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1801"],"rows":[
+["1801","539441","L ITALIA BUONA ApS","Rahbeks Alle 21","Frederiksberg C","35637133","EE.46.17.00",0,1,"2026-03-25",1,"2025-05-12",1,"2024-08-05",1,"2023-09-07","https://findsmiley.dk/539441"],
+["1801","904054","Børnehuset Carlsvognen","Rahbeks Alle 19","Frederiksberg C","11259979","DD.56.29.00",0,1,"2026-09-21",1,"2025-11-21",1,"2025-01-28",1,"2024-10-24","https://findsmiley.dk/904054"],
+["1801","1143995","Coffee Coach","Rahbeks Alle 10 2","Frederiksberg C","42778796","DD.56.30.99",0,1,"2022-02-22",null,null,null,null,null,null,"https://findsmiley.dk/1143995"],
+["1801","1448652","Fresh Nordic ApS (Fresh.Land)","Rahbeks Alle 21","Frederiksberg C","43007106","DD.47.10.99",0,1,"2026-02-16",1,"2025-04-09",null,null,null,null,"https://findsmiley.dk/1448652"],
+["1801","1484365","MoseBek ApS","Rahbeks Alle 21","Frederiksberg C","45068307","DD.56.10.99",0,1,"2026-09-24",1,"2025-07-01",null,null,null,null,"https://findsmiley.dk/1484365"],
+["1801","1516599","SALES SUPPORT DENMARK ApS","Rahbeks Alle 21","Frederiksberg C","32343783","EE.46.17.00",0,1,"2026-03-04",2,"2026-01-08",null,null,null,null,"https://findsmiley.dk/1516599"],
+["1801","1520512","Orangeriet","Rahbeks Alle 23","Frederiksberg C","45068307","DD.56.10.99",0,1,"2026-09-24",1,"2026-04-09",null,null,null,null,"https://findsmiley.dk/1520512"]
+]}

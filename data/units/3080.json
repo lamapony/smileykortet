@@ -1,0 +1,15 @@
+{"shard":"3080","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3080"],"rows":[
+["3080","91278","Tikøb Bageri","Hornbækvej 455","Tikøb","19439372","DD.10.71.20",0,1,"2026-06-11",1,"2024-10-04",1,"2023-04-18",1,"2021-06-11","https://findsmiley.dk/91278"],
+["3080","93307","Spar Dagligvarer","Fredensborgvej 10","Tikøb","54800517","DD.47.10.99",0,1,"2025-07-08",1,"2023-04-05",1,"2023-02-06",1,"2022-04-20","https://findsmiley.dk/93307"],
+["3080","107967","Spar Slagter","Fredensborgvej 10","Tikøb","54800517","DD.47.22.00",0,1,"2026-06-11",1,"2023-10-06",1,"2021-04-15",1,"2020-11-16","https://findsmiley.dk/107967"],
+["3080","906241","Nordic Frugt & Grønt","Hornbækvej 534","Tikøb",null,"DD.47.10.99",0,1,"2021-07-21",1,"2021-07-09",2,"2021-06-23",1,"2020-06-12","https://findsmiley.dk/906241"],
+["3080","945003","Skovboden","Hornbækvej 546","Tikøb",null,"DD.47.10.99",0,1,"2020-06-12",null,null,null,null,null,null,"https://findsmiley.dk/945003"],
+["3080","945556","Danstrup-Boden","Hornbækvej 255","Tikøb",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/945556"],
+["3080","1118312","Katrinelund Gårdbutik","Hornbækvej 306","Tikøb","33613393","DD.47.10.99",0,1,"2022-07-11",null,null,null,null,null,null,"https://findsmiley.dk/1118312"],
+["3080","1240890","Katrinelund, Køkken","Hornbækvej 306","Tikøb","33613393","DD.56.10.99",0,1,"2024-06-26",1,"2022-07-11",null,null,null,null,"https://findsmiley.dk/1240890"],
+["3080","1422849","Shell Tikøb","Hornbækvej 449","Tikøb","31623197","DD.47.10.99",0,1,"2024-04-17",1,"2024-04-09",null,null,null,null,"https://findsmiley.dk/1422849"],
+["3080","1486287","Katrinelund is ApS","Hornbækvej 306","Tikøb","45580245","DD.47.20.99",0,1,"2025-09-05",null,null,null,null,null,null,"https://findsmiley.dk/1486287"],
+["3080","1488254","Kronborg Salut ApS","Fredensborgvej 14D","Tikøb","45685098","EB.11.00.00",0,1,"2026-06-02",1,"2025-07-30",null,null,null,null,"https://findsmiley.dk/1488254"],
+["3080","1491899","Børnehuset TIKØB","Præstegårdsvej 19","Tikøb","64502018","DD.56.29.00",0,1,"2025-12-12",null,null,null,null,null,null,"https://findsmiley.dk/1491899"],
+["3080","1494549","Lava Chicken","Fredensborgvej 18","Tikøb",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1494549"]
+]}

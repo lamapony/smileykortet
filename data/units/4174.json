@@ -1,0 +1,20 @@
+{"shard":"4174","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4174"],"rows":[
+["4174","84539","NEBS MØLLEGAARD BEHANDLINGSHJEM","Nebsmøllevej 94","Jystrup Midtsj","18957981","DD.56.10.99",0,1,"2024-01-09",1,"2023-02-15",1,"2022-01-07",1,"2019-11-12","https://findsmiley.dk/84539"],
+["4174","86121","Cafe'vognen ved Sporvejsmuseet","Skjoldenæsvej 107","Jystrup Midtsj","16861359","DD.47.10.99",0,1,"2024-08-21",1,"2023-08-03",1,"2023-07-19",2,"2023-06-29","https://findsmiley.dk/86121"],
+["4174","86983","Sporvejsmuseet","Skjoldenæsvej 107","Jystrup Midtsj","16861359","DD.47.10.99",0,1,"2025-10-11",1,"2023-08-03",1,"2023-07-19",2,"2023-06-29","https://findsmiley.dk/86983"],
+["4174","503237","Vognmandsfirmaet Sv. Kristiansen & Søn ApS","Ålbækvej 41B","Jystrup Midtsj","75864728","EE.49.41.00",0,1,"2023-05-24",1,"2023-05-24",1,"2022-06-03",1,"2022-04-06","https://findsmiley.dk/503237"],
+["4174","551358","Mølleriet Østagergaard","Slettebjergvej 21","Jystrup Midtsj","10888530","EB.10.30.99",0,1,"2026-08-14",1,"2025-07-15",1,"2025-01-22",1,"2024-11-12","https://findsmiley.dk/551358"],
+["4174","597246","Johanne Gabel - Hellehuses haver","Hellehuse 9","Jystrup Midtsj","35954546","DD.47.10.99",0,1,"2016-08-31",null,null,null,null,null,null,"https://findsmiley.dk/597246"],
+["4174","764145","Copenhagen Goat Milk","Roskildevej 603","Jystrup Midtsj","36316497","DD.47.20.99",0,1,"2024-05-01",1,"2022-05-25",1,"2020-11-27",1,"2019-08-22","https://findsmiley.dk/764145"],
+["4174","920743","DALEN, Nebs Møllegård","Nebsmøllevej 94","Jystrup Midtsj","18957981","DD.56.29.00",0,1,"2020-02-06",1,"2019-11-12",null,null,null,null,"https://findsmiley.dk/920743"],
+["4174","920744","Forhus, NEBS MØLLEGÅRD","Nebsmøllevej 94","Jystrup Midtsj","18957981","DD.56.29.00",0,1,"2024-07-29",1,"2023-01-24",1,"2022-01-07",1,"2020-02-06","https://findsmiley.dk/920744"],
+["4174","920745","Baghus, NEBS MØLLEGÅRD","Nebsmøllevej 94","Jystrup Midtsj","18957981","DD.56.29.00",0,1,"2026-01-07",1,"2024-10-30",1,"2023-03-22",1,"2023-02-15","https://findsmiley.dk/920745"],
+["4174","1116953","Skjoldenæsholm Hotel","Skjoldenæsvej 106","Jystrup Midtsj","14919694","DD.56.10.99",0,1,"2026-09-11",1,"2025-03-24",1,"2024-02-27",1,"2023-03-03","https://findsmiley.dk/1116953"],
+["4174","1211021","Mihaita","Roskildevej 572","Jystrup Midtsj",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1211021"],
+["4174","1212953","Jystrup Møllegaard","Jungsøvej 40","Jystrup Midtsj","38126628","DD.47.20.99",0,1,"2024-06-04",1,"2022-11-18",null,null,null,null,"https://findsmiley.dk/1212953"],
+["4174","1238859","Roskildejordbær, roskildevej 581, 4174 jystrup","Roskildevej 581","Jystrup Midtsj","34984697","DD.47.10.99",0,1,"2024-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1238859"],
+["4174","1453685","Brugsen Jystrup","Ålbækvej 1","Jystrup Midtsj","66948013","DD.47.10.99",0,1,"2024-07-30",null,null,null,null,null,null,"https://findsmiley.dk/1453685"],
+["4174","1508174","EnotecaVino","Avnsbjergvej 53","Jystrup Midtsj","29548021","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1508174"],
+["4174","1588299","Gourmetkokkeriet","Roskildevej 622","Jystrup Midtsj","45440389","DD.56.10.99",0,1,"2026-09-24",null,null,null,null,null,null,"https://findsmiley.dk/1588299"],
+["4174","1600614","ØSTAGERGÅRD","Slettebjergvej 21","Jystrup Midtsj","10888530","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600614"]
+]}

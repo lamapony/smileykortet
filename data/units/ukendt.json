@@ -1,0 +1,6 @@
+{"shard":"ukendt","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["0"],"rows":[
+["0","543946","Brühl und Hökendorf GbR","Bornkamp, 21","Mangler oplysning","36143126","DD.56.10.99",0,1,"2025-08-19",1,"2023-09-18",1,"2019-07-31",2,"2017-12-04","https://findsmiley.dk/543946"],
+["0","768704","De Beste Proffenrtjes","Bizetstraat 3752WE Bunschoten-Sparkenburg Holland 3","Mangler oplysning",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/768704"],
+["0","1209115","Nour&Miko Transport","Ramels väg 23","Mangler oplysning",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1209115"],
+["0","1279245","Deichgans Johannsen","Kleinkogsdeich 17","Mangler oplysning",null,"EB.10.10.88",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1279245"]
+]}

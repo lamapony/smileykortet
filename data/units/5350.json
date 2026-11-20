@@ -1,0 +1,8 @@
+{"shard":"5350","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5350"],"rows":[
+["5350","81141","SPAR Dagligvarer","Rynkeby Bygade 56","Rynkeby","20093072","DD.47.10.99",0,1,"2024-05-23",1,"2023-06-20",1,"2022-09-30",1,"2022-07-12","https://findsmiley.dk/81141"],
+["5350","736724","Orana Denmark A/S/ Danish Fruit Production A/S","Rynkebyvej 243","Rynkeby","38300288","EB.10.30.99",0,1,"2026-10-26",1,"2026-05-22",1,"2025-09-03",1,"2025-01-30","https://findsmiley.dk/736724"],
+["5350","950578","ORANA A/S","Rynkebyvej 243","Rynkeby","21624306","EE.46.17.00",0,1,"2026-10-26",1,"2026-05-22",1,"2025-09-03",1,"2024-12-11","https://findsmiley.dk/950578"],
+["5350","1400816","Dalsbo Plejehjem","Skovsbovej 14","Rynkeby","29189706","DD.56.29.00",0,1,"2025-10-14",null,null,null,null,null,null,"https://findsmiley.dk/1400816"],
+["5350","1447434","Østerberg Food Service ApS","Rynkebyvej 243","Rynkeby","38978632","EE.46.17.00",0,1,"2026-11-17",1,"2026-05-27",1,"2025-09-02",1,"2024-09-03","https://findsmiley.dk/1447434"],
+["5350","1451059","RYNKEBY MASKINFABRIK A/S","Rynkebyvej 238","Rynkeby","39071118","EB.20.16.99",0,1,"2025-10-06",1,"2024-09-12",null,null,null,null,"https://findsmiley.dk/1451059"]
+]}

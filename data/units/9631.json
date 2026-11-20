@@ -1,0 +1,17 @@
+{"shard":"9631","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9631"],"rows":[
+["9631","27841","DRIVHUSET V/ EVA BJERRUM","Korsholmvej 178","Gedsted","12869703","DD.56.10.99",0,1,"2025-11-26",1,"2024-11-25",1,"2023-12-19",1,"2022-12-14","https://findsmiley.dk/27841"],
+["9631","27862","Vesterbølle Efterskole","Sognevejen 300","Gedsted","72470915","DD.56.29.00",0,1,"2024-04-16",1,"2023-08-22",1,"2022-12-05",1,"2019-11-11","https://findsmiley.dk/27862"],
+["9631","28794","Plejecenter Gedsted","Søndergade 12","Gedsted","29189471","DD.56.10.99",0,1,"2026-10-20",1,"2023-02-24",1,"2020-01-31",1,"2018-07-20","https://findsmiley.dk/28794"],
+["9631","29240","Gedsted Mejeri A/S","Østergade 23","Gedsted","31599261","EB.10.50.00",0,1,"2026-05-05",1,"2026-02-20",1,"2025-11-26",1,"2025-11-17","https://findsmiley.dk/29240"],
+["9631","29260","Gedsted Skole elevkiosk","Søndergade 27","Gedsted","29189471","DD.47.10.99",0,1,"2018-11-05",1,"2014-03-05",null,null,null,null,"https://findsmiley.dk/29260"],
+["9631","514968","Henrik P. Jensen ApS","Nørrevangen 16","Gedsted","31251249","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/514968"],
+["9631","646949","Gedsted Pizzeria","Østergade 4","Gedsted","27123023","DD.56.10.99",0,1,"2026-10-20",1,"2025-02-13",2,"2024-12-18",1,"2023-08-22","https://findsmiley.dk/646949"],
+["9631","947469","KaPia","Østergade 14","Gedsted","41320737","DD.56.30.99",0,1,"2026-03-12",2,"2025-12-11",null,null,null,null,"https://findsmiley.dk/947469"],
+["9631","948104","Gedsted Transportservice v/Vincent Schwandt","Tolshøj 66","Gedsted","26473640","EE.49.41.00",0,1,"2023-03-02",null,null,null,null,null,null,"https://findsmiley.dk/948104"],
+["9631","1279956","Hr og fru potteskår","Vesterbro 22 st.","Gedsted","19939847","DD.47.10.99",0,1,"2023-08-22",1,"2023-03-21",2,"2023-01-18",null,null,"https://findsmiley.dk/1279956"],
+["9631","1292696","Gedsted Hallens Cafeteria","Stadionvej 1","Gedsted","43963724","DD.56.10.99",0,2,"2026-10-29",1,"2023-06-06",null,null,null,null,"https://findsmiley.dk/1292696"],
+["9631","1393143","Min Købmand Gedsted ApS","Vesterbro 2","Gedsted","39924048","DD.47.10.99",0,1,"2025-01-20",2,"2024-11-28",1,"2024-06-10",1,"2024-01-09","https://findsmiley.dk/1393143"],
+["9631","1448773","VB Transport ApS","Tolshøj 66","Gedsted","43963627","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1448773"],
+["9631","1602430","Den gamle foderstof","Østergade 25","Gedsted","38487817","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602430"],
+["9631","1603520","Deli Deli'cious","Enghavevej 4B","Gedsted","40306374","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603520"]
+]}

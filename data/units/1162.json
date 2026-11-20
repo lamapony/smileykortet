@@ -1,0 +1,4 @@
+{"shard":"1162","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1162"],"rows":[
+["1162","1260257","Original Coffee Jorcks Passage","Jorcks Passage 1A st","København K","34619581","DD.56.10.99",0,1,"2025-11-11",2,"2025-10-22",1,"2024-01-26",1,"2023-06-29","https://findsmiley.dk/1260257"],
+["1162","1478280","Archon Foods ApS","Jorcks Passage 1A 2","København K","45357007","DD.56.10.99",0,1,"2025-05-01",null,null,null,null,null,null,"https://findsmiley.dk/1478280"]
+]}

@@ -1,0 +1,10 @@
+{"shard":"1612","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1612"],"rows":[
+["1612","111776","DSB 7-Eleven Butik 629","Ved Vesterport 2","København V","10882230","DD.56.10.99",0,1,"2023-12-20",1,"2021-03-29",1,"2019-06-17",1,"2018-01-03","https://findsmiley.dk/111776"],
+["1612","114231","Nordisk Film Biografer, Imperial","Ved Vesterport 4","København V","28344910","DD.47.10.99",0,1,"2023-02-15",1,"2022-03-18",1,"2021-11-24",2,"2021-11-12","https://findsmiley.dk/114231"],
+["1612","514260","7-Eleven Butik 50","Ved Vesterport 3","København V","34621500","DD.56.10.99",0,1,"2025-12-09",1,"2025-01-20",1,"2021-03-30",1,"2018-02-19","https://findsmiley.dk/514260"],
+["1612","520232","emmerys","Ved Vesterport 3","København V","33388446","DD.10.71.20",0,1,"2026-10-06",1,"2026-04-14",2,"2025-10-22",1,"2024-07-02","https://findsmiley.dk/520232"],
+["1612","735353","Cafe Castrel","Ved Vesterport 9","København V","37700630","DD.56.30.99",0,1,"2025-02-04",2,"2024-12-03",1,"2024-07-02",1,"2023-06-29","https://findsmiley.dk/735353"],
+["1612","945609","Power København","Ved Vesterport 4","København V","25380088","DD.47.10.99",0,1,"2021-03-26",null,null,null,null,null,null,"https://findsmiley.dk/945609"],
+["1612","1483481","Harald Nyborg A/S","Ved Vesterport 6 6","København V","37783315","DD.47.10.99",0,1,"2025-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1483481"],
+["1612","1599444","coffee vest","Ved Vesterport 4 st","København V","46660323","DD.56.10.99",0,1,"2026-09-29",null,null,null,null,null,null,"https://findsmiley.dk/1599444"]
+]}

@@ -1,0 +1,19 @@
+{"shard":"1606","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1606"],"rows":[
+["1606","115684","Hotel Imperial","Vester Farimagsgade 9","København V","54399219","DD.56.10.99",0,1,"2026-08-19",1,"2023-05-26",1,"2022-03-30",1,"2018-02-23","https://findsmiley.dk/115684"],
+["1606","123696","Restaurant Il Grappolo Blu Divina Patria ApS","Vester Farimagsgade 35","København V","33146787","DD.56.10.99",0,1,"2026-06-10",1,"2025-11-27",1,"2023-11-17",1,"2023-09-28","https://findsmiley.dk/123696"],
+["1606","507006","Restaurant L'Appetito Hotel Imperial","Vester Farimagsgade 9","København V","34230056","DD.56.10.99",0,1,"2025-02-28",1,"2022-03-18",1,"2019-01-23",1,"2017-05-23","https://findsmiley.dk/507006"],
+["1606","531694","China Palace","Vester Farimagsgade 1-3","København V","34937605","DD.56.10.99",0,1,"2026-02-19",1,"2025-02-04",1,"2024-10-07",2,"2024-09-17","https://findsmiley.dk/531694"],
+["1606","532927","Akademikernes København Kantine","Vester Farimagsgade 13","København V","18194686","DD.56.10.99",1,1,"2026-09-23",1,"2023-04-26",1,"2021-09-14",1,"2020-08-12","https://findsmiley.dk/532927"],
+["1606","567575","BEST WESTERN Mercur Hotel Bar","Vester Farimagsgade 17","København V","34453993","DD.56.30.99",0,1,"2020-02-03",1,"2015-08-26",2,"2015-07-03",null,null,"https://findsmiley.dk/567575"],
+["1606","802656","MERCUR HOTEL ApS Morgenmadsrestaurant","Vester Farimagsgade 17","København V","34453993","DD.56.10.99",0,1,"2026-04-10",1,"2024-02-05",1,"2023-02-17",1,"2022-11-11","https://findsmiley.dk/802656"],
+["1606","913329","SKAN_Vester Farimagsgade 7 V/ISS FACILITY SERVICES A/S Erhverv og skattestyrelsen","Vester Farimagsgade 7","København V","14406042","DD.56.30.99",0,1,"2024-11-27",1,"2022-11-21",1,"2020-09-08",1,"2019-10-18","https://findsmiley.dk/913329"],
+["1606","925075","Richmond Hotel","Vester Farimagsgade 33","København V","32302610","DD.56.10.99",0,1,"2024-01-18",1,"2024-01-12",1,"2023-09-07",2,"2023-08-04","https://findsmiley.dk/925075"],
+["1606","947606","Social Brew ApS","Vester Farimagsgade 3","København V","39766558","DD.56.10.99",0,1,"2026-09-21",1,"2026-03-30",1,"2026-03-04",1,"2025-09-17","https://findsmiley.dk/947606"],
+["1606","1206597","Propaganda","Vester Farimagsgade 2 stuen","København V","42684597","DD.56.10.99",0,1,"2026-03-26",1,"2024-11-08",1,"2022-12-15",1,"2022-06-02","https://findsmiley.dk/1206597"],
+["1606","1288733","Pho Hanoi","Vester Farimagsgade 6","København V","43360418","DD.56.10.99",0,1,"2024-11-08",1,"2023-08-30",1,"2023-04-24",null,null,"https://findsmiley.dk/1288733"],
+["1606","1341536","Easy peacy","Vester Farimagsgade 6","København V","42896128","DD.56.10.99",0,1,"2024-05-30",1,"2023-06-22",null,null,null,null,"https://findsmiley.dk/1341536"],
+["1606","1491184","Meyers, Ørstedhus","Vester Farimagsgade 41","København V","26631521","DD.56.10.99",0,1,"2026-10-26",2,"2026-10-09",null,null,null,null,"https://findsmiley.dk/1491184"],
+["1606","1508528","Sandø produktion - C/o Bocca Alimentari","Vester Farimagsgade 6","København V","44006936","DD.56.10.99",0,1,"2025-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1508528"],
+["1606","1513123","Vu Banh Mi","Vester Farimagsgade 6 st","København V","32709907","DD.56.10.99",0,1,"2026-03-11",2,"2026-01-21",null,null,null,null,"https://findsmiley.dk/1513123"],
+["1606","1578835","Vu ApS","Vester Farimagsgade 6 6","København V","46366573","DD.56.10.99",0,1,"2026-05-21",null,null,null,null,null,null,"https://findsmiley.dk/1578835"]
+]}

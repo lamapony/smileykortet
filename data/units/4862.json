@@ -1,0 +1,14 @@
+{"shard":"4862","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4862"],"rows":[
+["4862","76458","Atriumfonden","Skovvænget 13 A","Guldborg","27700225","DD.56.29.00",0,1,"2026-04-14",1,"2025-02-26",1,"2023-11-17",1,"2020-10-26","https://findsmiley.dk/76458"],
+["4862","84861","GULDBORG REJEPILLERI ApS","Guldborgvej 354","Guldborg","24229122","EB.10.20.20",0,1,"2026-08-24",1,"2026-06-23",1,"2025-06-24",1,"2024-08-08","https://findsmiley.dk/84861"],
+["4862","89018","Postholderens Sted","Guldborgvej 215","Guldborg","26708540","DD.56.10.99",0,1,"2022-12-02",1,"2020-10-30",1,"2019-05-20",1,"2017-09-28","https://findsmiley.dk/89018"],
+["4862","122705","Brugsen","Guldborgvej 189","Guldborg","32466117","DD.47.10.99",0,1,"2022-01-25",1,"2019-03-04",1,"2017-06-26",1,"2015-03-16","https://findsmiley.dk/122705"],
+["4862","543218","Guldborg Camping I/S Cocomarie","Guldborgvej 143","Guldborg","28501617","DD.56.10.99",0,1,"2019-07-17",1,"2018-08-16",1,"2017-08-02",1,"2016-08-11","https://findsmiley.dk/543218"],
+["4862","758734","Tvedemose Ejendom ApS","Grubbevej 10","Guldborg","39428954","EB.10.30.99",0,1,"2026-09-16",1,"2026-05-13",1,"2025-09-19",1,"2025-09-08","https://findsmiley.dk/758734"],
+["4862","762304","Smålandshavets Frilandsænder","Vigsnæs Byvej 7","Guldborg","39775166","DD.47.10.99",0,1,"2018-11-16",null,null,null,null,null,null,"https://findsmiley.dk/762304"],
+["4862","791013","DLG Majbøllegård","Majbølle Byvej 74 B","Guldborg","24246930","EE.46.30.88",0,1,"2023-05-17",1,"2019-07-22",null,null,null,null,"https://findsmiley.dk/791013"],
+["4862","1484588","Lolland-Falster Madvogn","Majbøllevej 35","Guldborg","44249235","DD.47.20.99",0,1,"2025-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1484588"],
+["4862","1507895","BOFÆLLESSKABET GRANLUNDEN","Guldborgvej 141","Guldborg","18889609","DD.56.29.00",0,1,"2025-11-27",2,"2025-11-07",null,null,null,null,"https://findsmiley.dk/1507895"],
+["4862","1521079","Lagunen bistro","Guldborgvej 350","Guldborg","32792847","DD.56.10.99",0,4,"2026-08-31",2,"2026-08-03",1,"2026-06-30",1,"2026-04-14","https://findsmiley.dk/1521079"],
+["4862","1601637","Æblekind","Grubbevej 10","Guldborg","40366229","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601637"]
+]}

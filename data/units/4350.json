@@ -1,0 +1,14 @@
+{"shard":"4350","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4350"],"rows":[
+["4350","85110","Brugsen","Hovedgaden 34","Ugerløse","70067013","DD.47.10.99",0,1,"2025-02-19",1,"2023-03-24",1,"2021-09-10",1,"2021-05-12","https://findsmiley.dk/85110"],
+["4350","89700","Børnegården Elletoften","Brændholtvej 5","Ugerløse","29189447","DD.56.29.00",0,1,"2026-02-09",1,"2024-04-26",1,"2023-09-28",1,"2023-06-01","https://findsmiley.dk/89700"],
+["4350","553414","BANGS HØNNIKER ApS","Tingstedvej 38","Ugerløse","34585458","DD.47.10.99",0,1,"2018-11-21",1,"2016-11-25",1,"2015-12-16",1,"2014-11-10","https://findsmiley.dk/553414"],
+["4350","663195","Ejvang Øko Slagteri","Tingstedvej 38","Ugerløse","37236330","EB.10.10.99",0,1,"2026-08-31",1,"2026-03-31",null,"2025-12-31",null,"2025-11-30","https://findsmiley.dk/663195"],
+["4350","793397","Fonden Koloni","Holbæk Landevej 42","Ugerløse","26909724","DD.56.29.00",0,1,"2024-09-06",1,"2024-06-28",2,"2024-05-08",1,"2021-06-17","https://findsmiley.dk/793397"],
+["4350","795836","Koloni Pigehuset","Sorøvej 158","Ugerløse","26909724","DD.56.29.00",0,1,"2024-03-06",1,"2023-03-24",1,"2019-05-05",null,null,"https://findsmiley.dk/795836"],
+["4350","795957","Koloni Kildebakken","Østrupvej 118","Ugerløse","26909724","DD.56.29.00",0,1,"2024-03-06",1,"2022-11-10",1,"2019-05-05",null,null,"https://findsmiley.dk/795957"],
+["4350","1216010","Den Gamle Gaard Ægpakkeri","Sorøvej 106","Ugerløse","27682006","EE.46.30.99",0,1,"2023-09-14",null,null,null,null,null,null,"https://findsmiley.dk/1216010"],
+["4350","1412996","Elmely kro","Holbæk Landevej 63","Ugerløse","32658474","DD.56.10.99",0,1,"2026-10-08",1,"2025-11-13",1,"2025-08-29",1,"2024-03-20","https://findsmiley.dk/1412996"],
+["4350","1450306","Bofællesskabet Koloni","Holbæk Landevej 6","Ugerløse","26909724","DD.56.29.00",0,1,"2026-06-04",1,"2025-09-05",1,"2024-08-21",null,null,"https://findsmiley.dk/1450306"],
+["4350","1483648","Ugerløse Pizza","Hovedgaden 51","Ugerløse","45165310","DD.56.10.99",0,1,"2026-06-04",1,"2025-07-09",null,null,null,null,"https://findsmiley.dk/1483648"],
+["4350","1600107","subkotoletten","laerkevej 4","Ugerløse","46659783","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600107"]
+]}

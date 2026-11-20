@@ -1,0 +1,4 @@
+{"shard":"1564","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1564"],"rows":[
+["1564","500463","DPB Vending ApS","Rysensteensgade 16","København V","33572700","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/500463"],
+["1564","566646","L’Enoteca di Mr. Brunello","Rysensteensgade 16","København V","36556617","DD.56.10.99",0,1,"2026-09-03",1,"2021-12-09",1,"2018-11-30",1,"2017-11-15","https://findsmiley.dk/566646"]
+]}

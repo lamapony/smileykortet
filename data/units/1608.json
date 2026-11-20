@@ -1,0 +1,8 @@
+{"shard":"1608","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1608"],"rows":[
+["1608","111578","Nordisk Film Biografer, Dagmar","Jernbanegade 2","København V","28344910","DD.47.10.99",0,1,"2024-09-02",1,"2024-04-04",2,"2024-03-01",1,"2023-01-18","https://findsmiley.dk/111578"],
+["1608","114845","Wallmans, køkken Cirkusbygningen","Jernbanegade 8","København V","26694094","DD.56.10.99",0,1,"2026-05-08",1,"2025-11-28",2,"2025-10-24",1,"2024-08-20","https://findsmiley.dk/114845"],
+["1608","116770","Wallmans Bar","Jernbanegade 8","København V","26694094","DD.56.30.99",0,1,"2019-10-24",1,"2015-09-16",1,"2015-05-27",null,null,"https://findsmiley.dk/116770"],
+["1608","715130","Trio, restaurant & bar","Jernbanegade 11 8-10","København V","38281453","DD.56.10.99",0,1,"2022-03-23",1,"2019-03-08",1,"2018-09-07",1,"2018-02-22","https://findsmiley.dk/715130"],
+["1608","762392","The Shamrock Inn","Jernbanegade 7 st","København V","34594791","DD.56.10.99",0,1,"2020-11-20",1,"2019-08-02",1,"2018-09-18",1,"2018-09-04","https://findsmiley.dk/762392"],
+["1608","1601200","Restaurant Abigail","Jernbanebanegade 11 8","København V","44348691","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601200"]
+]}

@@ -1,0 +1,302 @@
+{
+ "00.00.02.A": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Flytning",
+  "type": "Detail"
+ },
+ "00.00.02.B": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Ejerskifte",
+  "type": "Detail"
+ },
+ "00.00.02.C": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Mobil virksomh.(fx salg af br. mandl., fr./grønt), bod, stade, homeparties",
+  "type": "Detail"
+ },
+ "00.00.02.D": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fødevarekontaktmaterialer, fx keramik, glas",
+  "type": "Detail"
+ },
+ "00.00.02.G": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Butikshandel, fx dagligvareforr., grønthandel, chokoladeforr., helsekostforr.",
+  "type": "Detail"
+ },
+ "00.00.02.H": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Restaurant, pizzeria, cafe, kantine, værtshus og lignende",
+  "type": "Detail"
+ },
+ "00.00.02.I": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Smørrebrødsforr., delikatesseafd., takeaway, is/choko., osteforr., catering",
+  "type": "Detail"
+ },
+ "00.00.02.J": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Institutionskøkken, fx børneinstitution, skole, afdelingskøkkener, bosteder",
+  "type": "Detail"
+ },
+ "00.00.02.M": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fiskeforretning, fiskeafdeling",
+  "type": "Detail"
+ },
+ "00.00.02.N": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Slagter, slagterafdeling",
+  "type": "Detail"
+ },
+ "00.00.02.S": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Detail UltraLav",
+  "type": "Detail"
+ },
+ "00.00.02.T": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Detail",
+  "type": "Detail"
+ },
+ "00.00.03.A": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Engroshandel og/eller lager/lagerhotel",
+  "type": "Engros"
+ },
+ "00.00.03.B": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Kontorvirksomhed (fødevarer og/eller FKM), uden animalske fødevarer",
+  "type": "Engros"
+ },
+ "00.00.03.C": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Engroshandel og/eller lager/lagerhotel med køl/frost",
+  "type": "Engros"
+ },
+ "00.00.03.H": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Engroshandel og/eller lager/lagerhotel uden køl/frost",
+  "type": "Engros"
+ },
+ "00.00.03.I": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Kontorvirksomhed, uden køl/frost, med animalske fødevarer",
+  "type": "Engros"
+ },
+ "00.00.03.L": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Transportvirksomhed, engros",
+  "type": "Engros"
+ },
+ "00.00.04.A": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill./pakn. af drikkev., maltfabr., indvind. kildevand, vin og spiritus",
+  "type": "Engros"
+ },
+ "00.00.04.B": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill./pakn. ud fra frugt og grønt",
+  "type": "Engros"
+ },
+ "00.00.04.C": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill./pakn. af mel, pasta, brød, bagværk og lignende",
+  "type": "Engros"
+ },
+ "00.00.04.E": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill./pakn. af konfekture, sukkervarer, marmelade, nødder, te,kaffe, mm.",
+  "type": "Engros"
+ },
+ "00.00.04.F": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill./pakn. af tils.stoff., kosttilsk., særl. ernær., sukker, salt, mm.",
+  "type": "Engros"
+ },
+ "00.00.04.G": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill. af prod. sammensat af forarb. veg. og anim. prod. fx pizzafabr. mm",
+  "type": "Engros"
+ },
+ "00.00.04.H": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill. af fødevarekontaktmaterialer, industrigasser og lign. Isværker",
+  "type": "Engros"
+ },
+ "00.00.04.J": {
+  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
+  "text": "Virksomhed, foreløbig: Fremstill. af bagværk, brød, pasta o.lign.",
+  "type": "Engros"
+ },
+ "99.99.99.H": {
+  "industry": "Virksomheder, detailbranche endnu ikke tildelt",
+  "text": "Midlertidig ejerskifte-branche",
+  "type": "Detail"
+ },
+ "DD.10.71.20": {
+  "industry": "Bagere og bagerafdelinger",
+  "text": "Specialforretning - Bager m.v.",
+  "type": "Detail"
+ },
+ "DD.23.00.99": {
+  "industry": "Keramikere, glaspustere m.fl.",
+  "text": "Fremstilling af fødevarekontaktmaterialer, detail",
+  "type": "Detail"
+ },
+ "DD.47.10.99": {
+  "industry": "Dagligvareforretninger",
+  "text": "Dagligvareforretning uden/med begrænset behandling",
+  "type": "Detail"
+ },
+ "DD.47.20.99": {
+  "industry": "Delikatesseforretninger og takeaway uden servering",
+  "text": "Specialforretning - Delikatesse, specialiteter m.v. med behandling",
+  "type": "Detail"
+ },
+ "DD.47.22.00": {
+  "industry": "Slagtere og slagterafdelinger",
+  "text": "Specialforretning - Slagter m.v.",
+  "type": "Detail"
+ },
+ "DD.47.23.00": {
+  "industry": "Fiske- og vildtforretninger og fiskeafdelinger",
+  "text": "Specialforretning - Fisk m.v.",
+  "type": "Detail"
+ },
+ "DD.47.50.99": {
+  "industry": "Keramikere, glaspustere m.fl.",
+  "text": "Markedsføring af fødevarekontaktmaterialer, detail",
+  "type": "Detail"
+ },
+ "DD.49.41.00": {
+  "industry": "Transportvirksomheder, detail",
+  "text": "Transportvirksomhed, detail",
+  "type": "Detail"
+ },
+ "DD.56.10.99": {
+  "industry": "Restauranter, kantiner, takeaway, værtshuse m.fl.",
+  "text": "Serveringsvirksomhed - Restauranter m.v.",
+  "type": "Detail"
+ },
+ "DD.56.29.00": {
+  "industry": "Hospitals- og institutionskøkkener",
+  "text": "Serveringsvirksomhed - Institutionskøkkener m.v.",
+  "type": "Detail"
+ },
+ "DD.56.30.99": {
+  "industry": "Restauranter, kantiner, takeaway, værtshuse m.fl.",
+  "text": "Serveringsvirksomhed - Uden behandling",
+  "type": "Detail"
+ },
+ "DE.46.39.99": {
+  "industry": "Lagre og grossister uden fremstilling",
+  "text": "Lager og evt. engroshandel med salg til detailvirksomheder (detail med engros)",
+  "type": "Engros"
+ },
+ "DE.56.20.00": {
+  "industry": "Hospitals- og institutionskøkkener",
+  "text": "Catering med levering til detailvirksomheder (detail med engros)",
+  "type": "Engros"
+ },
+ "EB.03.21.00": {
+  "industry": "Fremstilling af fisk og muslinger m.m.",
+  "text": "Håndtering af levende toskallede bløddyr",
+  "type": "Engros"
+ },
+ "EB.10.10.13": {
+  "industry": "Fremstilling af kødprodukter",
+  "text": "Fremstilling af animalske produkter - Kød",
+  "type": "Engros"
+ },
+ "EB.10.10.88": {
+  "industry": "Slagtebusser",
+  "text": "Slagtebusser",
+  "type": "Engros"
+ },
+ "EB.10.10.99": {
+  "industry": "Slagterier",
+  "text": "Slagterier",
+  "type": "Engros"
+ },
+ "EB.10.20.20": {
+  "industry": "Fremstilling af fisk og muslinger m.m.",
+  "text": "Fremstilling af animalske produkter - Fisk og muslinger m.v.",
+  "type": "Engros"
+ },
+ "EB.10.30.99": {
+  "industry": "Fremstilling af færdigretter m.m.",
+  "text": "Fremstilling af vegetabilske produkter mv. evt. med indhold af forarbejdede animalske produkter",
+  "type": "Engros"
+ },
+ "EB.10.50.00": {
+  "industry": "Fremstilling af mejeriprodukter",
+  "text": "Fremstilling af animalske produkter - Mælk og ost",
+  "type": "Engros"
+ },
+ "EB.10.86.99": {
+  "industry": "Kosttilskud, tilsætningsstoffer og særlig ernæring",
+  "text": "Kvindemælkscentraler (detail med engros)",
+  "type": "Engros"
+ },
+ "EB.10.89.00": {
+  "industry": "Fremstilling af ægprodukter",
+  "text": "Fremstilling af animalske produkter - Æg",
+  "type": "Engros"
+ },
+ "EB.11.00.00": {
+  "industry": "Fremstilling af øl, vand, spiritus m.m.",
+  "text": "Fremstilling af drikkevarer m.v.",
+  "type": "Engros"
+ },
+ "EB.20.00.99": {
+  "industry": "Kosttilskud, tilsætningsstoffer og særlig ernæring",
+  "text": "Fremstilling af kosttilskud, tilsætningsstoffer m.v.",
+  "type": "Engros"
+ },
+ "EB.20.16.99": {
+  "industry": "Emballagevirksomheder m.fl.",
+  "text": "Fremstilling af fødevarekontaktmaterialer, engros",
+  "type": "Engros"
+ },
+ "EB.20.59.99": {
+  "industry": "Animalske produkter (ikke kød, mælk, æg, fisk)",
+  "text": "Fremstilling af animalske produkter - Andre produkter",
+  "type": "Engros"
+ },
+ "EB.52.10.99": {
+  "industry": "Lagre og grossister uden fremstilling",
+  "text": "Frysehuse med indfrysning af animalske produkter",
+  "type": "Engros"
+ },
+ "EE.46.17.00": {
+  "industry": "Kontorvirksomheder m.fl.",
+  "text": "Kontorvirksomhed eller agenturvirksomhed - uden lager",
+  "type": "Engros"
+ },
+ "EE.46.30.88": {
+  "industry": "Lagre og grossister uden fremstilling",
+  "text": "Lager/lagerhotel og evt. engroshandel - Uden køl/frost",
+  "type": "Engros"
+ },
+ "EE.46.30.99": {
+  "industry": "Lagre og grossister uden fremstilling",
+  "text": "Lager/lagerhotel og evt. engroshandel - Med køl/frost",
+  "type": "Engros"
+ },
+ "EE.46.40.99": {
+  "industry": "Emballagevirksomheder m.fl.",
+  "text": "Markedsføring af fødevarekontaktmaterialer, engros",
+  "type": "Engros"
+ },
+ "EE.49.41.00": {
+  "industry": "Transportvirksomheder, engros",
+  "text": "Transportvirksomhed, engros",
+  "type": "Engros"
+ },
+ "EE.70.10.10": {
+  "industry": "Kædekontrolhovedkontorer",
+  "text": "Kædekontrolhovedkontor - Fødevarer",
+  "type": "Engros"
+ }
+}

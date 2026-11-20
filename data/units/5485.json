@@ -1,0 +1,5 @@
+{"shard":"5485","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5485"],"rows":[
+["5485","541038","KJ Fresh ApS","Ullerupvej 56","Skamby","35674357","EE.46.30.88",0,1,"2026-09-21",1,"2025-09-12",1,"2025-08-19",1,"2025-03-18","https://findsmiley.dk/541038"],
+["5485","746135","GULDBJERG MASKINFABRIK A/S","Bredgade 93","Skamby","26088232","EB.20.16.99",0,1,"2026-03-02",1,"2024-11-01",1,"2022-09-07",1,"2020-03-03","https://findsmiley.dk/746135"],
+["5485","790806","Danish Agro A.M.B.A. Skamby","Ullerupvej 76","Skamby","59789317","EE.46.30.88",0,1,"2025-09-11",null,null,null,null,null,null,"https://findsmiley.dk/790806"]
+]}

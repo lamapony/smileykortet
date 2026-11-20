@@ -1,0 +1,11 @@
+{"shard":"1254","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1254"],"rows":[
+["1254","110640","TUR-S HAVNEPROVIANT V/JOSE LUIS TUR","Lille Strandstræde 3","København K","17624970","DD.47.10.99",0,1,"2021-06-21",null,null,null,null,null,null,"https://findsmiley.dk/110640"],
+["1254","112148","Estin","Lille Strandstræde 13","København K","16535974","DD.56.10.99",0,1,"2025-08-29",1,"2024-04-26",1,"2023-08-25",1,"2022-05-18","https://findsmiley.dk/112148"],
+["1254","914211","Nyhavn Pizzaria","Lille Strandstræde 6 kl","København K","31721822","DD.56.10.99",0,1,"2026-08-03",2,"2026-06-03",1,"2025-09-26",1,"2024-02-09","https://findsmiley.dk/914211"],
+["1254","944386","The Union Local","Lille Strandstræde 16 kl","København K","40883436","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/944386"],
+["1254","954808","September Group ApS","Lille Strandstræde 14 st","København K","40328319","EE.46.17.00",0,1,"2026-09-09",1,"2025-05-12",2,"2025-03-04",1,"2024-05-14","https://findsmiley.dk/954808"],
+["1254","962479","Nyhavns Champagnebodega ApS","Lille Strandstræde 10 kl","København K","40493549","DD.56.30.99",0,1,"2023-10-26",1,"2023-07-06",1,"2023-03-10",1,"2022-11-24","https://findsmiley.dk/962479"],
+["1254","1288567","1920 ApS","Lille Strandstræde 14B kl.","København K","42574341","EE.46.30.99",0,1,"2026-07-21",1,"2025-10-27",1,"2024-09-09",1,"2024-04-02","https://findsmiley.dk/1288567"],
+["1254","1393538","Cafe Blomsten","Lille Strandstræde 5","København K","20366680","DD.56.30.99",0,1,"2024-09-03",1,"2024-04-09",2,"2023-10-26",null,null,"https://findsmiley.dk/1393538"],
+["1254","1797479","Gymcore","Lille Strandstræde 1, 3 sal 1 3","København K","44861119","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797479"]
+]}

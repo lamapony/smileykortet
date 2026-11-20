@@ -1,0 +1,15 @@
+{"shard":"6623","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6623"],"rows":[
+["6623","73767","Plejehjemmet Frihavnen","Degnelodden 1","Vorbasse","29189765","DD.56.29.00",0,1,"2025-02-26",1,"2023-02-28",1,"2019-02-14",1,"2017-11-10","https://findsmiley.dk/73767"],
+["6623","74199","Vorbasse Fritidscenter","Drivvejen 1","Vorbasse","29189765","DD.56.10.99",0,1,"2023-06-02",1,"2022-03-08",1,"2018-10-10",1,"2017-11-10","https://findsmiley.dk/74199"],
+["6623","74404","N H Emballage A/S","Fromssejervej 20","Vorbasse","28985207","EB.20.16.99",0,1,"2026-01-29",1,"2024-01-30",1,"2022-02-23",1,"2020-02-10","https://findsmiley.dk/74404"],
+["6623","74520","SuperBrugsen Slagter","Vestergade 11","Vorbasse","43771728","DD.47.22.00",0,1,"2025-04-08",1,"2023-09-28",1,"2023-05-22",1,"2019-02-14","https://findsmiley.dk/74520"],
+["6623","74875","SuperBrugsen Dagligvarer","Vestergade 11","Vorbasse","43771728","DD.47.10.99",0,1,"2025-02-26",1,"2024-01-30",1,"2023-12-11",1,"2022-03-08","https://findsmiley.dk/74875"],
+["6623","75491","Vorbasse Camping APS","Drivvejen 28","Vorbasse","31349230","DD.56.10.99",0,1,"2025-07-18",1,"2023-06-21",1,"2021-05-07",1,"2019-07-03","https://findsmiley.dk/75491"],
+["6623","663821","Mergelsø","Frederikshåbvej 4B","Vorbasse","37934658","EB.11.00.00",0,1,"2026-11-02",1,"2025-10-27",1,"2024-10-22",1,"2023-10-20","https://findsmiley.dk/663821"],
+["6623","750876","Blå Kors Center Sydjylland","Sønderhedevej 7","Vorbasse","27613179","DD.56.29.00",0,1,"2025-10-03",1,"2022-10-06",1,"2022-03-08",1,"2021-03-26","https://findsmiley.dk/750876"],
+["6623","906645","Vorbasse Pizzeria","Østergade 6","Vorbasse","39980592","DD.56.10.99",0,1,"2026-09-10",1,"2023-03-24",1,"2021-12-01",1,"2020-03-03","https://findsmiley.dk/906645"],
+["6623","1010563","Allans diner ApS / Vorbasse Kro","Østergade 4","Vorbasse","41468793","DD.56.10.99",0,1,"2024-08-06",1,"2023-10-03",1,"2023-03-24",1,"2022-11-22","https://findsmiley.dk/1010563"],
+["6623","1211298","Landsby Bageren","Nørregade 15","Vorbasse","42980404","DD.10.71.20",0,1,"2026-08-18",1,"2025-07-18",1,"2025-03-31",4,"2025-02-26","https://findsmiley.dk/1211298"],
+["6623","1456960","Vibereden","Okslundvej 82 st","Vorbasse","32018092","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1456960"],
+["6623","1486593","Vorbasse festudlejning I/S","Tribinivej 17","Vorbasse","45598284","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1486593"]
+]}

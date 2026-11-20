@@ -1,0 +1,5 @@
+{"shard":"1207","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1207"],"rows":[
+["1207","114203","Lord Nelson ApS","Hyskenstræde 9","København K","28712057","DD.56.30.99",0,1,"2022-03-03",1,"2021-11-05",2,"2021-09-30",1,"2016-11-14","https://findsmiley.dk/114203"],
+["1207","788439","Restaurant Tight","Hyskenstræde 10","København K","39470063","DD.56.10.99",0,2,"2026-10-02",1,"2026-02-18",1,"2025-11-20",2,"2025-09-11","https://findsmiley.dk/788439"],
+["1207","985351","Rina Hailu Mesfun","Hyskenstræde 14","København K","37018023","DD.56.10.99",0,1,"2024-08-01",1,"2023-09-19",1,"2023-05-24",2,"2023-05-17","https://findsmiley.dk/985351"]
+]}

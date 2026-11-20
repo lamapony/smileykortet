@@ -1,0 +1,7 @@
+{"shard":"1353","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1353"],"rows":[
+["1353","634748","Stue 11","Øster Farimagsgade 11","København K","18525739","DD.56.30.99",0,1,"2026-06-11",1,"2025-10-15",1,"2025-01-24",2,"2024-12-05","https://findsmiley.dk/634748"],
+["1353","715670","Netto 7490","Øster Farimagsgade 17","København K","35954716","DD.47.10.99",0,1,"2024-11-14",1,"2024-08-08",2,"2024-06-25",1,"2023-12-11","https://findsmiley.dk/715670"],
+["1353","1144495","Cafelitten","Øster Farimagsgade 5","København K","32735738","DD.56.10.99",0,1,"2023-04-24",1,"2022-05-10",1,"2021-11-23",null,null,"https://findsmiley.dk/1144495"],
+["1353","1245804","Københavns Universitet CSS / Jespers torvekøkken Den store kantine / Streetfood","Øster Farimagsgade 5A","København K","24997189","DD.56.10.99",1,1,"2026-06-12",1,"2025-12-04",2,"2025-10-17",1,"2025-05-14","https://findsmiley.dk/1245804"],
+["1353","1251338","Københavns Universitet Cafe / Jespers torvekøkken","Øster Farimagsgade 5B 1","København K","24997189","DD.56.10.99",0,1,"2025-05-14",1,"2023-04-24",1,"2022-09-23",null,null,"https://findsmiley.dk/1251338"]
+]}

@@ -1,0 +1,7 @@
+{"shard":"7990","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7990"],"rows":[
+["7990","26322","Brugsen","Asselsvej 174","Øster Assels","41180617","DD.47.10.99",0,1,"2026-04-14",1,"2019-12-02",1,"2018-06-15",1,"2016-03-03","https://findsmiley.dk/26322"],
+["7990","772632","Ørding Købmandsgaard Aps","Skolesvinget 18","Øster Assels","40015183","DD.47.10.99",0,1,"2020-09-04",1,"2019-01-07",1,"2017-08-22",1,"2015-09-17","https://findsmiley.dk/772632"],
+["7990","985037","cafesillerslevhavn","Havnevej 75","Øster Assels","42148164","DD.56.10.99",0,1,"2026-07-02",1,"2025-07-29",1,"2024-07-31",1,"2022-08-26","https://findsmiley.dk/985037"],
+["7990","1492582","Erik Nygaard ApS","Vittrupvej 32","Øster Assels","45509710","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1492582"],
+["7990","1511350","Limfjordsrøgeriet","Østerbyen 17","Øster Assels","46014901","DD.47.23.00",0,1,"2026-04-14",2,"2026-04-01",null,null,null,null,"https://findsmiley.dk/1511350"]
+]}

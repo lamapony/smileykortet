@@ -1,0 +1,7 @@
+{"shard":"1301","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1301"],"rows":[
+["1301","119750","Restaurant Koefoed ApS","Landgreven 3","København K","29637474","DD.56.10.99",0,1,"2026-03-13",1,"2024-05-02",1,"2023-08-17",1,"2023-04-13","https://findsmiley.dk/119750"],
+["1301","645781","Gasoline Grill ApS","Landgreven 10","København K","37468819","DD.56.10.99",0,1,"2026-08-20",1,"2025-01-16",1,"2024-08-06",1,"2024-02-22","https://findsmiley.dk/645781"],
+["1301","913333","MODST_Landgreven 4 v/ISS FACILITY SERVICES A/S","Landgreven 4","København K","14406042","DD.56.10.99",0,1,"2026-06-10",1,"2025-09-30",1,"2023-08-07",1,"2022-10-10","https://findsmiley.dk/913333"],
+["1301","1444970","Worky ApS","Landgreven 3 st","København K","43168622","DD.47.10.99",0,1,"2025-12-18",2,"2025-07-07",null,null,null,null,"https://findsmiley.dk/1444970"],
+["1301","1477557","Pavillion Landgreven","Landgreven 10","København K","35976264","DD.56.10.99",0,1,"2025-06-16",null,null,null,null,null,null,"https://findsmiley.dk/1477557"]
+]}

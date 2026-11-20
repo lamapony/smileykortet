@@ -1,0 +1,8 @@
+{"shard":"1671","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1671"],"rows":[
+["1671","532825","Osteria 16 I/S","Haderslevgade 16 st.","København V","34857105","DD.56.10.99",0,1,"2022-10-20",1,"2022-07-26",1,"2020-08-17",1,"2018-09-04","https://findsmiley.dk/532825"],
+["1671","763577","Lønneberg","Haderslevgade 5 st","København V","27759882","DD.56.29.00",0,1,"2026-10-19",2,"2026-08-27",2,"2026-08-17",1,"2023-05-15","https://findsmiley.dk/763577"],
+["1671","1216920","Clean Noodles ApS","Haderslevgade 26","København V","42471224","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1216920"],
+["1671","1452670","One Lemon ApS","Haderslevgade 26 st","København V","44800497","DD.56.10.99",0,1,"2024-09-26",null,null,null,null,null,null,"https://findsmiley.dk/1452670"],
+["1671","1523252","Super kiosk","Haderslevgade 25 st","København V","32339964","00.00.02.T",0,4,"2026-06-02",4,"2026-04-08",null,null,null,null,"https://findsmiley.dk/1523252"],
+["1671","1593097","ENGSKOLEN","Haderslevgade 6","København V","64942212","DD.56.29.00",0,1,"2026-11-04",null,null,null,null,null,null,"https://findsmiley.dk/1593097"]
+]}

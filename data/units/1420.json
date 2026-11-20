@@ -1,0 +1,9 @@
+{"shard":"1420","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1420"],"rows":[
+["1420","113036","CHRISTIANSHAVNS BEBOERHUS","Dronningensgade 34","København K","15925396","DD.56.10.99",0,1,"2025-11-19",1,"2024-06-17",1,"2023-08-09",1,"2022-02-01","https://findsmiley.dk/113036"],
+["1420","524183","365discount Christianshavn","Dronningensgade 68 st.","København K","11517498","DD.47.10.99",0,1,"2025-03-10",1,"2024-07-16",1,"2024-02-29",1,"2023-11-14","https://findsmiley.dk/524183"],
+["1420","708628","PIZZERIA KANALEN ApS","Dronningensgade 46 st","København K","38217194","DD.56.10.99",0,1,"2024-02-22",1,"2022-08-09",1,"2021-11-04",1,"2021-07-21","https://findsmiley.dk/708628"],
+["1420","1404805","City Wok","Dronningensgade 46 st","København K","42261203","DD.56.10.99",0,1,"2025-01-22",1,"2024-01-22",null,null,null,null,"https://findsmiley.dk/1404805"],
+["1420","1481137","Killer Kebab","Dronningensgade 46 st","København K","39491362","DD.56.10.99",0,1,"2026-07-06",1,"2025-05-14",null,null,null,null,"https://findsmiley.dk/1481137"],
+["1420","1507655","Nordic Smash Burger ApS","Dronningensgade 46 st","København K","45798992","DD.56.10.99",0,1,"2025-11-27",null,null,null,null,null,null,"https://findsmiley.dk/1507655"],
+["1420","1578122","LANDSHANDILIN DANMARK APS","Dronningensgade 18","København K","15731885","EE.46.17.00",0,1,"2026-08-19",2,"2026-06-02",null,null,null,null,"https://findsmiley.dk/1578122"]
+]}

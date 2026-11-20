@@ -1,0 +1,12 @@
+{"shard":"1255","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1255"],"rows":[
+["1255","129212","emmerys","Store Strandstræde 21","København K","33388446","DD.10.71.20",0,2,"2026-09-14",1,"2026-05-18",2,"2026-04-20",2,"2025-12-16","https://findsmiley.dk/129212"],
+["1255","542065","The Union Kitchen","Store Strandstræde 21 st.","København K","25275365","DD.56.10.99",0,1,"2026-03-17",1,"2025-10-23",1,"2024-10-03",1,"2023-05-09","https://findsmiley.dk/542065"],
+["1255","561054","NEBBIOLO WINEBAR A/S","Store Strandstræde 18","København K","36538775","DD.56.10.99",0,1,"2025-11-21",2,"2025-10-13",1,"2023-11-23",1,"2023-08-25","https://findsmiley.dk/561054"],
+["1255","654040","CAFE ERMANNO","Store Strandstræde 11","København K","17196391","DD.56.10.99",0,1,"2024-05-24",1,"2023-08-02",1,"2023-01-11",1,"2022-09-28","https://findsmiley.dk/654040"],
+["1255","701099","S-FOOD INTERNATIONAL ApS","Store Strandstræde 21 3.","København K","17713140","EE.46.17.00",0,1,"2019-08-28",1,"2018-10-11",1,"2018-02-19",2,"2018-01-05","https://findsmiley.dk/701099"],
+["1255","912492","Zeleste","Store Strandstræde 6","København K","40608524","DD.56.10.99",0,1,"2026-05-20",1,"2024-07-29",1,"2024-02-06",1,"2023-10-09","https://findsmiley.dk/912492"],
+["1255","1244621","Farumhus A/S - Store Strandstræde","Store Strandstræde 16","København K","28504462","DD.56.10.99",0,4,"2026-09-23",1,"2026-03-30",2,"2026-02-11",2,"2025-12-18","https://findsmiley.dk/1244621"],
+["1255","1408661","Restaurant Anton ApS","Store Strandstræde 3 st","København K","42320714","DD.56.10.99",0,1,"2026-10-07",1,"2025-11-07",1,"2024-02-15",null,null,"https://findsmiley.dk/1408661"],
+["1255","1511456","HEALTHY LIFE ApS","Store Strandstræde 10","København K","35840788","DD.47.10.99",0,1,"2026-01-09",null,null,null,null,null,null,"https://findsmiley.dk/1511456"],
+["1255","1515693","Healthy Living Denmark ApS","Store Strandstræde 10 st","København K","45974812","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1515693"]
+]}

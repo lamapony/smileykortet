@@ -1,0 +1,7 @@
+{"shard":"8444","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8444"],"rows":[
+["8444","40976","RENO DJURS","Nymandsvej 11","Balle","20217472","DD.56.10.99",0,1,"2019-10-25",1,"2017-11-24",1,"2017-10-30",1,"2016-08-10","https://findsmiley.dk/40976"],
+["8444","533324","Rosmus Skole Skolebod","Bispemosevej 5","Balle","29189978","DD.56.29.00",0,1,"2025-01-16",2,"2024-12-02",1,"2018-05-09",1,"2017-03-17","https://findsmiley.dk/533324"],
+["8444","965172","Munkholm Zoo ApS","Munkholmvej 5","Balle","41840390","DD.56.10.99",0,1,"2024-07-02",1,"2024-04-10",1,"2021-05-27",1,"2020-10-21","https://findsmiley.dk/965172"],
+["8444","989466","Min Købmand Balle ApS","Søndervang 1","Balle","42301248","DD.47.10.99",0,1,"2026-08-14",3,"2026-08-13",1,"2024-05-14",1,"2023-10-26","https://findsmiley.dk/989466"],
+["8444","1399055","Hoed Kro v/Ryan Nikolas Simonsen","Hoedvej 53","Balle","30157117","DD.56.10.99",0,1,"2026-10-20",1,"2024-01-31",null,null,null,null,"https://findsmiley.dk/1399055"]
+]}

@@ -1,0 +1,7 @@
+{"shard":"4480","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4480"],"rows":[
+["4480","556573","Bjerge sydstrand camping","Osvejen 30","Store Fuglede","29438307","DD.56.10.99",0,1,"2023-04-24",1,"2018-06-07",1,"2016-07-29",1,"2015-05-22","https://findsmiley.dk/556573"],
+["4480","1417251","Urhøj Strand Camping","Urhøjvej 14","Store Fuglede","26673577","DD.56.10.99",0,1,"2026-08-18",1,"2025-08-30",1,"2024-04-05",null,null,"https://findsmiley.dk/1417251"],
+["4480","1449192","Strandpubben","Vestre Birkevej 2","Store Fuglede","20681470","DD.56.10.99",0,1,"2026-08-07",1,"2025-03-13",2,"2024-11-28",1,"2024-09-19","https://findsmiley.dk/1449192"],
+["4480","1450416","Fugledegård","Bakkendrupvej 28","Store Fuglede","29189595","DD.56.30.99",0,1,"2025-04-23",1,"2024-06-28",null,null,null,null,"https://findsmiley.dk/1450416"],
+["4480","1490706","Vognmand kenni christiansen ApS","Skolelodden 12","Store Fuglede","45751082","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1490706"]
+]}

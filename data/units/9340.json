@@ -1,0 +1,23 @@
+{"shard":"9340","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9340"],"rows":[
+["9340","20766","Asaa Potter v/Finn Risom","Sæbyvej 17","Asaa","25904397","DD.23.00.99",0,1,"2021-12-10",null,null,null,null,null,null,"https://findsmiley.dk/20766"],
+["9340","21296","Spar Asaa ApS Dagligvarer","Sæbyvej 3","Asaa","29940983","DD.47.10.99",0,1,"2025-03-12",1,"2024-05-29",1,"2023-01-06",1,"2022-04-25","https://findsmiley.dk/21296"],
+["9340","23644","Asaa Boldklub Cafeteria","Sæbyvej 36","Asaa","13592012","DD.56.10.99",0,1,"2019-05-02",1,"2017-08-29",1,"2015-09-03",1,"2013-08-31","https://findsmiley.dk/23644"],
+["9340","25818","Aså Hallens Cafeteria","Møllehusvej 7","Asaa","76735212","DD.56.10.99",0,1,"2019-12-04",1,"2017-12-01",1,"2017-08-29",1,"2015-06-18","https://findsmiley.dk/25818"],
+["9340","697134","Asaa Friplejehjem","Vodbindervej 11B","Asaa","35767878","DD.56.29.00",0,1,"2022-04-19",1,"2020-10-28",1,"2019-05-10",1,"2018-10-23","https://findsmiley.dk/697134"],
+["9340","701784","Asaa Friplejehjem, afdelingskøkken Nord","Vodbindervej 11B","Asaa","35767878","DD.56.29.00",0,1,"2022-04-19",1,"2021-09-23",1,"2019-05-10",1,"2018-02-20","https://findsmiley.dk/701784"],
+["9340","701785","Asaa Friplejehjem, afdelingskøkken Syd","Vodbindervej 11B","Asaa","35767878","DD.56.29.00",0,1,"2022-04-19",1,"2021-09-23",1,"2019-05-10",1,"2018-02-20","https://findsmiley.dk/701785"],
+["9340","760960","Havkroen","Havnegade 5","Asaa","39582724","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/760960"],
+["9340","798733","Café Hawblik","Asaa Havn 51","Asaa","40139435","DD.56.10.99",0,1,"2026-07-16",1,"2024-07-17",1,"2023-06-27",2,"2022-06-20","https://findsmiley.dk/798733"],
+["9340","966522","Nordisk Køl ApS","Tonnismarken 29","Asaa","41442301","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/966522"],
+["9340","973070","Spar Asaa - Pølsevogn","Sæbyvej 3","Asaa","29940983","DD.56.10.99",0,1,"2023-01-06",1,"2021-03-04",null,null,null,null,"https://findsmiley.dk/973070"],
+["9340","984125","PIZZA KEBAB HOUSE ASAA","Skippergade 15B st","Asaa","42047562","DD.56.10.99",0,1,"2022-02-03",1,"2021-02-25",1,"2019-11-21",1,"2019-05-02","https://findsmiley.dk/984125"],
+["9340","1253203","Madhåndværk","Strandvejen 414","Asaa",null,"DD.47.20.99",0,1,"2023-08-08",null,null,null,null,null,null,"https://findsmiley.dk/1253203"],
+["9340","1288600","Ingstrup Mejeri A/S Asaa mejeri","Søgade 4","Asaa","29212805","EB.10.50.00",0,1,"2026-02-18",1,"2025-09-10",1,"2024-12-17",1,"2024-05-22","https://findsmiley.dk/1288600"],
+["9340","1294912","INGSTRUP MEJERI A/S Asaa oste udsalg","Søgade 4","Asaa","29212805","DD.47.20.99",0,1,"2025-12-03",1,"2024-02-21",1,"2023-05-31",null,null,"https://findsmiley.dk/1294912"],
+["9340","1391590","Ronaldgraterol","Mørchsvej 4","Asaa",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1391590"],
+["9340","1393246","Økogården Baksminde","Skelgårdsvej 77A","Asaa","43929852","DD.47.10.99",0,1,"2026-11-13",1,"2025-09-08",1,"2024-08-20",1,"2024-04-03","https://findsmiley.dk/1393246"],
+["9340","1423466","Møllehuset Asaa APS","Møllehusvej 7","Asaa","44498367","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1423466"],
+["9340","1472230","Zoneenergi v/ Inge M. Madsen","Bolværksvej 7 st","Asaa","21482676","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1472230"],
+["9340","1512523","Asaa Camping & Hytteferie","Vodbindervej 13","Asaa","45891372","DD.47.10.99",0,1,"2026-05-22",null,null,null,null,null,null,"https://findsmiley.dk/1512523"],
+["9340","1581436","Asaa Camping & Hytteferie (ishytte)","Vodbindervej 13","Asaa","45891372","DD.47.20.99",0,1,"2026-07-16",null,null,null,null,null,null,"https://findsmiley.dk/1581436"]
+]}

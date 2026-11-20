@@ -1,0 +1,8 @@
+{"shard":"1210","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1210"],"rows":[
+["1210","653584","Chateau Motel Natclub","Knabrostræde 3","København K","37670286","DD.56.30.99",0,1,"2018-12-04",null,null,null,null,null,null,"https://findsmiley.dk/653584"],
+["1210","733180","Godt Øl","Knabrostræde 25 kl","København K","38854224","DD.47.10.99",0,1,"2022-02-16",1,"2019-09-24",null,null,null,null,"https://findsmiley.dk/733180"],
+["1210","1117036","Fiammi","Knabrostræde 8B","København K","42024856","DD.56.10.99",0,1,"2026-08-14",2,"2026-06-24",1,"2025-05-27",1,"2024-04-17","https://findsmiley.dk/1117036"],
+["1210","1484131","Café Camino","Knabrostræde 26","København K","77823115","DD.56.10.99",0,1,"2026-09-25",1,"2025-07-02",null,null,null,null,"https://findsmiley.dk/1484131"],
+["1210","1486659","ukurant ApS","Knabrostræde 5","København K","45429547","DD.56.30.99",0,1,"2025-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1486659"],
+["1210","1584449","Ayu I/S","Knabrostræde 12 3.","København K","46312627","EE.46.30.88",0,1,"2026-10-13",null,null,null,null,null,null,"https://findsmiley.dk/1584449"]
+]}

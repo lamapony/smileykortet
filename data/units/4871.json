@@ -1,0 +1,17 @@
+{"shard":"4871","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4871"],"rows":[
+["4871","85416","MIN Købmand Dagligvarer","Grønsundsvej 353","Horbelev","26134145","DD.47.10.99",0,1,"2025-10-21",1,"2024-10-28",1,"2024-04-26",1,"2023-07-17","https://findsmiley.dk/85416"],
+["4871","89109","Lammehave Økologi - Gårdbutik","Eriksdalsvej 24","Horbelev","20968575","DD.47.10.99",0,1,"2025-08-06",1,"2024-06-07",1,"2024-04-15",2,"2024-03-18","https://findsmiley.dk/89109"],
+["4871","90119","Steengårdens fåreavl","Stengårdsvej 10","Horbelev",null,"DD.47.10.99",0,1,"2018-11-23",1,"2013-11-14",null,null,null,null,"https://findsmiley.dk/90119"],
+["4871","130362","Æblehuset","Sportsvej 1 A","Horbelev","29188599","DD.56.29.00",0,1,"2023-01-11",1,"2022-03-16",1,"2021-03-19",1,"2020-01-22","https://findsmiley.dk/130362"],
+["4871","531151","Lammehave økologi Mølleri","Eriksdalsvej 24","Horbelev","20968575","EB.10.30.99",0,1,"2026-05-20",1,"2025-10-10",1,"2025-06-02",2,"2024-10-11","https://findsmiley.dk/531151"],
+["4871","665332","Slagterzangenberg Slagteren","Kirkevej 2","Horbelev","38029975","DD.47.22.00",0,1,"2026-08-17",1,"2025-03-31",1,"2024-02-22",1,"2023-02-27","https://findsmiley.dk/665332"],
+["4871","669125","Lammehave økologi Æggepakkeri","Eriksdalsvej 24","Horbelev","20968575","EE.46.30.99",0,1,"2026-10-06",1,"2026-05-20",1,"2025-10-10",1,"2025-08-06","https://findsmiley.dk/669125"],
+["4871","716827","Langholt ApS","Bregningevej 26A","Horbelev","78507519","DD.56.29.00",0,1,"2025-03-18",1,"2024-09-09",1,"2021-09-17",1,"2020-09-14","https://findsmiley.dk/716827"],
+["4871","944080","Pomle Nakke","Midtskovvejen 1","Horbelev","41319879","DD.56.10.99",0,1,"2024-08-09",1,"2024-05-31",1,"2022-11-18",1,"2021-11-11","https://findsmiley.dk/944080"],
+["4871","1249469","Langholt Bøgevang","Bøgevang 12","Horbelev","78507519","DD.56.29.00",0,1,"2025-03-18",1,"2024-03-12",1,"2023-01-27",1,"2022-09-08","https://findsmiley.dk/1249469"],
+["4871","1343996","Claus Christensen Formand strandjægerne","Vinkelvej","Horbelev",null,"DD.56.10.99",0,1,"2023-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1343996"],
+["4871","1462850","Bilka 1663 Bistro","Høegh Guldbergs Gade 10","Horbelev","35954716","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1462850"],
+["4871","1476955","MOJO Camp ApS","Tværmosevej 2","Horbelev","45329577","DD.47.10.99",0,1,"2025-04-07",null,null,null,null,null,null,"https://findsmiley.dk/1476955"],
+["4871","1515077","Bella Pizzaria","Eriksdalsvej 29","Horbelev","45811778","DD.56.10.99",0,1,"2026-02-19",null,null,null,null,null,null,"https://findsmiley.dk/1515077"],
+["4871","1517065","HORBELEV HALLEN CAFETRIA","Sportsvej 1B","Horbelev","43921932","DD.56.10.99",0,1,"2026-03-10",2,"2026-02-19",null,null,null,null,"https://findsmiley.dk/1517065"]
+]}

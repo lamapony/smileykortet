@@ -1,0 +1,8 @@
+{"shard":"4360","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4360"],"rows":[
+["4360","97614","F.A. Transport","Solvangsvej 15","Kirke Eskilstrup","15155574","EE.49.41.00",0,1,"2023-04-21",null,null,null,null,null,null,"https://findsmiley.dk/97614"],
+["4360","549006","Michael Thrane Larsen","Solvangsvej 15","Kirke Eskilstrup","29082561","EE.49.41.00",0,1,"2014-10-07",2,"2014-08-01",null,null,null,null,"https://findsmiley.dk/549006"],
+["4360","908993","Gårdkøkkenet","Stestrupvej 73","Kirke Eskilstrup","40879056","DD.56.10.99",0,1,"2025-10-21",2,"2025-09-02",1,"2024-05-29",1,"2021-02-04","https://findsmiley.dk/908993"],
+["4360","962990","Bjerregaarden","Stestrup Old 17","Kirke Eskilstrup","40719865","DD.47.20.99",0,1,"2024-11-25",1,"2023-02-08",1,"2021-03-19",null,null,"https://findsmiley.dk/962990"],
+["4360","1358275","Granhøjen Eskilhus","Sønderstrupvej 186","Kirke Eskilstrup","36497696","DD.56.29.00",0,1,"2024-05-29",1,"2024-02-13",1,"2023-10-10",2,"2023-09-11","https://findsmiley.dk/1358275"],
+["4360","1421094","Bælgkompagniet ApS","Stestrupvej 184","Kirke Eskilstrup","44530627","EE.46.17.00",0,1,"2026-07-03",1,"2025-07-24",1,"2024-09-11",null,null,"https://findsmiley.dk/1421094"]
+]}

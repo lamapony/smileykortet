@@ -1,0 +1,15 @@
+{"shard":"5883","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5883"],"rows":[
+["5883","79335","KNARREBORG MØLLE CAMPING","Knarreborg Møllevej 25","Oure","14966293","DD.47.10.99",0,1,"2023-05-26",1,"2021-06-11",1,"2018-07-20",1,"2016-06-24","https://findsmiley.dk/79335"],
+["5883","80181","Idrætsefterskolen i Oure Køkken","Idrætsvej 1","Oure","13182000","DD.56.29.00",0,1,"2026-10-28",1,"2026-09-21",1,"2026-01-07",1,"2025-04-07","https://findsmiley.dk/80181"],
+["5883","80652","Orskov Foods A/S","Hammesbrovej 12","Oure","13923299","EB.10.30.99",0,1,"2026-10-06",1,"2026-09-14",1,"2026-05-13",1,"2026-01-06","https://findsmiley.dk/80652"],
+["5883","81611","Majorgaarden","Landevejen 155","Oure","25238656","DD.56.10.99",0,1,"2025-05-03",1,"2022-03-17",1,"2020-09-03",1,"2019-10-03","https://findsmiley.dk/81611"],
+["5883","529171","Landevejens Grill","Landevejen 159","Oure","35091610","DD.56.10.99",0,1,"2026-04-16",1,"2021-12-14",1,"2018-10-31",1,"2018-08-22","https://findsmiley.dk/529171"],
+["5883","532180","Ullemose Frugt","Hovvej 7","Oure","25461975","DD.47.10.99",0,1,"2021-06-10",1,"2016-01-25",null,null,null,null,"https://findsmiley.dk/532180"],
+["5883","645225","Oure Shoppen","Idrætsvej 1A","Oure","13182000","DD.47.10.99",0,1,"2025-08-11",1,"2023-03-22",1,"2020-08-31",1,"2016-12-21","https://findsmiley.dk/645225"],
+["5883","654802","oure oliven v/Lars Bo Andersen","Tanghavevej 9","Oure","34160333","DD.47.10.99",0,1,"2026-02-27",2,"2026-01-06",2,"2025-11-03",1,"2021-02-26","https://findsmiley.dk/654802"],
+["5883","713605","Cafe Valentin","Landevejen 127","Oure","26188776","DD.56.10.99",0,1,"2026-04-21",1,"2025-11-27",1,"2024-04-16",1,"2024-01-10","https://findsmiley.dk/713605"],
+["5883","961561","Vrangbækgaard","Knarreborg Møllevej 16","Oure","37614750","DD.47.10.99",0,1,"2022-05-16",1,"2020-12-03",null,null,null,null,"https://findsmiley.dk/961561"],
+["5883","1111420","Vrangbækgård Vin ApS","Knarreborg Møllevej 16","Oure","42389285","DD.47.20.99",0,1,"2024-12-10",1,"2022-10-27",1,"2021-12-09",null,null,"https://findsmiley.dk/1111420"],
+["5883","1506262","Erik Farmers Hyben Vital ApS - Oure","Hammesbrovej 12","Oure","18796473","EE.46.30.99",0,1,"2026-08-27",1,"2025-11-13",null,null,null,null,"https://findsmiley.dk/1506262"],
+["5883","1509485","AQWA APS","AQWA APS 2","Oure","44095823","DD.47.50.99",0,2,"2026-04-15",1,"2025-12-04",2,"2025-11-07",null,null,"https://findsmiley.dk/1509485"]
+]}

@@ -1,0 +1,14 @@
+{"shard":"5935","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5935"],"rows":[
+["5935","80169","Magleby Fri- og Efterskole","Kirkeby 20","Bagenkop","26309638","DD.56.10.99",0,1,"2023-04-21",1,"2019-06-06",1,"2018-06-13",1,"2017-09-08","https://findsmiley.dk/80169"],
+["5935","84001","Bagenkop Kro v/Flemming Johansen","Østergade 15","Bagenkop","10281571","DD.56.10.99",0,1,"2026-06-12",1,"2024-12-12",2,"2024-11-14",1,"2024-07-19","https://findsmiley.dk/84001"],
+["5935","509397","Koldkrigsmuseum Langlandsfort","Vognsbjergvej 4 B","Bagenkop","29188955","DD.56.10.99",0,1,"2022-05-18",1,"2018-06-14",1,"2016-09-12",1,"2015-07-10","https://findsmiley.dk/509397"],
+["5935","662701","Den Gamle Told","Færgevej 6","Bagenkop","37516538","DD.47.20.99",0,1,"2022-05-18",1,"2020-08-10",1,"2019-07-17",2,"2019-05-27","https://findsmiley.dk/662701"],
+["5935","1418259","Fiski","Østergade 4","Bagenkop","38760467","DD.47.23.00",0,1,"2026-06-17",2,"2026-05-29",1,"2026-03-20",1,"2025-07-23","https://findsmiley.dk/1418259"],
+["5935","1453425","Hallens cafeteria","Stationsvej 6","Bagenkop","44995018","DD.56.10.99",0,1,"2026-03-25",1,"2024-10-17",null,null,null,null,"https://findsmiley.dk/1453425"],
+["5935","1486571","Bagenkop fisk","Havnegade 2A","Bagenkop","10281571","EE.46.30.99",0,1,"2025-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1486571"],
+["5935","1506982","Rum Sø Café & Kulturhus","Værftsvej 7","Bagenkop","31390613","DD.56.10.99",0,1,"2025-11-17",null,null,null,null,null,null,"https://findsmiley.dk/1506982"],
+["5935","1514807","Restaurant Havneblik","Værftsvej 59","Bagenkop","42138428","DD.56.10.99",0,1,"2026-02-28",null,null,null,null,null,null,"https://findsmiley.dk/1514807"],
+["5935","1514808","Pindisen og Havnegrillen","Værftsvej 59","Bagenkop","42138428","DD.56.10.99",0,1,"2026-02-28",null,null,null,null,null,null,"https://findsmiley.dk/1514808"],
+["5935","1517046","ApS Bagenkop Brugs","Østergade 2A","Bagenkop","45947173","DD.47.10.99",0,1,"2026-03-20",null,null,null,null,null,null,"https://findsmiley.dk/1517046"],
+["5935","1584546","h% Broløkke Herregårdssdestilleri og bryggeri Lager","Havnegade 4","Bagenkop","43129813","EE.46.30.88",0,1,"2026-09-30",2,"2026-07-31",null,null,null,null,"https://findsmiley.dk/1584546"]
+]}

@@ -1,0 +1,23 @@
+{"shard":"5932","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5932"],"rows":[
+["5932","79980","Humble Apotek","Hovedgaden 2","Humble","35087265","DD.47.10.99",0,1,"2016-08-31",null,null,null,null,null,null,"https://findsmiley.dk/79980"],
+["5932","80459","Sydlangelandshallen v/ Kim Røpke","Hallinggade 25 B","Humble","35548777","DD.47.10.99",0,1,"2021-09-03",null,null,null,null,null,null,"https://findsmiley.dk/80459"],
+["5932","80539","Humble Plejecenter og Demensafsnit","Hovedgaden 55","Humble","29188955","DD.56.29.00",0,1,"2024-06-26",1,"2021-06-17",1,"2020-08-10",1,"2019-05-27","https://findsmiley.dk/80539"],
+["5932","80941","Humble Musikefterskole","Hovedgaden 21","Humble","38304011","DD.56.10.99",0,1,"2026-04-15",1,"2024-12-12",1,"2023-06-13",1,"2023-03-10","https://findsmiley.dk/80941"],
+["5932","83968","Fiskesalg","Ristinge Havn","Humble","83176253","DD.47.23.00",0,1,"2022-08-08",1,"2018-07-12",1,"2016-11-30",1,"2015-06-03","https://findsmiley.dk/83968"],
+["5932","526324","Humble Pizza og Grill","Ristingevej 9","Humble","28053592","DD.56.10.99",0,1,"2026-03-25",2,"2026-02-28",1,"2025-06-13",1,"2024-06-03","https://findsmiley.dk/526324"],
+["5932","647260","Bistro Bredo","Pilestræde 3","Humble","10319870","DD.56.10.99",0,1,"2025-06-13",1,"2023-07-05",1,"2019-05-23",1,"2018-07-12","https://findsmiley.dk/647260"],
+["5932","941366","Strandcafeen Hesselbjerg","Østersøvej 12","Humble","41104341","DD.56.10.99",0,1,"2026-07-31",2,"2025-07-17",1,"2024-07-12",1,"2023-06-10","https://findsmiley.dk/941366"],
+["5932","969810","Pastry By Holst & Riess","Hovedgaden 15","Humble","41838191","DD.10.71.20",0,1,"2025-06-13",1,"2024-12-19",2,"2024-10-17",1,"2021-08-19","https://findsmiley.dk/969810"],
+["5932","1144523","Spar Humble ApS","Hovedgaden 24","Humble","42773689","DD.47.10.99",0,1,"2024-08-21",1,"2023-02-23",1,"2022-08-22",1,"2022-08-15","https://findsmiley.dk/1144523"],
+["5932","1145276","Spar Humble Aps, Slagter/delikatesse","Hovedgaden 24","Humble","42773689","DD.47.20.99",0,1,"2024-05-17",1,"2021-11-30",1,"2021-08-27",1,"2021-04-06","https://findsmiley.dk/1145276"],
+["5932","1217349","Broløkke Herregård","Hedevejen 33","Humble","40867325","DD.56.10.99",0,1,"2025-05-12",1,"2023-10-26",1,"2022-05-18",null,null,"https://findsmiley.dk/1217349"],
+["5932","1241438","Fiskesalg V/Ole","Ristinge Havn 0","Humble","26728320","DD.47.23.00",0,1,"2022-08-08",null,null,null,null,null,null,"https://findsmiley.dk/1241438"],
+["5932","1242589","H5 Broløkke Herregård - Bryggeri og Destilleri A/S","Hedevejen 33","Humble","43129813","DD.47.20.99",0,1,"2026-09-30",1,"2026-07-31",2,"2026-06-17",1,"2025-06-04","https://findsmiley.dk/1242589"],
+["5932","1346513","Fredmosekonen","Fredmosevej 21","Humble","34380856","DD.47.10.99",0,1,"2023-08-11",null,null,null,null,null,null,"https://findsmiley.dk/1346513"],
+["5932","1421084","Restaurant Kædeby Caféen","Vestergårdsvej 1","Humble","27074286","DD.56.10.99",0,1,"2025-08-20",1,"2024-05-17",null,null,null,null,"https://findsmiley.dk/1421084"],
+["5932","1482981","Humble kro og Hotel","Ristingevej 2","Humble","39977842","DD.56.10.99",0,1,"2026-09-30",1,"2025-06-13",null,null,null,null,"https://findsmiley.dk/1482981"],
+["5932","1483189","Rørsløkke","Tryggelev 7","Humble","26953863","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1483189"],
+["5932","1486078","RISTINGE CAMPING ApS","Ristingevej 104","Humble","35205896","DD.56.10.99",0,1,"2026-06-12",1,"2025-07-17",1,"2025-06-13",null,null,"https://findsmiley.dk/1486078"],
+["5932","1512238","Brugsen Humble","Ristingevej 27","Humble","43132911","DD.47.10.99",0,1,"2026-02-18",null,null,null,null,null,null,"https://findsmiley.dk/1512238"],
+["5932","1523270","Broløkke Spa","Hedevejen 33","Humble","40867325","DD.56.30.99",0,1,"2026-05-05",null,null,null,null,null,null,"https://findsmiley.dk/1523270"]
+]}

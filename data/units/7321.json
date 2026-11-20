@@ -1,0 +1,9 @@
+{"shard":"7321","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7321"],"rows":[
+["7321","73008","Børnehaven Labyrinten","Langgade 80","Gadbjerg","29189900","DD.56.29.00",0,1,"2026-09-07",1,"2025-10-03",1,"2024-12-02",1,"2023-04-21","https://findsmiley.dk/73008"],
+["7321","698885","Læsøgården","Læsøvej 12","Gadbjerg","35364420","DD.47.10.99",0,1,"2017-03-16",null,null,null,null,null,null,"https://findsmiley.dk/698885"],
+["7321","740492","Down Town Pizza","Langgade 41","Gadbjerg","39392534","DD.56.10.99",0,1,"2026-09-07",2,"2026-07-01",1,"2025-04-07",2,"2025-01-16","https://findsmiley.dk/740492"],
+["7321","916037","Flytteforretningen U J/ Ulf Eg Herberg Jacobsen","Åstvej 28","Gadbjerg","18130270","EE.49.41.00",0,1,"2019-11-25",2,"2019-09-30",null,null,null,null,"https://findsmiley.dk/916037"],
+["7321","1011270","Gadbjerg Forsorgshjem ved Vejle","Buen 15","Gadbjerg","40217312","DD.56.10.99",0,1,"2022-11-24",1,"2022-02-09",1,"2021-08-26",null,null,"https://findsmiley.dk/1011270"],
+["7321","1013933","Solhøjgård Økologi","Nørupvej 30","Gadbjerg","41188340","DD.47.10.99",0,1,"2026-03-19",1,"2025-11-17",1,"2022-02-09",1,"2021-09-06","https://findsmiley.dk/1013933"],
+["7321","1599897","Min købmand Gadbjerg","Langgade 35","Gadbjerg","46689267","DD.47.10.99",0,1,"2026-11-11",null,null,null,null,null,null,"https://findsmiley.dk/1599897"]
+]}

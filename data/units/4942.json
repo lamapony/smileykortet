@@ -1,0 +1,8 @@
+{"shard":"4942","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4942"],"rows":[
+["4942","908694","Andelsforeningen Askø Købmandshandel","Konemadevej 45","Askø","32951112","DD.47.10.99",0,1,"2024-05-14",2,"2024-05-08",1,"2022-11-09",1,"2021-06-21","https://findsmiley.dk/908694"],
+["4942","908784","Lundgaard","Lilleøvej 20","Askø","20597399","EE.46.30.88",0,1,"2020-02-06",2,"2019-07-24",null,null,null,null,"https://findsmiley.dk/908784"],
+["4942","992874","Lilleø Gårdbutik","Lilleøvej 27","Askø","41837845","DD.47.10.99",0,1,"2021-06-21",null,null,null,null,null,null,"https://findsmiley.dk/992874"],
+["4942","1200367","Café Askø-Krukken","Askø Møllevej 11","Askø","42628549","DD.56.10.99",0,1,"2024-11-05",null,null,null,null,null,null,"https://findsmiley.dk/1200367"],
+["4942","1486374","LilleBrød","Lilleøvej 27","Askø","32028888","DD.10.71.20",0,1,"2025-07-08",2,"2025-06-27",null,null,null,null,"https://findsmiley.dk/1486374"],
+["4942","1584332","Askø-Krukken ApS","Askø Møllevej 11","Askø","46338170","DD.47.20.99",0,1,"2026-09-01",null,null,null,null,null,null,"https://findsmiley.dk/1584332"]
+]}

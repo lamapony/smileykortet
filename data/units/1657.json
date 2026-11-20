@@ -1,0 +1,8 @@
+{"shard":"1657","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1657"],"rows":[
+["1657","505425","Damperen Afdeling A","Eskildsgade 7","København V","64942212","DD.56.29.00",0,1,"2026-05-06",1,"2025-06-03",1,"2023-10-17",1,"2022-09-26","https://findsmiley.dk/505425"],
+["1657","514717","Madglad Cafeteria","Eskildsgade 13 st.","København V","29820791","DD.56.10.99",0,1,"2025-09-08",1,"2023-05-16",1,"2021-11-05",1,"2021-06-14","https://findsmiley.dk/514717"],
+["1657","571872","Danrengøring","Eskildsgade 31","København V","26539927","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/571872"],
+["1657","768224","Damperen","Eskildsgade 17","København V","64942212","DD.56.29.00",0,1,"2026-05-06",1,"2025-06-03",1,"2023-10-17",1,"2022-09-22","https://findsmiley.dk/768224"],
+["1657","922008","Klub Eskild","Eskildsgade 7","København V","65048817","DD.56.29.00",0,1,"2024-09-24",1,"2020-09-15",1,"2020-01-13",2,"2019-11-01","https://findsmiley.dk/922008"],
+["1657","992255","Dately ApS","Eskildsgade 52 4.","København V","42162566","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/992255"]
+]}

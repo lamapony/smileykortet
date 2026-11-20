@@ -1,0 +1,21 @@
+{"shard":"9575","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9575"],"rows":[
+["9575","20018","Huset i Skoven","Skørpingvej 14 B","Terndrup","30366891","DD.56.29.00",0,1,"2025-01-14",1,"2023-05-31",1,"2019-01-22",1,"2017-02-01","https://findsmiley.dk/20018"],
+["9575","20113","Terndrup Ældrecenter, Højhuset - Udsigten","Skørpingvej 5","Terndrup","29189463","DD.56.29.00",0,1,"2025-01-14",1,"2024-04-30",1,"2023-02-02",1,"2022-10-27","https://findsmiley.dk/20113"],
+["9575","22021","Terndrup Ældrecenter, Hjemmely","Skørpingvej 5","Terndrup","29189463","DD.56.29.00",0,1,"2026-06-16",1,"2025-01-14",1,"2023-11-02",1,"2022-01-11","https://findsmiley.dk/22021"],
+["9575","22508","Terndrup Ældrecenter, Lindeallé","Skørpingvej 5","Terndrup","29189463","DD.56.29.00",0,1,"2025-01-14",1,"2023-11-02",1,"2019-01-22",1,"2018-06-13","https://findsmiley.dk/22508"],
+["9575","22509","Terndrup Ældrecenter, Højhuset - Engen","Skørpingvej 5","Terndrup","29189463","DD.56.29.00",0,1,"2025-09-11",1,"2024-09-24",1,"2024-04-30",2,"2024-02-29","https://findsmiley.dk/22509"],
+["9575","23357","shell Kiosk","Hadsundvej 35","Terndrup","10247705","DD.47.10.99",0,1,"2024-11-19",1,"2022-01-11",1,"2021-03-15",1,"2016-09-16","https://findsmiley.dk/23357"],
+["9575","23500","SuperBrugsen Slagter","Terndrup Center 1","Terndrup","54398018","DD.47.22.00",0,1,"2026-04-29",1,"2024-02-15",1,"2022-01-11",1,"2020-10-22","https://findsmiley.dk/23500"],
+["9575","23663","Terndrup Idrætsforening","Skovvej 1 A","Terndrup","29720533","DD.56.10.99",0,1,"2025-10-13",1,"2021-12-16",1,"2016-09-16",1,"2014-11-12","https://findsmiley.dk/23663"],
+["9575","23948","TERNDRUP ÆLDRECENTER","Skørpingvej 5","Terndrup","29189463","DD.56.29.00",0,1,"2024-11-19",1,"2023-02-02",1,"2022-10-27",1,"2021-09-06","https://findsmiley.dk/23948"],
+["9575","25060","TERNDRUP BAGERI APS","Hadsundvej 8","Terndrup","16215201","DD.10.71.20",0,1,"2026-04-29",1,"2025-09-11",1,"2024-11-19",1,"2023-11-02","https://findsmiley.dk/25060"],
+["9575","25186","SuperBrugsen Dagligvarer","Terndrup Center 1","Terndrup","54398018","DD.47.10.99",0,1,"2024-04-30",1,"2021-12-07",1,"2018-01-04",1,"2016-04-13","https://findsmiley.dk/25186"],
+["9575","568463","Børnehuset Aavangen","Aavangen 2C","Terndrup","29189463","DD.56.29.00",0,1,"2025-05-15",1,"2025-01-14",2,"2024-11-19",1,"2022-06-27","https://findsmiley.dk/568463"],
+["9575","644338","Terndrup Apoteksudsalg","Hadsundvej 7","Terndrup","33993749","DD.47.10.99",0,1,"2017-02-20",null,null,null,null,null,null,"https://findsmiley.dk/644338"],
+["9575","706425","Cykelgear A/S","Industrivej 5","Terndrup","35252002","DD.47.10.99",0,1,"2026-06-25",2,"2026-03-25",2,"2026-01-21",2,"2025-11-06","https://findsmiley.dk/706425"],
+["9575","744454","Pizza / Grillhuset v/Murat Turan","Hadsundvej 2","Terndrup","26757126","DD.56.10.99",0,1,"2026-06-16",1,"2024-12-05",1,"2023-05-31",1,"2018-05-23","https://findsmiley.dk/744454"],
+["9575","975834","Terndrup Kro","Hadsundvej 1","Terndrup","32153607","DD.56.10.99",0,1,"2024-10-03",1,"2021-03-02",null,null,null,null,"https://findsmiley.dk/975834"],
+["9575","1485357","Netto 7173","Terndrup Center 1A","Terndrup","35954716","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1485357"],
+["9575","1581165","MSM Handel A/S","Bymidten 4","Terndrup","32139256","DD.47.10.99",0,1,"2026-06-16",null,null,null,null,null,null,"https://findsmiley.dk/1581165"],
+["9575","1581760","Lyngby Winery ApS","Aalborgvej 26","Terndrup","31592631","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581760"]
+]}

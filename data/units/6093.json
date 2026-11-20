@@ -1,0 +1,12 @@
+{"shard":"6093","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6093"],"rows":[
+["6093","73461","Restaurant Skamlingsbanken I/S V/Karina Poulsen og Niels H Sohl","Skamlingvejen 123","Sjølund","25575423","DD.56.10.99",0,1,"2026-07-21",1,"2025-08-05",2,"2025-07-02",1,"2023-05-25","https://findsmiley.dk/73461"],
+["6093","73902","Brugsen","Sjølund Gade 1","Sjølund","36904518","DD.47.10.99",0,1,"2026-03-02",1,"2023-08-03",1,"2021-06-04",1,"2021-03-26","https://findsmiley.dk/73902"],
+["6093","74326","Design- og Idrætsefterskolen Skamling","Gl Skamlingvej 1","Sjølund","49478518","DD.56.29.00",0,1,"2024-06-11",1,"2024-02-07",1,"2023-05-25",1,"2022-09-28","https://findsmiley.dk/74326"],
+["6093","789576","Danish Agro Sjølund","Åstorpvej 31","Sjølund","59789317","EE.46.30.88",0,1,"2025-12-02",1,"2020-09-22",1,"2020-02-06",2,"2019-10-25","https://findsmiley.dk/789576"],
+["6093","790756","Whisky.dk ApS","Vejstruprødvej 15","Sjølund","35210040","DD.47.10.99",0,1,"2024-11-18",1,"2024-06-14",1,"2021-11-24",1,"2021-08-04","https://findsmiley.dk/790756"],
+["6093","976858","Grønninghoved Strand Camping v/ Lasse Guldager Pedersen","Mosvigvej 21","Sjølund","41659955","DD.47.10.99",0,1,"2026-06-17",1,"2025-07-02",1,"2024-06-14",1,"2021-04-15","https://findsmiley.dk/976858"],
+["6093","993185","Vejstrupgaard I/S","Vejstruprød Landevej 3","Sjølund","26553644","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/993185"],
+["6093","1213454","Skamlingsbanken Besøgscenter - Museum Kolding","Skamlingvejen 125","Sjølund","18119897","DD.56.10.99",0,1,"2023-08-02",1,"2022-03-29",null,null,null,null,"https://findsmiley.dk/1213454"],
+["6093","1245333","Kysters Helstegt Pattegris","Vesterslettevej 14","Sjølund","43075403","DD.56.10.99",0,1,"2026-07-01",1,"2024-10-09",1,"2023-11-30",1,"2023-06-10","https://findsmiley.dk/1245333"],
+["6093","1415130","POGA 2000 ApS","Købmandsgade 3","Sjølund","20737891","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1415130"]
+]}

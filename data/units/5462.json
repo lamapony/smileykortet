@@ -1,0 +1,18 @@
+{"shard":"5462","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5462"],"rows":[
+["5462","80419","Ditlevsdal Bison Farm, Restaurant","Tokkerodvej 24","Morud","37925055","DD.56.10.99",0,1,"2025-08-21",1,"2019-11-27",1,"2018-08-24",1,"2017-11-03","https://findsmiley.dk/80419"],
+["5462","80967","Brugsen","Centeret 4","Morud","41312319","DD.47.10.99",0,1,"2025-05-01",1,"2023-03-21",1,"2020-03-04",1,"2019-01-25","https://findsmiley.dk/80967"],
+["5462","83388","Gårdbutik Ditlevsdal Bison Farm","Tokkerodvej 24","Morud","37925055","DD.47.10.99",0,1,"2025-08-21",1,"2019-11-27",1,"2018-08-24",1,"2017-11-03","https://findsmiley.dk/83388"],
+["5462","131901","Ny Møllegård","Blæsbjergvej 51","Morud","16628336","DD.47.22.00",0,1,"2024-10-05",1,"2021-10-27",1,"2020-01-27",2,"2019-11-12","https://findsmiley.dk/131901"],
+["5462","697553","Cafe Victoria Douglashuset ApS","Langesøvej 139","Morud","38109235","DD.56.10.99",0,1,"2025-05-01",1,"2023-05-02",1,"2022-08-18",1,"2021-09-30","https://findsmiley.dk/697553"],
+["5462","983056","Mathiesens deli","Langesøvej 146C","Morud","40917535","DD.56.10.99",0,1,"2026-06-12",1,"2023-06-07",1,"2022-07-12",1,"2021-04-26","https://findsmiley.dk/983056"],
+["5462","985209","Riesling by Rose","Farstrupvej 6","Morud","42222178","DD.47.10.99",0,1,"2022-11-09",1,"2022-08-05",2,"2022-06-29",null,null,"https://findsmiley.dk/985209"],
+["5462","1147171","CLAY by Tina Marie","Birkevej 3","Morud","41645245","DD.23.00.99",0,1,"2024-10-29",1,"2021-12-13",null,null,null,null,"https://findsmiley.dk/1147171"],
+["5462","1414379","Vild hvede bageri brødskab","Rugårdsvej 728","Morud","44005948","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1414379"],
+["5462","1450139","The Drunken Bee Mead Company","Rue Hed 55","Morud","44886006","EB.11.00.00",0,1,"2026-10-20",1,"2025-10-07",1,"2024-11-05",null,null,"https://findsmiley.dk/1450139"],
+["5462","1450333","Styrk Vin","Rue Hed 55","Morud","34409773","EB.11.00.00",0,1,"2026-10-02",1,"2025-10-07",1,"2024-10-03",null,null,"https://findsmiley.dk/1450333"],
+["5462","1491987","Shell Morud","Rugårdsvej 765","Morud","42706949","DD.56.10.99",0,1,"2025-10-02",null,null,null,null,null,null,"https://findsmiley.dk/1491987"],
+["5462","1580256","Nykjær Håndbryg","Rue Hed 55","Morud","46000560","DD.47.20.99",0,1,"2026-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1580256"],
+["5462","1583643","Staerk Selection","Adamsminde 16","Morud","46546504","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1583643"],
+["5462","1587404","Cafe Langesø Hallerne","Idrætsvej 7","Morud","41629819","DD.56.10.99",0,1,"2026-08-04",null,null,null,null,null,null,"https://findsmiley.dk/1587404"],
+["5462","1591139","LK-Kera","Langesøvej 177","Morud","27235182","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1591139"]
+]}

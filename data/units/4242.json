@@ -1,0 +1,12 @@
+{"shard":"4242","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4242"],"rows":[
+["4242","90494","Kaffelund v/Michael Lundgaard","Neblevej 27","Boeslunde","30640284","DD.47.10.99",0,1,"2026-10-08",1,"2025-10-30",1,"2024-12-06",1,"2023-11-30","https://findsmiley.dk/90494"],
+["4242","711754","Boeslunde Røgeri v/B. Hansen","Korsør Landevej 515","Boeslunde","28240929","DD.47.22.00",0,1,"2026-01-26",1,"2023-07-03",1,"2022-09-16",1,"2022-04-01","https://findsmiley.dk/711754"],
+["4242","760407","Plejecenter Møllebakken /Møllestien","Borgbjergvej 5","Boeslunde","29188505","DD.56.29.00",0,1,"2026-03-25",1,"2024-12-13",2,"2024-11-18",1,"2020-10-02","https://findsmiley.dk/760407"],
+["4242","760409","Plejecenter Møllebakken / Bakkestien","Borgbjergvej 5","Boeslunde","29188505","DD.56.29.00",0,1,"2025-09-03",1,"2024-12-13",2,"2024-11-18",1,"2020-10-02","https://findsmiley.dk/760409"],
+["4242","924094","Nyderiet","Korsør Landevej 515","Boeslunde","40875557","DD.56.30.99",0,1,"2022-07-28",1,"2021-11-04",null,null,null,null,"https://findsmiley.dk/924094"],
+["4242","950467","Skjelledgaard Gårdbutik","Rennebjergvej 140","Boeslunde","28161972","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/950467"],
+["4242","977161","Campinggården Boeslunde","Rennebjergvej 110","Boeslunde","25856341","DD.47.20.99",0,1,"2025-07-01",1,"2024-07-05",1,"2022-08-26",1,"2021-04-15","https://findsmiley.dk/977161"],
+["4242","1207470","Restaurant Ca-Va","Slagelse Landevej 190","Boeslunde","34810737","DD.56.10.99",0,1,"2022-02-10",null,null,null,null,null,null,"https://findsmiley.dk/1207470"],
+["4242","1350238","Define Waters ApS","Boeslunde Byvej 76","Boeslunde","40681086","EE.46.40.99",0,1,"2023-08-31",null,null,null,null,null,null,"https://findsmiley.dk/1350238"],
+["4242","1494289","Min Købmand Boeslunde","Boeslunde Byvej 137A","Boeslunde","45873986","DD.47.10.99",0,1,"2025-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1494289"]
+]}

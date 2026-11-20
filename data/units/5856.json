@@ -1,0 +1,14 @@
+{"shard":"5856","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5856"],"rows":[
+["5856","79581","Brugsen","Banevænget 1","Ryslinge","41287519","DD.47.10.99",0,1,"2024-02-01",1,"2021-10-19",1,"2020-02-27",1,"2018-06-20","https://findsmiley.dk/79581"],
+["5856","81355","SPAR Dagligvarer","Graabjergvej 2","Ryslinge","29800170","DD.47.10.99",0,1,"2025-04-10",1,"2024-02-09",1,"2023-06-06",1,"2022-06-29","https://findsmiley.dk/81355"],
+["5856","82157","Ryslinge Høj- og efterskole","Højskolen 1","Ryslinge","42285919","DD.56.10.99",0,1,"2025-02-06",1,"2024-02-09",1,"2022-05-10",1,"2019-10-22","https://findsmiley.dk/82157"],
+["5856","129396","Anke & Martins Ryslinge Forsamlingshus","Graabjergvej 16","Ryslinge","33670656","DD.56.10.99",0,1,"2026-08-10",1,"2025-10-07",1,"2025-02-06",1,"2024-11-11","https://findsmiley.dk/129396"],
+["5856","760319","Vognmand Stig Mogensen ApS","Brinken 4","Ryslinge","39509024","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/760319"],
+["5856","761758","Cafè Fabers","Hestehavevej 22","Ryslinge","37862304","DD.56.10.99",0,1,"2026-06-11",1,"2025-10-09",1,"2025-02-06",2,"2024-12-12","https://findsmiley.dk/761758"],
+["5856","911763","Ryslinge Bodega","Hestehavevej 4","Ryslinge","38687689","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/911763"],
+["5856","1144383","Hindenburg i Ryslinge","Hestehavevej 4 st","Ryslinge","31509238","DD.56.10.99",0,1,"2026-06-11",1,"2024-09-05",1,"2022-11-02",1,"2022-08-24","https://findsmiley.dk/1144383"],
+["5856","1493205","Myretuen integreret daginstitution","Graabjergvej 22","Ryslinge","22931512","DD.56.29.00",0,1,"2025-09-25",null,null,null,null,null,null,"https://findsmiley.dk/1493205"],
+["5856","1494048","Børne- og ungehjemmet Fjelleruphus","Ahornvænget 5","Ryslinge","29188645","DD.56.29.00",0,1,"2025-10-23",null,null,null,null,null,null,"https://findsmiley.dk/1494048"],
+["5856","1580139","Kagegrisen.dk ApS","Hestehavevej 22","Ryslinge","41925345","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1580139"],
+["5856","1599182","VANI Pizza & Grill","Hestehavevej 4","Ryslinge","46651006","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599182"]
+]}

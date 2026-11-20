@@ -1,0 +1,6 @@
+{"shard":"4892","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4892"],"rows":[
+["4892","507010","Kettinge Forsamlingshus","Grønnegadevej 9","Kettinge","32965989","DD.56.10.99",0,1,"2025-08-21",1,"2023-06-26",1,"2022-01-24",1,"2019-03-25","https://findsmiley.dk/507010"],
+["4892","791015","DLG Kettinge","Fuglegårdsvej 8","Kettinge","24246930","EE.46.30.88",0,1,"2025-11-18",1,"2024-01-11",1,"2021-10-25",null,null,"https://findsmiley.dk/791015"],
+["4892","985493","DØLLEFJELDE MASKINSTATION A/S","Langet 10","Kettinge","21828440","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/985493"],
+["4892","1512744","Min Købmand Kettinge","Grønnegadevej 4","Kettinge","46037219","DD.47.10.99",0,1,"2026-02-09",null,null,null,null,null,null,"https://findsmiley.dk/1512744"]
+]}

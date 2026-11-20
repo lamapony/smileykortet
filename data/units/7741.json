@@ -1,0 +1,14 @@
+{"shard":"7741","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7741"],"rows":[
+["7741","26684","Brugsen","Søndergade 15","Frøstrup","60475628","DD.47.10.99",0,1,"2024-01-24",1,"2022-05-19",1,"2021-03-08",1,"2020-03-06","https://findsmiley.dk/26684"],
+["7741","27424","Hannæsbørnehus","Skolevej 2","Frøstrup","29189560","DD.56.29.00",0,1,"2023-11-16",1,"2018-09-17",1,"2016-02-04",1,"2014-04-08","https://findsmiley.dk/27424"],
+["7741","27599","Plejecentret TRYE","Søndergade 36","Frøstrup","29189560","DD.56.29.00",0,1,"2024-11-06",1,"2023-08-30",1,"2021-11-15",1,"2019-10-15","https://findsmiley.dk/27599"],
+["7741","27868","Bjarne Holmgaard","Strandvejen 113","Frøstrup","60348413","DD.47.23.00",0,1,"2023-08-30",1,"2022-07-25",1,"2019-08-21",1,"2018-06-14","https://findsmiley.dk/27868"],
+["7741","28262","Galleri Tex v/ Tage Langballe","Strandkærvej 3","Frøstrup",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/28262"],
+["7741","28449","Lild Strand Røgeri v/ Ole Eriksen","Rørslettevej 4","Frøstrup","42630217","DD.47.23.00",0,1,"2026-07-30",2,"2026-06-26",1,"2023-08-30",1,"2022-08-31","https://findsmiley.dk/28449"],
+["7741","551657","FRØSTRUP BORGERKRO ApS","Storkevej 1","Frøstrup","27382614","DD.56.30.99",0,1,"2019-10-08",null,null,null,null,null,null,"https://findsmiley.dk/551657"],
+["7741","984924","Kirsten Kjærs Museum","Langvadvej 64","Frøstrup","97660050","DD.56.10.99",0,1,"2024-07-24",1,"2021-06-15",null,null,null,null,"https://findsmiley.dk/984924"],
+["7741","1224779","Foreningen Hawhuset","Strandvejen 112A","Frøstrup","42984752","DD.47.10.99",0,1,"2025-07-29",1,"2022-07-25",null,null,null,null,"https://findsmiley.dk/1224779"],
+["7741","1443233","Landsbygrillen ApS","Søndergade 8","Frøstrup","44643138","DD.56.10.99",0,1,"2024-07-10",null,null,null,null,null,null,"https://findsmiley.dk/1443233"],
+["7741","1450210","Landsby - Grillen","Søndergade 8","Frøstrup","44494701","DD.56.10.99",0,1,"2024-09-04",null,null,null,null,null,null,"https://findsmiley.dk/1450210"],
+["7741","1492833","Thy Mad & Fest","Vestergade 44","Frøstrup","27427367","DD.56.10.99",0,1,"2025-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1492833"]
+]}

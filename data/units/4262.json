@@ -1,0 +1,17 @@
+{"shard":"4262","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4262"],"rows":[
+["4262","84891","Hårslev Efterskole","Hårslevvej 33","Sandved","18391007","DD.56.29.00",0,1,"2023-03-16",1,"2022-02-09",1,"2019-09-18",1,"2017-04-20","https://findsmiley.dk/84891"],
+["4262","84958","Preben Klarskov Hansen Kød formidler","Stenkistevej 2","Sandved","21707996","DD.47.10.99",0,1,"2020-09-03",null,null,null,null,null,null,"https://findsmiley.dk/84958"],
+["4262","85187","Bostedet i Nyrup","Skovvej 7","Sandved","11200303","DD.56.29.00",0,1,"2023-11-20",1,"2019-09-18",1,"2017-10-11",1,"2017-02-01","https://findsmiley.dk/85187"],
+["4262","86394","SANDVED HOTEL ApS","Jernbanevej 14","Sandved","26147972","DD.56.10.99",0,1,"2023-06-02",1,"2019-09-26",1,"2017-09-06",1,"2015-10-15","https://findsmiley.dk/86394"],
+["4262","87710","Sandved Pizzaria v/ Bülent Ucar","Langgade 50","Sandved","29439400","DD.56.10.99",0,1,"2025-04-03",1,"2021-03-26",1,"2020-05-04",1,"2018-06-29","https://findsmiley.dk/87710"],
+["4262","88192","Camilla's Grønbro Hallens cafeteria","Grønbrovej 1","Sandved","29685312","DD.56.10.99",0,1,"2023-03-16",1,"2020-09-03",1,"2018-01-25",1,"2016-11-24","https://findsmiley.dk/88192"],
+["4262","89949","Tornemark Dagsskole, Køkkenet","Hovedgaden 40","Sandved","27879896","DD.56.29.00",0,1,"2025-04-03",1,"2023-03-16",1,"2021-05-18",1,"2019-05-29","https://findsmiley.dk/89949"],
+["4262","572906","Tekanden v/Stormly","Torpevænget 20","Sandved","20651989","DD.47.10.99",0,4,"2019-02-01",null,null,null,null,null,null,"https://findsmiley.dk/572906"],
+["4262","915751","Fonden Mosen","Møllegårdsvej 3","Sandved","25561287","DD.56.29.00",0,1,"2022-02-09",1,"2019-09-26",1,"2017-06-16",1,"2015-10-15","https://findsmiley.dk/915751"],
+["4262","952199","Fonden Espehøj Køkken 1 - 3.","Kristiansholmsvej 4","Sandved","31378966","DD.56.29.00",0,1,"2025-10-21",2,"2025-09-03",1,"2021-09-21",1,"2021-05-18","https://findsmiley.dk/952199"],
+["4262","1475421","Købmandsgården","Jernbanevej 2","Sandved","41367636","DD.47.10.99",0,1,"2025-09-18",1,"2025-04-03",null,null,null,null,"https://findsmiley.dk/1475421"],
+["4262","1481453","Forsamlingshus Enigheden","Skælskør Landevej 20","Sandved","45496317","DD.56.10.99",0,1,"2025-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1481453"],
+["4262","1483888","SBlopper","Spjellerup Bygade 50","Sandved","27607853","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1483888"],
+["4262","1488774","Tornemark Plantage ApS","Ørebjergvej 6","Sandved","37436208","DD.47.20.99",0,1,"2025-11-27",null,null,null,null,null,null,"https://findsmiley.dk/1488774"],
+["4262","1509787","Vesterlandsskolen - Afd. Grønbro","Grønbrovej 1A","Sandved","29189625","DD.56.29.00",0,1,"2026-02-27",null,null,null,null,null,null,"https://findsmiley.dk/1509787"]
+]}

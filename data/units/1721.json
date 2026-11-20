@@ -1,0 +1,12 @@
+{"shard":"1721","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1721"],"rows":[
+["1721","115272","Kaffehjørnet v/ Hüseyin Tireli","Dybbølsgade 58","København V","26958318","DD.47.10.99",0,1,"2026-09-04",1,"2026-06-02",1,"2026-02-09",4,"2025-12-11","https://findsmiley.dk/115272"],
+["1721","521348","Café Sweet Surrender","Dybbølsgade 49","København V","34681422","DD.56.10.99",0,1,"2026-03-03",1,"2026-02-20",1,"2023-09-05",1,"2023-06-08","https://findsmiley.dk/521348"],
+["1721","540185","Je T Aime ApS","Dybbølsgade 9","København V","35514392","DD.56.10.99",0,1,"2026-02-20",1,"2024-09-24",1,"2023-01-18",1,"2022-04-26","https://findsmiley.dk/540185"],
+["1721","741761","La Mensa Di Benito ApS","Dybbølsgade 59","København V","36953926","DD.56.10.99",0,1,"2022-08-31",1,"2018-04-18",1,"2017-03-06",1,"2016-02-12","https://findsmiley.dk/741761"],
+["1721","1238544","Donda Deli","Dybbølsgade 52 St","København V","40176853","DD.56.10.99",0,1,"2025-11-27",1,"2022-08-31",null,null,null,null,"https://findsmiley.dk/1238544"],
+["1721","1250443","Bar 33 Vesterbro ApS","Dybbølsgade 33","København V","43278770","DD.56.30.99",0,1,"2023-04-20",1,"2022-12-19",2,"2022-08-31",null,null,"https://findsmiley.dk/1250443"],
+["1721","1445038","Café Snork","Dybbølsgade 70 st.","København V","42969141","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1445038"],
+["1721","1486312","Hubb Vesterbro","Dybbølsgade 55","København V","41922702","DD.56.10.99",0,1,"2025-08-27",null,null,null,null,null,null,"https://findsmiley.dk/1486312"],
+["1721","1503266","Nomad Wine ApS","Dybbølsgade 48 1","København V","45915352","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1503266"],
+["1721","1588460","Dybbølskiosk","Dybbølsgade 52","København V","26908892","DD.47.10.99",0,1,"2026-11-04",2,"2026-10-12",2,"2026-09-04",null,null,"https://findsmiley.dk/1588460"]
+]}

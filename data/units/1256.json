@@ -1,0 +1,19 @@
+{"shard":"1256","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1256"],"rows":[
+["1256","86582","Madeco Int. A/S","Amaliegade 9B","København K","27043593","EE.46.17.00",0,1,"2026-10-23",1,"2024-10-11",1,"2022-12-07",1,"2021-05-25","https://findsmiley.dk/86582"],
+["1256","113428","Danske Rederier Kantine","Amaliegade 33","København K","67797817","DD.56.10.99",1,1,"2025-08-04",1,"2023-11-13",1,"2022-08-18",1,"2021-11-26","https://findsmiley.dk/113428"],
+["1256","113432","FINANSRÅDET - KANTINE","Amaliegade 7","København K","14654208","DD.56.10.99",1,1,"2023-11-20",1,"2022-01-06",1,"2019-09-04",1,"2018-03-20","https://findsmiley.dk/113432"],
+["1256","115635","Tandlægernes Hus","Amaliegade 17","København K","21318418","DD.56.10.99",0,1,"2026-03-04",1,"2024-05-01",1,"2023-10-04",1,"2023-06-28","https://findsmiley.dk/115635"],
+["1256","127496","Restaurant Amalie","Amaliegade 11","København K","33583745","DD.56.10.99",0,1,"2026-05-12",1,"2025-08-25",1,"2023-06-23",1,"2023-03-17","https://findsmiley.dk/127496"],
+["1256","512711","NoriDane Foods A/S","Amaliegade 9B","København K","20721537","EE.46.17.00",0,1,"2026-10-23",1,"2026-06-17",1,"2024-11-04",1,"2022-12-07","https://findsmiley.dk/512711"],
+["1256","698229","Restaurant Kastellet","Amaliegade 41 K","København K","28922884","DD.56.10.99",0,1,"2026-04-27",1,"2024-02-06",1,"2021-07-27",1,"2019-09-04","https://findsmiley.dk/698229"],
+["1256","788769","The Pescatarian","Amaliegade 49 k","København K","39879662","DD.56.10.99",0,1,"2026-05-27",1,"2025-08-04",1,"2023-10-04",1,"2022-11-02","https://findsmiley.dk/788769"],
+["1256","910481","Harlem Lemonade ApS","Amaliegade 27","København K","39412594","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/910481"],
+["1256","1115555","Moalem Weitemeyer Advokatpartnerselskab","Amaliegade 3","København K","31627885","DD.56.10.99",0,1,"2026-03-04",1,"2024-06-10",1,"2023-11-29",1,"2022-03-01","https://findsmiley.dk/1115555"],
+["1256","1118290","PASTERNAK JØRGENSEN MANAGEMENT ApS","Amaliegade 13 3","København K","32344569","DD.56.10.99",0,1,"2026-03-04",1,"2023-11-20",1,"2022-03-29",null,null,"https://findsmiley.dk/1118290"],
+["1256","1119871","Studio Élan ApS","Amaliegade 6 2","København K","39803992","EE.46.17.00",0,1,"2025-10-02",1,"2024-09-26",1,"2023-07-27",1,"2022-10-17","https://findsmiley.dk/1119871"],
+["1256","1220982","Filial af Berena Bageri AB,Sverige","Amaliegade 6 2","København K","43087207","EE.46.17.00",0,1,"2025-08-21",1,"2022-10-25",1,"2022-06-27",2,"2022-05-04","https://findsmiley.dk/1220982"],
+["1256","1259902","Victoria Vine ApS","Amaliegade 45 kld.","København K","38897934","EE.46.30.88",0,1,"2025-09-05",1,"2024-10-04",1,"2023-08-24",1,"2022-12-16","https://findsmiley.dk/1259902"],
+["1256","1293874","Lille Bornholm ApS","Amaliegade 14 kl","København K","43912089","DD.56.30.99",0,1,"2025-09-09",1,"2024-11-13",1,"2023-05-15",null,null,"https://findsmiley.dk/1293874"],
+["1256","1454402","Tjia Foods ApS","Amaliegade 26","København K","66428915","EE.46.17.00",0,1,"2025-08-27",1,"2025-03-26",1,"2024-10-25",null,null,"https://findsmiley.dk/1454402"],
+["1256","1458126","Shorden ApS","Amaliegade 6 2.","København K","41387785","EE.46.17.00",0,1,"2026-04-24",1,"2026-01-20",1,"2025-05-12",1,"2025-01-09","https://findsmiley.dk/1458126"]
+]}

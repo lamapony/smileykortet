@@ -1,0 +1,20 @@
+{"shard":"6893","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6893"],"rows":[
+["6893","29306","Sdr. Bork Efterskole","Anerbjergevej 27","Hemmet","13198373","DD.56.29.00",0,1,"2026-09-29",1,"2025-06-20",1,"2024-03-20",1,"2020-09-16","https://findsmiley.dk/29306"],
+["6893","29307","Hemmet Børnehus","Baunshøjvej 27","Hemmet","24195120","DD.56.29.00",0,1,"2022-02-24",1,"2020-10-30",1,"2019-03-19",1,"2018-08-24","https://findsmiley.dk/29307"],
+["6893","39767","Carl Lauridsen ApS","Gl. Landevej 37","Hemmet","53734219","EB.10.20.20",0,1,"2026-04-15",1,"2025-09-17",1,"2025-04-10",1,"2024-10-25","https://findsmiley.dk/39767"],
+["6893","40354","Bork Havn Efterskole","Langagervej 1","Hemmet","19666034","DD.56.10.99",0,1,"2026-09-28",2,"2026-09-07",1,"2025-05-07",1,"2024-03-18","https://findsmiley.dk/40354"],
+["6893","527798","Bork Kro","Nr. Lydumvej 2","Hemmet","35090525","DD.56.10.99",0,1,"2026-08-13",1,"2025-06-20",2,"2025-05-15",1,"2023-03-09","https://findsmiley.dk/527798"],
+["6893","544177","Bork Vikingehavn","Vikingevej 7","Hemmet","51227611","DD.56.10.99",0,1,"2026-05-13",1,"2025-07-22",1,"2018-06-13",1,"2017-08-04","https://findsmiley.dk/544177"],
+["6893","558925","Bryggen-Vaffelhus","Bryggen 18","Hemmet","10920272","DD.56.10.99",0,1,"2026-06-26",1,"2025-04-16",1,"2020-09-18",1,"2020-05-27","https://findsmiley.dk/558925"],
+["6893","916293","Brugsen","Tarmvej 87A","Hemmet","66668118","DD.47.10.99",0,1,"2024-05-02",1,"2021-02-04",1,"2020-06-25",1,"2019-10-23","https://findsmiley.dk/916293"],
+["6893","936066","Is og cafe","Bryggen 15","Hemmet","10920272","DD.56.10.99",0,1,"2022-09-09",1,"2021-08-25",null,null,null,null,"https://findsmiley.dk/936066"],
+["6893","1207346","Bork Hallens Kantine","Midtbyvej 32","Hemmet","42677809","DD.56.10.99",1,1,"2026-09-29",1,"2022-02-16",null,null,null,null,"https://findsmiley.dk/1207346"],
+["6893","1221821","Bork Legeland","Enggårdsvej 9","Hemmet","43101951","DD.56.10.99",0,1,"2022-04-25",null,null,null,null,null,null,"https://findsmiley.dk/1221821"],
+["6893","1244894","AcourA Vin ApS","Bandsbølvej 37","Hemmet","43358316","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1244894"],
+["6893","1249054","Min Købmand Bork Havn ApS","Kirkehøjvej 9B","Hemmet","43366807","DD.47.10.99",0,1,"2025-07-22",1,"2023-05-26",1,"2022-09-07",null,null,"https://findsmiley.dk/1249054"],
+["6893","1423197","Din insekt butik","Houmvej 8","Hemmet","37575550","DD.47.20.99",0,1,"2026-07-09",1,"2024-05-24",null,null,null,null,"https://findsmiley.dk/1423197"],
+["6893","1429929","Café Geri","Bryggen 14","Hemmet","30285786","DD.56.10.99",0,1,"2026-06-26",1,"2024-05-29",null,null,null,null,"https://findsmiley.dk/1429929"],
+["6893","1457690","Café Havnefryd","Kirkehøjvej 50","Hemmet","27023088","DD.56.10.99",0,1,"2026-05-01",1,"2025-03-06",null,null,null,null,"https://findsmiley.dk/1457690"],
+["6893","1514349","Det lille fiskehus BORK HAVN","Kirkehøjvej 21","Hemmet","46008197","DD.47.23.00",0,1,"2026-08-27",2,"2026-06-16",1,"2026-03-06",null,null,"https://findsmiley.dk/1514349"],
+["6893","1520474","RESTAURANT PANORAMA V/KAMEL ADILI","Kirkehøjvej 34A","Hemmet","19585700","DD.56.10.99",0,1,"2026-05-01",null,null,null,null,null,null,"https://findsmiley.dk/1520474"]
+]}

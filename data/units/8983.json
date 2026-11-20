@@ -1,0 +1,20 @@
+{"shard":"8983","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8983"],"rows":[
+["8983","42005","Økobageren","Bakkevænget 1","Gjerlev J","29189668","DD.10.71.20",0,1,"2024-10-31",1,"2023-09-21",1,"2022-09-29",1,"2021-12-09","https://findsmiley.dk/42005"],
+["8983","43400","SPAR","Udbyhøjvej 570","Gjerlev J","30549007","DD.47.20.99",0,1,"2026-02-02",1,"2025-09-15",2,"2025-07-22",1,"2025-04-03","https://findsmiley.dk/43400"],
+["8983","44101","Ommersysselhallens Grillbar","Stangerumvej 14","Gjerlev J","31898218","DD.56.10.99",0,1,"2025-11-11",1,"2023-09-12",1,"2021-12-13",1,"2019-03-12","https://findsmiley.dk/44101"],
+["8983","45921","Øster Tørslev Pizza","Udbyhøjvej 557","Gjerlev J","25695011","DD.56.10.99",0,2,"2026-11-16",1,"2025-06-25",2,"2025-04-30",1,"2022-08-30","https://findsmiley.dk/45921"],
+["8983","47229","Slawteren Tørring","Tørringvej 25","Gjerlev J","45690164","DD.47.22.00",0,1,"2026-10-22",1,"2025-11-27",1,"2022-06-28",1,"2019-08-22","https://findsmiley.dk/47229"],
+["8983","47699","KL. Transport","Fosevej 34","Gjerlev J","25874625","EE.49.41.00",0,1,"2023-12-20",1,"2023-10-12",2,"2023-09-20",1,"2023-07-17","https://findsmiley.dk/47699"],
+["8983","48427","Børnehaven Solstrålen","Bakkevænget 2","Gjerlev J","29189668","DD.56.29.00",0,1,"2025-02-24",1,"2024-10-29",1,"2023-02-28",1,"2022-11-21","https://findsmiley.dk/48427"],
+["8983","555663","GRØNSVÆRSGRILLEN ApS","Sognevej 61a","Gjerlev J","35525572","DD.56.10.99",0,1,"2026-10-22",2,"2026-10-06",1,"2025-02-20",1,"2024-09-23","https://findsmiley.dk/555663"],
+["8983","659330","KSB Tranaport ApS","Kærbybrovej 75","Gjerlev J","37657697","EE.49.41.00",0,1,"2022-11-09",1,"2020-09-09",1,"2017-05-10",null,null,"https://findsmiley.dk/659330"],
+["8983","662976","WellerOlesen ApS","Hadsundvej 482","Gjerlev J","37470163","EE.49.41.00",0,1,"2012-10-23",null,null,null,null,null,null,"https://findsmiley.dk/662976"],
+["8983","707064","Birn-Transport v/Thomas Birn","Hedager 11","Gjerlev J","20853409","EE.49.41.00",0,1,"2021-02-23",1,"2017-05-24",2,"2017-05-03",null,null,"https://findsmiley.dk/707064"],
+["8983","792991","DLG Øster Tørslev","Dalbyovervej 9","Gjerlev J","24246930","EE.46.30.88",0,1,"2026-10-08",null,null,null,null,null,null,"https://findsmiley.dk/792991"],
+["8983","1243192","Brugsen Gjerlev","Hammergårdsvej 2","Gjerlev J","60547416","DD.47.10.99",0,1,"2026-02-02",1,"2025-04-03",1,"2024-10-29",1,"2024-07-02","https://findsmiley.dk/1243192"],
+["8983","1246121","Gjerlev Brugsen Delikatesse","Hammergårdsvej 2","Gjerlev J","60547416","DD.47.22.00",0,1,"2026-02-16",2,"2026-02-02",1,"2024-03-12",1,"2024-02-12","https://findsmiley.dk/1246121"],
+["8983","1468232","Mackies Pizza Truck - privat køkken","Østergade 10","Gjerlev J","15475285","DD.56.10.99",0,1,"2026-03-30",1,"2025-02-19",null,null,null,null,"https://findsmiley.dk/1468232"],
+["8983","1516668","Plejehjemmet Åbakken og Træningshøjskolen","Bakkevænget 1","Gjerlev J","29189668","DD.56.29.00",0,1,"2026-03-12",null,null,null,null,null,null,"https://findsmiley.dk/1516668"],
+["8983","1599062","Bloom & Clay Studio I/S","Hald Møllevej 48","Gjerlev J","45534308","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599062"],
+["8983","1601326","Lærkegårdens Gårdebutik","Frederiksbergvej 57","Gjerlev J","60003114","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601326"]
+]}

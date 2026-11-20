@@ -1,0 +1,15 @@
+{"shard":"7183","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7183"],"rows":[
+["7183","68916","RANDBØL CAMPING APS","Dalen 9","Randbøl","14409297","DD.56.10.99",0,1,"2024-07-24",1,"2023-07-13",1,"2018-08-24",1,"2018-06-19","https://findsmiley.dk/68916"],
+["7183","70654","Skov- og Idrætsinstitutionen Bøllen","Ahornvej 10 A","Randbøl","27293247","DD.56.29.00",0,1,"2024-02-12",1,"2022-11-04",1,"2021-11-18",1,"2020-06-17","https://findsmiley.dk/70654"],
+["7183","70969","Peter Bruhn Andersen","Billundvej 78","Randbøl","21883476","DD.47.23.00",0,1,"2026-05-26",1,"2020-06-16",1,"2019-11-25",1,"2018-10-17","https://findsmiley.dk/70969"],
+["7183","72237","Randbøl Camping Kiosk","Dalen 9","Randbøl","14409297","DD.47.10.99",0,1,"2020-06-16",1,"2018-08-24",1,"2018-06-19",1,"2017-08-02","https://findsmiley.dk/72237"],
+["7183","72382","Bindeballe Købmandsgård","Bindeballevej 100","Randbøl","20484888","DD.56.10.99",0,1,"2024-02-12",1,"2021-09-16",1,"2020-06-17",1,"2018-06-19","https://findsmiley.dk/72382"],
+["7183","121521","DanePork A/S","Tørskindvej 19","Randbøl","13222495","EB.10.10.99",0,1,"2026-11-13",1,"2026-11-12",1,"2026-09-04",1,"2026-08-10","https://findsmiley.dk/121521"],
+["7183","980857","Fishmaster Butik ApS","Lihmevej 5","Randbøl","41488506","DD.47.23.00",0,1,"2026-07-14",2,"2026-06-03",2,"2026-03-30",1,"2025-04-15","https://findsmiley.dk/980857"],
+["7183","1010584","BLAS","Ahornvej 31","Randbøl","39395088","DD.47.20.99",0,1,"2026-09-11",1,"2026-06-11",1,"2025-04-30",1,"2024-08-21","https://findsmiley.dk/1010584"],
+["7183","1353084","PartyVikings ApS","Springbjergvej 16","Randbøl","37233978","DD.23.00.99",0,1,"2024-02-02",1,"2023-10-03",2,"2023-08-17",null,null,"https://findsmiley.dk/1353084"],
+["7183","1412164","Fishmaster Engros ApS","Lihmevej 5","Randbøl","41488506","EB.10.20.20",0,2,"2026-11-11",1,"2026-03-30",1,"2026-02-12",1,"2025-06-25","https://findsmiley.dk/1412164"],
+["7183","1425488","Naturstyrelsen - Førstballevej v/ISS Facility Services","Førstballevej 2","Randbøl","14406042","DD.56.10.99",0,1,"2026-10-12",1,"2024-05-30",null,null,null,null,"https://findsmiley.dk/1425488"],
+["7183","1580692","Nooma Tasty","Springbjergvej 15","Randbøl","15765984","DD.47.10.99",0,1,"2026-06-02",null,null,null,null,null,null,"https://findsmiley.dk/1580692"],
+["7183","1584541","AT GreenTech ApS","Gødding Møllevej 3","Randbøl","43913069","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584541"]
+]}

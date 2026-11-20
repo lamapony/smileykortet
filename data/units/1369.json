@@ -1,0 +1,8 @@
+{"shard":"1369","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1369"],"rows":[
+["1369","131764","Frøken Sandwich","Gyldenløvesgade 4 st","København K","27822207","DD.56.10.99",0,1,"2026-02-26",1,"2024-03-04",1,"2023-03-02",1,"2022-04-07","https://findsmiley.dk/131764"],
+["1369","756577","PandaTransDK","Gyldenløvesgade 14A","København K","39220075","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/756577"],
+["1369","757602","Tao’s mad ApS","Gyldenløvesgade 10","København K","39617528","DD.56.10.99",0,1,"2026-08-12",1,"2025-11-12",1,"2024-11-27",1,"2020-09-15","https://findsmiley.dk/757602"],
+["1369","905878","GL24 A/S Søpavillonen","Gyldenløvesgade 24","København K","39911558","DD.56.30.99",0,1,"2025-10-30",1,"2025-07-12",1,"2020-01-31",1,"2019-06-27","https://findsmiley.dk/905878"],
+["1369","927388","Restaurant Babylon","Gyldenløvesgade 24","København K","39911558","DD.56.10.99",0,1,"2023-06-22",1,"2020-01-31",null,null,null,null,"https://findsmiley.dk/927388"],
+["1369","1246916","No deux bistro","Gyldenløvesgade 4","København K","43250485","DD.56.10.99",0,1,"2023-06-22",1,"2022-09-08",null,null,null,null,"https://findsmiley.dk/1246916"]
+]}

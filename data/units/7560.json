@@ -1,0 +1,14 @@
+{"shard":"7560","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7560"],"rows":[
+["7560","39341","Humlum A/S","Christiansborgvej 7","Hjerm","21035882","EB.10.30.99",0,1,"2026-10-28",1,"2025-10-06",1,"2025-05-19",1,"2025-04-10","https://findsmiley.dk/39341"],
+["7560","40099","Peter´s Fisk, trailer UL 4765","Vestre Hovedgade 8","Hjerm","25150635","DD.47.20.99",0,1,"2023-11-27",1,"2023-06-10",1,"2022-08-20",1,"2021-09-18","https://findsmiley.dk/40099"],
+["7560","514900","Hjerm Hallens Kantine","Vestre Hovedgade 34 B","Hjerm","34244553","DD.56.10.99",1,1,"2025-11-03",1,"2019-09-10",1,"2017-11-29",1,"2016-10-14","https://findsmiley.dk/514900"],
+["7560","525675","Ausumgaard Oplev I/S Gårdbutik","Holstebrovej 101","Hjerm","34826242","DD.47.10.99",0,1,"2025-06-12",1,"2023-12-08",1,"2023-06-12",1,"2022-09-21","https://findsmiley.dk/525675"],
+["7560","531472","Thise Mejeri Afd. Hjerm Kalkgruber","Jernbanevej 13","Hjerm","12425694","EB.10.50.00",0,1,"2026-06-16",1,"2026-04-21",1,"2025-05-12",1,"2024-06-04","https://findsmiley.dk/531472"],
+["7560","747768","Hjerm Dagtilbud","Skolevej 5","Hjerm","29189951","DD.56.29.00",0,1,"2025-11-03",1,"2023-12-06",1,"2023-08-08",4,"2023-06-21","https://findsmiley.dk/747768"],
+["7560","1013581","Hjerm Pizza og Grill House","Vestre Hovedgade 38C","Hjerm","38381261","DD.56.10.99",0,1,"2025-05-14",1,"2024-05-23",1,"2023-10-25",1,"2023-07-04","https://findsmiley.dk/1013581"],
+["7560","1014900","Min Købmand Hjerm ApS","Vester Hovedgade 38 B","Hjerm","42365270","DD.47.10.99",0,1,"2026-06-18",1,"2024-05-23",1,"2023-12-08",1,"2021-09-06","https://findsmiley.dk/1014900"],
+["7560","1407675","Lille Fjordgaard ApS","Vinderupvej 19","Hjerm","43174797","DD.56.10.99",0,1,"2024-04-11",null,null,null,null,null,null,"https://findsmiley.dk/1407675"],
+["7560","1410968","Ausumgaard I/S Køkken","Holstebrovej 101","Hjerm","30323726","DD.56.10.99",0,1,"2026-03-25",1,"2025-07-08",2,"2025-06-12",1,"2024-03-27","https://findsmiley.dk/1410968"],
+["7560","1578196","Beks Kagedesign","Gartnervej 13","Hjerm","45258742","DD.10.71.20",0,1,"2026-06-18",null,null,null,null,null,null,"https://findsmiley.dk/1578196"],
+["7560","1603214","Aloe Vera - Hjerm","Christiansborgvej 16","Hjerm","46164598","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603214"]
+]}

@@ -1,0 +1,6 @@
+{"shard":"1669","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1669"],"rows":[
+["1669","714921","La tienda CPH","Flensborggade 11 ST","København V","35687386","DD.47.10.99",0,1,"2021-08-20",1,"2019-11-13",null,null,null,null,"https://findsmiley.dk/714921"],
+["1669","945510","Vogelkop","Flensborggade 30 st","København V","25010280","DD.56.10.99",0,1,"2020-07-15",null,null,null,null,null,null,"https://findsmiley.dk/945510"],
+["1669","1480541","WULFF & KONSTALI Flensborggade","Flensborggade 61 st","København V","29225737","DD.56.10.99",0,1,"2026-11-11",1,"2025-05-13",null,null,null,null,"https://findsmiley.dk/1480541"],
+["1669","1584725","Sanuray","Flensborggade 21 st.","København V","46001044","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584725"]
+]}

@@ -1,0 +1,6 @@
+{"shard":"1911","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1911"],"rows":[
+["1911","114049","Børnehuset ved søerne","Niels Ebbesens Vej 3B","Frederiksberg C","11259979","DD.56.29.00",0,1,"2026-10-14",1,"2023-03-29",1,"2022-04-22",1,"2021-04-07","https://findsmiley.dk/114049"],
+["1911","114510","VUGGESTUEN HOBITTEN","Niels Ebbesens Vej 21","Frederiksberg C","11259979","DD.56.29.00",0,1,"2025-01-28",1,"2023-12-18",1,"2020-06-22",1,"2019-10-08","https://findsmiley.dk/114510"],
+["1911","118693","Benvenuti Pizzeria","Niels Ebbesens Vej 15 st","Frederiksberg C","27329195","DD.56.10.99",0,1,"2021-02-02",1,"2019-01-29",1,"2018-02-14",1,"2017-06-01","https://findsmiley.dk/118693"],
+["1911","1495060","Legs Coffee","Niels Ebbesens Vej 11 st","Frederiksberg C","45848647","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1495060"]
+]}

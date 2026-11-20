@@ -1,0 +1,6 @@
+{"shard":"1568","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1568"],"rows":[
+["1568","558278","Cabinn City","Mitchellsgade 14","København V","28896662","DD.56.10.99",0,1,"2026-03-23",1,"2024-09-05",1,"2023-07-25",1,"2023-03-31","https://findsmiley.dk/558278"],
+["1568","709366","Nancys Jugo y Cafe 2017","Mitchellsgade 18 1","København V","38672088","DD.56.30.99",0,1,"2026-06-08",1,"2021-09-07",1,"2020-09-17",1,"2019-06-25","https://findsmiley.dk/709366"],
+["1568","958393","CABINN City - Underafdeling; Kiosk","Mitchellsgade 14","København V","28896662","DD.56.30.99",0,1,"2026-03-23",1,"2021-09-15",1,"2020-10-20",null,null,"https://findsmiley.dk/958393"],
+["1568","1445041","NANCYS JUGO Y CAFE 2017","Mitchellsgade 18","København V","38672088","DD.56.30.99",0,1,"2024-07-25",null,null,null,null,null,null,"https://findsmiley.dk/1445041"]
+]}

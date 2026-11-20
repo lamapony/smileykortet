@@ -1,0 +1,4 @@
+{"shard":"1722","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1722"],"rows":[
+["1722","571987","ANKER CHOKOLADE ApS","Godsbanegade 17 kl","København V","36494603","DD.47.20.99",0,1,"2026-06-08",1,"2025-03-18",1,"2024-11-22",1,"2023-05-26","https://findsmiley.dk/571987"],
+["1722","1244771","Hælebaren","Godsbanegade 29","København V","43197088","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1244771"]
+]}

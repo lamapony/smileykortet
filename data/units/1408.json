@@ -1,0 +1,10 @@
+{"shard":"1408","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1408"],"rows":[
+["1408","111916","Eiffel Bar ApS","Wildersgade 58","København K","26110580","DD.56.30.99",0,1,"2018-08-14",1,"2016-04-27",null,null,null,null,"https://findsmiley.dk/111916"],
+["1408","114606","Pakhuset - Frelsens Hær på Christianshavn","Wildersgade 66","København K","53395015","DD.56.10.99",0,1,"2023-10-12",1,"2019-08-08",1,"2018-02-21",1,"2017-03-09","https://findsmiley.dk/114606"],
+["1408","118341","Hos Nicola v/Zaro Fariki","Wildersgade 34","København K","30755138","DD.56.10.99",0,1,"2026-05-26",1,"2025-07-31",1,"2025-01-22",1,"2023-11-14","https://findsmiley.dk/118341"],
+["1408","717869","Nabo ApS Lager","Wildersgade 8","København K","33950799","DD.56.30.99",0,1,"2017-10-10",null,null,null,null,null,null,"https://findsmiley.dk/717869"],
+["1408","740979","Cafe Wilder","Wildersgade 56","København K","35680020","DD.56.10.99",0,1,"2024-05-23",1,"2023-04-20",1,"2022-10-25",1,"2021-10-04","https://findsmiley.dk/740979"],
+["1408","960502","Kadeau ApS","Wildersgade 10B","København K","41320176","DD.56.10.99",0,1,"2025-05-15",1,"2022-12-20",1,"2021-10-06",1,"2021-06-10","https://findsmiley.dk/960502"],
+["1408","1356703","H A N S Coffee","Wildersgade 26 st","København K","38764330","DD.56.30.99",0,1,"2025-01-27",1,"2024-04-17",1,"2023-10-05",1,"2023-09-07","https://findsmiley.dk/1356703"],
+["1408","1475324","Vermouth.nu","Wildersgade 60 kl","København K","40649395","DE.46.39.99",0,1,"2026-11-06",1,"2025-04-10",null,null,null,null,"https://findsmiley.dk/1475324"]
+]}

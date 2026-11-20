@@ -1,0 +1,4 @@
+{"shard":"1950","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1950"],"rows":[
+["1950","575697","MAD AROMA ApS","Hostrupsvej 5 2.","Frederiksberg C","31349540","DD.47.10.99",0,1,"2019-06-14",1,"2018-05-04",1,"2017-06-22",null,null,"https://findsmiley.dk/575697"],
+["1950","1454222","Sonni's Kitchen ApS","Hostrupsvej 2 kl","Frederiksberg C","45071545","DD.56.10.99",0,1,"2026-09-24",1,"2025-03-04",1,"2024-10-24",null,null,"https://findsmiley.dk/1454222"]
+]}

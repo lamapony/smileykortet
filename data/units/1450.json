@@ -1,0 +1,21 @@
+{"shard":"1450","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1450"],"rows":[
+["1450","114220","Restaurant & Cafe Nytorv Friluft","Nytorv 15","København K","25640578","DD.56.10.99",0,1,"2021-08-24",1,"2019-08-07",1,"2018-06-05",1,"2017-07-11","https://findsmiley.dk/114220"],
+["1450","114838","Restaurant & Cafe Nytorv","Nytorv 15","København K","25640578","DD.56.10.99",0,1,"2025-11-13",1,"2024-10-31",1,"2024-08-16",2,"2024-07-04","https://findsmiley.dk/114838"],
+["1450","749229","Hidden Dimsum","Nytorv 19","København K","38908901","DD.56.10.99",0,1,"2026-02-18",1,"2024-12-11",1,"2024-07-11",1,"2022-08-16","https://findsmiley.dk/749229"],
+["1450","757160","Dansti ApS","Nytorv 19 4","København K","37820490","EE.46.17.00",0,1,"2025-04-30",1,"2025-02-10",1,"2021-11-12",1,"2018-06-25","https://findsmiley.dk/757160"],
+["1450","763345","Nytorv 1F","Nytorv 1F","København K","34449961","DD.56.30.99",0,1,"2023-02-15",1,"2018-09-25",null,null,null,null,"https://findsmiley.dk/763345"],
+["1450","774220","Asien Drive Imbiss v/Bhatti Jabbar","Nytorv 21","København K","38949896","DD.56.10.99",0,1,"2025-12-04",2,"2024-12-10",1,"2022-12-14",4,"2022-12-13","https://findsmiley.dk/774220"],
+["1450","1223424","Kantine 416","Nytorv 25","København K","10683548","DD.56.10.99",1,1,"2026-03-06",1,"2024-07-01",1,"2024-02-07",1,"2023-02-21","https://findsmiley.dk/1223424"],
+["1450","1253480","BUKA Nytorv","Nytorv 3","København K","40383646","EB.10.30.99",0,1,"2026-09-22",1,"2026-04-22",2,"2026-03-19",1,"2025-11-19","https://findsmiley.dk/1253480"],
+["1450","1396225","Minicrepes Julebod","Nytorv","København K",null,"DD.56.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1396225"],
+["1450","1486676","BUKA NYTORV 3","Nytorv 3C","København K","40383646","DD.56.10.99",0,1,"2025-07-02",null,null,null,null,null,null,"https://findsmiley.dk/1486676"],
+["1450","1507154","Kartoffelbod Nytorv","Nytorv 0","København K","42855014","DD.56.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1507154"],
+["1450","1507156","Grill Bod Nytorv","Nytorv 0","København K","42855014","DD.56.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1507156"],
+["1450","1507157","Gløgg Bod Nytorv","Nytorv 0","København K","42855014","DD.56.30.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1507157"],
+["1450","1507158","Flæskesteg Nytorv","Nytorv 0","København K","42855014","DD.56.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1507158"],
+["1450","1507159","Æbleskiven Nytorv","Nytorv 0","København K","42855014","DD.56.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1507159"],
+["1450","1507241","The Dellie Julemarkedet","Nytorv 5","København K","42433578","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1507241"],
+["1450","1507933","The Real Greek Julemarked Nytorv","Nytorv 7","København K","44972735","DD.56.10.99",0,1,"2025-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1507933"],
+["1450","1601219","Cookie Crush Julebod","Nytorv - Gammeltorv 0","København K","45515613","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601219"],
+["1450","1605235","Balkan Burek Pop up Julemarkedsbod","Nytorv 1","København K","45476030","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605235"]
+]}

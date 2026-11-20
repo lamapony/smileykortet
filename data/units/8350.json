@@ -1,0 +1,9 @@
+{"shard":"8350","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8350"],"rows":[
+["8350","45255","Hundslund Idrætscenter","Torupvej 39","Hundslund","12899378","DD.56.30.99",0,1,"2023-04-11",1,"2022-08-02",2,"2022-05-05",1,"2019-08-29","https://findsmiley.dk/45255"],
+["8350","49016","Hadruplund","Hadrupvej 41","Hundslund","21326771","DD.56.29.00",0,2,"2026-09-16",1,"2025-08-25",1,"2024-11-11",1,"2023-03-22","https://findsmiley.dk/49016"],
+["8350","126199","Hadruplund - Egehuset","Hadrupvej 60","Hundslund","21326771","DD.56.29.00",0,2,"2026-09-16",1,"2025-11-11",1,"2022-07-28",1,"2019-05-20","https://findsmiley.dk/126199"],
+["8350","129637","Hundslund Købmandsforretning","Landevejen 8","Hundslund","33671237","DD.47.10.99",0,1,"2021-04-28",1,"2020-12-08",1,"2018-05-29",1,"2016-10-28","https://findsmiley.dk/129637"],
+["8350","697687","JEVA A/S","Langgade 2","Hundslund","50809714","EE.46.40.99",0,1,"2023-08-18",1,"2023-04-24",2,"2023-01-30",1,"2022-02-23","https://findsmiley.dk/697687"],
+["8350","1387438","Farm living-ged og grønt.","Trustrupvej 10","Hundslund","31951569","DD.47.10.99",0,1,"2023-11-20",null,null,null,null,null,null,"https://findsmiley.dk/1387438"],
+["8350","1492880","Afrin Pizza","Torupvej 1","Hundslund","45659194","DD.56.10.99",0,2,"2026-09-04",1,"2025-11-11",2,"2025-10-14",null,null,"https://findsmiley.dk/1492880"]
+]}

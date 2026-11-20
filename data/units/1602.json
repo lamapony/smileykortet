@@ -1,0 +1,8 @@
+{"shard":"1602","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1602"],"rows":[
+["1602","113111","Q8 8005","Nyropsgade 42","København V","61082913","DD.56.10.99",0,1,"2024-05-02",1,"2023-01-18",1,"2020-09-09",1,"2019-06-04","https://findsmiley.dk/113111"],
+["1602","125233","Bremen A/S","Nyropsgade 39-41","København V","32560709","DD.56.30.99",0,1,"2024-11-15",1,"2023-09-04",1,"2020-11-18",1,"2015-09-09","https://findsmiley.dk/125233"],
+["1602","1256760","Kolme","Nyropsgade 39","København V","32560709","DD.56.30.99",0,1,"2024-05-03",1,"2024-01-31",2,"2023-11-17",1,"2022-11-09","https://findsmiley.dk/1256760"],
+["1602","1294924","Restaurant Flammen Nyropsgade ApS","Nyropsgade 2","København V","32299687","DD.56.10.99",0,1,"2024-12-23",1,"2024-05-15",null,null,null,null,"https://findsmiley.dk/1294924"],
+["1602","1425496","Landbrugsstyrelsen - Nyropsgade v/ISS Facility Services","Nyropsgade 30","København V","14406042","DD.56.10.99",0,1,"2026-08-20",1,"2024-06-06",null,null,null,null,"https://findsmiley.dk/1425496"],
+["1602","1466448","Compass Group 677910, KBH Komm., Hans Nansens Gård","Nyropsgade 1 1","København V","81093628","DD.56.10.99",0,1,"2026-03-18",1,"2025-03-31",null,null,null,null,"https://findsmiley.dk/1466448"]
+]}

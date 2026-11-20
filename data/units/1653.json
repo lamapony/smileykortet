@@ -1,0 +1,16 @@
+{"shard":"1653","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1653"],"rows":[
+["1653","113931","Andersen Hotel","Helgolandsgade 12","København V","32781829","DD.56.10.99",0,1,"2024-12-02",1,"2023-10-09",1,"2022-09-22",1,"2021-09-23","https://findsmiley.dk/113931"],
+["1653","117298","Frk. Barners Kælder v/Frk. Barners kælder ApS","Helgolandsgade 8A kld","København V","31413176","DD.56.10.99",0,2,"2026-08-31",1,"2025-12-04",1,"2025-06-16",1,"2025-01-29","https://findsmiley.dk/117298"],
+["1653","118832","Absalon Hotel Group Copenhagen A/S","Helgolandsgade 15","København V","32781829","DD.56.10.99",0,1,"2026-11-11",1,"2025-10-29",1,"2024-02-28",1,"2023-10-09","https://findsmiley.dk/118832"],
+["1653","118877","Bento restaurant & cocktail bar","Helgolandsgade 16","København V","29260877","DD.56.10.99",0,2,"2026-10-09",1,"2025-12-03",1,"2025-03-05",2,"2024-12-11","https://findsmiley.dk/118877"],
+["1653","518380","Risteriet Halmtorvet","Helgolandsgade 21","København V","27926754","DD.56.10.99",0,1,"2025-09-08",1,"2024-01-22",1,"2023-05-24",1,"2022-03-11","https://findsmiley.dk/518380"],
+["1653","550758","Shamshad Marked","Helgolandsgade 18 kl","København V","32309194","DD.47.10.99",0,1,"2025-01-30",1,"2024-09-05",1,"2023-11-01",1,"2022-12-19","https://findsmiley.dk/550758"],
+["1653","661299","Lady Love","Helgolandsgade 2","København V","34453195","DD.56.30.99",0,1,"2019-11-18",null,null,null,null,null,null,"https://findsmiley.dk/661299"],
+["1653","732307","UNA ApS","Oehlenschlægersgade 53A","København V","33582757","DD.56.10.99",0,2,"2026-10-09",1,"2020-07-07",1,"2018-10-04",2,"2017-12-15","https://findsmiley.dk/732307"],
+["1653","905370","Zleep Hotel Copenhagen City ApS","Helgolandsgade 14","København V","33777795","DD.56.10.99",0,1,"2020-09-29",1,"2019-07-10",null,null,null,null,"https://findsmiley.dk/905370"],
+["1653","1209583","Hotel Mayfair","Colbjørnsensgade 6","København V","41256931","DD.56.10.99",0,1,"2026-03-12",1,"2023-10-03",1,"2023-06-22",2,"2023-05-11","https://findsmiley.dk/1209583"],
+["1653","1249494","LUN","Helgolandsgade 2","København V","43410393","DD.56.10.99",0,1,"2025-11-19",1,"2025-03-05",2,"2024-12-11",1,"2022-09-22","https://findsmiley.dk/1249494"],
+["1653","1421105","Best Western Hotel Hebron","Helgolandsgade 4","København V","65219115","DD.56.10.99",0,1,"2025-02-19",1,"2024-04-18",null,null,null,null,"https://findsmiley.dk/1421105"],
+["1653","1519874","Coffee fellaz","Helgolandsgade 10 kl","København V","33979347","DD.56.10.99",0,1,"2026-03-19",2,"2026-03-12",null,null,null,null,"https://findsmiley.dk/1519874"],
+["1653","1519876","Better Bakery","Helgolandsgade 10 kl","København V","33979347","DD.56.10.99",0,1,"2026-03-19",2,"2026-03-12",null,null,null,null,"https://findsmiley.dk/1519876"]
+]}

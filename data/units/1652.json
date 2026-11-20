@@ -1,0 +1,14 @@
+{"shard":"1652","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1652"],"rows":[
+["1652","109637","Go Hotel Saga","Colbjørnsensgade 20","København V","13726876","DD.56.10.99",0,1,"2026-11-11",1,"2023-10-06",1,"2022-11-08",1,"2021-09-23","https://findsmiley.dk/109637"],
+["1652","117351","Go Hotel Ansgar","Colbjørnsensgade 29","København V","28280513","DD.56.10.99",0,1,"2026-11-11",1,"2025-04-03",2,"2025-02-19",1,"2023-05-11","https://findsmiley.dk/117351"],
+["1652","670650","Urban house by MEININGER","Colbjørnsensgade 5-11","København V","38106252","DD.56.10.99",0,1,"2025-01-30",1,"2024-05-17",1,"2021-02-19",1,"2019-02-27","https://findsmiley.dk/670650"],
+["1652","710383","Ssam","Colbjørnsensgade 7","København V","38470264","DD.56.10.99",0,1,"2024-08-05",1,"2024-05-08",1,"2024-03-13",2,"2024-02-28","https://findsmiley.dk/710383"],
+["1652","908905","Good Morning City Copenhagen Star","Colbjørnsensgade 13","København V","33580037","DD.56.10.99",0,1,"2024-01-18",1,"2022-12-19",1,"2022-03-02",1,"2021-11-22","https://findsmiley.dk/908905"],
+["1652","1217577","Giacomo Alfeo","Colbjørnsensgade 5-11 4","København V",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1217577"],
+["1652","1224550","Gustavo Jose Tufare","Colbjørnsensgade 11","København V",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1224550"],
+["1652","1253196","Kakadu Bar","Colbjørnsensgade 6A","København V","40640940","DD.56.30.99",0,1,"2024-09-04",1,"2024-05-17",null,null,null,null,"https://findsmiley.dk/1253196"],
+["1652","1351847","HOTEL GULDSMEDEN AXEL ApS","Colbjørnsensgade 14","København V","29842361","DD.56.10.99",0,1,"2026-01-09",1,"2025-01-30",1,"2024-09-24",1,"2024-04-24","https://findsmiley.dk/1351847"],
+["1652","1466830","Hocop ApS","Colbjørnsensgade 27","København V","43499742","DD.56.30.99",0,1,"2025-03-24",null,null,null,null,null,null,"https://findsmiley.dk/1466830"],
+["1652","1490161","Gelato Copenhagen","Colbjørnsensgade 15","København V","42041777","DD.56.10.99",0,1,"2025-08-13",null,null,null,null,null,null,"https://findsmiley.dk/1490161"],
+["1652","1513390","Fu Hao Restaurant","Colbjørnsensgade 15","København V","46132084","DD.56.10.99",0,1,"2026-01-21",null,null,null,null,null,null,"https://findsmiley.dk/1513390"]
+]}

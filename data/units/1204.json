@@ -1,0 +1,4 @@
+{"shard":"1204","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1204"],"rows":[
+["1204","118371","Rossini Caviar","Magstræde 6","København K","25082745","EE.46.30.99",0,1,"2026-08-28",1,"2025-09-23",1,"2024-09-13",1,"2023-09-22","https://findsmiley.dk/118371"],
+["1204","1290797","Gorms","Magstræde 16","København K","43968572","DD.56.10.99",0,1,"2026-11-12",2,"2026-09-30",1,"2025-12-10",1,"2025-07-30","https://findsmiley.dk/1290797"]
+]}

@@ -1,0 +1,15 @@
+{"shard":"9380","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9380"],"rows":[
+["9380","22653","RSL Transportbånd ApS","Vang Mark 16","Vestbjerg","76601917","EE.46.40.99",0,1,"2025-10-01",1,"2024-11-28",1,"2019-05-07",1,"2017-08-23","https://findsmiley.dk/22653"],
+["9380","23430","IDEON V/FINN NIELSEN","Søhusevej 46","Vestbjerg","20258748","DD.10.71.20",0,1,"2025-12-08",1,"2024-12-03",1,"2023-11-20",1,"2022-11-10","https://findsmiley.dk/23430"],
+["9380","23670","Vestbjerghallen","Bakmøllevej 280","Vestbjerg","22176528","DD.56.10.99",0,1,"2026-01-19",2,"2025-11-24",2,"2019-12-05",1,"2017-12-09","https://findsmiley.dk/23670"],
+["9380","24768","Børnehaven Stokrosevej","Stokrosevej 8","Vestbjerg","29466610","DD.56.29.00",0,1,"2025-12-08",1,"2025-01-29",2,"2024-12-03",1,"2023-11-14","https://findsmiley.dk/24768"],
+["9380","126839","Børnehaven Myretuen","Vindfløjen 1","Vestbjerg","29189420","DD.56.29.00",0,1,"2026-11-02",1,"2025-09-26",1,"2025-01-29",1,"2024-09-04","https://findsmiley.dk/126839"],
+["9380","718588","Spangsberg chokolade A/S","Agdrupvej 26","Vestbjerg","26458005","EE.46.30.88",0,1,"2019-10-11",1,"2018-06-22",1,"2017-11-13",null,null,"https://findsmiley.dk/718588"],
+["9380","768330","ARB Food ApS","Gyldenrisvej 33","Vestbjerg","39969289","EE.46.17.00",0,1,"2025-02-27",1,"2024-04-26",1,"2023-01-12",1,"2021-11-23","https://findsmiley.dk/768330"],
+["9380","948035","Føltved","Irene Holms Vej 2","Vestbjerg","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/948035"],
+["9380","1351444","Netto 7153","Mejlstedvej 25","Vestbjerg","35954716","DD.47.10.99",0,1,"2025-12-08",1,"2024-04-10",null,null,null,null,"https://findsmiley.dk/1351444"],
+["9380","1391066","Din Vinshop ApS","Månelysvej 4","Vestbjerg","40636854","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1391066"],
+["9380","1453883","Felicia Pizzeria","Jørgen Steins Vej 3A","Vestbjerg","44223236","DD.56.10.99",0,1,"2026-05-19",1,"2025-09-26",1,"2024-10-28",null,null,"https://findsmiley.dk/1453883"],
+["9380","1513384","Forkael ApS","Læhegnet 101","Vestbjerg","41278706","DD.47.10.99",0,1,"2026-08-28",2,"2026-05-28",null,null,null,null,"https://findsmiley.dk/1513384"],
+["9380","1516207","Spar Vestbjerg","Blomsterbakken 4","Vestbjerg","29784949","DD.47.10.99",0,1,"2026-04-17",null,null,null,null,null,null,"https://findsmiley.dk/1516207"]
+]}

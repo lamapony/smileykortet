@@ -1,0 +1,9 @@
+{"shard":"5474","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5474"],"rows":[
+["5474","82340","Mørkenborg Kro Stillebæk ApS","Rugårdsvej 831","Veflinge","28146604","DD.56.10.99",0,1,"2026-11-10",1,"2025-09-19",1,"2025-05-16",4,"2025-03-21","https://findsmiley.dk/82340"],
+["5474","932133","Preggobox","Tevringevej 6","Veflinge","40340823","DD.47.10.99",0,1,"2021-06-25",null,null,null,null,null,null,"https://findsmiley.dk/932133"],
+["5474","987816","Vild Hvede","Skovmøllevej 51","Veflinge","42285196","DD.47.20.99",0,1,"2026-06-09",1,"2025-11-18",1,"2025-09-17",1,"2024-12-19","https://findsmiley.dk/987816"],
+["5474","1242189","Veflingehallens cafeteria","Lindebjerg 40","Veflinge","43323695","DD.56.10.99",0,1,"2026-11-10",1,"2025-01-28",2,"2024-12-03",1,"2022-09-02","https://findsmiley.dk/1242189"],
+["5474","1294766","Vild hvede bageri","Skovmøllevej 51","Veflinge","44005948","DD.10.71.20",0,1,"2026-07-31",1,"2025-09-17",1,"2024-10-30",1,"2024-01-10","https://findsmiley.dk/1294766"],
+["5474","1346507","Min Købmand Veflinge","Bystævnet 10","Veflinge","44120844","DD.56.10.99",0,1,"2026-04-21",1,"2025-10-09",1,"2025-06-23",1,"2024-10-30","https://findsmiley.dk/1346507"],
+["5474","1453492","AECE ApS","Hedebovej 74","Veflinge","45058778","EB.11.00.00",0,1,"2026-10-08",1,"2024-11-25",null,null,null,null,"https://findsmiley.dk/1453492"]
+]}

@@ -1,0 +1,18 @@
+{"shard":"8970","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8970"],"rows":[
+["8970","42105","Brugsen","Østerbro 17","Havndal","26259495","DD.47.10.99",0,1,"2023-03-09",1,"2022-09-13",1,"2022-03-31",2,"2022-03-07","https://findsmiley.dk/42105"],
+["8970","43263","Brugsen","Ved Dammen 31","Havndal","17172719","DD.47.10.99",0,1,"2022-08-10",1,"2022-07-13",1,"2019-04-09",1,"2018-02-26","https://findsmiley.dk/43263"],
+["8970","47527","Slawteren i Tørring Slagteri","Bruuns Plantage Vej 1","Havndal","32217281","EB.10.10.99",0,1,"2026-08-31",1,"2026-07-31",1,"2026-06-30",1,"2026-05-31","https://findsmiley.dk/47527"],
+["8970","47971","Havndal Hallens Cafeteria","Søringen 6","Havndal","30621247","DD.56.10.99",0,1,"2025-10-23",1,"2024-03-07",1,"2023-03-09",1,"2018-09-27","https://findsmiley.dk/47971"],
+["8970","131151","Havndal Pizza & Grill","Østerbro 6","Havndal","33837402","DD.56.10.99",0,2,"2026-11-16",1,"2024-08-30",1,"2023-03-09",1,"2022-12-05","https://findsmiley.dk/131151"],
+["8970","559268","OBC Biavl","Østerbro 1","Havndal","36227249","EB.20.59.99",0,1,"2025-11-27",1,"2024-06-11",1,"2022-03-31",1,"2021-02-18","https://findsmiley.dk/559268"],
+["8970","754248","OVERGAARD GODS A/S","Overgårdsvej 28","Havndal","27614264","EE.46.30.88",0,1,"2019-09-25",1,"2018-06-26",null,null,null,null,"https://findsmiley.dk/754248"],
+["8970","941920","Havfruen Udbyhøj","Havnevej 28","Havndal","37435171","DD.56.10.99",0,1,"2024-09-27",1,"2020-06-03",null,null,null,null,"https://findsmiley.dk/941920"],
+["8970","945459","Is & Pandekager","Færgevej 59","Havndal","17847139","DD.56.10.99",0,1,"2025-05-14",1,"2021-09-01",1,"2020-07-24",null,null,"https://findsmiley.dk/945459"],
+["8970","964624","Mariehønen v/Anna Mette Hansen","Østerled 16","Havndal","35556710","DD.56.10.99",0,1,"2021-04-21",null,null,null,null,null,null,"https://findsmiley.dk/964624"],
+["8970","1350424","Pølse Biksen","Færgevej 27","Havndal",null,"DD.56.10.99",0,1,"2023-08-22",null,null,null,null,null,null,"https://findsmiley.dk/1350424"],
+["8970","1408497","MV Transport","Hestehaven 11","Havndal","40954090","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1408497"],
+["8970","1413876","Søvsø Madservice","Møgelvangsvej 25","Havndal","44691892","DD.56.10.99",0,1,"2024-03-11",null,null,null,null,null,null,"https://findsmiley.dk/1413876"],
+["8970","1478398","Skinkekutter´n","Blindgyden 2","Havndal","32820395","DD.56.10.99",0,1,"2026-05-13",1,"2025-07-09",4,"2025-06-11",2,"2025-05-14","https://findsmiley.dk/1478398"],
+["8970","1581263","Søren Østergård ApS","Grønningen 4","Havndal","40645853","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581263"],
+["8970","1600132","Witford","Østerbro 5 2","Havndal","33333722","00.00.03.L",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600132"]
+]}

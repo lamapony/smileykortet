@@ -1,0 +1,4 @@
+{"shard":"1828","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1828"],"rows":[
+["1828","116096","Restaurant mêlée ApS","Martensens Alle 16 st","Frederiksberg C","32475027","DD.56.10.99",0,1,"2025-11-12",1,"2024-10-31",2,"2024-10-23",1,"2023-04-12","https://findsmiley.dk/116096"],
+["1828","1515687","NOK ApS","Martensens Alle 8","Frederiksberg C","45967336","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1515687"]
+]}

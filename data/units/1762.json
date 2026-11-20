@@ -1,0 +1,6 @@
+{"shard":"1762","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1762"],"rows":[
+["1762","114388","BørnenesVerden Afdeling B","Slesvigsgade 12","København V","64942212","DD.56.29.00",0,1,"2025-09-08",1,"2025-03-28",2,"2024-12-09",2,"2024-10-07","https://findsmiley.dk/114388"],
+["1762","118884","Vesterbro Ny Skole EAT Skolebod","Slesvigsgade 6","København V","64942212","DD.56.29.00",0,1,"2025-06-10",1,"2022-09-09",1,"2022-05-25",2,"2022-03-23","https://findsmiley.dk/118884"],
+["1762","754286","Haider Transport ApS","Slesvigsgade 14 3","København V","39529580","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/754286"],
+["1762","1144488","Hafnia Metropolis","Slesvigsgade 33 4","København V","42493198","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1144488"]
+]}

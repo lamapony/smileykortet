@@ -1,0 +1,5 @@
+{"shard":"1211","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1211"],"rows":[
+["1211","111831","SOCIALPÆDAGOGERNES LANDSFORBUND","Brolæggerstræde 9","København K","63140228","DD.56.10.99",0,1,"2026-11-11",1,"2025-10-31",1,"2024-11-28",1,"2023-03-30","https://findsmiley.dk/111831"],
+["1211","112377","Café Sorgenfri","Brolæggerstræde 8","København K","31600367","DD.56.10.99",0,1,"2026-10-27",1,"2026-05-27",2,"2025-11-28",1,"2025-08-05","https://findsmiley.dk/112377"],
+["1211","1391899","Restaurant Kronborg","Brolæggerstræde 12-16","København K","43223186","DD.56.10.99",0,1,"2026-10-19",1,"2025-08-15",1,"2025-05-14",1,"2025-01-31","https://findsmiley.dk/1391899"]
+]}

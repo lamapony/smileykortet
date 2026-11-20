@@ -1,0 +1,7 @@
+{"shard":"1253","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1253"],"rows":[
+["1253","131320","Restaurant Told & Snaps","Toldbodgade 2 kld","København K","31595568","DD.56.10.99",0,1,"2025-11-05",1,"2024-03-25",1,"2022-03-09",1,"2020-06-18","https://findsmiley.dk/131320"],
+["1253","796405","Brooklyn Bar & Restaurant","Toldbodgade 3","København K","17720082","DD.56.10.99",0,1,"2025-10-31",1,"2024-03-25",1,"2019-04-04",1,"2018-11-27","https://findsmiley.dk/796405"],
+["1253","987643","Charm","Toldbodgade 7 st","København K","42297925","DD.56.10.99",0,1,"2024-10-03",1,"2024-06-06",2,"2024-05-01",1,"2023-08-31","https://findsmiley.dk/987643"],
+["1253","1491712","Admiral Hotel A/S","Toldbodgade 24","København K","44178028","DD.56.10.99",0,1,"2025-09-11",null,null,null,null,null,null,"https://findsmiley.dk/1491712"],
+["1253","1587270","Svalan af København","Københavns Havn 31","København K","44827077","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1587270"]
+]}

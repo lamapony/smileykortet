@@ -1,0 +1,15 @@
+{"shard":"1900","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1900"],"rows":[
+["1900","110821","Cabinn Hotel Scandinavia","Vodroffsvej 55","Frederiksberg C","28896662","DD.56.10.99",0,1,"2025-12-11",1,"2024-12-12",1,"2023-12-06",1,"2022-12-13","https://findsmiley.dk/110821"],
+["1900","113621","Børnehuset Sankt Jørgen","Vodroffsvej 44-48","Frederiksberg C","11259979","DD.56.29.00",0,1,"2026-08-06",1,"2025-10-09",1,"2023-06-19",1,"2022-03-11","https://findsmiley.dk/113621"],
+["1900","530109","Cabinn Kiosk","Vodroffsvej 55","Frederiksberg C","28896662","DD.47.10.99",0,1,"2024-09-12",1,"2023-11-08",1,"2022-09-02",1,"2022-05-23","https://findsmiley.dk/530109"],
+["1900","574286","Restaurant Anarki","Vodroffsvej 47","Frederiksberg C","37080667","DD.56.10.99",0,1,"2023-11-08",1,"2023-05-31",1,"2022-11-03",1,"2021-05-19","https://findsmiley.dk/574286"],
+["1900","662651","Nagoya","Vodroffsvej 15","Frederiksberg C","32324274","DD.56.10.99",0,1,"2025-03-07",1,"2023-02-06",1,"2022-09-29",1,"2019-07-04","https://findsmiley.dk/662651"],
+["1900","669963","Pauseriet","Vodroffsvej 2A","Frederiksberg C","37109568","DD.56.10.99",0,1,"2023-04-12",1,"2021-03-08",1,"2020-06-25",1,"2019-09-30","https://findsmiley.dk/669963"],
+["1900","921757","Service Kiosk IVS","Vodroffsvej 49","Frederiksberg C","39232170","DD.47.10.99",0,1,"2024-09-12",1,"2024-02-15",1,"2023-11-24",2,"2023-11-17","https://findsmiley.dk/921757"],
+["1900","1346029","Pizzaria Emiliana","Vodroffsvej 19 st.","Frederiksberg C","43893858","DD.56.10.99",0,1,"2026-05-26",1,"2025-07-29",1,"2024-04-05",1,"2023-10-30","https://findsmiley.dk/1346029"],
+["1900","1387535","Pauseriet - Salatbar","Vodroffsvej 2A st","Frederiksberg C","37109568","DD.56.10.99",0,1,"2023-10-31",null,null,null,null,null,null,"https://findsmiley.dk/1387535"],
+["1900","1421111","Købmand+","Vodroffsvej 21","Frederiksberg C",null,"DD.47.10.99",0,3,"2026-10-23",3,"2026-10-13",1,"2025-02-05",1,"2024-09-20","https://findsmiley.dk/1421111"],
+["1900","1460787","TIR bakery ApS","Vodroffsvej 28","Frederiksberg C","42462640","DD.10.71.20",0,1,"2026-06-11",1,"2026-02-26",2,"2026-02-05",2,"2025-12-11","https://findsmiley.dk/1460787"],
+["1900","1491118","The Union Kitchen & Bar","Vodroffsvej 39","Frederiksberg C","45733149","DD.56.10.99",0,1,"2026-08-25",1,"2026-06-30",1,"2025-10-09",null,null,"https://findsmiley.dk/1491118"],
+["1900","1585292","Service kiosk","Vodroffsvej 49","Frederiksberg C","43695665","DD.47.10.99",0,1,"2026-08-06",null,null,null,null,null,null,"https://findsmiley.dk/1585292"]
+]}

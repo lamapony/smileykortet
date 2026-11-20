@@ -1,0 +1,9 @@
+{"shard":"1712","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1712"],"rows":[
+["1712","114086","Hartz Pickles & Salater ApS","Høkerboderne 6","København V","42108812","EB.10.30.99",0,1,"2026-11-09",1,"2026-08-13",2,"2026-06-01",1,"2026-05-06","https://findsmiley.dk/114086"],
+["1712","119532","Restaurant Mother","Høkerboderne 9-15","København V","32785484","DD.56.10.99",0,1,"2025-04-09",1,"2024-10-30",2,"2024-09-02",1,"2024-04-17","https://findsmiley.dk/119532"],
+["1712","130660","I'm a KOMBO ApS","Høkerboderne 12","København V","32769608","DD.56.10.99",0,1,"2026-10-21",1,"2024-10-07",1,"2023-05-08",1,"2023-01-30","https://findsmiley.dk/130660"],
+["1712","544944","Tommi's Burger Joint","Høkerboderne 21-23","København V","35027432","DD.56.10.99",0,1,"2026-01-09",1,"2023-09-19",1,"2021-05-26",1,"2020-01-29","https://findsmiley.dk/544944"],
+["1712","578111","Prolog Coffee Bar","Høkerboderne 16","København V","37459836","DD.56.10.99",0,1,"2022-04-12",1,"2020-02-12",1,"2019-06-25",1,"2018-12-11","https://findsmiley.dk/578111"],
+["1712","983756","Camour","Høkerboderne 16B","København V","42001090","DD.56.10.99",0,1,"2026-09-15",1,"2025-10-06",2,"2025-09-29",1,"2024-09-02","https://findsmiley.dk/983756"],
+["1712","1346922","Hart - Kødbyen","Høkerboderne 17","København V","39311895","DD.56.10.99",0,1,"2023-07-10",null,null,null,null,null,null,"https://findsmiley.dk/1346922"]
+]}

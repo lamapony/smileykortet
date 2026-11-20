@@ -1,0 +1,5 @@
+{"shard":"1618","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1618"],"rows":[
+["1618","131723","Central Hotel og Cafe","Tullinsgade 1","København V","31328020","DD.56.10.99",0,1,"2024-02-22",1,"2023-11-27",2,"2023-10-17",1,"2018-04-09","https://findsmiley.dk/131723"],
+["1618","745452","Østerberg Ice Cream","Tullinsgade 25 st","København V","32353789","DD.56.30.99",0,1,"2025-04-24",2,"2025-04-16",1,"2023-06-23",1,"2022-08-22","https://findsmiley.dk/745452"],
+["1618","803810","Slagteren ved værnedamsvej","Tullinsgade 27","København V","25294335","DD.47.22.00",0,1,"2026-06-10",1,"2025-11-25",1,"2025-05-13",2,"2025-03-13","https://findsmiley.dk/803810"]
+]}

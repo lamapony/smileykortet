@@ -1,0 +1,6 @@
+{"shard":"1630","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1630"],"rows":[
+["1630","930655","The Donut Factory CPH ApS","Vesterbrogade 3","København V","41026545","DD.47.10.99",0,1,"2022-06-01",1,"2021-05-12",1,"2020-02-05",null,null,"https://findsmiley.dk/930655"],
+["1630","980959","Tivoli A/S","Vesterbrogade 3","København V","10404916","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/980959"],
+["1630","1255553","Viftens Gløgghus","Vesterbrogade 3","København V","10404916","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1255553"],
+["1630","1408170","Færgekroen Mikkeller","Vesterbrogade 3","København V","44558998","DD.56.10.99",0,1,"2026-09-18",2,"2026-08-28",2,"2026-06-19",1,"2024-04-09","https://findsmiley.dk/1408170"]
+]}

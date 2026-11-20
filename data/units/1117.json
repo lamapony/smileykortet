@@ -1,0 +1,12 @@
+{"shard":"1117","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1117"],"rows":[
+["1117","117312","L.A. Tequila Bar","Gammel Mønt 17","København K","27048021","DD.56.30.99",0,1,"2019-07-11",1,"2015-09-25",1,"2013-11-21",2,"2013-10-02","https://findsmiley.dk/117312"],
+["1117","119817","R Vinbar","Gammel Mønt 14","København K","33956541","DD.56.10.99",0,1,"2024-12-10",1,"2024-08-26",2,"2024-08-20",1,"2023-12-14","https://findsmiley.dk/119817"],
+["1117","505985","KJÆR & SOMMERFELDT A/S","Gammel Mønt 4","København K","30531620","DD.47.10.99",0,1,"2026-02-10",2,"2025-10-10",1,"2025-02-19",1,"2023-03-23","https://findsmiley.dk/505985"],
+["1117","763722","Apéro","Gammel Mønt 41","København K","39829673","DD.56.10.99",0,1,"2026-05-06",1,"2025-02-05",1,"2023-11-29",1,"2023-09-20","https://findsmiley.dk/763722"],
+["1117","1149395","Bold Drinks ApS","Gammel Mønt 3A 2","København K","38820303","EE.46.17.00",0,1,"2024-09-19",1,"2023-02-16",1,"2022-05-20",1,"2022-01-26","https://findsmiley.dk/1149395"],
+["1117","1225142","Ara'kai Beauty","Gammel Mønt 21","København K","33594623","DD.47.10.99",0,3,"2026-04-08",1,"2023-09-20",1,"2023-06-14",2,"2023-03-22","https://findsmiley.dk/1225142"],
+["1117","1270355","IO Interactive A/S V/ Cheval Blanc","Gammel Mønt 4","København K","26107911","DD.56.10.99",0,1,"2026-01-28",1,"2023-03-10",null,null,null,null,"https://findsmiley.dk/1270355"],
+["1117","1481634","Hart Gl. Mønt","Gammel Mønt 4 st","København K","39311895","DD.56.10.99",0,1,"2025-05-26",null,null,null,null,null,null,"https://findsmiley.dk/1481634"],
+["1117","1483079","Bar Sportif ApS","Gammel Mønt 33","København K","44996405","DD.56.10.99",0,1,"2026-05-08",1,"2025-08-06",null,null,null,null,"https://findsmiley.dk/1483079"],
+["1117","1506280","Ara´kai Pantry","Gammel Mønt 19 kl","København K","45963551","DD.47.10.99",0,1,"2026-10-29",2,"2026-06-24",4,"2026-04-29",2,"2026-03-06","https://findsmiley.dk/1506280"]
+]}

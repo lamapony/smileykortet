@@ -1,0 +1,20 @@
+{"shard":"8883","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8883"],"rows":[
+["8883","27018","Karolinelundcentret Team 1 & 2","Karolinelundsvej 15","Gjern","29189641","DD.56.29.00",0,1,"2025-10-14",1,"2024-10-24",1,"2024-05-16",1,"2023-03-24","https://findsmiley.dk/27018"],
+["8883","42941","Gjern Bageri v/Thomas Olesen","Ejnar Nielsens Vej 2","Gjern","25797051","DD.10.71.20",0,1,"2026-10-12",1,"2023-11-30",1,"2022-04-05",1,"2020-06-17","https://findsmiley.dk/42941"],
+["8883","43265","Blå Kors Hjemmet Skannerup","Søndergade 72","Gjern","32722814","DD.56.29.00",0,1,"2025-12-09",2,"2025-10-07",1,"2024-07-01",1,"2024-03-06","https://findsmiley.dk/43265"],
+["8883","44209","Landal greenparks parkshop","Lille Amerika 10","Gjern","32443966","DD.47.10.99",0,1,"2024-10-30",1,"2023-12-11",1,"2022-08-01",1,"2022-05-17","https://findsmiley.dk/44209"],
+["8883","45042","Landal greenparks brasserie","Lille Amerika 10","Gjern","32443966","DD.56.10.99",0,1,"2026-04-30",1,"2024-07-01",1,"2023-06-29",1,"2022-01-05","https://findsmiley.dk/45042"],
+["8883","45097","Grill og Pizza Expres ved Mustafa Alici","Søndergade 17 C","Gjern","27200567","DD.56.10.99",0,1,"2026-10-08",1,"2026-05-19",4,"2026-02-27",2,"2025-10-21","https://findsmiley.dk/45097"],
+["8883","47558","Gjern Børnegård","Søndergade 58","Gjern","29189641","DD.56.29.00",0,1,"2026-09-16",1,"2025-06-12",1,"2024-10-24",1,"2023-03-20","https://findsmiley.dk/47558"],
+["8883","48378","Find Nielsen Andersen","Kragholt 2","Gjern",null,"EB.10.10.88",0,1,"2026-02-17",1,"2025-09-04",4,"2025-08-27",1,"2024-10-11","https://findsmiley.dk/48378"],
+["8883","70232","Karolinelundcentret Team 3 & 4","Karolinelundsvej 15","Gjern","29189641","DD.56.29.00",0,1,"2025-10-14",1,"2024-05-16",1,"2023-03-24",1,"2022-01-24","https://findsmiley.dk/70232"],
+["8883","553572","Spar, Gjern","Søndergade 54","Gjern","26681723","DD.47.10.99",0,1,"2025-06-12",1,"2023-11-30",1,"2022-01-05",1,"2020-05-26","https://findsmiley.dk/553572"],
+["8883","555689","Spar, Gjern Delikatesse","Søndergade 54","Gjern","26681723","DD.47.20.99",0,1,"2025-06-12",1,"2024-07-01",1,"2023-11-30",1,"2020-05-26","https://findsmiley.dk/555689"],
+["8883","662987","Den Jyske Gørtler","Søndergade 25","Gjern","29711267","EB.20.16.99",0,1,"2025-02-11",1,"2023-01-03",1,"2021-04-27",1,"2019-08-23","https://findsmiley.dk/662987"],
+["8883","732962","Natur´ligvis Troldbjerg ApS","Troldbjergvej 4","Gjern","38827022","DD.56.29.00",0,1,"2026-03-25",2,"2026-02-10",1,"2024-05-16",1,"2023-10-04","https://findsmiley.dk/732962"],
+["8883","911797","SØHØJLANDETS GOLF RESORT P/S","Amerikabakken 499","Gjern","29518807","DD.56.10.99",0,1,"2026-09-16",1,"2026-04-30",1,"2022-08-22",1,"2022-04-25","https://findsmiley.dk/911797"],
+["8883","1145102","Valevino","Højholt 25","Gjern","41501413","DD.47.10.99",0,1,"2025-12-02",null,null,null,null,null,null,"https://findsmiley.dk/1145102"],
+["8883","1242351","COMACO","Østergade 24","Gjern","26631386","EE.46.40.99",0,1,"2026-08-25",1,"2025-01-17",1,"2023-12-18",1,"2022-11-11","https://findsmiley.dk/1242351"],
+["8883","1430983","Gjern Græs og Grønt","Mølhaugevej 6","Gjern","43878603","DD.47.10.99",0,1,"2024-07-25",null,null,null,null,null,null,"https://findsmiley.dk/1430983"],
+["8883","1603005","EJVIND KJØGE SVEJSTRUP","Trehøjevej 1","Gjern","96902352","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603005"]
+]}

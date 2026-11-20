@@ -1,0 +1,11 @@
+{"shard":"1304","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1304"],"rows":[
+["1304","125356","Generator Hostel Copenhagen A/S","Adelgade 5-7","København K","32778097","DD.56.10.99",0,1,"2026-11-02",1,"2024-04-24",1,"2023-10-06",1,"2022-04-19","https://findsmiley.dk/125356"],
+["1304","516540","Adelgårdens Vuggestue","Adelgade 1","København K","31978580","DD.56.29.00",0,1,"2026-08-17",1,"2025-10-27",1,"2024-08-26",1,"2023-01-18","https://findsmiley.dk/516540"],
+["1304","542628","SATS Danmark A/S Adelgade","Adelgade 5","København K","20370599","DD.47.10.99",0,1,"2020-01-14",1,"2018-01-24",1,"2014-06-12",2,"2014-05-05","https://findsmiley.dk/542628"],
+["1304","713275","Netto 7303","Adelgade 12A","København K","35954716","DD.47.10.99",0,1,"2020-01-28",1,"2018-08-20",1,"2017-10-10",null,null,"https://findsmiley.dk/713275"],
+["1304","975281","P1 Esport ApS","Adelgade 11","København K","41840528","DD.56.30.99",0,1,"2022-02-11",1,"2021-10-12",2,"2021-08-05",null,null,"https://findsmiley.dk/975281"],
+["1304","990191","Mastek Turbinehuset","Adelgade 12","København K","37509663","DD.56.10.99",0,1,"2026-10-08",1,"2024-04-30",1,"2023-09-19",1,"2023-01-11","https://findsmiley.dk/990191"],
+["1304","1223391","Kantine 410","Adelgade 13","København K","10683548","DD.56.10.99",1,1,"2026-08-20",1,"2025-10-27",1,"2024-04-19",1,"2023-09-11","https://findsmiley.dk/1223391"],
+["1304","1441560","Kismet","Adelgade 16","København K","43849549","DD.56.10.99",0,1,"2025-11-07",1,"2025-02-04",1,"2024-07-03",null,null,"https://findsmiley.dk/1441560"],
+["1304","1457157","Bōzu","Adelgade 51 3","København K","45126919","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1457157"]
+]}
