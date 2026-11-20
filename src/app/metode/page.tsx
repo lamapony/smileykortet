@@ -94,8 +94,9 @@ export default function MethodPage() {
             &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4, og
             Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Har en detailvirksomhed kode 2 eller 3, viser Smileykortet
             derfor kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. Kode 1 og 4 har samme tekst på begge skalaer. Vi viser
-            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode med teksten fra
-            listen ovenfor. Kilde:{" "}
+            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode. Er der
+            detailvirksomheder blandt dem, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og &ldquo;Resultatkode 3&rdquo;; teksten fra listen
+            ovenfor bruges kun, når alle enhederne er engrosvirksomheder. Kilde:{" "}
             <a href={RESULT_TEXT_SOURCE} {...ext}>Det betyder ikonerne</a>.
           </p>
           <p>

@@ -12,6 +12,19 @@ test("static pages exist (200) and unknown routes are 404", async ({ request }) 
   expect((await request.get("/kaede/12345678")).status()).toBe(404);
 });
 
+test("favicons, apple-touch-icon and header mark use the approved logo", async ({ page, request }) => {
+  await page.goto("/");
+  const icons = await page.locator('link[rel="icon"], link[rel="apple-touch-icon"]').evaluateAll((els) =>
+    els.map((e) => `${e.getAttribute("rel")} ${e.getAttribute("sizes")} ${e.getAttribute("href")?.split("?")[0]}`));
+  expect(icons).toEqual(["icon any /icon.svg", "icon 32x32 /icon1.png", "icon 64x64 /icon2.png", "apple-touch-icon 180x180 /apple-icon.png"]);
+  for (const href of ["/icon.svg", "/icon1.png", "/icon2.png", "/apple-icon.png"]) expect((await request.get(href)).status(), href).toBe(200);
+  // Linked tiles: two filled paths (ink + accent), no 2x2 grid of rects any more.
+  const mark = page.locator('header [data-testid="mark"]');
+  await expect(mark.locator("path")).toHaveCount(2);
+  await expect(mark.locator("rect")).toHaveCount(0);
+  await expect(page.getByRole("link", { name: "Smileykortet, forside" })).toContainText("Smileykortet");
+});
+
 test("CSP allows only 'self' and robots stay noindex without a real domain", async ({ request }) => {
   const res = await request.get("/");
   const csp = res.headers()["content-security-policy"];

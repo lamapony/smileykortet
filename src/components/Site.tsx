@@ -1,14 +1,21 @@
 import Link from "next/link";
+import { MARK_ACCENT_PATH, MARK_INK_PATH, MARK_VIEWBOX } from "./mark-paths";
+
+// Approved mark: two linked map tiles. Fills use the --ink and --accent tokens (explicit, not currentColor), so the mark
+// matches docs/brand/A-mark.svg in light mode and keeps its contrast in dark mode.
+function Mark({ size }: { size: number }) {
+  return (
+    <svg width={size} height={size} viewBox={MARK_VIEWBOX} aria-hidden="true" focusable="false" data-testid="mark">
+      <path fill="var(--ink)" d={MARK_INK_PATH} />
+      <path fill="var(--accent)" d={MARK_ACCENT_PATH} />
+    </svg>
+  );
+}
 
 export function Wordmark() {
   return (
     <Link href="/" className="tap gap-2 text-lead font-bold text-ink no-underline" aria-label="Smileykortet, forside">
-      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <rect x="1" y="1" width="10" height="10" rx="2" fill="var(--accent)" />
-        <rect x="13" y="1" width="10" height="10" rx="2" fill="none" stroke="currentColor" strokeWidth="1.6" />
-        <rect x="1" y="13" width="10" height="10" rx="2" fill="none" stroke="currentColor" strokeWidth="1.6" />
-        <rect x="13" y="13" width="10" height="10" rx="2" fill="none" stroke="currentColor" strokeWidth="1.6" />
-      </svg>
+      <Mark size={24} />
       <span>Smileykortet</span>
     </Link>
   );
@@ -44,8 +51,8 @@ export function Header() {
 
 export function Footer() {
   return (
-    <footer className="mt-16 border-t border-rule bg-surface">
-      <div className="mx-auto grid max-w-6xl gap-2 px-4 py-8 text-small text-muted sm:px-6 [&>p]:max-w-[72ch]">
+    <footer className="mt-12 border-t border-rule bg-surface">
+      <div className="mx-auto grid max-w-6xl gap-2 px-4 py-8 text-small text-muted sm:px-6 [&>p]:max-w-[72ch] [&>p]:text-pretty">
         <p className="text-ink">
           Uafhængigt værktøj baseret på Fødevarestyrelsens åbne data. Den officielle kilde er{" "}
           <a href="https://www.findsmiley.dk" target="_blank" rel="noopener noreferrer">

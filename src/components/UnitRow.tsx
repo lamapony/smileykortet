@@ -1,9 +1,10 @@
 import type { Unit } from "@/lib/types";
 import { date } from "@/lib/format";
-import { unitResultText } from "@/lib/labels";
+import { tone, unitResultText } from "@/lib/labels";
+import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
-/** One unit: name, address, current result with date, official report link, earlier results on demand. */
+/** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
 export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: Unit; showPostcode?: boolean; compact?: boolean }) {
   const earlier = compact ? [] : unit.inspections.slice(1).filter((i) => i.result != null || i.date != null);
   return (
@@ -14,33 +15,37 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
           {unit.address}
           {showPostcode ? `, ${unit.postcode} ${unit.city}` : ""}
         </p>
-        {compact ? null : (
-          <div className="ind">
-            <p className="meta">{unit.industry}</p>
-              {earlier.length > 0 && (
-              <details className="more">
-                <summary>
-                  <span>
-                    Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
-                  </span>
-                </summary>
-                <ul className="meta">
-                  {earlier.map((i, k) => (
-                    <li key={k}>
-                      {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
-                    </li>
-                  ))}
-                </ul>
-              </details>
-            )}
-          </div>
-        )}
+        {compact ? null : <p className="meta">{unit.industry}</p>}
       </div>
       <div className="block-area">
         <ResultBlock inspection={unit.inspections[0]} type={unit.type} />
       </div>
       <div className="actions">
         <ReportLink url={unit.url} name={unit.name} />
+        {earlier.length > 0 && (
+          <>
+            {/* The list is a sibling, shown by `.more[open] ~ .earlier`, so opening it never moves the toggle. */}
+            <details className="more">
+              <summary>
+                <span>
+                  Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
+                </span>
+              </summary>
+            </details>
+            <ul className="earlier meta" aria-label="Tidligere kontroller">
+              {earlier.map((i, k) => (
+                <li key={k}>
+                  <span className={`t-${tone(i.result)} bg-transparent`}>
+                    <ResultGlyph code={i.result} size={16} />
+                  </span>
+                  <span>
+                    {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </div>
     </li>
   );

@@ -70,7 +70,12 @@ For retail (`Detail`) findsmiley.dk shows three smileys since the scale change (
 smiley'er … Det lille smil er udgået", https://www.findsmiley.dk/om-smiley): "Ingen anmærkninger", "Indskærpelse,
 påbud, forbud eller tvangsbøder", "Bødeforlæg, politianmeldelse, karantæne, autorisation eller registrering frataget".
 The dump still uses codes 1-4 for retail rows. No official page states how codes 2 and 3 map to the retail smileys, so
-the site shows the **code's official text** (list above) and never a smiley; the current smiley is in the report.
+the site never shows a smiley (the current smiley is in the report) and uses the numbered text only where it is verified:
+
+- One unit: wholesale units get the numbered text; retail or unknown-type units with code 2 or 3 show "Resultatkode 2" /
+  "Resultatkode 3" plus "Ordlyden står i kontrolrapporten". Codes 1 and 4 read the same on both scales.
+- Distributions (home, postcode, chain, canteens): codes 2 and 3 are "Resultatkode 2" / "Resultatkode 3" unless every
+  counted unit is wholesale (e.g. a wholesale-only chain), then the numbered text. See `distributionText()`.
 
 ## Units with no inspection
 

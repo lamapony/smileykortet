@@ -38,7 +38,7 @@ export function ResultBlock({ inspection, type }: { inspection: Inspection | und
 export function ReportLink({ url, name }: { url: string; name: string }) {
   return (
     <a href={url} className="rl" rel="noopener noreferrer" target="_blank" data-testid="report-link">
-      Se kontrolrapporten på findsmiley.dk<span className="sr-only"> for {name} (åbner i nyt vindue)</span>
+      Kontrolrapport på findsmiley.dk<span className="sr-only"> for {name} (åbner i nyt vindue)</span>
     </a>
   );
 }

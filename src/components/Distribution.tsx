@@ -1,15 +1,17 @@
 import type { Dist } from "@/lib/types";
 import { num, pct } from "@/lib/format";
 import { share } from "@/lib/smiley-core.mjs";
-import { resultText } from "@/lib/labels";
+import { distributionText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
 import type { ResultCode } from "@/lib/constants";
 
 /**
  * Latest-result distribution: one stacked bar plus a table with counts and shares. Shares are of the units with a
  * published result (n shown); units without a result are counted separately, never as 0 or as result 1.
+ * Codes 2 and 3 get the numbered (wholesale) wording only when `wholesaleOnly` is set; mixed or retail populations show
+ * "Resultatkode 2" and "Resultatkode 3" (see distributionText).
  */
-export function Distribution({ dist, caption }: { dist: Dist; caption: string }) {
+export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
   const codes: ResultCode[] = [1, 2, 3, 4];
   const segments = [...codes.map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
   return (
@@ -31,16 +33,16 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
             <tr key={c} className="border-t border-rule">
               <th scope="row" className="py-2 pr-2 text-left font-normal">
                 <span className="flex items-start gap-2">
-                  <span className={`t-${"r" + c} !bg-transparent`}>
+                  <span className={`t-${"r" + c} bg-transparent`}>
                     <ResultGlyph code={c} size={18} />
                   </span>
-                  {resultText(c)}
+                  <span data-figure={`label-${c}`}>{distributionText(c, wholesaleOnly)}</span>
                 </span>
               </th>
               <td className="py-2 pl-2 text-right font-bold whitespace-nowrap tabular-nums" data-figure={`count-${c}`}>
                 {num(dist.counts[c])}
               </td>
-              <td className="py-2 pl-3 text-right whitespace-nowrap tabular-nums text-muted" data-figure={`share-${c}`}>
+              <td className="py-2 pl-2 text-right whitespace-nowrap tabular-nums text-muted" data-figure={`share-${c}`}>
                 {pct(share(dist.counts[c], dist.rated)) ?? "Ikke beregnet"}
               </td>
             </tr>
@@ -48,7 +50,7 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
           <tr className="border-t border-rule">
             <th scope="row" className="py-2 pr-2 text-left font-normal">
               <span className="flex items-start gap-2">
-                <span className="t-none !bg-transparent">
+                <span className="t-none bg-transparent">
                   <ResultGlyph code={null} size={18} />
                 </span>
                 Intet kontrolresultat offentliggjort
@@ -57,15 +59,15 @@ export function Distribution({ dist, caption }: { dist: Dist; caption: string })
             <td className="py-2 pl-2 text-right font-bold tabular-nums" data-figure="count-none">
               {num(dist.none)}
             </td>
-            <td className="py-2 pl-3 text-right text-muted">
+            <td className="py-2 pl-2 text-right text-muted">
               <span aria-hidden="true">&ndash;</span>
               <span className="sr-only">Ikke med i andelen</span>
             </td>
           </tr>
         </tbody>
       </table>
-      <p className="text-small text-muted">
-        Andele er af de <span data-figure="rated">{num(dist.rated)}</span> enheder med et offentliggjort resultat (n). I alt{" "}
+      <p className="text-small text-pretty text-muted">
+        Andele er af de <span data-figure="rated">{num(dist.rated)}</span> enheder med et offentliggjort resultat (n). I&nbsp;alt{" "}
         <span data-figure="total">{num(dist.total)}</span> enheder.
       </p>
     </figure>

@@ -9,8 +9,14 @@ list is long (up to ~1,300 units in a postcode) and rows scan faster than a grid
 **result block**, the one memorable element: an outlined form field (1px border and tint in the result tone, own
 geometric glyph, the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. A thick
 left rule was tried first and dropped (impeccable flagged it as the generic "side-tab" pattern). Everything else stays quiet.
-At >= 1024px the page becomes two columns: main content (max 44rem) plus a narrow side column with the other views
-and the data stamp, so the list line length stays under 80 characters.
+At >= 1024px the page becomes two columns: main content plus a 400px side column with the other views and the data
+stamp, so the list line length stays under 80 characters. On the postcode page the summary column is sticky beside the
+long list.
+
+Unit row (polish pass 19.11.2026): name, address, industry, then one action line with "Kontrolrapport på findsmiley.dk"
+and "Tidligere (n)" (both 44px targets; the shorter link text lets both fit on one line at 375px). The opened history
+is a sibling list shown with `.more[open] ~ .earlier`, so the toggle never jumps. At >= 640px the result block sits in a
+17rem right column spanning the row. Result 1 is outline-only (transparent); 2-4 and "no result" keep their tints.
 
 ## Colour
 | Token | Light | Dark | Use |
@@ -21,7 +27,7 @@ and the data stamp, so the list line length stays under 80 characters.
 | `--muted` | `#4f5b59` | `#a3b0ad` | secondary text (>= 7:1 on paper) |
 | `--rule` | `#d5dcda` | `#2a3533` | hairlines, borders |
 | `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
-| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm) |
+| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block uses outline only, no tint) |
 | `--r2` | `#7a4b00` on `#fbf0d9` | `#f0c46d` on `#2d2414` | result 2 |
 | `--r3` | `#8f3a0b` on `#fbe6d9` | `#f5a36f` on `#301c12` | result 3 |
 | `--r4` | `#981b1b` on `#fbe5e5` | `#ff9b9b` on `#341515` | result 4 |
@@ -50,4 +56,15 @@ triangle with bar, 4 = filled diamond with bar, none = dashed ring. Each code di
 (round 1 critic: two rings with bars were indistinguishable at 14px). No faces, nothing resembling the official smiley symbols.
 
 ## Wordmark
-"Smileykortet" in Public Sans 700 next to a 2x2 tile mark (one tile in accent) = a map sheet ("kortet").
+"Smileykortet" as live text in Public Sans 700 next to the approved mark (Recraft direction A, "linked map tiles",
+approved 18.11.2026; it replaced the earlier 2x2 tile mark): two rounded tiles joined at one corner, one ink, one
+petrol = map sheets ("kortet") linked together. No faces, nothing resembling the official smiley symbols.
+- Source files: `docs/brand/` (copied unchanged from the approved pack). Path data for the header lives in
+  `src/components/mark-paths.ts`; the header uses a tight viewBox of the same paths so the mark fills 24px.
+- Header: fills use `--ink` and `--accent`, so in dark mode the tiles become `#e8eeec` and `#7cc4d2` (the pack's
+  on-dark twin keeps `#0b5563`, which is only about 2:1 on the dark surface).
+- Favicon: `src/app/icon.svg` = `A-favicon.svg` paths with a tighter viewBox (glyph about 2px larger at 16px) and a
+  `prefers-color-scheme: dark` rule that swaps the tiles to `#e8eeec` / `#7cc4d2` (same as the dark header). `icon1.png` (32), `icon2.png` (64) and
+  `apple-icon.png` (180) are the pack PNGs, wired by Next.js file conventions.
+- Social card: `public/og.png` is rendered by `scripts/render-og.mjs` (run after `npm run build` so it embeds Public Sans).
+- The outlined lockup `A-wordmark.svg` is reference only; the live header keeps real text so it follows the site font and dark mode.

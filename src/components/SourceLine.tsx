@@ -11,7 +11,7 @@ export function SourceLine({ extra, short = false }: { extra?: string; short?: b
   const m = manifest();
   return (
     <div className="mt-4 border-t border-rule pt-3">
-      <p className="max-w-[68ch] text-small text-muted" data-testid="source">
+      <p className="max-w-[68ch] text-small text-pretty text-muted" data-testid="source">
         Kilde: Fødevarestyrelsen,{" "}
         <a href={SOURCE.page} target="_blank" rel="noopener noreferrer">
           Smileydata
