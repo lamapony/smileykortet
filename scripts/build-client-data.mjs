@@ -1,18 +1,20 @@
 #!/usr/bin/env node
-// Turns the committed smiley JSON (data/) into the small files the browser loads (public/data/):
+// Turns the committed smiley JSON (data/) into the small files the browser loads, under public/data/<snapshot id>/
+// (digits of manifest.fetchedAt). public/data/ is emptied first, so a deploy holds exactly one snapshot: a page still
+// open on an older snapshot gets 404 for files it has not loaded yet, never rows from another snapshot (dataUrl()).
 //   pc/<postcode>.json   units of one postcode (the home search and postcode pages load one of these)
 //   chain/<cvr>.json     units of one chain (CVR with >= 10 units)
 //   canteens.json        units flagged as canteens (for the canteen search)
 //   postcodes.json       [postcode, city, units] for the postcode picker
 //   chains.json          [cvr, label, units] for the chain picker
-//   recent.json          latest remarks (result 2-4, last 30 days) for /seneste
+//   recent.json          latest remarks (result 2-4, last 30 days) for /seneste, with Virksomhedstype per row
 // Values are copied unchanged. A report URL equal to https://findsmiley.dk/<id> is stored as null and rebuilt by the
 // client with the same pattern (tests/unit/client-data.test.ts proves the round trip for every unit).
 // Fails if any file is over 300 KB or public/data/ is over 20 MB. Run with: npm run data:build
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { fromRow, toRow } from "../src/lib/smiley-core.mjs";
+import { fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -33,10 +35,10 @@ export async function loadUnits() {
   return { units, industries };
 }
 
-/** Industry label table limited to the codes used in `units`: { code: Smileybranche }. */
+/** Industry table limited to the codes used in `units`: { code: [Smileybranche, Virksomhedstype] }. */
 function industryTable(units, industries) {
   const out = {};
-  for (const u of units) out[u.industryCode] = industries[u.industryCode].industry;
+  for (const u of units) out[u.industryCode] = [industries[u.industryCode].industry, industries[u.industryCode].type];
   return out;
 }
 
@@ -73,10 +75,12 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
   };
   files["postcodes.json"] = postcodes.map((p) => [p.postcode, p.city, p.units]);
   if (recent) {
+    // Virksomhedstype per unit decides the result wording (retail codes 2 and 3 are shown as numbers only).
+    const typeById = new Map(units.map((u) => [u.id, u.type]));
     files["recent.json"] = {
       today: recent.today,
       days: recent.days,
-      rows: recent.units.map((u) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === `https://findsmiley.dk/${u.id}` ? null : u.url]),
+      rows: recent.units.map((u) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === `https://findsmiley.dk/${u.id}` ? null : u.url, typeById.get(u.id) ?? ""]),
     };
   }
   files["chains.json"] = chains.map((c) => [c.cvr, c.names.map((n) => n.name).join(", "), c.units]);
@@ -88,6 +92,8 @@ async function main() {
   const chains = await read("chains.json");
   const postcodes = await read("postcodes.json");
   const files = buildFiles(units, industries, chains, postcodes, await read("recent.json"));
+  const version = snapshotId(await read("manifest.json"));
+  const dir = path.join(OUT, version);
   await rm(OUT, { recursive: true, force: true });
   let total = 0;
   let largest = ["", 0];
@@ -97,12 +103,12 @@ async function main() {
     if (size > MAX_FILE) throw new Error(`public/data/${name} is ${(size / 1024).toFixed(0)} KB (> 300 KB budget)`);
     total += size;
     if (size > largest[1]) largest = [name, size];
-    await mkdir(path.dirname(path.join(OUT, name)), { recursive: true });
-    await writeFile(path.join(OUT, name), text);
+    await mkdir(path.dirname(path.join(dir, name)), { recursive: true });
+    await writeFile(path.join(dir, name), text);
   }
   if (total > MAX_TOTAL) throw new Error(`public/data/ is ${(total / 1e6).toFixed(1)} MB (> 20 MB budget)`);
   console.log(
-    `public/data: ${Object.keys(files).length} files, ${(total / 1024 / 1024).toFixed(1)} MB total, ` +
+    `public/data/${version}: ${Object.keys(files).length} files, ${(total / 1024 / 1024).toFixed(1)} MB total, ` +
       `largest ${largest[0]} ${(largest[1] / 1024).toFixed(0)} KB (budget 300 KB / 20 MB)`,
   );
 }

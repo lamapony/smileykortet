@@ -6,26 +6,27 @@ import { loadJson } from "@/lib/client-data";
 import { fold } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
+import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Pc = [postcode: string, city: string, units: number];
 
 /** Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash. */
 export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const [index, setIndex] = useState<Pc[] | null>(null);
-  const [indexError, setIndexError] = useState(false);
+  const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
   const [chosen, setChosen] = useState<Pc | null>(null);
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
-    setIndexError(false);
+    setIndexError(null);
     return loadJson<Pc[]>("/data/postcodes.json")
       .then((d) => {
         setIndex(d);
         return d;
       })
-      .catch(() => {
-        setIndexError(true);
+      .catch((err) => {
+        setIndexError(failure(err));
         return null;
       });
   };
@@ -89,17 +90,13 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               if (chosen && e.target.value !== chosen[0]) setChosen(null);
             }}
           />
-          <button type="submit" className="btn min-h-[52px] bg-accent !text-surface">
+          <button type="submit" className="btn min-h-[52px] bg-accent text-surface">
             Vis
           </button>
         </div>
       </form>
 
-      {indexError && (
-        <p role="alert" className="text-body">
-          Postnumrene kunne ikke hentes. Tjek din forbindelse og prøv igen.
-        </p>
-      )}
+      {indexError && <LoadError kind={indexError} what="Postnumrene" />}
       {notFound && !chosen && (
         <p className="text-body" data-testid="pc-notfound">
           Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.
@@ -129,10 +126,10 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           <p className="text-small text-muted" id="largest-label">
             Postnumre med flest enheder:
           </p>
-          <ul className="flex flex-wrap gap-2" aria-labelledby="largest-label">
+          <ul className="grid grid-cols-2 gap-2 sm:max-w-[40rem] sm:grid-cols-3" aria-labelledby="largest-label">
             {largest.map((p) => (
               <li key={p[0]}>
-                <button type="button" className="btn text-small font-normal" onClick={() => choose(p)}>
+                <button type="button" className="btn w-full justify-start bg-transparent px-3 text-small font-normal" onClick={() => choose(p)}>
                   <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
                 </button>
               </li>
@@ -143,7 +140,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
 
       {chosen && (
         <section aria-labelledby="pc-title" className="grid scroll-mt-2 gap-3" data-testid="pc-result">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+          <div className="flex flex-wrap items-center justify-between gap-x-4">
             <h2 id="pc-title" className="scroll-mt-2 text-title font-bold">
               {chosen[0]} {chosen[1]}
             </h2>
@@ -151,7 +148,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
-          <UnitList src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
+          <UnitList key={chosen[0]} src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
         </section>
       )}
     </div>

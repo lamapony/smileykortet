@@ -20,6 +20,7 @@ import {
   copenhagenDate,
   distribution,
   latest,
+  missingDumpTags,
   normaliseRow,
   postcodeArea,
   recentRemarks,
@@ -96,12 +97,6 @@ export function parseXml(file) {
   });
 }
 
-const EXPECTED_TAGS = [
-  "ID_nummer", "CVR_nummer", "P_nummer", "Smileybranche", "FVST_branchenummer", "FVST_branche", "Virksomhedstype",
-  "Virksomhed", "Adresse", "Postnummer", "By", "Seneste_kontrol_resultat", "Seneste_kontrol_dato", "URL",
-  "Reklamebeskyttelse",
-];
-
 /** One JSON object per line inside an array: small, and the weekly refresh diff stays readable. */
 const jsonLines = (items) => "[\n" + items.map((x) => JSON.stringify(x)).join(",\n") + "\n]\n";
 const shardJson = ({ rows, ...head }) =>
@@ -126,7 +121,7 @@ async function main() {
   const fetchedIso = offline ? headers.fetchedAt : fetchedAt.toISOString();
 
   const { rows, tags } = await parseXml(xmlFile);
-  const missingTags = EXPECTED_TAGS.filter((t) => !tags.has(t));
+  const missingTags = missingDumpTags(tags);
   if (missingTags.length) throw new Error(`Dump format changed: missing tags ${missingTags.join(", ")}`);
   const units = rows.map(normaliseRow);
   const ids = new Set(units.map((u) => u.id));

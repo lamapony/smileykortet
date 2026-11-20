@@ -1,6 +1,21 @@
 import { describe, expect, it } from "vitest";
-import { fromRow, isCanteen, latest, normaliseRow, parseDumpDate, parseResult, reportUrl, toRow } from "@/lib/smiley-core.mjs";
-import { loadFixture } from "./fixture";
+import { EXPECTED_TAGS, fromRow, isCanteen, latest, missingDumpTags, normaliseRow, parseDumpDate, parseResult, reportUrl, toRow } from "@/lib/smiley-core.mjs";
+import { FIXTURE, loadFixture } from "./fixture";
+
+describe("dump-level tag check", () => {
+  it("requires the result and date tags of all four positions", () => {
+    for (const p of ["Seneste", "Næstseneste", "Tredjeseneste", "Fjerdeseneste"])
+      for (const k of ["resultat", "dato"]) expect(EXPECTED_TAGS).toContain(`${p}_kontrol_${k}`);
+  });
+  it("passes on the fixture and fails when a history tag is renamed upstream", async () => {
+    const { parseXml } = await import("../../scripts/fetch-smiley.mjs");
+    const { tags } = (await parseXml(FIXTURE)) as { tags: Set<string> };
+    expect(missingDumpTags(tags)).toEqual([]);
+    const renamed = new Set([...tags].filter((t) => t !== "Tredjeseneste_kontrol_dato"));
+    renamed.add("Tredjeseneste_kontroldato");
+    expect(missingDumpTags(renamed)).toEqual(["Tredjeseneste_kontrol_dato"]);
+  });
+});
 
 describe("parseDumpDate", () => {
   it("reads the dump's month/day/year format", () => {

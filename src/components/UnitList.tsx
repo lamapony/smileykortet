@@ -1,11 +1,12 @@
 "use client";
 
-import { useCallback, useEffect, useId, useMemo, useState } from "react";
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ClientList, ClientShard, Unit } from "@/lib/types";
-import { decodeList, decodeShard, loadJson } from "@/lib/client-data";
+import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
 import { filterUnits } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitRow } from "./UnitRow";
+import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Props = {
   /** public/data file to load, e.g. /data/pc/2200.json */
@@ -25,21 +26,27 @@ const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
 export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();
 
+  // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
+  const gate = useRef(latestGate());
   const load = useCallback(() => {
-    setError(false);
+    const isCurrent = gate.current();
+    setError(null);
     loadJson<ClientShard | ClientList>(src)
       .then((d) => {
+        if (!isCurrent()) return;
         const list = kind === "shard" ? decodeShard(d as ClientShard) : decodeList(d as ClientList);
         list.sort(groupByPostcode ? (a, b) => a.postcode.localeCompare(b.postcode) || byName(a, b) : byName);
         setUnits(list);
       })
-      .catch(() => setError(true));
+      .catch((err) => {
+        if (isCurrent()) setError(failure(err));
+      });
   }, [src, kind, groupByPostcode]);
 
   useEffect(() => {
@@ -65,7 +72,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         </label>
         <input
           id={inputId}
-          className="field"
+          className="field min-h-[44px] text-body"
           type="search"
           autoComplete="off"
           spellCheck={false}
@@ -87,14 +94,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
               ? ""
               : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
       </p>
-      {error && (
-        <div className="rounded-md border border-rule bg-surface p-4" role="alert">
-          <p className="text-body">Listen kunne ikke hentes. Tjek din forbindelse og prøv igen.</p>
-          <button type="button" className="btn mt-2" onClick={load}>
-            Prøv igen
-          </button>
-        </div>
-      )}
+      {error && <LoadError kind={error} what="Listen" onRetry={load} />}
       {units && query && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
           Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.

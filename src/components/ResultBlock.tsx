@@ -1,11 +1,14 @@
 import type { ResultCode } from "@/lib/constants";
 import type { Inspection } from "@/lib/types";
-import { resultText, tone } from "@/lib/labels";
+import { tone, unitResultText, wordingVerified } from "@/lib/labels";
 import { date } from "@/lib/format";
 import { ResultGlyph } from "./ResultGlyph";
 
-/** The current result as published: glyph + official wording + inspection date. */
-export function ResultBlock({ inspection }: { inspection: Inspection | undefined }) {
+/**
+ * The current result as published: glyph + official wording + inspection date. `type` is the unit's Virksomhedstype;
+ * retail codes 2 and 3 show the number only (see unitResultText) with a pointer to the report.
+ */
+export function ResultBlock({ inspection, type }: { inspection: Inspection | undefined; type: string }) {
   const code = (inspection?.result ?? null) as ResultCode | null;
   const d = date(inspection?.date);
   return (
@@ -13,8 +16,14 @@ export function ResultBlock({ inspection }: { inspection: Inspection | undefined
       <ResultGlyph code={code} />
       <span>
         <b data-figure="result" data-code={code ?? ""}>
-          {resultText(code)}
+          {unitResultText(code, type)}
         </b>
+        {code && !wordingVerified(code, type) ? (
+          <>
+            <br />
+            <span data-testid="wording-note">Ordlyden står i kontrolrapporten</span>
+          </>
+        ) : null}
         {d ? (
           <>
             <br />
@@ -29,7 +38,7 @@ export function ResultBlock({ inspection }: { inspection: Inspection | undefined
 export function ReportLink({ url, name }: { url: string; name: string }) {
   return (
     <a href={url} className="rl" rel="noopener noreferrer" target="_blank" data-testid="report-link">
-      Se kontrolrapporten på findsmiley.dk<span className="sr-only"> for {name} (åbner i nyt vindue)</span>
+      Kontrolrapport på findsmiley.dk<span className="sr-only"> for {name} (åbner i nyt vindue)</span>
     </a>
   );
 }

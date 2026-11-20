@@ -9,6 +9,7 @@ import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { chain, chainLabel, chains, unitsOfChain } from "@/lib/data";
 import { num } from "@/lib/format";
+import { isWholesaleOnly } from "@/lib/labels";
 import { PAGE_SIZE } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
@@ -63,7 +64,7 @@ export default async function ChainPage({ params }: Params) {
             <h2 id="fordeling" className="text-title font-bold">
               Seneste kontrolresultat
             </h2>
-            <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} />
+            <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} />
             <SourceLine extra={`CVR ${c.cvr}`} />
           </section>
 

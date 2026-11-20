@@ -6,20 +6,21 @@ import { longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
 import { ReportLink, ResultBlock } from "./ResultBlock";
+import { failure, LoadError, type LoadFailure } from "./LoadError";
 
-type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null];
+type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
 type Feed = { today: string; days: number; rows: Row[] };
 const STEP = 60;
 
 /** Chronological feed of recent remarks (newest first). Not a ranking: order is by date, then postcode and name. */
 export function RecentFeed() {
   const [feed, setFeed] = useState<Feed | null>(null);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState<LoadFailure | null>(null);
   const [area, setArea] = useState<string>("");
   const [shown, setShown] = useState(STEP);
   const load = useCallback(() => {
-    setError(false);
-    loadJson<Feed>("/data/recent.json").then(setFeed).catch(() => setError(true));
+    setError(null);
+    loadJson<Feed>("/data/recent.json").then(setFeed).catch((err) => setError(failure(err)));
   }, []);
   useEffect(load, [load]);
 
@@ -47,14 +48,7 @@ export function RecentFeed() {
       <p className="text-small text-muted" role="status" aria-live="polite">
         {error ? "" : !feed ? "Henter seneste anmærkninger ..." : `${num(rows.length)} kontroller med anmærkninger${area ? ` i ${areaLabel(area).toLowerCase()}` : ""}.`}
       </p>
-      {error && (
-        <div role="alert" className="rounded-md border border-rule bg-surface p-4">
-          <p>Listen kunne ikke hentes. Tjek din forbindelse og prøv igen.</p>
-          <button type="button" className="btn mt-2" onClick={load}>
-            Prøv igen
-          </button>
-        </div>
-      )}
+      {error && <LoadError kind={error} what="Listen" onRetry={load} />}
       {feed && rows.length === 0 && <p className="text-body">Ingen kontroller med anmærkninger i dette område i perioden.</p>}
       {groups.map((g) => (
         <div key={g.day} role="group" aria-label={longDate(g.day)} className="grid gap-1">
@@ -69,7 +63,7 @@ export function RecentFeed() {
                   </p>
                 </div>
                 <div className="grid content-start gap-1">
-                  <ResultBlock inspection={{ result: r[5], date: r[6] }} />
+                  <ResultBlock inspection={{ result: r[5], date: r[6] }} type={r[8]} />
                   <ReportLink url={r[7] ?? reportUrl(r[0])} name={r[1]} />
                 </div>
               </li>

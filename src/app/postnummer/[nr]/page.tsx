@@ -7,9 +7,10 @@ import { Distribution } from "@/components/Distribution";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
-import { manifest, postcode, postcodes, unitsIn } from "@/lib/data";
+import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
+import { isWholesaleOnly } from "@/lib/labels";
 import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
@@ -61,11 +62,11 @@ export default async function PostcodePage({ params }: Params) {
       </header>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-12">
-        <section aria-labelledby="fordeling" className="grid content-start gap-3">
+        <section aria-labelledby="fordeling" className="grid content-start gap-3 lg:sticky lg:top-6 lg:self-start">
           <h2 id="fordeling" className="text-title font-bold">
             Seneste kontrolresultat
           </h2>
-          <Distribution dist={p} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} />
+          <Distribution dist={postcodeDist(p)} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} wholesaleOnly={isWholesaleOnly(units)} />
           <SourceLine extra={`postnummer ${p.postcode}`} />
         </section>
 

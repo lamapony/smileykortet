@@ -21,6 +21,11 @@ export const recent = () => read<{ today: string; days: number; units: RecentUni
 export const canteenSummary = () => read<{ national: Dist; byArea: (Dist & { area: string })[] }>("canteens.json");
 const industries = () => read<Industries>("industries.json");
 
+/** A postcode entry as a distribution: `units` is the total (the JSON has no `total` field). */
+export function postcodeDist(p: PostcodeEntry): Dist {
+  return { total: p.units, rated: p.rated, none: p.none, counts: p.counts };
+}
+
 export function postcode(pc: string): PostcodeEntry | undefined {
   return postcodes().find((p) => p.postcode === pc);
 }

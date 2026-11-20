@@ -15,7 +15,7 @@ slice. Every unit links to its official report. No server, no cookies, no third-
 |---|---|
 | `npm run data` | Downloads `Smileydata.xml` (60 MB, gitignored under `data/raw/`), writes committed JSON to `data/` (~16 s). `--offline` re-uses the raw file. |
 | `npm run data:check` | Sanity checks on `data/`: row count within 20 % of the previous fetch, codes 1-4 only, dates valid and not in the future, every record has a report URL, no phone/email. |
-| `npm run data:build` | Compacts `data/` into `public/data/` (runs before `build` and `test`). Fails if a file is over 300 KB or the folder over 20 MB. |
+| `npm run data:build` | Compacts `data/` into `public/data/<snapshot id>/` (runs before `dev`, `build` and `test`). Fails if a file is over 300 KB or the folder over 20 MB. |
 | `npm run dev` / `build` / `start` | Dev server / static export to `out/` / serve `out/` on :3000 with the `_headers` rules. |
 | `npm run lint`, `typecheck`, `test`, `e2e` | ESLint, `tsc`, Vitest unit tests, Playwright (375 px) incl. data audit, axe and privacy. |
 | `node scripts/screenshots.mjs <tag>` | Design-loop screenshots at 375/1440 px into `.orchestra/shots/` (gitignored). |

@@ -8,7 +8,8 @@ export type Unit = {
 };
 export type Counts = { 1: number; 2: number; 3: number; 4: number };
 export type Dist = { total: number; rated: number; none: number; counts: Counts };
-export type PostcodeEntry = Dist & { postcode: string; city: string; units: number; canteens: number };
+/** data/postcodes.json row. The count field is `units` (no `total`): convert with `postcodeDist` before charting. */
+export type PostcodeEntry = Omit<Dist, "total"> & { postcode: string; city: string; units: number; canteens: number };
 export type Chain = {
   cvr: string; names: { name: string; count: number }[]; units: number; rated: number; none: number; counts: Counts;
   share1: number | null; postcodes: number; industries: { industry: string; units: number; rated: number; none: number; counts: Counts }[];
@@ -23,5 +24,7 @@ export type Manifest = {
 };
 /** Compact client row (see ROW_FIELDS in smiley-core.mjs). */
 export type Row = (string | number | null)[];
-export type ClientShard = { postcode: string; city: string; industries: Record<string, string>; rows: Row[] };
-export type ClientList = { industries: Record<string, string>; rows: Row[] };
+/** Client industry table: code -> [Smileybranche, Virksomhedstype]. */
+export type ClientIndustries = Record<string, [industry: string, type: string]>;
+export type ClientShard = { postcode: string; city: string; industries: ClientIndustries; rows: Row[] };
+export type ClientList = { industries: ClientIndustries; rows: Row[] };
