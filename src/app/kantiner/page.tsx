@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { Distribution } from "@/components/Distribution";
 import { UnitList } from "@/components/UnitList";
@@ -11,12 +11,11 @@ import { areaLabel } from "@/lib/areas";
 import { PAGE_SIZE } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Kantiner: kontrolresultater for arbejdspladskantiner",
   description: "Fødevarestyrelsens seneste kontrolresultater for enheder med “kantine” i navnet, for hele landet og pr. postnummerområde, med søgning.",
-  alternates: { canonical: "/kantiner" },
-  openGraph: openGraph("Kantiner: kontrolresultater for arbejdspladskantiner", "/kantiner"),
-};
+  path: "/kantiner",
+});
 
 export default function CanteensPage() {
   const s = canteenSummary();
@@ -26,7 +25,7 @@ export default function CanteensPage() {
     .slice(0, PAGE_SIZE);
   return (
     <Page>
-      <div className="mx-auto grid max-w-[44rem] gap-10">
+      <div className="grid max-w-[44rem] gap-10">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Kantiner</h1>
           <p className="text-lead text-muted">
