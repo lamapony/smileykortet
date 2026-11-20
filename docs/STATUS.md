@@ -1,6 +1,6 @@
 # Smileykortet: status
 
-_Last updated: 2026-11-18_
+_Last updated: 2026-11-19_
 
 ## Live verification log (2026-11-18, Europe/Copenhagen)
 
@@ -67,6 +67,17 @@ No prep note existed (`grok-prep/out/sm-data.md` missing). Differences between t
   wholesale (8 chains and 16 small postcodes are), then the numbered wording. `/metode` and docs/DATA.md say so.
 - Tests: a jsdom component test drives `UnitList` itself (A then B, B answers first, late success/failure for A); the
   retail e2e covers code 3 and its report note. Unit tests 65, e2e 33.
+
+## Ship polish (2026-11-19)
+
+- CSS cascade: element defaults (`a`, `body`, focus ring, headings) were unlayered and beat every Tailwind layer, so
+  `text-ink` on the header wordmark and nav lost (they rendered petrol). Now in `@layer base`; the `!important`
+  workarounds are gone. Computed colours of every link and button on 8 pages, light and dark, diffed before/after: only
+  the 5 header links changed. E2E regression test (light + dark).
+- Home and unit rows polished in 2 design rounds (critic 6.4, 7.6, 8.3): one action line per row (report link +
+  "Tidligere"), rows about 151 to 125 px at 1440 and 222 to 199 px at 375; result 1 outline only; earlier results show
+  glyph + text; quick picks in an even grid; side column 400px; postcode summary column sticky. impeccable `detect`:
+  0 findings on `/` and `/postnummer/2200`. Unit tests 65, e2e 36.
 
 ## Design loop (2 rounds, limit reached)
 

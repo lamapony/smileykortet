@@ -72,7 +72,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         </label>
         <input
           id={inputId}
-          className="field"
+          className="field min-h-[44px] text-body"
           type="search"
           autoComplete="off"
           spellCheck={false}

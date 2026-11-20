@@ -90,7 +90,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               if (chosen && e.target.value !== chosen[0]) setChosen(null);
             }}
           />
-          <button type="submit" className="btn min-h-[52px] bg-accent !text-surface">
+          <button type="submit" className="btn min-h-[52px] bg-accent text-surface">
             Vis
           </button>
         </div>
@@ -126,10 +126,10 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           <p className="text-small text-muted" id="largest-label">
             Postnumre med flest enheder:
           </p>
-          <ul className="flex flex-wrap gap-2" aria-labelledby="largest-label">
+          <ul className="grid grid-cols-2 gap-2 sm:max-w-[40rem] sm:grid-cols-3" aria-labelledby="largest-label">
             {largest.map((p) => (
               <li key={p[0]}>
-                <button type="button" className="btn text-small font-normal" onClick={() => choose(p)}>
+                <button type="button" className="btn w-full justify-start bg-transparent px-3 text-small font-normal" onClick={() => choose(p)}>
                   <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
                 </button>
               </li>
@@ -140,7 +140,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
 
       {chosen && (
         <section aria-labelledby="pc-title" className="grid scroll-mt-2 gap-3" data-testid="pc-result">
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4">
+          <div className="flex flex-wrap items-center justify-between gap-x-4">
             <h2 id="pc-title" className="scroll-mt-2 text-title font-bold">
               {chosen[0]} {chosen[1]}
             </h2>

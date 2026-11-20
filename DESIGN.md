@@ -9,8 +9,14 @@ list is long (up to ~1,300 units in a postcode) and rows scan faster than a grid
 **result block**, the one memorable element: an outlined form field (1px border and tint in the result tone, own
 geometric glyph, the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. A thick
 left rule was tried first and dropped (impeccable flagged it as the generic "side-tab" pattern). Everything else stays quiet.
-At >= 1024px the page becomes two columns: main content (max 44rem) plus a narrow side column with the other views
-and the data stamp, so the list line length stays under 80 characters.
+At >= 1024px the page becomes two columns: main content plus a 400px side column with the other views and the data
+stamp, so the list line length stays under 80 characters. On the postcode page the summary column is sticky beside the
+long list.
+
+Unit row (polish pass 19.11.2026): name, address, industry, then one action line with "Kontrolrapport på findsmiley.dk"
+and "Tidligere (n)" (both 44px targets; the shorter link text lets both fit on one line at 375px). The opened history
+is a sibling list shown with `.more[open] ~ .earlier`, so the toggle never jumps. At >= 640px the result block sits in a
+17rem right column spanning the row. Result 1 is outline-only (transparent); 2-4 and "no result" keep their tints.
 
 ## Colour
 | Token | Light | Dark | Use |
@@ -21,7 +27,7 @@ and the data stamp, so the list line length stays under 80 characters.
 | `--muted` | `#4f5b59` | `#a3b0ad` | secondary text (>= 7:1 on paper) |
 | `--rule` | `#d5dcda` | `#2a3533` | hairlines, borders |
 | `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
-| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm) |
+| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block uses outline only, no tint) |
 | `--r2` | `#7a4b00` on `#fbf0d9` | `#f0c46d` on `#2d2414` | result 2 |
 | `--r3` | `#8f3a0b` on `#fbe6d9` | `#f5a36f` on `#301c12` | result 3 |
 | `--r4` | `#981b1b` on `#fbe5e5` | `#ff9b9b` on `#341515` | result 4 |
