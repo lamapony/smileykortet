@@ -2,7 +2,7 @@
 
 /*
  * Palette "Rapport": cool report paper, petrol ink accent, four result tones (see DESIGN.md).
- * Contrast (light): ink 15:1, muted 7:1 on paper; accent 7.9:1 on surface; each result text >= 7:1 on its tint.
+ * Contrast (light): ink 15:1, muted 7:1 on paper; accent 7.9:1 on surface; result tone text >= 6:1 on its tint (block body text is ink, >= 13:1).
  */
 :root {
   --paper: #f4f6f5;
@@ -14,7 +14,7 @@
   --accent-soft: #e3eff1;
   --r1: #2f4f4a; --r1-bg: #e9f0ee;
   --r2: #7a4b00; --r2-bg: #fbf0d9;
-  --r3: #8f3a0b; --r3-bg: #fbe6d9;
+  --r3: #8f3a0b; --r3-bg: #fde3cc;
   --r4: #981b1b; --r4-bg: #fbe5e5;
   --none: #55605e; --none-bg: #eceeed;
 }
@@ -81,6 +81,10 @@
   }
   .btn[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
   .tap { display: inline-flex; align-items: center; min-height: 44px; }
+  /* Header nav: ink, no underline; the current section gets a 2px ink underline (aria-current="page"). */
+  .nav-link { text-decoration: none; }
+  .nav-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
+  .nav-link[aria-current="page"] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
   .t-r1 { color: var(--r1); background: var(--r1-bg); }
   .t-r2 { color: var(--r2); background: var(--r2-bg); }
   .t-r3 { color: var(--r3); background: var(--r3-bg); }
@@ -129,7 +133,13 @@
   .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
 }
 @layer components {
-  .crow { display: grid; gap: 4px; border-bottom: 1px solid var(--rule); padding: 12px 0; overflow-wrap: anywhere; }
+  /* Chain row: name and share on one line (share right-aligned, tabular), a slim bar, then CVR and counts. */
+  .crow { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name share" "bar bar" "meta meta";
+    gap: 0 16px; align-items: center; border-bottom: 1px solid var(--rule); padding: 4px 0 14px; overflow-wrap: anywhere; }
+  .crow-name { grid-area: name; }
+  .crow-share { grid-area: share; text-align: right; white-space: nowrap; }
+  .crow-bar { grid-area: bar; padding-bottom: 8px; }
+  .crow-meta { grid-area: meta; }
 }
 @layer components {
   .grp { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; gap: 12px; padding: 10px 0 6px;

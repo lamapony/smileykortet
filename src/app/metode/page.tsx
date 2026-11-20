@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { ResultGlyph } from "@/components/ResultGlyph";
 import { manifest } from "@/lib/data";
 import { dateTime, num } from "@/lib/format";
 import { CONSTANTS, RESULT_TEXT, RESULT_TEXT_SOURCE, RETAIL_SMILEY_TEXT, SOURCE, type ResultCode } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Data og metode",
-  description: "Hvor data kommer fra, hvad de fire kontrolresultater betyder, hvordan man klager, og hvad Smileykortet ikke viser.",
-  alternates: { canonical: "/metode" },
-  openGraph: openGraph("Data og metode", "/metode"),
-};
+  description: "Hvor data kommer fra, hvornår de er hentet, hvad de fire kontrolresultater betyder, hvordan man klager, og hvad Smileykortet ikke viser.",
+  path: "/metode",
+});
 
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
@@ -21,7 +20,7 @@ export default function MethodPage() {
   const codes: ResultCode[] = [1, 2, 3, 4];
   return (
     <Page>
-      <article className="mx-auto grid max-w-[44rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
+      <article className="grid max-w-[44rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Data og metode</h1>
           <p className="text-lead text-muted">
@@ -32,13 +31,14 @@ export default function MethodPage() {
 
         <section aria-labelledby="kilde">
           <h2 id="kilde">Kilde</h2>
-          <dl className="grid gap-2 sm:grid-cols-[12rem_1fr]" data-testid="manifest">
+          {/* Phones: label and value grouped (4px), 16px between pairs. >= 640px: two columns. */}
+          <dl className="grid gap-x-4 sm:grid-cols-[12rem_1fr] sm:gap-y-2 [&_dd]:mb-4 sm:[&_dd]:mb-0 [&_dt]:mb-1 sm:[&_dt]:mb-0" data-testid="manifest">
             <dt className="font-bold">Udgiver</dt>
             <dd>{m.source.publisher}</dd>
             <dt className="font-bold">Datasæt</dt>
             <dd>
               <a href={SOURCE.page} {...ext}>Hent smileydata</a> (filen{" "}
-              <a href={m.source.url} {...ext} className="break-all">{m.source.url}</a>, også som{" "}
+              <a href={m.source.url} {...ext}>Smileydata.xml</a> fra pub.fvst.dk, også som{" "}
               <a href={m.source.alternateUrl} {...ext}>Excel</a>)
             </dd>
             <dt className="font-bold">Data hentet</dt>
@@ -63,8 +63,9 @@ export default function MethodPage() {
             </dd>
           </dl>
           <p>
-            Datasættet hentes med <code>npm run data</code> og offentliggøres her uændret. Siden bygges ikke automatisk hver dag, så et
-            resultat kan være ændret, siden data blev hentet. Klik altid videre til kontrolrapporten.
+            Datasættet hentes fra Fødevarestyrelsen og vises her uændret. Smileykortet opdateres ikke automatisk hver dag: et nyt
+            udtræk hentes og kontrolleres, før det kommer på siden. Et resultat kan derfor være ændret, siden data blev hentet. Klik altid
+            videre til kontrolrapporten.
           </p>
           <SourceLine />
         </section>
@@ -131,9 +132,9 @@ export default function MethodPage() {
         <section aria-labelledby="valg">
           <h2 id="valg">Smileykortets egne valg</h2>
           <p>Værdier, der ikke står i datasættet:</p>
-          <ul className="grid gap-3" data-testid="constants">
+          <ul className="border-t border-rule" data-testid="constants">
             {CONSTANTS.map((c) => (
-              <li key={c.name} className="border-l-2 border-rule pl-3">
+              <li key={c.name} className="grid gap-1 border-b border-rule py-3">
                 <p className="font-bold">{c.name}</p>
                 <p>{c.value}</p>
                 <p className="text-small text-muted">

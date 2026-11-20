@@ -29,7 +29,7 @@ is a sibling list shown with `.more[open] ~ .earlier`, so the toggle never jumps
 | `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
 | `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block uses outline only, no tint) |
 | `--r2` | `#7a4b00` on `#fbf0d9` | `#f0c46d` on `#2d2414` | result 2 |
-| `--r3` | `#8f3a0b` on `#fbe6d9` | `#f5a36f` on `#301c12` | result 3 |
+| `--r3` | `#8f3a0b` on `#fde3cc` | `#f5a36f` on `#301c12` | result 3 |
 | `--r4` | `#981b1b` on `#fbe5e5` | `#ff9b9b` on `#341515` | result 4 |
 | `--none` | `#55605e` on `#eceeed` | `#a3b0ad` on `#1c2322` | no published result |
 Result tones always come with the official text and a glyph; colour is never the only signal.

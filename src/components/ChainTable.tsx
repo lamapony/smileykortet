@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct } from "@/lib/format";
 import type { Counts } from "@/lib/types";
+import { DistBar } from "./Distribution";
 
 export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
 type Sort = "units" | "share1" | "name";
@@ -52,28 +53,36 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
           </button>
         ))}
       </div>
-      <ol className="border-t border-rule" data-testid="chain-list">
+      {/* Column legend: the figure on the right of every row is this share, of the units with a published result (n). */}
+      <p className="flex justify-between gap-4 border-b border-rule pb-2 text-small text-muted" aria-hidden="true">
+        <span>Kæde</span>
+        <span className="text-right">Ingen anmærkninger, af enheder med resultat</span>
+      </p>
+      <ol data-testid="chain-list">
         {sorted.map((c) => {
           const anm = c.counts[2] + c.counts[3] + c.counts[4];
+          const split = ([2, 3, 4] as const).filter((k) => c.counts[k]).map((k) => `${num(c.counts[k])} med kode ${k}`);
           return (
             <li key={c.cvr} className="crow" data-cvr={c.cvr}>
-              <Link href={`/kaede/${c.cvr}`} className="tap font-bold">
+              <Link href={`/kaede/${c.cvr}`} className="crow-name tap font-bold">
                 {c.label}
               </Link>
-              <p className="meta">
-                CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i {num(c.postcodes)} postnumre.
-              </p>
-              <p className="text-small">
-                Ingen anmærkninger:{" "}
+              <p className="crow-share num text-small">
+                <span className="sr-only">Ingen anmærkninger: </span>
                 <span className="font-bold" data-figure="share1">
-                  {pct(c.share1) ?? "ikke beregnet"}
+                  {pct(c.share1) ?? "Ikke beregnet"}
                 </span>{" "}
                 <span className="text-muted" data-n="">
-                  af n = {num(c.rated)} med resultat
+                  af {num(c.rated)}
                 </span>
-                . Med anmærkning: {num(anm)}
-                {anm ? ` (2: ${num(c.counts[2])}, 3: ${num(c.counts[3])}, 4: ${num(c.counts[4])})` : ""}.
-                {c.none ? <span className="text-muted"> Uden resultat: {num(c.none)}.</span> : null}
+              </p>
+              <div className="crow-bar">
+                <DistBar dist={{ total: c.units, none: c.none, counts: c.counts }} height={6} />
+              </div>
+              <p className="crow-meta meta">
+                CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i {num(c.postcodes)} postnumre.{" "}
+                {anm ? `Med anmærkning: ${num(anm)} (${split.join(", ")}).` : "Ingen med anmærkning."}
+                {c.none ? ` Uden resultat: ${num(c.none)}.` : ""}
               </p>
             </li>
           );
