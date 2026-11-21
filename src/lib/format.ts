@@ -31,7 +31,8 @@ export function dateTime(instant: string | Date): string {
       .formatToParts(d)
       .map((p) => [p.type, p.value]),
   );
-  return `${parts.day}.${parts.month}.${parts.year} kl. ${parts.hour}.${parts.minute}`;
+  // No-break space after "kl.": the time never wraps away from it.
+  return `${parts.day}.${parts.month}.${parts.year} kl.\u00a0${parts.hour}.${parts.minute}`;
 }
 
 /** Calendar date (YYYY-MM-DD) of an instant in Copenhagen time. */

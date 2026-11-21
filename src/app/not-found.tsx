@@ -18,7 +18,7 @@ export default function NotFound() {
         <p className="text-lead text-muted">
           Adressen passer ikke til et postnummer eller en kæde i datasættet. Postnumre uden fødevarevirksomheder har ingen side.
         </p>
-        <ul className="grid gap-1 border-t border-rule pt-2">
+        <ul className="border-t border-rule [&>li]:border-b [&>li]:border-rule">
           <li>
             <Link href="/" className="tap font-bold">Søg på postnummer eller by</Link>
           </li>

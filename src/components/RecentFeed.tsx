@@ -5,12 +5,13 @@ import { loadJson } from "@/lib/client-data";
 import { longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
+import { PAGE_SIZE } from "@/lib/constants";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
 type Feed = { today: string; days: number; rows: Row[] };
-const STEP = 60;
+const STEP = PAGE_SIZE; // same page size as every other list
 
 /** Chronological feed of recent remarks (newest first). Not a ranking: order is by date, then postcode and name. */
 export function RecentFeed() {
@@ -33,6 +34,11 @@ export function RecentFeed() {
     else groups.push({ day: r[6], rows: [r] });
   }
 
+  // Count for the whole day in the current area (not only the rows shown so far), like the postcode groups on chain pages.
+  const dayCount = (day: string) => {
+    const n = rows.filter((r) => r[6] === day).length;
+    return n === 1 ? "1 enhed" : `${num(n)} enheder`;
+  };
   const countIn = (a: string) => (feed ? feed.rows.filter((r) => r[3][0] === a).length : null);
 
   return (
@@ -79,7 +85,10 @@ export function RecentFeed() {
       )}
       {groups.map((g) => (
         <div key={g.day} role="group" aria-label={longDate(g.day)} className="grid">
-          <h2 className="sticky top-0 z-[1] border-b border-rule bg-paper py-2 text-body font-bold">{longDate(g.day)}</h2>
+          <h2 className="grp text-body">
+            <span className="text-ink">{longDate(g.day)}</span>
+            <span className="font-normal">{dayCount(g.day)}</span>
+          </h2>
           <ul>
             {g.rows.map((r) => (
               // Same anatomy as a unit row: name and address left, result block right, report link under the address.

@@ -75,3 +75,21 @@ test("latest remarks: area select shows counts and the empty and status lines ag
   const n = Number((await select.locator("option:checked").textContent())!.match(/\(([\d.]+)\)/)![1].replace(/\./g, ""));
   await expect(page.getByTestId("feed-status")).toContainText(`af ${n.toLocaleString("da-DK")} enheder`);
 });
+
+test("chain rows: the bar has the same base as the share (units with a result), no-result units only in the text", async ({ page }) => {
+  await page.goto("/kaeder");
+  const row = page.locator('[data-cvr="35954716"]'); // 65 units without a result
+  await expect(row).toContainText("Uden resultat: 65");
+  await expect(row.locator(".bar-none")).toHaveCount(0);
+  await expect(row.locator(".bar-r1")).toHaveCount(1);
+});
+
+test("home: a chosen postcode gets its own summary that matches the postcode data", async ({ page }) => {
+  type Pc = { postcode: string; rated: number; counts: Record<string, number> };
+  const p = readData<Pc[]>("postcodes.json").find((x) => x.postcode === "2200")!;
+  await page.goto("/#postnummer=2200");
+  const s = page.getByTestId("pc-summary");
+  await expect(s.locator('[data-figure="rated"]')).toHaveText(p.rated.toLocaleString("da-DK"));
+  const share = ((p.counts["1"] / p.rated) * 100).toLocaleString("da-DK", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  await expect(s.locator('[data-figure="share1"]')).toHaveText(`${share} %`);
+});

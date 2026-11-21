@@ -54,8 +54,7 @@ export function Footer() {
           skriver, bliver i din browser. <Link href="/metode">Om data og metode</Link>.
         </p>
         <p data-testid="footer-stamp">
-          Data hentet fra Fødevarestyrelsen {dateTime(m.fetchedAt)}. Et resultat kan være ændret siden; den aktuelle kilde er
-          findsmiley.dk.
+          Data hentet fra Fødevarestyrelsen {dateTime(m.fetchedAt)}. Et resultat kan være ændret siden.
         </p>
       </div>
     </footer>

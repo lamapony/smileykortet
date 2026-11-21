@@ -91,13 +91,25 @@ export default function MethodPage() {
             </li>
           </ul>
           <p>
-            For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;,
-            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4, og
-            Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Har en detailvirksomhed kode 2 eller 3, viser Smileykortet
-            derfor kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. Kode 1 og 4 har samme tekst på begge skalaer. Vi viser
-            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode. Er der
-            detailvirksomheder blandt dem, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og &ldquo;Resultatkode 3&rdquo;; teksten fra listen
-            ovenfor bruges kun, når alle enhederne er engrosvirksomheder. Kilde:{" "}
+            For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys, men datasættet bruger stadig kode 1
+            til 4. Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Derfor:
+          </p>
+          <dl className="grid gap-x-4 border-t border-rule sm:grid-cols-[12rem_1fr] [&>dd]:border-b [&>dd]:border-rule [&>dd]:pb-3 [&>dt]:pt-3 sm:[&>dt]:border-b sm:[&>dt]:border-rule sm:[&>dt]:pb-3 sm:[&>dd]:pt-3">
+            <dt className="font-bold">Kode 1 og 4</dt>
+            <dd>Samme tekst på begge skalaer: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;.</dd>
+            <dt className="font-bold">Kode 2 og 3, detail</dt>
+            <dd>
+              Smileykortet viser kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. De tre smileys på findsmiley.dk
+              hedder &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;, &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;.
+            </dd>
+            <dt className="font-bold">Fordelinger</dt>
+            <dd>
+              Tælles efter kode. Er der detailvirksomheder blandt enhederne, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og
+              &ldquo;Resultatkode 3&rdquo;; teksten fra listen ovenfor bruges kun, når alle enhederne er engrosvirksomheder.
+            </dd>
+          </dl>
+          <p>
+            Vi viser aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Kilde:{" "}
             <a href={RESULT_TEXT_SOURCE} {...ext}>Det betyder ikonerne</a>.
           </p>
           <p>

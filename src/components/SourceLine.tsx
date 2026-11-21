@@ -12,7 +12,7 @@ export function SourceLine({ extra, short = false, bare = false }: { extra?: str
   const m = manifest();
   return (
     // `bare`: no rule above, for a short line placed right under a page lead (long lists keep the full line at the end too).
-    <div className={bare ? "" : "mt-4 border-t border-rule pt-3"}>
+    <div className={bare ? "" : "src"}>
       <p className="max-w-[68ch] text-small text-pretty text-muted" data-testid="source">
         Kilde: Fødevarestyrelsen,{" "}
         <a href={SOURCE.page} target="_blank" rel="noopener noreferrer">

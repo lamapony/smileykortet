@@ -146,6 +146,10 @@
     background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-small); line-height: var(--text-small--line-height);
     font-weight: 700; color: var(--muted); }
   .num { font-variant-numeric: tabular-nums; }
+  /* Source line under a block: hairline above, capped at the 40rem measure. Right after a hairlined list or table the list's
+     last rule already separates it, so no second rule (two hairlines 30px apart read as a glitch). */
+  .src { max-width: 40rem; margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
+  :is(ul, ol, table) + .src, div:has(> :is(ul, ol):last-child) + .src { margin-top: 0; border-top: 0; padding-top: 0; }
 }
 @layer components {
   /* Chain page: phones read distribution, units, then industries; desktop puts the summary column on the left. */
