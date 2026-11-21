@@ -95,3 +95,26 @@ test("reduced motion: no transitions run", async ({ page }) => {
   );
   expect(durations).toEqual([]);
 });
+
+test("home: 'Åbn' without a chain says what to do instead of being disabled", async ({ page }) => {
+  await page.goto("/");
+  const open = page.getByRole("button", { name: "Åbn" });
+  await expect(open).toBeEnabled();
+  await open.click();
+  await expect(page.getByTestId("chain-error")).toHaveText("Vælg en kæde på listen først.");
+  await expect(page.getByLabel("Vælg en kæde")).toBeFocused();
+  await expect(page.getByLabel("Vælg en kæde")).toHaveAttribute("aria-invalid", "true");
+});
+
+test("links in running text and source lines are underlined, not marked by colour alone", async ({ page }) => {
+  await page.goto("/kantiner");
+  for (const a of await page.locator('[data-testid="source"] a, main p a').all())
+    expect(await a.evaluate((e) => getComputedStyle(e).textDecorationLine)).toContain("underline");
+});
+
+test("/seneste counts per code add up to the total", async ({ page }) => {
+  const r = readData<{ units: { result: number }[] }>("recent.json");
+  await page.goto("/seneste");
+  for (const c of [2, 3, 4])
+    await expect(page.locator(`[data-figure="recent-${c}"]`)).toHaveText(dk(r.units.filter((u) => u.result === c).length));
+});

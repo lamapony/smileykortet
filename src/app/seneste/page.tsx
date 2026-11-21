@@ -35,12 +35,12 @@ export default function RecentPage() {
                 <b data-figure={`recent-${c}`}>{num(n)}</b>
               </span>
             ))}
-            . Kode 2 og 3 for detailvirksomheder står som &ldquo;Resultatkode&rdquo;; ordlyden er i kontrolrapporten (
-            <Link href="/metode#betyder">om resultaterne</Link>).
+            .
           </p>
+          {/* One note instead of two (round 3): order, appeals and the retail wording. */}
           <p className="text-small text-muted">
-            Listen er efter dato, ikke en rangering. Afgørelser kan påklages, og resultatet kan ændre sig. Se altid kontrolrapporten på
-            findsmiley.dk.
+            Listen er efter dato, ikke en rangering. For detailvirksomheder står kode 2 og 3 som &ldquo;Resultatkode&rdquo;; ordlyden er i
+            kontrolrapporten (<Link href="/metode#betyder">om resultaterne</Link>). Afgørelser kan påklages, og resultatet kan ændre sig.
           </p>
           <SourceLine extra={`kontroller ${date(from.toISOString())} til ${date(r.today)}`} short bare />
         </header>

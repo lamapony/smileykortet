@@ -69,7 +69,7 @@ export const CONSTANTS: Constant[] = [
   },
   {
     name: "Postnummerområde",
-    value: "Første ciffer i postnummeret (fx 2000-2999)",
+    value: "Første ciffer i postnummeret (fx 2000–2999)",
     source: "Smileykortets eget valg",
     verifiedOn: "2026-11-18",
   },

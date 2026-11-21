@@ -31,6 +31,9 @@ export default function NotFound() {
           <li>
             <Link href="/kantiner" className="tap">Kantiner</Link>
           </li>
+          <li>
+            <Link href="/metode" className="tap">Data og metode</Link>
+          </li>
         </ul>
       </div>
     </Page>

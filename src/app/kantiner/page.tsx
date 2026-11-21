@@ -32,7 +32,8 @@ export default function CanteensPage() {
             <span data-figure="canteens">{num(s.national.total)}</span> enheder i smileydata har &ldquo;kantine&rdquo; i navnet: personalekantiner,
             skole- og hospitalskantiner og kantiner drevet af cateringfirmaer.
           </p>
-          <p className="text-small text-muted">
+          {/* Body size since round 3: the name rule decides how the figures are read. */}
+          <p className="text-body">
             Datasættet har ingen branchekode for kantiner, så vi bruger navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos
             ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
           </p>
