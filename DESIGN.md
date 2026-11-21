@@ -1,5 +1,8 @@
 # Smileykortet: design tokens
 
+The product design system (composition rules, components, data honesty, rejected reflexes, checks) is
+`docs/redesign/DESIGN.md` since v2 round 1. This file keeps the token values and their history.
+
 Studio family: calm, official-data, phone-first (sibling of Lønspænd), with its own accent, typeface and wordmark.
 
 ## Layout decision (one layout, no variants)

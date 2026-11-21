@@ -8,6 +8,7 @@ ranking of individual named units (only chains with 10+ units and aggregates); n
 official logo or smiley artwork; no third-party requests; a missing value is shown as missing.
 
 ## taste
+- Read `docs/redesign/DESIGN.md` before any UI change (product design system, v2). Tasks: `docs/redesign/TASKS.md`.
 - Cool report-paper background (#f4f6f5), not cream; petrol accent (#0b5563), deliberately not Lønspænd cobalt and
   not the official smiley green.
 - One typeface: Public Sans, 400/700. Max 6 sizes (DESIGN.md). Rejected Atkinson Hyperlegible: slashed zero reads as Ø in Danish.
@@ -38,9 +39,7 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Main design reference: GOV.UK Design System rules (docs/redesign/REFERENCE.md), not its look.
 - Redesign round 2 (21.11.2026, core flow): one result screen. Choosing a postcode on `/` opens `/postnummer/<nr>`
   (old `#postnummer=` links redirect); home never shows a second, thinner copy of the list.
-- Postcode page order: distribution, all units, recent remarks on phones; from 1024px the list starts at the top beside
-  the distribution, remarks under the distribution. Below 1024px the distribution table sits in a native `<details>`
-  ("Antal og andele pr. resultat"); the sentence, bar and source line stay visible.
+- Postcode page order (superseded by v2 round 1 below): distribution, all units, recent remarks on phones.
 - Distributions on home and postcode pages lead with one sentence: "97,2 % af de 795 enheder med et resultat havde
   ingen anmærkninger ved seneste kontrol. 22 havde en anmærkning." Mixed populations add one line on "Resultatkode 2 og 3".
 - Form fields: 2px ink border, so a field never looks like the 1px outlined result block. Result 1's outline is a
@@ -53,3 +52,12 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Filled petrol = submit only; sort toggles are a segmented control. Never a disabled submit: say what is missing.
 - Body links are underlined (colour alone fails WCAG 1.4.1). Group headings at body size, above 16px unit names.
 - Source lines: short under each block, the full line once per page. Forced colours must keep bars and pressed states.
+- Redesign v2 round 1 (21.11.2026, task-first structure; variant A "finder first" beat variant B "answer first" on the
+  TASKS.md walk, 19 vs 15 of 24): one result-page pattern on postcode, chain and canteen pages. Header = place, count line,
+  answer sentence, bar, "Hele landet til sammenligning: 97,9 % af 51.979", jump link, short source line; the finder comes
+  right after it (in the first viewport at 375 and 1440); the evidence column (recent remarks or breakdown, "Sammenlignet
+  med hele landet", the open count table, full source line) runs down the right from the top at 1024px and follows the
+  list on phones. Only home keeps its table behind the toggle.
+- Home is tool first, never a national headline. "Andre indgange": chain picker, Seneste, Kantiner, one live figure each.
+- Typing never moves the page: home matches and messages open in `.pc-panel` over the quick picks. A typed place name gets
+  a message that says what the field takes; a typed chain name links to the chain page and "Vis" opens it.

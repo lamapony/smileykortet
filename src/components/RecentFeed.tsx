@@ -39,6 +39,12 @@ export function RecentFeed() {
     const n = rows.filter((r) => r[6] === day).length;
     return n === 1 ? "1 enhed" : `${num(n)} enheder`;
   };
+  // T6 (v2 round 1): with an area chosen, its split by code (the lead above keeps the national one).
+  const split = ([2, 3, 4] as const)
+    .map((c) => [c, rows.filter((r) => r[5] === c).length] as const)
+    .filter(([, n]) => n)
+    .map(([c, n]) => `kode\u00a0${c}: ${num(n)}`)
+    .join(", ");
   const countIn = (a: string) => (feed ? feed.rows.filter((r) => r[3][0] === a).length : null);
 
   return (
@@ -76,7 +82,7 @@ export function RecentFeed() {
           : !feed
             ? "Henter seneste anmærkninger ..."
             : rows.length
-              ? `Viser ${num(visible.length)} af ${num(rows.length)} enheder${area ? ` i ${areaLabel(area).toLowerCase()}` : ""}, nyeste først.`
+              ? `Viser ${num(visible.length)} af ${num(rows.length)} enheder${area ? ` i ${areaLabel(area).toLowerCase()} (${split})` : ""}, nyeste først.`
               : ""}
       </p>
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}

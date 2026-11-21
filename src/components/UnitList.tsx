@@ -19,6 +19,8 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
+  /** Hint under the filter label (above the field). Postcode pages: two words narrow a long list. */
+  filterHint?: React.ReactNode;
   /** Called once with the decoded units when the file has loaded. */
   onLoad?: (units: Unit[]) => void;
   /** Add a native "Branche" select with counts next to the name filter (postcode pages). */
@@ -28,7 +30,7 @@ type Props = {
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", onLoad, industryFilter = false }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", filterHint = <>Navn, vej eller begge: &ldquo;pizza jagtvej&rdquo;</>, onLoad, industryFilter = false }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -99,7 +101,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           </label>
           {/* Hint above the field (GOV.UK), not a placeholder that disappears on typing. */}
           <p id={hintId} className="text-small text-muted">
-            Fx en del af navnet eller vejnavnet
+            {filterHint}
           </p>
           <input
             id={inputId}
@@ -159,7 +161,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
       {units && narrowed && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
           {query ? <>Ingen enheder matcher &ldquo;{query}&rdquo;{industry ? <> i branchen &ldquo;{industry}&rdquo;</> : null}. </> : null}
-          Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;{industry ? ", eller vælg alle brancher" : ""}.
+          Prøv en kortere del af navnet eller vejnavnet{industry ? ", eller vælg alle brancher" : ""}.
         </p>
       )}
       <ul className="border-t border-rule" data-testid="unit-list">

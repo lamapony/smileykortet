@@ -31,7 +31,7 @@ export default function RecentPage() {
           <p className="text-body" data-testid="recent-codes">
             {byCode.map(([c, n], i) => (
               <span key={c}>
-                {i === 0 ? "Kode 2: " : i === 1 ? ", kode 3: " : " og kode 4: "}
+                {i === 0 ? "Hele landet: kode 2: " : i === 1 ? ", kode 3: " : " og kode 4: "}
                 <b data-figure={`recent-${c}`}>{num(n)}</b>
               </span>
             ))}

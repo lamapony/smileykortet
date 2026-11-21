@@ -1,6 +1,6 @@
 # Smileykortet: status
 
-_Last updated: 2026-11-21_
+_Last updated: 2026-11-21 (v2 round 1)_
 
 ## Live verification log (2026-11-18, Europe/Copenhagen)
 
@@ -121,6 +121,14 @@ as share rows; /kantiner on the chain-page layout; /kaeder pages by 25 with a na
 weekday day headings and page range; /metode contents list. Accessibility: links underlined (WCAG 1.4.1), muted text at
 7:1, forced-colours bars and pressed state, no disabled submit, reduced motion verified by test. Critic average 6.6 -> 7.5
 (docs/redesign/ROUNDS.md). Nothing dropped (INVENTORY.md, R3 column). Unit tests 68, e2e 66.
+
+## Redesign v2 round 1 (2026-11-21)
+
+Task-first structure (docs/redesign/TASKS.md, DESIGN.md, REFERENCE.md with five live references, ROUNDS.md). Two layout
+variants walked against the tasks; "finder first" won 19 to 15. One result-page pattern on postcode, chain and canteen
+pages (answer and country line in the header, finder next, evidence column); home tool first with "Andre indgange"; no
+layout shift while typing; typed chain names route to the chain. Task scores 14 -> 19 of 24 at 375, 17 -> 22 at 1440.
+Nothing dropped (INVENTORY.md, v2 round 1 section). Unit tests 68, e2e 72. Lighthouse `/` 0.99 / 1 / 1, CLS 0.
 
 ## Known limits
 
