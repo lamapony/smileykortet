@@ -14,7 +14,7 @@ export function ResultGlyph({ code, size = 20 }: { code: ResultCode | null; size
     return (
       <svg {...common}>
         <path d="M10 1.5 18.5 10 10 18.5 1.5 10Z" fill="currentColor" />
-        <path d="M6.5 10h7" stroke="var(--surface)" strokeWidth="2.2" strokeLinecap="round" />
+        <path className="g-cut" d="M6.5 10h7" stroke="var(--surface)" strokeWidth="2.2" strokeLinecap="round" />
       </svg>
     );
   return (

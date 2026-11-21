@@ -2,13 +2,13 @@
 
 /*
  * Palette "Rapport": cool report paper, petrol ink accent, four result tones (see DESIGN.md).
- * Contrast (light): ink 15:1, muted 7:1 on paper; accent 7.9:1 on surface; result tone text >= 6:1 on its tint (block body text is ink, >= 13:1).
+ * Contrast (light): ink 15:1, muted 7.0:1 on paper (7.6:1 on surface; was #4f5b59 at 6.5:1 until round 3); accent 7.9:1 on surface; result tone text >= 6:1 on its tint (block body text is ink, >= 13:1).
  */
 :root {
   --paper: #f4f6f5;
   --surface: #ffffff;
   --ink: #16201f;
-  --muted: #4f5b59;
+  --muted: #4a5654;
   --rule: #d5dcda;
   --accent: #0b5563;
   --accent-soft: #e3eff1;
@@ -187,5 +187,25 @@
   @media (min-width: 1024px) {
     .chain-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
       grid-template-areas: "dist units" "ind units"; }
+  }
+}
+
+/*
+ * Forced colours (Windows contrast themes, round 3). The browser drops background colours and box shadows, so the bars
+ * (decorative: every count is printed next to them) and the pressed sort button would vanish. They switch to system
+ * colours instead: results with a remark in Highlight, result 1 in CanvasText, "no result" as an outlined empty segment.
+ * Result blocks need nothing: glyph and official text carry the meaning, and the outline is kept as a border.
+ */
+@layer components {
+  @media (forced-colors: active) {
+    /* Only the segments opt out of forced colours; the track keeps the forced Canvas background. */
+    .bar-r1, .bar-r2, .bar-r3, .bar-r4, .bar-none { forced-color-adjust: none; }
+    .bar-r1 { background: CanvasText; }
+    .bar-r2, .bar-r3, .bar-r4 { background: Highlight; }
+    .bar-none { background: Canvas; box-shadow: inset 0 0 0 1px CanvasText; }
+    .btn[aria-pressed="true"] { forced-color-adjust: none; background: SelectedItem; color: SelectedItemText; border-color: SelectedItem; }
+    .mark-ink { fill: CanvasText; }
+    .mark-accent { fill: LinkText; }
+    .g-cut { stroke: Canvas; }
   }
 }
