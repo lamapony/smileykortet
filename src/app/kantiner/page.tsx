@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
-import { Distribution } from "@/components/Distribution";
+import { DistDetails } from "@/components/Distribution";
+import { Answer, CompareNational } from "@/components/CompareNational";
 import { ShareRows } from "@/components/ShareRows";
 import { UnitList } from "@/components/UnitList";
 import { allUnits, canteenSummary } from "@/lib/data";
@@ -25,48 +26,34 @@ export default function CanteensPage() {
     .slice(0, PAGE_SIZE);
   return (
     <Page>
-      <div className="grid gap-8">
-        <header className="grid max-w-[40rem] gap-2">
-          <h1 className="text-display font-bold">Kantiner</h1>
-          <p className="text-lead text-muted">
+      {/* v2 round 1: the result-page pattern (answer in the header, finder next, evidence column on the right from 1024px). */}
+      <div className="result-grid">
+        <header className="grid max-w-[44rem] content-start gap-3 [grid-area:head]">
+          <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Kantiner</h1>
+          <p className="-mt-2 text-body text-muted">
             <span data-figure="canteens">{num(s.national.total)}</span> enheder i smileydata har &ldquo;kantine&rdquo; i navnet: personalekantiner,
-            skole- og hospitalskantiner og kantiner drevet af cateringfirmaer.
+            skole- og hospitalskantiner og kantiner drevet af cateringfirmaer. Datasættet har ingen branchekode for kantiner, så vi bruger
+            navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
           </p>
-          {/* Body size since round 3 (the name rule decides how the figures are read), muted so it ranks below the lead. */}
-          <p className="text-body text-muted">
-            Datasættet har ingen branchekode for kantiner, så vi bruger navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos
-            ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
-          </p>
-          {/* Below 1024px the list and the areas come after the distribution: jump links to both (round 3). */}
-          <p className="flex flex-wrap gap-x-6 lg:hidden">
-            <a href="#soeg-kantine" className="tap font-bold">
-              Find en kantine blandt de {num(s.national.total)}
-            </a>
-            <a href="#omraader" className="tap">
-              Efter postnummerområde
+          <Answer dist={s.national} />
+          <p className="lg:hidden">
+            <a href="#omraader-sek" className="tap">
+              Efter postnummerområde ({num(s.byArea.length)})
             </a>
           </p>
+          <SourceLine extra="enheder med kantine i navnet" short bare />
         </header>
 
-        {/* Round 3: the same layout as a chain page (DOM order = phone order: distribution, list, areas; see .chain-grid). */}
-        <div className="chain-grid">
-          <section aria-labelledby="landet" className="grid content-start gap-3 [grid-area:dist]">
-            <h2 id="landet" className="text-title font-bold">
-              Seneste kontrolresultat
-            </h2>
-            <Distribution dist={s.national} caption="Kantiner, efter seneste offentliggjorte resultat" summary="lead" collapse />
-            {/* Short under each block; the full line (file date, data age, "kan være ændret") closes the page (round 3, as on postcode pages). */}
-            <SourceLine extra="enheder med kantine i navnet" short />
-          </section>
+        <section aria-labelledby="soeg" id="soeg-kantine" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
+          <h2 id="soeg" className="text-title font-bold">
+            Find en kantine
+          </h2>
+          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Filtrer på navn, firma eller adresse" filterHint="Fx firmaets navn, vejnavnet eller begge" />
+          <SourceLine extra="enheder med kantine i navnet" short />
+        </section>
 
-          <section aria-labelledby="soeg" id="soeg-kantine" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
-            <h2 id="soeg" className="text-title font-bold">
-              Alle kantiner
-            </h2>
-            <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Filtrer på navn, firma eller adresse" />
-            <SourceLine extra="enheder med kantine i navnet" />
-          </section>
-          <section aria-labelledby="omraader" className="grid scroll-mt-4 content-start gap-3 [grid-area:ind]">
+        <div className="rg-side grid content-start gap-10 [grid-area:side]">
+          <section aria-labelledby="omraader" id="omraader-sek" className="grid scroll-mt-4 content-start gap-3">
             <h2 id="omraader" className="text-title font-bold">
               Efter postnummerområde
             </h2>
@@ -78,6 +65,22 @@ export default function CanteensPage() {
               testId="area"
             />
             <SourceLine extra="enheder med kantine i navnet" short />
+          </section>
+          <section aria-labelledby="vs-landet" id="vs-landet-sek" className="grid scroll-mt-4 content-start gap-3">
+            <h2 id="vs-landet" className="text-title font-bold">
+              Sammenlignet med hele landet
+            </h2>
+            <CompareNational label="Kantiner" dist={s.national} />
+            <SourceLine extra="enheder med kantine i navnet" short />
+          </section>
+          <section aria-labelledby="landet" id="tal" className="grid scroll-mt-4 content-start gap-3">
+            <h2 id="landet" className="text-title font-bold">
+              Antal og andele pr. resultat
+            </h2>
+            <figure className="grid gap-3" data-testid="dist-table">
+              <DistDetails dist={s.national} caption="Kantiner, efter seneste offentliggjorte resultat" />
+            </figure>
+            <SourceLine extra="enheder med kantine i navnet" />
           </section>
         </div>
       </div>

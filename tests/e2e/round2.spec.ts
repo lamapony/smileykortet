@@ -52,28 +52,30 @@ test("suggestions say how many postcodes match and which one 'Vis' opens", async
   await expect(page).toHaveURL(/\/postnummer\/8000$/);
 });
 
-test("phones: the unit list comes right after the distribution, recent remarks after the list", async ({ page }) => {
+// v2 round 1 (variant A, "finder first"): answer in the header, the finder right after it, the evidence column after the
+// list on phones and down the right from the top at 1024px.
+test("result page order: answer, finder, then evidence on phones; evidence beside from 1024px", async ({ page }) => {
   await page.goto("/postnummer/2200");
-  const top = (sel: string) => page.locator(sel).evaluate((e) => e.getBoundingClientRect().top + window.scrollY);
-  const [dist, units, recent] = [await top("#fordeling"), await top("#alle"), await top("#seneste")];
-  expect(dist).toBeLessThan(units);
+  const top = (sel: string) => page.locator(sel).first().evaluate((e) => e.getBoundingClientRect().top + window.scrollY);
+  const [answer, units, recent, table] = [await top('[data-testid="answer"]'), await top("#alle"), await top("#seneste"), await top("#tal")];
+  expect(answer).toBeLessThan(units);
   expect(units).toBeLessThan(recent);
+  expect(recent).toBeLessThan(table);
+  // The filter field is inside the first phone viewport (812px), not after the distribution table.
+  expect(await top("#alle input")).toBeLessThan(812);
   await page.setViewportSize({ width: 1440, height: 900 });
-  // Side by side from 1024px: the list heading is level with the distribution heading.
-  expect(Math.abs((await top("#alle-titel")) - (await top("#fordeling")))).toBeLessThan(4);
+  // The evidence column starts level with the header; the filter is still in the first viewport.
+  expect(Math.abs((await top("#seneste")) - (await top("main header")))).toBeLessThan(8);
+  expect(await top("#alle input")).toBeLessThan(900);
 });
 
-test("postcode distribution table: one tap away on phones, always open from 1024px, figures in the HTML either way", async ({ page }) => {
+test("postcode distribution table: every count in the evidence column, open at every width", async ({ page }) => {
   await page.goto("/postnummer/2200");
-  const count1 = page.locator('figure [data-figure="count-1"]');
+  const count1 = page.locator('[data-testid="dist-table"] [data-figure="count-1"]');
   await expect(count1).toHaveText(dk(pc2200.counts["1"]));
-  await expect(count1).toBeHidden();
-  await expect(page.getByTestId("dist-summary")).toBeVisible();
-  await expect(page.getByTestId("source").first()).toBeVisible();
-  await page.getByText("Antal og andele pr. resultat").click();
   await expect(count1).toBeVisible();
-  await page.goto("/postnummer/2200");
+  await expect(page.getByTestId("dist-summary")).toBeVisible();
+  await expect(page.getByTestId("country-line")).toBeVisible();
   await page.setViewportSize({ width: 1440, height: 900 });
   await expect(count1).toBeVisible();
-  await expect(page.getByText("Antal og andele pr. resultat")).toBeHidden();
 });

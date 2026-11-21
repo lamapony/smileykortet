@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
-import { Distribution } from "@/components/Distribution";
+import { DistDetails } from "@/components/Distribution";
+import { Answer, CompareNational } from "@/components/CompareNational";
 import { ShareRows } from "@/components/ShareRows";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
@@ -36,45 +37,44 @@ export default async function ChainPage({ params }: Params) {
   const units = (unitsOfChain(cvr) as Unit[]).sort(
     (a, b) => a.postcode.localeCompare(b.postcode) || a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id),
   );
+  const dist = { total: c.units, rated: c.rated, none: c.none, counts: c.counts };
   return (
     <Page>
-      <header className="grid max-w-[40rem] gap-2">
-        <p className="text-small text-muted">
-          <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
-        </p>
-        <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
-        <p className="text-lead text-muted">
-          CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
-        </p>
-        <p className="text-body text-muted">
-          Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
-          Datasættet har ikke et kædenavn, kun CVR-nummeret.
-        </p>
-        <p className="flex flex-wrap gap-x-6 lg:hidden">
-          <a href="#enheder" className="tap font-bold">
-            Find en enhed blandt de {num(c.units)}
-          </a>
+      {/* v2 round 1: the result-page pattern (answer in the header, finder next, evidence column on the right from 1024px). */}
+      <div className="result-grid">
+        <header className="grid max-w-[44rem] content-start gap-3 [grid-area:head]">
+          <p className="text-small text-muted">
+            <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
+          </p>
+          <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
+          <p className="-mt-2 text-body text-muted">
+            CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
+            Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}); datasættet har
+            ikke et kædenavn, kun CVR-nummeret.
+          </p>
+          <Answer dist={dist} />
           {c.industries.length > 1 && (
-            <a href="#brancher" className="tap">
-              Efter branche
-            </a>
+            <p className="lg:hidden">
+              <a href="#brancher" className="tap">
+                Efter branche ({num(c.industries.length)})
+              </a>
+            </p>
           )}
-        </p>
-      </header>
+          <SourceLine extra={`CVR ${c.cvr}`} short bare />
+        </header>
 
-      <div className="chain-grid mt-8">
-          <section aria-labelledby="fordeling" className="grid content-start gap-3 [grid-area:dist]">
-            <h2 id="fordeling" className="text-title font-bold">
-              Seneste kontrolresultat
-            </h2>
-            <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} summary="lead" collapse />
-            {/* Short here; the full line closes the unit list (round 3, as on postcode pages). */}
-            <SourceLine extra={`CVR ${c.cvr}`} short />
-          </section>
+        <section aria-labelledby="enheder-titel" id="enheder" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
+          <h2 id="enheder-titel" className="text-title font-bold">
+            Alle enheder, efter postnummer
+          </h2>
+          <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode filterHint="Fx vejnavnet eller en del af navnet" />
+          <SourceLine extra={`CVR ${c.cvr}`} short />
+        </section>
 
+        <div className="rg-side grid content-start gap-10 [grid-area:side]">
           {c.industries.length > 1 && (
-            <section aria-labelledby="brancher" className="grid scroll-mt-4 content-start gap-3 [grid-area:ind]">
-              <h2 id="brancher" className="text-title font-bold">
+            <section aria-labelledby="brancher-titel" id="brancher" className="grid scroll-mt-4 content-start gap-3">
+              <h2 className="text-title font-bold" id="brancher-titel">
                 Efter branche
               </h2>
               <ShareRows
@@ -87,14 +87,23 @@ export default async function ChainPage({ params }: Params) {
               <SourceLine extra={`CVR ${c.cvr}`} short />
             </section>
           )}
-
-        <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3 [grid-area:units]">
-          <h2 id="enheder-titel" className="text-title font-bold">
-            Alle enheder, efter postnummer
-          </h2>
-          <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
-          <SourceLine extra={`CVR ${c.cvr}`} />
-        </section>
+          <section aria-labelledby="vs-landet" id="vs-landet-sek" className="grid scroll-mt-4 content-start gap-3">
+            <h2 id="vs-landet" className="text-title font-bold">
+              Sammenlignet med hele landet
+            </h2>
+            <CompareNational label={chainLabel(c)} dist={dist} />
+            <SourceLine extra={`CVR ${c.cvr}`} short />
+          </section>
+          <section aria-labelledby="fordeling" id="tal" className="grid scroll-mt-4 content-start gap-3">
+            <h2 id="fordeling" className="text-title font-bold">
+              Antal og andele pr. resultat
+            </h2>
+            <figure className="grid gap-3" data-testid="dist-table">
+              <DistDetails dist={dist} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} />
+            </figure>
+            <SourceLine extra={`CVR ${c.cvr}`} />
+          </section>
+        </div>
       </div>
     </Page>
   );

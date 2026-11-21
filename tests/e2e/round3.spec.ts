@@ -34,15 +34,20 @@ test.describe("without JavaScript", () => {
   });
 });
 
-test("chain and canteen pages lead with the sentence; the table sits behind the toggle on phones", async ({ page }) => {
-  for (const path of [`/kaede/${chains[0].cvr}`, "/kantiner", "/"]) {
+test("chain and canteen pages lead with the sentence; home keeps its table behind the toggle on phones", async ({ page }) => {
+  for (const path of [`/kaede/${chains[0].cvr}`, "/kantiner"]) {
     await page.goto(path);
-    await expect(page.getByTestId("dist-summary").first(), path).toBeVisible();
-    const more = page.getByTestId("dist-more").first();
-    await expect(more.locator('[data-figure="count-1"]'), path).toBeHidden();
-    await more.locator("summary").click();
-    await expect(more.locator('[data-figure="count-1"]'), path).toBeVisible();
+    const summary = page.getByTestId("dist-summary").first();
+    await expect(summary, path).toBeVisible();
+    expect(await summary.evaluate((e) => e.getBoundingClientRect().top), path).toBeLessThan(812);
+    await expect(page.getByTestId("country-line"), path).toBeVisible();
+    await expect(page.locator('[data-testid="dist-table"] [data-figure="count-1"]'), path).toBeAttached();
   }
+  await page.goto("/");
+  const more = page.getByTestId("dist-more").first();
+  await expect(more.locator('[data-figure="count-1"]')).toBeHidden();
+  await more.locator("summary").click();
+  await expect(more.locator('[data-figure="count-1"]')).toBeVisible();
 });
 
 test("chain industries as share rows with units, share with n and remarks", async ({ page }) => {

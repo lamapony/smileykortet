@@ -3,8 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
-import { DistBar, DistDetails, DistSummary } from "@/components/Distribution";
-import { CompareNational } from "@/components/CompareNational";
+import { DistDetails } from "@/components/Distribution";
+import { Answer, CompareNational } from "@/components/CompareNational";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
@@ -50,7 +50,8 @@ export default async function PostcodePage({ params }: Params) {
     <Page>
       {/* v2 round 1, variant A ("finder first"): the answer sits in the header, the finder comes right after it, and the
           evidence (table, comparison, recent remarks) is the side column from 1024px and follows the list on phones. */}
-      <header className="grid max-w-[44rem] gap-3">
+      <div className="result-grid">
+      <header className="grid max-w-[44rem] content-start gap-3 [grid-area:head]">
         <p className="flex flex-wrap gap-x-6 text-small text-muted">
           <span>
             <Link href="/" className="tap">Forside</Link> / Postnummer
@@ -63,24 +64,23 @@ export default async function PostcodePage({ params }: Params) {
           {p.postcode} {p.city}
         </h1>
         <p className="-mt-2 text-body text-muted">
-          <span data-figure="units">{num(p.units)}</span> fødevarevirksomheder i Fødevarestyrelsens smileydata.
+          <span data-figure="units">{num(p.units)}</span> fødevarevirksomheder i smileydata.
         </p>
-        <DistSummary dist={dist} size="lead" />
-        <div className="max-w-[40rem]">
-          <DistBar dist={dist} />
-        </div>
-        <p className="text-body">
-          {remarks ? (
-            <a href="#seneste" className="tap">
-              {recent.length ? `${num(recent.length)} af dem fik anmærkningen de seneste ${RECENT_DAYS} dage` : `Ingen af dem fik anmærkningen de seneste ${RECENT_DAYS} dage`}
-            </a>
-          ) : (
-            <a href="#seneste" className="tap">Anmærkninger de seneste {RECENT_DAYS} dage</a>
-          )}
+        <Answer dist={dist} />
+        <p className="-mt-2 text-body">
+          <a href="#seneste" className="tap" data-testid="recent-jump">
+            {remarks === 0
+              ? `Anmærkninger de seneste ${RECENT_DAYS} dage`
+              : remarks === 1
+                ? recent.length
+                  ? `Anmærkningen er fra de seneste ${RECENT_DAYS} dage`
+                  : `Anmærkningen er ældre end ${RECENT_DAYS} dage`
+                : `${recent.length ? num(recent.length) : "Ingen"} af de ${num(remarks)} med anmærkning fik den de seneste ${RECENT_DAYS} dage`}
+          </a>
         </p>
+        <SourceLine extra={`postnummer ${p.postcode}`} short bare />
       </header>
 
-      <div className="pa-grid mt-6">
         <section aria-labelledby="alle-titel" id="alle" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
           <h2 id="alle-titel" className="text-title font-bold">
             Find et sted i {p.postcode}
@@ -89,7 +89,7 @@ export default async function PostcodePage({ params }: Params) {
           <SourceLine extra={`postnummer ${p.postcode}`} short />
         </section>
 
-        <div className="grid content-start gap-10 [grid-area:side] lg:border-l lg:border-rule lg:pl-8">
+        <div className="rg-side grid content-start gap-10 [grid-area:side]">
           <section aria-labelledby="seneste-titel" id="seneste" className="grid scroll-mt-4 content-start gap-3">
             <h2 id="seneste-titel" className="text-title font-bold">
               Anmærkninger de seneste {RECENT_DAYS} dage
@@ -123,13 +123,21 @@ export default async function PostcodePage({ params }: Params) {
             <SourceLine extra={`postnummer ${p.postcode}`} short />
           </section>
 
-          <section aria-labelledby="fordeling" id="fordeling" className="grid scroll-mt-4 content-start gap-3">
+          <section aria-labelledby="vs-landet" id="vs-landet-sek" className="grid scroll-mt-4 content-start gap-3">
+            <h2 id="vs-landet" className="text-title font-bold">
+              Sammenlignet med hele landet
+            </h2>
+            <CompareNational label={`${p.postcode} ${p.city}`} dist={dist} />
+            <SourceLine extra={`postnummer ${p.postcode}`} short />
+          </section>
+          <section aria-labelledby="fordeling" id="tal" className="grid scroll-mt-4 content-start gap-3">
             <h2 id="fordeling" className="text-title font-bold">
               Antal og andele pr. resultat
             </h2>
-            <CompareNational label={`${p.postcode} ${p.city}`} dist={dist} />
             <div className="grid gap-3">
-              <DistDetails dist={dist} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} wholesaleOnly={isWholesaleOnly(units)} />
+              <figure className="grid gap-3" data-testid="dist-table">
+                <DistDetails dist={dist} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} wholesaleOnly={isWholesaleOnly(units)} />
+              </figure>
             </div>
             <SourceLine extra={`postnummer ${p.postcode}`} />
           </section>

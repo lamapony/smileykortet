@@ -32,7 +32,7 @@ export default function Home() {
       </div>
       <div className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-10">
         <div className="grid content-start gap-10">
-          <PostcodeSearch largest={largest} />
+          <PostcodeSearch largest={largest} chains={list} />
           <section aria-labelledby="andre" className="grid max-w-[40rem] gap-3">
             <h2 id="andre" className="text-title font-bold">
               Andre indgange
