@@ -38,7 +38,7 @@ export default function Home() {
               Eller se <Link href="/kaeder">alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
             </p>
           </div>
-          <section aria-labelledby="landet" className="national grid gap-3">
+          <section aria-labelledby="landet" className="national gap-3">
             <h2 id="landet" className="text-title font-bold">
               Hele landet
             </h2>

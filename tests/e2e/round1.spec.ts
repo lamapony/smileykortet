@@ -92,4 +92,9 @@ test("home: a chosen postcode gets its own summary that matches the postcode dat
   await expect(s.locator('[data-figure="rated"]')).toHaveText(p.rated.toLocaleString("da-DK"));
   const share = ((p.counts["1"] / p.rated) * 100).toLocaleString("da-DK", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   await expect(s.locator('[data-figure="share1"]')).toHaveText(`${share} %`);
+  // The national figures beside the list give way to the postcode's own (two "ingen anmærkninger" shares at once confused).
+  for (const width of [768, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    await expect(page.getByRole("heading", { name: "Hele landet" })).toBeHidden();
+  }
 });

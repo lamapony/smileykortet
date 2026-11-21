@@ -42,7 +42,9 @@ export function RecentFeed() {
   const countIn = (a: string) => (feed ? feed.rows.filter((r) => r[3][0] === a).length : null);
 
   return (
-    <div className="grid gap-4">
+    // While the feed loads, reserve a screen of height: the rows arrive above the source line and footer, which otherwise
+    // jump down (Lighthouse CLS 0.28 on /seneste). Once loaded the list is taller than this anyway.
+    <div className={`grid content-start gap-4 ${feed || error ? "" : "min-h-dvh"}`}>
       {/* A native select instead of ten toggle chips: at 375px the chips filled the first screen. Counts per area in the options. */}
       <div className="grid gap-1">
         <label htmlFor="area" className="text-body font-bold">

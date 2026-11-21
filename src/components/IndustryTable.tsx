@@ -14,10 +14,10 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
           <th scope="col" className="py-2 pr-2 font-normal">Branche</th>
           <th scope="col" className="hidden py-2 px-1.5 text-right font-normal min-[480px]:table-cell lg:hidden">Enheder</th>
           <th scope="col" className="py-2 px-1.5 text-right font-normal">
-            <abbr title="Ingen anmærkninger" className="no-underline">Uden anm.</abbr>
+            Ingen anmærkninger
           </th>
           <th scope="col" className="w-[5rem] py-2 pl-1.5 text-right font-normal">
-            <abbr title="Med anmærkning (resultat 2, 3 eller 4)" className="no-underline">Med anm.</abbr>
+            Med anmærkning
           </th>
         </tr>
       </thead>
@@ -39,7 +39,10 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
                     <span className="font-bold" data-figure="share1">{p}</span> <span className="text-muted">af {num(r.rated)}</span>
                   </>
                 ) : (
-                  <span className="text-muted">Intet kontrolresultat</span>
+                  <>
+                    <span className="text-muted" aria-hidden="true">&ndash;</span>
+                    <span className="sr-only">Intet kontrolresultat</span>
+                  </>
                 )}
               </td>
               <td className="num py-2 pl-1.5 text-right whitespace-nowrap" data-figure="remarks">

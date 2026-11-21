@@ -56,7 +56,7 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
         ))}
       </div>
       {/* Column legend: the figure on the right of every row is this share, of the units with a published result (n). */}
-      <p className="flex justify-between gap-4 border-b border-rule pb-2 text-small text-muted" aria-hidden="true">
+      <p className="flex max-w-none justify-between gap-4 border-b border-rule pb-2 text-small text-muted" aria-hidden="true">
         <span>Kæde</span>
         <span className="text-right">Ingen anmærkninger, af n med resultat</span>
       </p>

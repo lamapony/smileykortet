@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
-import { Distribution } from "@/components/Distribution";
+import { DistBar, Distribution } from "@/components/Distribution";
 import { UnitList } from "@/components/UnitList";
 import { allUnits, canteenSummary } from "@/lib/data";
 import { share } from "@/lib/smiley-core.mjs";
@@ -56,6 +56,7 @@ export default function CanteensPage() {
               return (
                 <li key={a.area} className="grid gap-1 border-b border-rule py-3" data-testid="area">
                   <h3 className="text-body font-bold">{areaLabel(a.area)}</h3>
+                  {a.rated ? <DistBar dist={{ total: a.rated, none: 0, counts: a.counts }} height={4} /> : null}
                   <p className="text-small text-muted">
                     <span data-figure="units">{num(a.total)}</span> kantiner. Ingen anmærkninger:{" "}
                     <span className="font-bold text-ink" data-figure="share1">

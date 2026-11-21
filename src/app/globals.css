@@ -149,6 +149,8 @@
     font-weight: 700; color: var(--muted); }
   .num { font-variant-numeric: tabular-nums; }
   /* Home: once a postcode is open, its own summary replaces the national figures beside it (back on reload or a new search). */
+  /* display lives here, not as a `grid` utility: utilities would beat this hide rule. */
+  .national { display: grid; }
   main:has([data-testid="pc-result"]) .national { display: none; }
   .more-list > summary { list-style: none; width: fit-content; margin-top: 12px; }
   .more-list > summary::-webkit-details-marker { display: none; }

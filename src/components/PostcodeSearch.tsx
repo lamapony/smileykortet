@@ -25,9 +25,9 @@ function distOf(units: Unit[]): Dist {
 
 /**
  * One-line summary of the chosen postcode above its list, so the result is not only a list next to national figures.
- * Bar over the units with a result (the share's base); the full table is on the postcode page.
+ * Bar over the units with a result (the share's base); the full table is on the postcode page (linked by the heading).
  */
-function PostcodeSummary({ dist, postcode }: { dist: Dist; postcode: string }) {
+function PostcodeSummary({ dist }: { dist: Dist }) {
   const anm = dist.counts[2] + dist.counts[3] + dist.counts[4];
   return (
     <div className="mb-3 grid gap-2" data-testid="pc-summary">
@@ -36,8 +36,7 @@ function PostcodeSummary({ dist, postcode }: { dist: Dist; postcode: string }) {
         Ingen anmærkninger ved seneste kontrol:{" "}
         <b className="text-ink" data-figure="share1">{pct(share(dist.counts[1], dist.rated)) ?? "ikke beregnet"}</b> af{" "}
         <span data-figure="rated">{num(dist.rated)}</span> med resultat. Med anmærkning: {num(anm)}.
-        {dist.none ? ` Uden resultat: ${num(dist.none)}.` : ""} Hele fordelingen står på{" "}
-        <Link href={`/postnummer/${postcode}`}>siden for {postcode}</Link>.
+        {dist.none ? ` Uden resultat: ${num(dist.none)}.` : ""}
       </p>
     </div>
   );
@@ -209,7 +208,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
-          {summary && <PostcodeSummary dist={summary} postcode={chosen[0]} />}
+          {summary && <PostcodeSummary dist={summary} />}
           <UnitList
             key={chosen[0]}
             src={`/data/pc/${chosen[0]}.json`}
