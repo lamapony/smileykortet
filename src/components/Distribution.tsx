@@ -33,7 +33,15 @@ export function DistSummary({ dist, size = "lead" }: { dist: Dist; size?: "lead"
   if (!dist.rated) {
     return (
       <p className={cls} data-testid="dist-summary">
-        Ingen af de <span data-figure="sum-total">{num(dist.total)}</span> enheder har et offentliggjort kontrolresultat.
+        {dist.total === 1 ? (
+          <>
+            Enheden (<span data-figure="sum-total">1</span>) har intet offentliggjort kontrolresultat.
+          </>
+        ) : (
+          <>
+            Ingen af de <span data-figure="sum-total">{num(dist.total)}</span> enheder har et offentliggjort kontrolresultat.
+          </>
+        )}
       </p>
     );
   }
@@ -121,7 +129,7 @@ export function DistDetails({ dist, caption, wholesaleOnly = false }: { dist: Di
         // Round 2: "Resultatkode 2" next to code 4's full wording read as an unexplained gap. Same facts as /metode.
         <p className="text-small text-muted" data-testid="code-note">
           Resultatkode 2 og 3: for detailvirksomheder oplyser Fødevarestyrelsen ikke, hvilken af de tre smileys på findsmiley.dk koden
-          svarer til. Ordlyden står i kontrolrapporten (<Link href="/metode#betyder">om resultaterne</Link>).
+          svarer til. Ordlyden står i kontrolrapporten (<Link href="/metode#betyder">hvad resultaterne betyder</Link>).
         </p>
       )}
       <p className="text-small text-pretty text-muted">

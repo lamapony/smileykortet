@@ -19,6 +19,8 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
+  /** v2 r2: the section heading is the field's label ("Find et sted i 2200"), one element instead of an H2 plus a label. */
+  heading?: { id: string; text: string };
   /** Hint under the filter label (above the field). Postcode pages: two words narrow a long list. */
   filterHint?: React.ReactNode;
   /** Called once with the decoded units when the file has loaded. */
@@ -30,7 +32,7 @@ type Props = {
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", filterHint = <>Navn, vej eller begge: &ldquo;pizza jagtvej&rdquo;</>, onLoad, industryFilter = false }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", heading, filterHint = "Navn, vejnavn eller begge. Det du skriver, bliver i din browser.", onLoad, industryFilter = false }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -40,6 +42,15 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();
+  // Server HTML must read right without JavaScript (v2 r2: "Henter enheder ..." stayed forever and every control was
+  // disabled). Loading wording appears only once the script runs.
+  const [hydrated, setHydrated] = useState(false);
+  useEffect(() => setHydrated(true), []);
+  const listRef = useRef<HTMLUListElement>(null);
+  const inputRef = useRef<HTMLInputElement>(null);
+  // After "Vis 25 flere", focus moves to the first new row; after a successful "Prøv igen", back to the field (v2 r2).
+  const focusFrom = useRef<number | null>(null);
+  const retried = useRef(false);
 
   // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
   const gate = useRef(latestGate());
@@ -58,6 +69,10 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         list.sort(groupByPostcode ? (a, b) => a.postcode.localeCompare(b.postcode) || byName(a, b) : byName);
         setUnits(list);
         onLoadRef.current?.(list);
+        if (retried.current) {
+          retried.current = false;
+          inputRef.current?.focus();
+        }
       })
       .catch((err) => {
         if (isCurrent()) setError(failure(err));
@@ -82,7 +97,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     const byText = filterUnits(units, query);
     return industry ? byText.filter((u) => u.industry === industry) : byText;
   }, [units, query, industry]);
-  const narrowed = !!query || !!industry;
+  const narrowed = !!query.trim() || !!industry;
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
@@ -90,27 +105,43 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   }, [filtered]);
   const visible = (filtered ?? initial).slice(0, shown);
   const count = filtered ? filtered.length : total;
+  const noun = (n: number) => (n === 1 ? "1 enhed" : `${num(n)} enheder`);
+  useEffect(() => {
+    const i = focusFrom.current;
+    focusFrom.current = null;
+    if (i != null) listRef.current?.querySelectorAll<HTMLElement>(":scope > li.row")[i]?.querySelector<HTMLElement>("a, summary")?.focus();
+  }, [shown]);
+  const order = groupByPostcode ? "postnummer og navn" : "navn";
 
   return (
     <div className="grid gap-3">
       {/* Name filter and (on postcode pages) industry select side by side from 640px, fields bottom-aligned (only the name filter has a hint). */}
       <div className={industryFilter ? "grid gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] sm:items-end" : "grid"}>
         <div className="grid content-start gap-1">
-          <label htmlFor={inputId} className="text-body font-bold">
-            {filterLabel}
-          </label>
+          {heading ? (
+            <h2 id={heading.id} className="text-title font-bold">
+              <label htmlFor={inputId}>{heading.text}</label>
+            </h2>
+          ) : (
+            <label htmlFor={inputId} className="text-body font-bold">
+              {filterLabel}
+            </label>
+          )}
           {/* Hint above the field (GOV.UK), not a placeholder that disappears on typing. */}
           <p id={hintId} className="text-small text-muted">
             {filterHint}
           </p>
+          {/* Never disabled (v2 r2): what is typed before the file arrives is applied as soon as it has loaded. */}
           <input
             id={inputId}
+            ref={inputRef}
             className="field min-h-[44px] text-body"
             type="search"
             autoComplete="off"
             spellCheck={false}
             value={query}
-            disabled={!units}
+            // Off only when a newer data fetch replaced this page's snapshot: the box above says to reload (never mix rows).
+            disabled={error === "gone"}
             onChange={(e) => {
               setQuery(e.target.value);
               setShown(pageSize);
@@ -120,23 +151,20 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         </div>
         {industryFilter && (
           <div className="grid content-start gap-1">
+            {/* No hint since v2 r2 (the counts in the options explain themselves): on phones the matching row is 24px closer
+                to the field (T2). From 640px the two fields stay bottom-aligned. */}
             <label htmlFor={industryId} className="text-body font-bold">
               Branche
             </label>
-            {/* Its own hint (round 3), so both labels sit on one line beside each other. */}
-            <p id={`${industryId}-hint`} className="text-small text-muted">
-              Antal enheder står i parentes
-            </p>
             <select
               id={industryId}
               className="field min-h-[44px] text-body"
               value={industry}
-              disabled={!units}
               onChange={(e) => {
                 setIndustry(e.target.value);
                 setShown(pageSize);
               }}
-              aria-describedby={`${industryId}-hint ${statusId}`}
+              aria-describedby={statusId}
             >
               <option value="">Alle brancher{units ? ` (${num(units.length)})` : ""}</option>
               {industries.map(([name, n]) => (
@@ -148,34 +176,58 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           </div>
         )}
       </div>
-      <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
+      {/* Two lines reserved, so "der matcher" or a longer count never pushes the list down while typing (v2 r2: 20px). */}
+      <p id={statusId} className="min-h-10 text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
         {error
           ? ""
           : !units
-            ? "Henter enheder ..."
+            ? hydrated
+              ? "Henter enheder ..."
+              : `Viser ${num(Math.min(shown, total))} af ${noun(total)}, efter ${order}.`
             : narrowed && count === 0
-              ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${narrowed ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Det du skriver, bliver i din browser.`}
+              ? `Ingen enheder matcher${query.trim() ? ` “${query.trim()}”` : ""}${industry ? ` i branchen “${industry}”` : ""}.`
+              : `Viser ${num(Math.min(shown, count))} af ${noun(count)}${narrowed ? " der matcher" : ""}, efter ${order}.`}
       </p>
-      {error && <LoadError kind={error} what="Listen" onRetry={load} />}
+      <noscript>
+        <p className="text-small text-muted">Filteret og resten af listen kræver JavaScript. Uden JavaScript vises de første {num(Math.min(pageSize, total))}.</p>
+      </noscript>
+      {error && (
+        <LoadError
+          kind={error}
+          what="Listen"
+          text={`Filteret og resten af listen kunne ikke hentes. ${initial.length ? `De første ${num(initial.length)} af ${num(total)} står herunder. ` : ""}Tjek din forbindelse og prøv igen.`}
+          onRetry={() => {
+            retried.current = true;
+            load();
+          }}
+        />
+      )}
       {units && narrowed && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
-          {query ? <>Ingen enheder matcher &ldquo;{query}&rdquo;{industry ? <> i branchen &ldquo;{industry}&rdquo;</> : null}. </> : null}
           Prøv en kortere del af navnet eller vejnavnet{industry ? ", eller vælg alle brancher" : ""}.
         </p>
       )}
-      <ul className="border-t border-rule" data-testid="unit-list">
+      <ul className="border-t border-rule" data-testid="unit-list" ref={listRef}>
         {visible.map((u, i) => {
           const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
           return (
             <Fragment key={u.id} header={header ? `${u.postcode} ${u.city}` : null} count={groupCounts.get(u.postcode)}>
-              <UnitRow unit={u} showPostcode={showPostcode && !groupByPostcode} />
+              {/* Under a postcode group heading (h3) the unit name is one level lower (v2 r2: both were h3). */}
+              <UnitRow unit={u} showPostcode={showPostcode && !groupByPostcode} nameTag={groupByPostcode ? "h4" : "h3"} />
             </Fragment>
           );
         })}
       </ul>
-      {count > shown && (filtered || initial.length > 0) && (
-        <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
+      {/* Only once the file has loaded: before that (or without JavaScript) a pager would be a dead button. */}
+      {filtered && count > shown && (
+        <button
+          type="button"
+          className="btn justify-self-start"
+          onClick={() => {
+            focusFrom.current = shown;
+            setShown((s) => s + pageSize);
+          }}
+        >
           Vis {num(Math.min(pageSize, count - shown))} flere
           <span className="ml-1 font-normal">
             ({num(shown + 1)}&ndash;{num(Math.min(shown + pageSize, count))} af {num(count)})

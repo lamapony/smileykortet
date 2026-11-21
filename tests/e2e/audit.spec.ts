@@ -15,7 +15,7 @@ test("30 random units: rendered result, date and report link equal the committed
     const label = `${u.id} ${u.name} (${u.postcode})`;
     await page.goto(`/postnummer/${u.postcode}`);
     await expect(page.getByTestId("source").first(), label).toContainText("Data hentet");
-    const filter = page.getByLabel("Filtrer på navn eller adresse");
+    const filter = page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ });
     await expect(filter).toBeEnabled();
     await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
     const row = page.locator(`[data-unit-id="${u.id}"]`).last();

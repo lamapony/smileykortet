@@ -12,7 +12,7 @@ test("no request leaves the origin and the typed name never appears in a request
   await page.getByRole("button", { name: "Vis", exact: true }).click();
   await expect(page.getByTestId("unit").first()).toBeVisible();
   const before = requests.length;
-  await page.getByLabel("Filtrer på navn eller adresse").fill(SECRET);
+  await page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ }).fill(SECRET);
   await expect(page.getByTestId("empty")).toBeVisible();
   await page.waitForTimeout(500);
   const afterTyping = requests.slice(before);
@@ -22,7 +22,7 @@ test("no request leaves the origin and the typed name never appears in a request
     await page.waitForLoadState("networkidle");
   }
   await page.goto("/kantiner");
-  await page.getByLabel("Filtrer på navn, firma eller adresse").fill(SECRET);
+  await page.getByRole("searchbox", { name: "Find en kantine" }).fill(SECRET);
   await page.waitForTimeout(500);
 
   for (const r of requests) {

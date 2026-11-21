@@ -17,12 +17,15 @@ const pageOf = (nr: string) => `/postnummer/${nr}`;
  * is the static postcode page (distribution, recent remarks, every unit with a filter), not a second, thinner copy of
  * its list on the home page. Old `#postnummer=2200` links are sent on to the page.
  */
-export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains?: { cvr: string; label: string; units: number }[] }) {
+export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains?: { cvr: string; label: string; keys: string[]; units: number }[] }) {
   const router = useRouter();
   const [index, setIndex] = useState<Pc[] | null>(null);
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
   const [empty, setEmpty] = useState(false);
+  // A failed index load is shown only once the reader has typed or pressed "Vis" (v2 r2: focusing an empty field covered
+  // the quick picks, plain links that work without the index, with an error box).
+  const [submitted, setSubmitted] = useState(false);
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
@@ -51,36 +54,43 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // "8000 Aarhus" or "2200 København N": people type the postcode with the town; the four digits decide (v2 r2).
+  const term = /^\d{4}\b/.exec(q.trim())?.[0] ?? q.trim();
   const matches = useMemo(() => {
-    const s = q.trim();
+    const s = term;
     if (!index || !s) return [];
     if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s));
     const f = fold(s);
-    return index.filter((p) => fold(p[1]).startsWith(f));
-  }, [index, q]);
+    // A town: the postcodes with most units first (v2 r2: "Frederiksberg" opened 1800 with 28 units, not 2000; "København"
+    // opened 1001 with 4). A factual order, the same criterion as the quick picks.
+    return index.filter((p) => fold(p[1]).startsWith(f)).sort((a, b) => b[2] - a[2] || a[0].localeCompare(b[0]));
+  }, [index, term]);
   const suggestions = matches.slice(0, 8);
 
-  const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
+  const notFound = index && /^\d{4}$/.test(term) && !index.some((p) => p[0] === term);
   // A town (or partial number) that matches nothing: before round 1, pressing "Vis" did nothing at all.
-  const noMatch = index && q.trim() !== "" && !/^\d{4}$/.test(q.trim()) && suggestions.length === 0;
+  const noMatch = index && term !== "" && !/^\d{4}$/.test(term) && suggestions.length === 0;
 
-  // T3: a typed name that is a chain (CVR with 10+ units) goes straight to the chain page. Word-prefix match on the label.
+  // T3: a typed name that is a chain (CVR with 10+ units) goes straight to the chain page. The typed word must start one of
+  // the chain's own names (v2 r2: "pizza" matched the middle of an auto label, "Jagger, Pizza, Ritta", and Vis opened it).
   const chainHits = useMemo(() => {
     const f = fold(q);
     if (!noMatch || f.length < 3) return [];
-    return chains.filter((c) => (" " + fold(c.label)).includes(" " + f)).slice(0, 3);
+    return chains.filter((c) => c.keys.some((k) => fold(k).startsWith(f))).slice(0, 3);
   }, [chains, noMatch, q]);
   // One polite announcement for whatever the panel shows (the panel itself is not a live region: it mounts and unmounts).
+  const showIndexError = !!indexError && (submitted || q.trim() !== "");
   const announce = indexError
     ? ""
     : notFound
-      ? `Ingen fødevarevirksomheder med postnummer ${q.trim()}.`
+      ? `Ingen fødevarevirksomheder med postnummer ${term}.`
       : noMatch
         ? `Ingen postnumre eller byer begynder med ${q.trim()}.${chainHits.length ? ` ${chainHits.length === 1 ? "1 kæde" : `${chainHits.length} kæder`} matcher.` : ""}`
         : suggestions.length
           ? `${matches.length === 1 ? "1 postnummer" : `${num(matches.length)} postnumre`} matcher. Vis åbner ${suggestions[0][0]} ${suggestions[0][1]}.`
           : "";
-  const panel = !!(indexError || notFound || noMatch || suggestions.length > 0);
+  const panel = !!(showIndexError || empty || notFound || noMatch || suggestions.length > 0);
+  const units = (n: number) => (n === 1 ? "1 enhed" : `${num(n)} enheder`);
 
   return (
     // Form, suggestions and quick picks share one 40rem measure, so their edges line up.
@@ -96,8 +106,11 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
             document.getElementById("pc")?.focus();
             return;
           }
+          setSubmitted(true);
           loadIndex().then((d) => {
-            const hit = d?.find((p) => p[0] === q.trim()) ?? suggestions[0];
+            // Without the index a four-digit postcode still opens its static page (it exists, or the 404 page says why).
+            if (!d && /^\d{4}$/.test(term)) return router.push(pageOf(term));
+            const hit = d?.find((p) => p[0] === term) ?? suggestions[0];
             if (hit) router.push(pageOf(hit[0]));
             else if (chainHits[0]) router.push(`/kaede/${chainHits[0].cvr}`);
           });
@@ -132,11 +145,6 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
             Vis
           </button>
         </div>
-        {empty && (
-          <p id="pc-error" className="text-body font-bold text-[var(--r4)]" data-testid="pc-empty">
-            Skriv et postnummer eller begyndelsen af et bynavn først.
-          </p>
-        )}
         <p id="pc-hint" className="sr-only">
           Åbner siden for postnummeret med fordeling, seneste anmærkninger og alle enheder.
         </p>
@@ -152,11 +160,28 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
           panel over the quick picks instead of pushing them and the ways in down (the critic measured +265px at 375). */}
       <div className="relative">
         {panel && (
-          <div className="pc-panel" data-testid="pc-panel">
-          {indexError && <LoadError kind={indexError} what="Postnumrene" />}
+          <div
+            className="pc-panel"
+            data-testid="pc-panel"
+            onKeyDown={(e) => {
+              // Escape closes the panel from a suggestion link too, and puts the cursor back in the field.
+              if (e.key === "Escape") {
+                setQ("");
+                setEmpty(false);
+                document.getElementById("pc")?.focus();
+              }
+            }}
+          >
+          {/* The empty-"Vis" message opens here too (v2 r2: in the flow it pushed the quick picks down 56px). */}
+          {empty && (
+            <p id="pc-error" role="alert" className="text-body font-bold text-[var(--r4)]" data-testid="pc-empty">
+              Skriv et postnummer eller begyndelsen af et bynavn først.
+            </p>
+          )}
+          {showIndexError && indexError && <LoadError kind={indexError} what="Postnumrene" onRetry={() => void loadIndex()} />}
           {notFound && (
             <p className="text-body" data-testid="pc-notfound">
-              Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.
+              Der er ingen fødevarevirksomheder med postnummer {term} i datasættet.
             </p>
           )}
           {noMatch && (
@@ -172,7 +197,7 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
                       <li key={c.cvr} className="border-b border-rule">
                         <Link href={`/kaede/${c.cvr}`} prefetch={false} className="flex min-h-[48px] items-center justify-between gap-3 text-body no-underline">
                           <span className="font-bold underline">{c.label}</span>
-                          <span className="text-small whitespace-nowrap text-muted">{num(c.units)} enheder</span>
+                          <span className="text-small whitespace-nowrap text-muted">{units(c.units)}</span>
                         </Link>
                       </li>
                     ))}
@@ -193,8 +218,8 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
           {suggestions.length > 0 && (
             <p className="text-small text-muted" id="sugg-label" data-testid="pc-match">
               {matches.length === 1 ? "1 postnummer" : `${num(matches.length)} postnumre`}{" "}
-              {/^\d+$/.test(q.trim()) ? "begynder med" : "har et bynavn der begynder med"} &ldquo;{q.trim()}&rdquo;
-              {matches.length > suggestions.length ? `, her de første ${suggestions.length}` : ""}. &ldquo;Vis&rdquo; åbner {suggestions[0][0]}&nbsp;{suggestions[0][1]}.
+              {/^\d+$/.test(term) ? "begynder med" : "har et bynavn der begynder med"} &ldquo;{term}&rdquo;
+              {matches.length > suggestions.length ? (/^\d+$/.test(term) ? `, her de første ${suggestions.length}` : `, her de ${suggestions.length} med flest enheder`) : ""}. &ldquo;Vis&rdquo; åbner {suggestions[0][0]}&nbsp;{suggestions[0][1]}.
             </p>
           )}
           {suggestions.length > 0 && (
@@ -207,7 +232,7 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
                     <span className="underline">
                       <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
                     </span>
-                    <span className="text-small whitespace-nowrap text-muted">{num(p[2])} enheder</span>
+                    <span className="text-small whitespace-nowrap text-muted">{units(p[2])}</span>
                   </Link>
                 </li>
               ))}

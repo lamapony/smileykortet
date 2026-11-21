@@ -52,7 +52,7 @@ test("result pages show the country on the same basis in the header, with a sour
 test("/seneste: with an area chosen, the status line splits that area by code", async ({ page }) => {
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
-  await page.getByLabel("Postnummerområde").selectOption("8");
+  await page.getByLabel("Postnummerområde", { exact: true }).selectOption("8");
   await expect(page.getByTestId("feed-status")).toContainText(/\(kode \d: [\d.]+/);
 });
 

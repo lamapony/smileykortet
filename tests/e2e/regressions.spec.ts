@@ -31,7 +31,7 @@ test("retail codes 2 and 3 show the published number with the report note; whole
   for (const u of cases) {
     const retail23 = u.type === "Detail" && (u.r1 === 2 || u.r1 === 3);
     await page.goto(`/postnummer/${u.postcode}`);
-    const filter = page.getByLabel("Filtrer på navn eller adresse");
+    const filter = page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ });
     await expect(filter).toBeEnabled();
     await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
     const row = page.locator(`#alle [data-unit-id="${u.id}"]`);
@@ -81,7 +81,7 @@ test("a tab still open on an older snapshot fails explicitly for an uncached fil
   await expect(error).toContainText("Data er blevet opdateret, siden du åbnede siden");
   await expect(error.getByRole("button", { name: "Genindlæs siden" })).toBeVisible();
   // Only the page's own static first rows: nothing was loaded from any other snapshot, and the filter stays off.
-  await expect(result.getByLabel("Filtrer på navn eller adresse")).toBeDisabled();
+  await expect(result.getByRole("searchbox", { name: /^Find et sted i \d{4}/ })).toBeDisabled();
   expect(outside).toEqual([]);
 });
 
@@ -117,12 +117,12 @@ test("chain sort by name: first click A-Z as announced, second click Z-A", async
   const isSorted = (xs: string[], dir: 1 | -1) => xs.every((x, i) => i === 0 || dir * xs[i - 1].localeCompare(x, "da") <= 0);
 
   await button.click();
-  await expect(button).toContainText("stigende");
+  await expect(button).toHaveAccessibleName(/stigende/);
   const asc = await labels();
   expect(isSorted(asc, 1)).toBe(true);
 
   await button.click();
-  await expect(button).toContainText("faldende");
+  await expect(button).toHaveAccessibleName(/faldende/);
   const desc = await labels();
   expect(isSorted(desc, -1)).toBe(true);
   expect(desc[0]).toBe(asc.at(-1));

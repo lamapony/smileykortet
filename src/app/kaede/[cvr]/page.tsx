@@ -8,7 +8,7 @@ import { Answer, CompareNational } from "@/components/CompareNational";
 import { ShareRows } from "@/components/ShareRows";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
-import { chain, chainLabel, chains, unitsOfChain } from "@/lib/data";
+import { chain, chainLabel, chainLabelNames, chains, unitsOfChain } from "@/lib/data";
 import { num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
 import { PAGE_SIZE } from "@/lib/constants";
@@ -38,17 +38,19 @@ export default async function ChainPage({ params }: Params) {
     (a, b) => a.postcode.localeCompare(b.postcode) || a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id),
   );
   const dist = { total: c.units, rated: c.rated, none: c.none, counts: c.counts };
+  const named = chainLabelNames(c).length > 0;
   return (
     <Page>
       {/* v2 round 1: the result-page pattern (answer in the header, finder next, evidence column on the right from 1024px). */}
       <div className="result-grid">
         <header className="grid max-w-[44rem] content-start gap-3 [grid-area:head]">
           <p className="text-small text-muted">
-            <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
+            <Link href="/" className="tap">Forside</Link> / <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
           </p>
-          <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
+          <h1 className="h1">{chainLabel(c)}</h1>
           <p className="-mt-2 text-body text-muted">
-            CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.{" "}
+            {named ? `CVR ${c.cvr}: ` : null}
+            <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.{" "}
             <a href="#navn">Om overskriften</a>.
           </p>
           <Answer dist={dist} />
@@ -62,11 +64,8 @@ export default async function ChainPage({ params }: Params) {
           <SourceLine extra={`CVR ${c.cvr}`} short bare />
         </header>
 
-        <section aria-labelledby="enheder-titel" id="enheder" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
-          <h2 id="enheder-titel" className="text-title font-bold">
-            Alle enheder, efter postnummer
-          </h2>
-          <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode filterHint="Fx vejnavnet eller en del af navnet" />
+        <section aria-labelledby="enheder-titel" id="enheder" className="grid min-w-0 max-w-[40rem] scroll-mt-4 content-start gap-3 [grid-area:units]">
+          <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode heading={{ id: "enheder-titel", text: "Find en enhed" }} filterHint="Vejnavn, by eller en del af navnet. Det du skriver, bliver i din browser." />
           <SourceLine extra={`CVR ${c.cvr}`} short />
         </section>
 
@@ -104,8 +103,11 @@ export default async function ChainPage({ params }: Params) {
             <div id="navn" className="grid scroll-mt-4 gap-2">
               <h3 className="text-body font-bold">Om overskriften</h3>
               <p className="text-small text-muted">
-                Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
-                Datasættet har ikke et kædenavn, kun CVR-nummeret.
+                {named
+                  ? "Overskriften er de første ord, der går igen i enhedernes navne."
+                  : "Intet første ord går igen i mindst 30 % af enhedernes navne, så overskriften er CVR-nummeret."}{" "}
+                Hyppigste første ord: {c.names.map((n) => `${n.name} (${num(n.count)})`).join(", ")}. Datasættet har ikke et kædenavn, kun
+                CVR-nummeret, og ord som &ldquo;Børnehuset&rdquo; eller &ldquo;Kantine&rdquo; bruges ikke som navn.
               </p>
             </div>
             <SourceLine extra={`CVR ${c.cvr}`} />

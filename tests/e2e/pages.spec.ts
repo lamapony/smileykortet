@@ -34,7 +34,7 @@ test("canteen page: national distribution, areas and search within canteens", as
   await page.goto("/kantiner");
   await expect(page.locator('[data-figure="canteens"]')).toHaveText(manifest.rows.canteens.toLocaleString("da-DK"));
   await expect(page.getByTestId("area").first()).toContainText("Postnumre 1000–1999");
-  const input = page.getByLabel("Filtrer på navn, firma eller adresse");
+  const input = page.getByRole("searchbox", { name: "Find en kantine" });
   await expect(input).toBeEnabled();
   await input.fill("kantine");
   await expect(page.getByTestId("list-status")).toContainText("der matcher");
@@ -44,7 +44,7 @@ test("canteen page: national distribution, areas and search within canteens", as
 test("latest remarks: grouped by date, filter by postcode area", async ({ page }) => {
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
-  await page.getByLabel("Postnummerområde").selectOption("2");
+  await page.getByLabel("Postnummerområde", { exact: true }).selectOption("2");
   await expect(page.getByTestId("feed-status")).toContainText("postnumre 2000–2999");
   for (const t of (await page.getByTestId("recent-unit").locator(".meta").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
   for (const code of await page.locator('[data-figure="result"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-code"))))

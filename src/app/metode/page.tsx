@@ -22,7 +22,7 @@ export default function MethodPage() {
     <Page>
       <article className="grid max-w-[40rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
         <header className="grid gap-2">
-          <h1 className="text-display font-bold">Data og metode</h1>
+          <h1 className="h1">Data og metode</h1>
           <p className="text-lead text-muted">
             Smileykortet er et uafhængigt værktøj. Alle resultater kommer fra Fødevarestyrelsens åbne smileydata. Den officielle kilde er{" "}
             <a href={SOURCE.official} {...ext}>findsmiley.dk</a>.

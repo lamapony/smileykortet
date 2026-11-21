@@ -19,12 +19,13 @@ test("search postcode 2200, land on its page with results, date and official rep
   await expect(first.getByTestId("report-link")).toHaveAttribute("href", `https://findsmiley.dk/${id}`);
   await expect(first.getByTestId("report-link")).toContainText("Kontrolrapport på findsmiley.dk");
 
-  await page.getByLabel("Filtrer på navn eller adresse").fill("noerrebrogade");
+  await page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ }).fill("noerrebrogade");
   await expect(result.getByTestId("list-status")).toContainText("der matcher");
   for (const t of await rows.allTextContents()) expect(t.toLowerCase()).toContain("nørrebrogade");
 
-  await page.getByLabel("Filtrer på navn eller adresse").fill("zzqqxx");
-  await expect(result.getByTestId("empty")).toContainText("Ingen enheder matcher");
+  await page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ }).fill("zzqqxx");
+  await expect(result.getByTestId("list-status")).toContainText("Ingen enheder matcher");
+  await expect(result.getByTestId("empty")).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 
   // Back returns to the search (a real history entry, not a replaced hash).
@@ -61,6 +62,6 @@ test("an old hash with an unknown postcode stays on the search and says so", asy
 test("shows an error with retry when the postcode file cannot load", async ({ page }) => {
   await page.route(/\/data\/\d{14}\/pc\/2100\.json$/, (r) => r.fulfill({ status: 500, body: "" }));
   await page.goto("/postnummer/2100");
-  await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
+  await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });

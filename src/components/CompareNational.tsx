@@ -33,7 +33,7 @@ export function CountryLine() {
   return (
     <p className="text-body" data-testid="country-line">
       Hele landet til sammenligning: <b data-figure="dk-share1">{pct(share(m.rows.latestCounts[1], m.rows.withResult))}</b> af{" "}
-      <span data-figure="dk-rated">{num(m.rows.withResult)}</span>. <Link href="/metode#betyder">Hvad koderne betyder</Link>.
+      <span data-figure="dk-rated">{num(m.rows.withResult)}</span>. <Link href="/metode#betyder">Hvad resultaterne betyder</Link>.
     </p>
   );
 }

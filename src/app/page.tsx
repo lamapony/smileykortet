@@ -3,16 +3,18 @@ import { Page } from "@/components/Site";
 import { PostcodeSearch } from "@/components/PostcodeSearch";
 import { ChainPicker } from "@/components/ChainPicker";
 import { SourceLine } from "@/components/SourceLine";
-import { canteenSummary, chainLabel, chains, manifest, postcodes, recent } from "@/lib/data";
+import { canteenSummary, chainLabel, chainLabelNames, chains, manifest, postcodes, recent } from "@/lib/data";
 import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
 import { RECENT_DAYS } from "@/lib/constants";
 
 export default function Home() {
   const m = manifest();
+  // Named chains alphabetically, then the ones labelled by their CVR number (v2 r2 label rule), so "CVR ..." rows do not
+  // sit among the C's. `keys` are the names a typed word may match on home ("hedder sådan").
   const list = chains()
-    .map((c) => ({ cvr: c.cvr, label: chainLabel(c), units: c.units }))
-    .sort((a, b) => a.label.localeCompare(b.label, "da"));
+    .map((c) => ({ cvr: c.cvr, label: chainLabel(c), keys: chainLabelNames(c), units: c.units }))
+    .sort((a, b) => Number(!a.keys.length) - Number(!b.keys.length) || a.label.localeCompare(b.label, "da"));
   const largest = [...postcodes()]
     .sort((a, b) => b.units - a.units)
     .slice(0, 6)
@@ -24,7 +26,7 @@ export default function Home() {
       {/* v2 round 1, variant A ("tool first"): the search is the job, so it leads; the three views findsmiley.dk does not have
           follow as ways in with one live figure each; the national picture sits beside them as context. */}
       <div className="grid max-w-[44rem] gap-3">
-        <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Fødevarekontrol i dit postnummer</h1>
+        <h1 className="h1">Fødevarekontrol i dit postnummer</h1>
         <p className="text-lead text-muted">
           Seneste kontrolresultat, dato og link til den officielle rapport for alle <span data-figure="units">{num(m.rows.units)}</span>{" "}
           fødevarevirksomheder i Fødevarestyrelsens smileydata.

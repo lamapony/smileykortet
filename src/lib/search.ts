@@ -19,13 +19,14 @@ function loose(s: string): string {
   return s.replace(/aa/g, "a").replace(/ae/g, "a").replace(/oe/g, "o");
 }
 
-export type Searchable = { name: string; address: string };
+export type Searchable = { name: string; address: string; postcode?: string; city?: string };
 
 /** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
 export function matches(u: Searchable, query: string): boolean {
   const q = fold(query);
   if (!q) return true;
-  const hay = fold(`${u.name} ${u.address}`);
+  // Postcode and town too (v2 r2): rows show "Kettegård Alle 30, 2650 Hvidovre", and "2650" found nothing on /kantiner.
+  const hay = fold(`${u.name} ${u.address} ${u.postcode ?? ""} ${u.city ?? ""}`);
   const hayLoose = loose(hay);
   return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)));
 }

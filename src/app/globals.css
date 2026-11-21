@@ -17,6 +17,9 @@
   --r3: #8f3a0b; --r3-bg: #fde3cc;
   --r4: #981b1b; --r4-bg: #fbe5e5;
   --none: #55605e; --none-bg: #eceeed;
+  --shadow: rgb(22 32 31 / 0.14);
+  --field-off: #8a9592;
+  color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -33,6 +36,8 @@
     --r3: #f5a36f; --r3-bg: #301c12;
     --r4: #ff9b9b; --r4-bg: #341515;
     --none: #a3b0ad; --none-bg: #1c2322;
+    --shadow: rgb(0 0 0 / 0.5);
+    --field-off: #5d6b68;
   }
 }
 
@@ -68,19 +73,27 @@
   a:hover { text-decoration-thickness: 2px; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   h1, h2, h3 { text-wrap: balance; }
+  /* v2 r2: at 200 % text a long Danish word ("fødevarevirksomheder") made every page scroll sideways. Break a word only
+     when it cannot fit on a line of its own; at normal size nothing changes. */
+  h1, h2, h3, h4, p, li, dd, dt, th, td, label, summary { overflow-wrap: break-word; }
   /* Running text: capped at 60ch (Public Sans digits are wide: about 75 rendered characters) and no one-word last lines. */
   p { max-width: 60ch; text-wrap: pretty; }
   dd, li { text-wrap: pretty; }
 }
 
 @layer components {
+  /* One H1 size per width on every page (v2 r2: 40px on four pages, 32px on the other four at 1440). */
+  .h1 { font-size: var(--text-display); line-height: var(--text-display--line-height); font-weight: 700; }
+  @media (min-width: 1024px) { .h1 { font-size: 2.5rem; line-height: 2.875rem; } }
   .field {
     /* 2px ink border (round 2, GOV.UK input rule): a field must not look like the 1px outlined result block below it. */
     width: 100%; min-height: 52px; border: 2px solid var(--ink); border-radius: 10px; background: var(--surface);
     padding: 0 16px; font-size: 1.125rem; color: var(--ink);
   }
   .field::placeholder { color: var(--muted); opacity: 1; }
-  .field:disabled { border-color: var(--rule); }
+  .field:disabled { border-color: var(--field-off); }
+  .field[aria-invalid="true"] { border-color: var(--r4); }
+  .field::-webkit-search-cancel-button { filter: grayscale(1); }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px;
     border: 1px solid var(--accent); border-radius: 10px; color: var(--accent); background: var(--surface); font-weight: 700;
@@ -89,6 +102,12 @@
   /* Pressed (sort) is a selected state, not a filled primary button like "Vis" (round 3): pale accent fill and a 2px edge
      drawn with an inset shadow, so the button keeps its size when it toggles. */
   .btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--accent); }
+  /* Hover (v2 r2: no button changed on hover). Outline buttons take the pale accent; filled submits darken a step. */
+  @media (hover: hover) {
+    .btn:hover { background: var(--accent-soft); }
+    .btn.bg-accent:hover { background: color-mix(in srgb, var(--accent) 82%, var(--ink)); }
+    .more > summary:hover > span { text-decoration: underline; }
+  }
   .tap { display: inline-flex; align-items: center; min-height: 44px; }
   /* Sort toggles as one segmented control (round 3): ink text, joined edges, so they do not read as action buttons. */
   .seg { display: inline-flex; }
@@ -98,6 +117,9 @@
   .seg > .btn:last-child { border-radius: 0 10px 10px 0; }
   .seg > .btn[aria-pressed="true"] { position: relative; border-color: var(--accent); font-weight: 700; }
   .seg > .btn:focus-visible { position: relative; z-index: 1; }
+  /* The pressed label turns bold: reserve its bold width so the control never changes size (v2 r2: 1-2px shift). */
+  .seg > .btn { flex-direction: column; }
+  .seg > .btn::after { content: attr(data-label); font-weight: 700; height: 0; overflow: hidden; visibility: hidden; }
   /* Header nav: ink, no underline; the current section gets a 2px ink underline (aria-current="page"). */
   .nav-link { text-decoration: none; }
   .nav-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
@@ -115,7 +137,9 @@
   /* Home search panel (v2 round 1): opens over the quick picks while typing, so nothing below the field moves. The shadow is
      functional (it separates a layer that covers content), not ornament. */
   .pc-panel { position: absolute; inset-inline: 0; top: 0; z-index: 5; display: grid; gap: 8px; padding: 12px 16px 8px;
-    background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; box-shadow: 0 8px 24px rgb(22 32 31 / 0.14); }
+    background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; box-shadow: 0 8px 24px var(--shadow); }
+  /* An error box inside the panel loses its own border (a box in a box). */
+  .pc-panel [data-testid="load-error"] { border: 0; padding: 0; background: transparent; }
   .pc-panel > ul > li:last-child { border-bottom: 0; }
   @media (forced-colors: active) { .pc-panel { border-color: CanvasText; } }
 }
@@ -137,20 +161,21 @@
   .row > .block-area { grid-area: block; }
   /* -4px: the 44px tap targets centre their text, which would leave a visible gap above the links. */
   .row > .actions { grid-area: actions; display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 16px; margin-top: -4px; }
-  .row > .actions > .rl { white-space: nowrap; }
   .row > .actions > .earlier { display: none; flex-basis: 100%; padding-bottom: 8px; }
   .row > .actions > .more[open] ~ .earlier { display: grid; gap: 4px; }
   /* Earlier results keep the glyph next to the official text, like the current result (colour is never the only signal). */
   .earlier > li { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 8px; align-items: start; }
   .earlier > li > span:first-child { padding-top: 2px; }
   .more > summary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; list-style: none;
-    font-size: var(--text-small); color: var(--accent); }
+    font-size: var(--text-small); line-height: var(--text-small--line-height); color: var(--accent); }
+  /* Rows sit under sticky group headings (chain pages, /seneste): keep a focused link clear of them (v2 r2: 44 of 44px hidden). */
+  .row :is(a, summary) { scroll-margin-top: 56px; }
   .more > summary::-webkit-details-marker { display: none; }
   .more > summary::before { content: ""; flex: none; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0;
     transform: rotate(-45deg); transform-origin: center; transition: transform 120ms ease-out; }
   .more[open] > summary::before { transform: translateY(-2px) rotate(45deg); }
   @media (prefers-reduced-motion: reduce) { .more > summary::before { transition: none; } }
-  .row h3 { font-weight: 700; overflow-wrap: anywhere; }
+  .row :is(h3, h4) { font-weight: 700; overflow-wrap: anywhere; }
   .meta { font-size: var(--text-small); line-height: var(--text-small--line-height); color: var(--muted); overflow-wrap: anywhere; }
   /* Result block: an outlined field, like a box on an inspection form (border in the result tone at reduced alpha). */
   .rb { display: flex; align-items: flex-start; gap: 12px; border-radius: 6px; padding: 8px 12px;
@@ -165,7 +190,8 @@
   /* "No result" keeps its pale grey fill but only a hairline edge (round 3): a darker grey border read as a disabled button. */
   .rb.t-none { border-color: var(--rule); }
   .rb b { font-weight: 700; }
-  .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
+  .rl { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; font-size: var(--text-small);
+    line-height: var(--text-small--line-height); }
 }
 @layer components {
   /* Chain row: name and share on one line (share right-aligned, tabular), a slim bar, then CVR and counts. */
@@ -181,7 +207,7 @@
   .grp { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
     padding: 12px 0 8px; background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-body);
     line-height: var(--text-body--line-height); font-weight: 700; color: var(--muted); }
-  .grp > :last-child:not(:first-child) { font-size: var(--text-small); }
+  .grp > :last-child:not(:first-child) { font-size: var(--text-small); line-height: var(--text-small--line-height); }
   /* Group label in ink, its count muted: day headings on /seneste and postcode headings on chain pages look the same. */
   .grp > :first-child { color: var(--ink); }
   .num { font-variant-numeric: tabular-nums; }
@@ -196,35 +222,23 @@
   }
   .more-list > summary { list-style: none; width: fit-content; margin-top: 12px; }
   .more-list > summary::-webkit-details-marker { display: none; }
-  .more-list[open] > summary { display: none; }
+  /* The toggle stays in place when open (v2 r2: hiding it dropped keyboard focus to the top of the page); its label flips. */
+  .more-list:not([open]) .if-open, .more-list[open] .if-closed { display: none; }
   /* Source line under a block: hairline above, capped at the 40rem measure. Right after a hairlined list or table the list's
      last rule already separates it, so no second rule (two hairlines 30px apart read as a glitch). */
   .src { max-width: 40rem; margin-top: 16px; border-top: 1px solid var(--rule); padding-top: 12px; }
   :is(ul, ol, table) + .src, div:has(> :is(ul, ol):last-child) + .src { margin-top: 0; border-top: 0; padding-top: 0; }
 }
 @layer components {
-  /* Postcode page (round 2): phones read distribution, all units, then recent remarks; from 1024px the distribution and the
-     remarks share the left column and the unit list starts at the top on the right. */
-  .pc-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "recent"; max-width: 40rem; }
-  @media (min-width: 1024px) {
-    .pc-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
-      grid-template-areas: "dist units" "recent units"; }
-  }
   /* Result pages (v2 round 1, variant A "finder first"): header with the answer, then the finder (list); from 1024px the
      evidence column runs down the right from the top. DOM order = phone order: head, units, side. */
-  .result-grid { display: grid; row-gap: 24px; grid-template-areas: "head" "units" "side"; max-width: 40rem; }
+  .result-grid { display: grid; row-gap: 24px; grid-template-columns: minmax(0, 1fr); grid-template-areas: "head" "units" "side";
+    max-width: 40rem; }
   .result-grid > .rg-side { margin-top: 16px; }
   @media (min-width: 1024px) {
     .result-grid { max-width: none; grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: auto 1fr; column-gap: 40px;
       grid-template-areas: "head side" "units side"; }
     .result-grid > .rg-side { margin-top: 0; border-left: 1px solid var(--rule); padding-left: 32px; }
-  }
-  /* Chain page and, since round 3, /kantiner: phones read distribution, units, then the breakdown (industries or areas);
-     desktop puts the summary column on the left. */
-  .chain-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "ind"; max-width: 40rem; }
-  @media (min-width: 1024px) {
-    .chain-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
-      grid-template-areas: "dist units" "ind units"; }
   }
 }
 

@@ -69,7 +69,7 @@ test("header marks the current section; a chain page belongs to Kæder", async (
 
 test("latest remarks: area select shows counts and the empty and status lines agree", async ({ page }) => {
   await page.goto("/seneste");
-  const select = page.getByLabel("Postnummerområde");
+  const select = page.getByLabel("Postnummerområde", { exact: true });
   await expect(select.locator("option").first()).toHaveText(/^Hele landet \(\d/);
   await select.selectOption("8");
   const n = Number((await select.locator("option:checked").textContent())!.match(/\(([\d.]+)\)/)![1].replace(/\./g, ""));
