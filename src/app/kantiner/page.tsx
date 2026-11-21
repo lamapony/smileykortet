@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
-import { DistBar, Distribution } from "@/components/Distribution";
+import { Distribution } from "@/components/Distribution";
+import { ShareRows } from "@/components/ShareRows";
 import { UnitList } from "@/components/UnitList";
 import { allUnits, canteenSummary } from "@/lib/data";
-import { share } from "@/lib/smiley-core.mjs";
-import { num, pct } from "@/lib/format";
+import { num } from "@/lib/format";
 import { areaLabel } from "@/lib/areas";
 import { PAGE_SIZE } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
@@ -36,13 +36,18 @@ export default function CanteensPage() {
             Datasættet har ingen branchekode for kantiner, så vi bruger navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos
             ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
           </p>
+          <p>
+            <a href="#soeg-kantine" className="tap font-bold">
+              Find en kantine blandt de {num(s.national.total)}
+            </a>
+          </p>
         </header>
 
         <section aria-labelledby="landet" className="grid max-w-[40rem] gap-3">
           <h2 id="landet" className="text-title font-bold">
             Hele landet
           </h2>
-          <Distribution dist={s.national} caption="Kantiner, efter seneste offentliggjorte resultat" />
+          <Distribution dist={s.national} caption="Kantiner, efter seneste offentliggjorte resultat" summary="lead" collapse />
           <SourceLine extra="enheder med kantine i navnet" />
         </section>
 
@@ -50,28 +55,17 @@ export default function CanteensPage() {
           <h2 id="omraader" className="text-title font-bold">
             Efter postnummerområde
           </h2>
-          <ul className="border-t border-rule">
-            {s.byArea.map((a) => {
-              const anm = a.counts[2] + a.counts[3] + a.counts[4];
-              return (
-                <li key={a.area} className="grid gap-1 border-b border-rule py-3" data-testid="area">
-                  <h3 className="text-body font-bold">{areaLabel(a.area)}</h3>
-                  {a.rated ? <DistBar dist={{ total: a.rated, none: 0, counts: a.counts }} height={4} /> : null}
-                  <p className="text-small text-muted">
-                    <span data-figure="units">{num(a.total)}</span> kantiner. Ingen anmærkninger:{" "}
-                    <span className="font-bold text-ink" data-figure="share1">
-                      {pct(share(a.counts[1], a.rated)) ?? "ikke beregnet"}
-                    </span>{" "}
-                    af {num(a.rated)} med resultat. Med anmærkning: {num(anm)}.{a.none ? ` Uden resultat: ${num(a.none)}.` : ""}
-                  </p>
-                </li>
-              );
-            })}
-          </ul>
+          <ShareRows
+            rows={s.byArea.map((a) => ({ key: a.area, label: areaLabel(a.area), total: a.total, rated: a.rated, none: a.none, counts: a.counts }))}
+            what={["kantine", "kantiner"]}
+            caption="Postnummerområde = første ciffer i postnummeret. Andelen er af kantinerne med et offentliggjort resultat (n)."
+            legend="Område"
+            testId="area"
+          />
           <SourceLine extra="enheder med kantine i navnet" short />
         </section>
 
-        <section aria-labelledby="soeg" className="grid gap-3">
+        <section aria-labelledby="soeg" id="soeg-kantine" className="grid scroll-mt-4 gap-3">
           <h2 id="soeg" className="text-title font-bold">
             Find en kantine
           </h2>

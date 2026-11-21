@@ -21,6 +21,13 @@ export function longDate(iso: string): string {
   return `${d}. ${MONTHS[m - 1]} ${y}`;
 }
 
+const WEEKDAYS = ["Søndag", "Mandag", "Tirsdag", "Onsdag", "Torsdag", "Fredag", "Lørdag"];
+/** "2026-11-18" -> "Onsdag 18.11.2026" (day headings: the weekday helps scanning, the date keeps the 18.11.2026 format). */
+export function dayHeading(iso: string): string {
+  const [y, m, d] = iso.slice(0, 10).split("-").map(Number);
+  return `${WEEKDAYS[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]} ${date(iso)}`;
+}
+
 /** ISO instant -> "18.11.2026 kl. 14.17" in Copenhagen time. */
 export function dateTime(instant: string | Date): string {
   const d = typeof instant === "string" ? new Date(instant) : instant;

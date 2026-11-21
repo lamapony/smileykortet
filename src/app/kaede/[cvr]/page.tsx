@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { Distribution } from "@/components/Distribution";
-import { IndustryTable } from "@/components/IndustryTable";
+import { ShareRows } from "@/components/ShareRows";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { chain, chainLabel, chains, unitsOfChain } from "@/lib/data";
@@ -62,7 +62,7 @@ export default async function ChainPage({ params }: Params) {
             <h2 id="fordeling" className="text-title font-bold">
               Seneste kontrolresultat
             </h2>
-            <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} />
+            <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} summary="lead" collapse />
             <SourceLine extra={`CVR ${c.cvr}`} />
           </section>
 
@@ -71,7 +71,13 @@ export default async function ChainPage({ params }: Params) {
               <h2 id="brancher" className="text-title font-bold">
                 Efter branche
               </h2>
-              <IndustryTable rows={c.industries} caption={`${num(c.industries.length)} brancher under CVR ${c.cvr}`} />
+              <ShareRows
+                rows={c.industries.map((r) => ({ key: r.industry, label: r.industry, total: r.units, rated: r.rated, none: r.none, counts: r.counts }))}
+                what={["enhed", "enheder"]}
+                caption={`${num(c.industries.length)} brancher under CVR ${c.cvr}. Andelen er af enhederne med et offentliggjort resultat (n).`}
+                legend="Branche"
+                testId="industry"
+              />
               <SourceLine extra={`CVR ${c.cvr}`} short />
             </section>
           )}

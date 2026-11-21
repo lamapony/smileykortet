@@ -48,6 +48,7 @@ export default function Home() {
               dist={{ total: m.rows.units, rated: m.rows.withResult, none: m.rows.withoutResult, counts: m.rows.latestCounts }}
               caption="Alle enheder, efter seneste offentliggjorte resultat"
               summary="body"
+              collapse
             />
             <SourceLine short />
           </section>

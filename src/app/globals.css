@@ -83,7 +83,9 @@
     border: 1px solid var(--accent); border-radius: 10px; color: var(--accent); background: var(--surface); font-weight: 700;
     text-decoration: none; cursor: pointer;
   }
-  .btn[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+  /* Pressed (sort) is a selected state, not a filled primary button like "Vis" (round 3): pale accent fill and a 2px edge
+     drawn with an inset shadow, so the button keeps its size when it toggles. */
+  .btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--accent); }
   .tap { display: inline-flex; align-items: center; min-height: 44px; }
   /* Header nav: ink, no underline; the current section gets a 2px ink underline (aria-current="page"). */
   .nav-link { text-decoration: none; }
@@ -140,6 +142,8 @@
   .rb-date { white-space: nowrap; }
   /* Result 1 (about 98 % of rows): transparent with a hairline outline (round 2), so codes 2-4 stand out by contrast. */
   .rb.t-r1 { background: transparent; border-color: var(--rule); }
+  /* "No result" keeps its pale grey fill but only a hairline edge (round 3): a darker grey border read as a disabled button. */
+  .rb.t-none { border-color: var(--rule); }
   .rb b { font-weight: 700; }
   .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
 }
@@ -156,6 +160,8 @@
   .grp { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; gap: 12px; padding: 10px 0 6px;
     background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-small); line-height: var(--text-small--line-height);
     font-weight: 700; color: var(--muted); }
+  /* Group label in ink, its count muted: day headings on /seneste and postcode headings on chain pages look the same. */
+  .grp > :first-child { color: var(--ink); }
   .num { font-variant-numeric: tabular-nums; }
   /* Distribution table behind a toggle below 1024px (postcode page); always open from 1024px where the browser can style
      the details content. Older browsers keep the toggle at every width (nothing is lost, it just needs a tap). */

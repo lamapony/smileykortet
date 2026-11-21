@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { loadJson } from "@/lib/client-data";
-import { longDate, num } from "@/lib/format";
+import { dayHeading, longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
 import { PAGE_SIZE } from "@/lib/constants";
@@ -64,7 +64,7 @@ export function RecentFeed() {
             const n = countIn(a);
             return (
               <option key={a} value={a}>
-                {a}000-{a}999{n != null ? ` (${num(n)})` : ""}
+                {a}000&ndash;{a}999{n != null ? ` (${num(n)})` : ""}
               </option>
             );
           })}
@@ -87,8 +87,9 @@ export function RecentFeed() {
       )}
       {groups.map((g) => (
         <div key={g.day} role="group" aria-label={longDate(g.day)} className="grid">
-          <h2 className="grp text-body">
-            <span className="text-ink">{longDate(g.day)}</span>
+          {/* Same group heading as the postcode groups on chain pages (round 3); the long date stays the group's accessible name. */}
+          <h2 className="grp">
+            <span>{dayHeading(g.day)}</span>
             <span className="font-normal">{dayCount(g.day)}</span>
           </h2>
           <ul>
@@ -115,6 +116,9 @@ export function RecentFeed() {
       {rows.length > shown && (
         <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + STEP)}>
           Vis {num(Math.min(STEP, rows.length - shown))} flere
+          <span className="ml-1 font-normal">
+            ({num(shown + 1)}&ndash;{num(Math.min(shown + STEP, rows.length))} af {num(rows.length)})
+          </span>
         </button>
       )}
     </div>
