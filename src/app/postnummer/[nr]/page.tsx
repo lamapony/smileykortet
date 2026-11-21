@@ -46,14 +46,18 @@ export default async function PostcodePage({ params }: Params) {
   const first = [...units].sort(byName).slice(0, PAGE_SIZE);
   const dist = postcodeDist(p);
   const remarks = dist.counts[2] + dist.counts[3] + dist.counts[4];
-  const recentText =
+  // v2 r2: when there is nothing recent the line says so in place (it used to jump to a section that only said "Ingen").
+  // Below 1024px a link that says it leads to the names; from 1024px the names are on screen, so plain text.
+  const recentPlain =
     remarks === 0
-      ? `Anmærkninger de seneste ${RECENT_DAYS} dage`
+      ? `Ingen anmærkninger de seneste ${RECENT_DAYS} dage`
       : remarks === 1
         ? recent.length
           ? `Anmærkningen er fra de seneste ${RECENT_DAYS} dage`
           : `Anmærkningen er ældre end ${RECENT_DAYS} dage`
         : `${recent.length ? num(recent.length) : "Ingen"} af de ${num(remarks)} med anmærkning fik den de seneste ${RECENT_DAYS} dage`;
+  const recentLink =
+    remarks === 1 ? `Se anmærkningen fra de seneste ${RECENT_DAYS} dage` : `Se de ${num(recent.length)} af de ${num(remarks)} med anmærkning de seneste ${RECENT_DAYS} dage`;
   return (
     <Page>
       {/* v2 round 1, variant A ("finder first"): the answer sits in the header, the finder comes right after it, and the
@@ -79,10 +83,16 @@ export default async function PostcodePage({ params }: Params) {
         {/* A jump link below 1024px; from 1024px the recent remarks already start at the top of the right column, so the
             same sentence is plain text there (v2 r2: a link that scrolled nowhere). */}
         <p className="-mt-2 text-body">
-          <a href="#seneste" className="tap lg:hidden" data-testid="recent-jump">
-            {recentText}
-          </a>
-          <span className="hidden lg:inline">{recentText}.</span>
+          {recent.length ? (
+            <>
+              <a href="#seneste" className="tap lg:hidden" data-testid="recent-jump">
+                {recentLink}
+              </a>
+              <span className="hidden lg:inline">{recentPlain}.</span>
+            </>
+          ) : (
+            <span data-testid="recent-jump">{recentPlain}.</span>
+          )}
         </p>
         <SourceLine extra={`postnummer ${p.postcode}`} short bare />
       </header>

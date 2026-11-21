@@ -119,7 +119,8 @@ export function ChainTable({ rows, national }: { rows: ChainRow[]; national: Nat
                 if (sort === s.key) setDesc(!desc);
                 else {
                   setSort(s.key);
-                  setDesc(s.key !== "name");
+                  // First press: most units first, lowest share first (T5: the journalist's question, one press), A-Z.
+                  setDesc(s.key === "units");
                 }
                 if (paged) setShown(PAGE_SIZE);
               }}

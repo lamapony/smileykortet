@@ -117,7 +117,6 @@ test("/kaeder: the country row sits above the list; sorting by share puts chains
   await page.goto("/kaeder");
   await expect(page.getByTestId("chain-national")).toContainText("Hele landet");
   await page.getByRole("button", { name: /^Andel/ }).click();
-  await page.getByRole("button", { name: /^Andel/ }).click();
   await expect(page.getByTestId("chain-status")).toContainText("laveste andel");
   const rated = new Map(chains.map((c) => [c.cvr, c.rated]));
   const order = await page.locator("[data-cvr]").evaluateAll((els) => els.map((e) => e.getAttribute("data-cvr")!));
@@ -143,4 +142,16 @@ test("every H1 has the same size at 1440", async ({ browser }) => {
   }
   expect([...sizes]).toEqual(["40px"]);
   await page.close();
+});
+
+test("postcode page without recent remarks says so in the header, not via a jump", async ({ page }) => {
+  await page.goto("/postnummer/2200");
+  await expect(page.getByTestId("recent-jump")).toHaveAttribute("href", "#seneste");
+  const quiet = postcodes.find((p) => p.units >= 5 && p.postcode === "1050") ?? postcodes[0];
+  await page.goto(`/postnummer/${quiet.postcode}`);
+  const line = page.getByTestId("recent-jump");
+  if ((await page.getByTestId("no-recent").count()) > 0) {
+    await expect(line).not.toHaveAttribute("href", /.*/);
+    await expect(line).toContainText(/^Ingen/);
+  }
 });

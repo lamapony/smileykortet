@@ -94,17 +94,23 @@ export default function MethodPage() {
 
         <section aria-labelledby="betyder">
           <h2 id="betyder">Hvad resultaterne betyder</h2>
+          {/* v2 r2: links land here from "Resultatkode 2" rows; the first screen used to open with the wholesale list. */}
+          <p>
+            Kort sagt: kode 1 er ingen anmærkninger, kode 2 til 4 er en anmærkning, og kode 4 er den strengeste. Står der
+            &ldquo;Resultatkode 2&rdquo; eller &ldquo;Resultatkode 3&rdquo; ved en butik, restaurant eller kantine, står ordlyden i
+            kontrolrapporten (<a href="#detail">detailvirksomheder</a>).
+          </p>
           <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet (den nummererede liste for engrosvirksomheder):</p>
           <ul className="grid gap-2">
             {codes.map((c) => (
-              <li key={c} className={`rb t-r${c} text-body`}>
+              <li key={c} className={`rb t-r${c}`}>
                 <ResultGlyph code={c} />
                 <span>
                   <b>{c}:</b> {RESULT_TEXT[c]}
                 </span>
               </li>
             ))}
-            <li className="rb t-none text-body">
+            <li className="rb t-none">
               <ResultGlyph code={null} />
               <span>
                 Intet kontrolresultat offentliggjort: enheden er registreret, men har ifølge findsmiley.dk &ldquo;enten endnu ikke fået kontrol,
@@ -112,7 +118,7 @@ export default function MethodPage() {
               </span>
             </li>
           </ul>
-          <p>
+          <p id="detail" className="scroll-mt-4">
             For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys, men datasættet bruger stadig kode 1
             til 4. Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Derfor:
           </p>

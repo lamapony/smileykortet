@@ -66,8 +66,7 @@ test("home: an empty Vis says what is missing", async ({ page }) => {
 test("/kaeder: lowest share first starts with a chain that has a share", async ({ page }) => {
   await page.goto("/kaeder");
   const andel = page.getByRole("button", { name: /^Andel/ });
-  await andel.click();
-  await andel.click();
+  await andel.click(); // v2 r2: one press gives lowest share first
   await expect(page.getByTestId("chain-status")).toContainText("laveste andel");
   await expect(page.locator('[data-cvr] [data-figure="share1"]').first()).not.toHaveText("Ikke beregnet");
 });

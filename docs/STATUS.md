@@ -1,6 +1,6 @@
 # Smileykortet: status
 
-_Last updated: 2026-11-21 (v2 round 1)_
+_Last updated: 2026-11-21 (v2 round 2)_
 
 ## Live verification log (2026-11-18, Europe/Copenhagen)
 
@@ -129,6 +129,14 @@ variants walked against the tasks; "finder first" won 19 to 15. One result-page 
 pages (answer and country line in the header, finder next, evidence column); home tool first with "Andre indgange"; no
 layout shift while typing; typed chain names route to the chain. Task scores 14 -> 19 of 24 at 375, 17 -> 22 at 1440.
 Nothing dropped (INVENTORY.md, v2 round 1 section). Unit tests 68, e2e 72. Lighthouse `/` 0.99 / 1 / 1, CLS 0.
+
+## Redesign v2 round 2 (2026-11-21)
+
+Review and fix round: five read-only checkers, one fix pass, polish pipeline. Chain labels no longer borrow third-party
+names (CVR number when no name covers 30 % of the units). No sideways scroll at 200 % text. Every list works without
+JavaScript for its first 25 rows. Focus is kept after paging and toggles. `/seneste` uses the result-page pattern and keeps
+the area in the address. `/kaeder` has a "Hele landet" reference row. Task scores 20/23 of 24 (375/1440). Unit tests 68,
+e2e 87. Lighthouse `/` 0.99 / 1 / 1, CLS 0. Details in docs/redesign/ROUNDS.md.
 
 ## Known limits
 
