@@ -47,7 +47,7 @@ export default function Home() {
             <Distribution
               dist={{ total: m.rows.units, rated: m.rows.withResult, none: m.rows.withoutResult, counts: m.rows.latestCounts }}
               caption="Alle enheder, efter seneste offentliggjorte resultat"
-              summary
+              summary="body"
             />
             <SourceLine short />
           </section>

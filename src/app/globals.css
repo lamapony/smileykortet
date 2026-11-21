@@ -138,7 +138,8 @@
   .rb-text { display: flex; flex-wrap: wrap; column-gap: 12px; min-width: 0; }
   .rb-note { flex-basis: 100%; }
   .rb-date { white-space: nowrap; }
-  .rb.t-r1 { background: transparent; }
+  /* Result 1 (about 98 % of rows): transparent with a hairline outline (round 2), so codes 2-4 stand out by contrast. */
+  .rb.t-r1 { background: transparent; border-color: var(--rule); }
   .rb b { font-weight: 700; }
   .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
 }
@@ -156,6 +157,15 @@
     background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-small); line-height: var(--text-small--line-height);
     font-weight: 700; color: var(--muted); }
   .num { font-variant-numeric: tabular-nums; }
+  /* Distribution table behind a toggle below 1024px (postcode page); always open from 1024px where the browser can style
+     the details content. Older browsers keep the toggle at every width (nothing is lost, it just needs a tap). */
+  .dist-more > summary { margin-top: -8px; }
+  @supports selector(::details-content) {
+    @media (min-width: 1024px) {
+      .dist-more > summary { display: none; }
+      .dist-more::details-content { content-visibility: visible; display: contents; }
+    }
+  }
   .more-list > summary { list-style: none; width: fit-content; margin-top: 12px; }
   .more-list > summary::-webkit-details-marker { display: none; }
   .more-list[open] > summary { display: none; }

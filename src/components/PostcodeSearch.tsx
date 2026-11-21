@@ -120,9 +120,8 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         // Same slot as the quick-pick label, so nothing below the field jumps by more than the list itself.
         <p className="text-small text-muted" id="sugg-label" data-testid="pc-match">
           {matches.length === 1 ? "1 postnummer" : `${num(matches.length)} postnumre`}{" "}
-          {/^\d+$/.test(q.trim()) ? "begynder med" : "hører til en by der begynder med"} &ldquo;{q.trim()}&rdquo;
-          {matches.length > suggestions.length ? `, her de første ${suggestions.length}` : ""}. &ldquo;Vis&rdquo; åbner {suggestions[0][0]}{" "}
-          {suggestions[0][1]}.
+          {/^\d+$/.test(q.trim()) ? "begynder med" : "har et bynavn der begynder med"} &ldquo;{q.trim()}&rdquo;
+          {matches.length > suggestions.length ? `, her de første ${suggestions.length}` : ""}. &ldquo;Vis&rdquo; åbner {suggestions[0][0]}&nbsp;{suggestions[0][1]}.
         </p>
       )}
       {suggestions.length > 0 && (
@@ -131,8 +130,9 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           {suggestions.map((p) => (
             <li key={p[0]} className="border-b border-rule">
               <Link href={pageOf(p[0])} prefetch={false} className="flex min-h-[48px] items-center justify-between gap-3 text-body no-underline">
-                <span>
-                  <span className="font-bold">{p[0]}</span> <span className="underline">{p[1]}</span>
+                {/* The postcode and town are the link text, underlined as one phrase; the count is muted beside it. */}
+                <span className="underline">
+                  <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
                 </span>
                 <span className="text-small whitespace-nowrap text-muted">{num(p[2])} enheder</span>
               </Link>

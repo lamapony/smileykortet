@@ -46,8 +46,8 @@ export default async function PostcodePage({ params }: Params) {
   return (
     <Page>
       <header className="grid max-w-[40rem] gap-2">
-        {/* Breadcrumb and the way back to the search share one line (it fits at 375px). */}
-        <p className="flex flex-wrap justify-between gap-x-4 text-small text-muted">
+        {/* Breadcrumb and the way back to the search share one line on the left edge (it fits at 375px). */}
+        <p className="flex flex-wrap gap-x-6 text-small text-muted">
           <span>
             <Link href="/" className="tap">Forside</Link> / Postnummer
           </span>
@@ -83,7 +83,8 @@ export default async function PostcodePage({ params }: Params) {
             dist={postcodeDist(p)}
             caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`}
             wholesaleOnly={isWholesaleOnly(units)}
-            summary
+            summary="lead"
+            collapse
           />
           {/* Short here, so the list starts sooner on phones; the full line (file date, "kan være ændret") closes the page. */}
           <SourceLine extra={`postnummer ${p.postcode}`} short />
