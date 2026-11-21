@@ -137,6 +137,51 @@ recent rows. Chains: chain count; per chain units, postcodes, share1 + n, remark
 name counts, distribution, industry table. Canteens: total, national distribution, 9 areas. Recent: count, window.
 Method: manifest figures. Every unit row: result, date, report link, earlier results.
 
+## v2 round 2 (21.11.2026): what moved, what was added
+
+Nothing was removed. Every figure, source line, control and state is still on its page. `+` added, `~` changed or moved.
+
+| Where | Item | v2-R2 |
+|---|---|---|
+| Every page | H1 | ~ one class `.h1`: 32px on phones, 40px from 1024px on all eight pages (was 32px on four of them at 1440) |
+| Every page | Text at 200 % | ~ no sideways scroll at 375 (shrinkable grid column, scrollable count table, breakable chain-row names and quick picks) |
+| Result pages, `/kantiner` | Breadcrumb | ~ "Forside / 2200", "Forside / Kæder / CVR …", + "Forside / Kantiner" |
+| Result pages, `/kantiner` | List heading and filter label | ~ one element: the H2 wraps the label ("Find et sted i 2200", + "Find en enhed" on chain pages (was the H2 "Alle enheder, efter postnummer"; the order is in the status line), "Find en kantine"). Hint under it, now with "Det du skriver, bliver i din browser." (moved from the status line) |
+| `/postnummer/[nr]` | Branche select | ~ its hint "Antal enheder står i parentes" dropped (the counts are in the options); same select, same counts |
+| `/postnummer/[nr]` | Recent-remarks jump | ~ a link below 1024px, the same sentence as plain text from 1024px (the target is already on screen there) |
+| `/postnummer/[nr]` | "Vis alle n med anmærkning" | ~ stays when open and reads "Skjul de n ældre" (was hidden) |
+| `/postnummer/[nr]` | Count line | ~ "888 enheder i smileydata" (the unit word used in the sentence under it) |
+| UnitList (all list pages) | Filter and Branche | ~ never disabled while loading; typed text applies when the file arrives. Disabled only for a replaced data snapshot (box above says reload) |
+| UnitList | Status line | ~ shorter ("Viser 25 af 888 enheder, efter navn."), two lines reserved on phones; no-match sentence in the status line; without JavaScript "Viser 25 af 888 …" instead of "Henter enheder ..." |
+| UnitList | Pager | ~ shown only once the file has loaded (was a disabled button before load, after an error and without JavaScript); focus moves to the first new row |
+| UnitList | Load error | ~ "Filteret og resten af listen kunne ikke hentes. De første 25 af 888 står herunder." + "Prøv igen" (focus back to the field after a successful retry) |
+| UnitList | No-JS note | + noscript: "Filteret og resten af listen kræver JavaScript. Uden JavaScript vises de første 25." |
+| UnitList | Search | ~ also matches postcode and town ("2650" finds the Hvidovre canteens) |
+| Chain names | Label | ~ `chainLabel()` rule (DESIGN.md section 4): 169 of 297 keep a name, 128 are labelled "CVR 12345678". The counted first words are unchanged and listed in "Om overskriften" and, for CVR-labelled rows, in the `/kaeder` row text |
+| `/kaede/[cvr]` | Count line | ~ starts "CVR …:" only when the H1 is a name |
+| `/kaede/[cvr]` | Group and unit headings | ~ unit names are h4 under the h3 postcode group headings |
+| `/kaeder` | Reference row | + "Hele landet 97,9 % af 51.979" with a 4px share bar, above the list in every sort |
+| `/kaeder` | Sort | ~ bold "Sorter efter" label; accessible names carry the direction; button width fixed; by share, chains with under 10 rated units go after the others (status line says so) |
+| `/kaeder` | Filter | ~ hint "Fx netto, matas eller …" ("kommune" matched nothing); also searches the counted first words; no-match in the status line, legend hidden when empty |
+| `/kaeder` | Chain without a share | ~ "Ikke beregnet" alone (was "Ikke beregnet af 0") |
+| `/seneste` | Layout | ~ the result-page pattern: header (period line, the answer with the national split by code and a link to `/metode#betyder`, short source), feed, evidence column |
+| `/seneste` | Area overview | + "Efter postnummerområde": count per area with the split by code, fixed area order, short source line |
+| `/seneste` | Notes | ~ the order/retail/appeal note moved to "Om listen" in the evidence column (same words), with the full source line |
+| `/seneste` | Area select | ~ 44px like every other select; the choice is kept in the address (`?omraade=8`) and read back on load |
+| `/seneste` | Rows without JavaScript | + the first 25 rows and day counts are in the static HTML (was an empty list and an endless "Henter ...") |
+| `/` | Town search | ~ matches ordered by unit count ("Frederiksberg" opens 2000); "8000 Aarhus" takes the postcode |
+| `/` | Chain hint | ~ only when the typed word starts one of the chain's own names (generic words never match) |
+| `/` | Empty "Vis" | ~ the message opens in the panel (`role="alert"`), nothing moves |
+| `/` | Index load error | ~ shown only after typing or "Vis", with "Prøv igen"; a typed four-digit postcode still opens its page |
+| `/` | Escape | ~ closes the panel from a suggestion link too |
+| `/` | Chain picker | ~ named chains first, then CVR-labelled ones; + noscript link to `/kaeder`; error has `role="alert"` |
+| Metode links | Link text | ~ "Hvad resultaterne betyder" everywhere (was three names) |
+| `/kantiner` | Title, anchor | ~ title "…for enheder med “kantine” i navnet"; header link "Hvad tæller som kantine" (matches its target) |
+| 404 | Copy, meta | ~ generic first sentence; own OG/Twitter title and description |
+
+Re-check at the end of v2 round 2: `.orchestra/inventory-check.mjs` loads every page of this file on the built site and
+asserts the listed test ids and figures (results under "Checks" in ROUNDS.md).
+
 ## v2 round 1 (21.11.2026): what moved, what was added
 
 Nothing was removed. Every figure, source line, control and state above is still on the page; the rows below say where
