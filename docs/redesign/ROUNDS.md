@@ -112,7 +112,7 @@ Accessibility:
   headings, range and counts, `/metode` contents, forced colours, reduced motion, the chain picker error, underlined
   links). axe reports 0 serious violations on all 8 pages and in dark mode.
 - Lighthouse (mobile, local `out/`): `/`, `/postnummer/2200`, `/kaeder`, `/kaede/35954716`, `/kantiner`, `/seneste` and
-  `/metode` score 0.98–0.99 on performance, 1 on accessibility and 1 on best practices, with CLS 0. Desktop scores 1.
+  `/metode` score 0.98–0.99 on performance, 1 on accessibility and 1 on best practices, with CLS 0. Desktop (checked on `/`, `/kaede/35954716` and `/kantiner`) scores 1 on performance.
   SEO is 0.66 only because of the deliberate `noindex`; a build with `NEXT_PUBLIC_SITE_URL` set gives SEO 1 on `/`,
   `/kaeder` and `/kantiner`.
 - No horizontal overflow at 320, 375, 768 or 1440 on any page.
