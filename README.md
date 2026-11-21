@@ -18,7 +18,7 @@ slice. Every unit links to its official report. No server, no cookies, no third-
 | `npm run data:build` | Compacts `data/` into `public/data/<snapshot id>/` (runs before `dev`, `build` and `test`). Fails if a file is over 300 KB or the folder over 20 MB. |
 | `npm run dev` / `build` / `start` | Dev server / static export to `out/` / serve `out/` on :3000 with the `_headers` rules. |
 | `npm run lint`, `typecheck`, `test`, `e2e` | ESLint, `tsc`, Vitest unit tests, Playwright (375 px) incl. data audit, axe and privacy. |
-| `node scripts/screenshots.mjs <tag>` | Design-loop screenshots at 375/1440 px into `.orchestra/shots/` (gitignored). |
+| `node scripts/screenshots.mjs <tag>` | Design-loop screenshots at 375/768/1440 px into `.orchestra/shots/<tag>/` (gitignored). Redesign notes: [docs/redesign/](docs/redesign/ROUNDS.md). |
 
 ## Data layout
 

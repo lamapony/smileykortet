@@ -1,6 +1,6 @@
 # Smileykortet: status
 
-_Last updated: 2026-11-19_
+_Last updated: 2026-11-21_
 
 ## Live verification log (2026-11-18, Europe/Copenhagen)
 
@@ -97,6 +97,14 @@ Open design defects (not fixed, 2-round limit):
 - 375 px: "Tidligere (n)" beside industry names that wrap to two lines looks ragged.
 - Chain page on phones is long (about 8,500 px); a jump link to "Efter branche" under the distribution would help.
 - Industry table names wrap to three lines in the 420 px desktop column; "af 696" could read "n = 696".
+
+## Redesign round 1 (2026-11-21)
+
+Audit, improvements and top design issues; details and per-page critic scores in docs/redesign/ROUNDS.md (average 7.0 ->
+8.5 over 4 critic passes), inventory in docs/redesign/INVENTORY.md, reference in docs/redesign/REFERENCE.md. Fixed: town
+search with no match did nothing; 404 claimed the home canonical; subpages carried the home Twitter card; CLS 0.28 on
+/seneste; developer copy on /metode. Added: data age and footer data stamp, current nav section, sitemap lastmod, no-JS
+quick picks, postcode summary on home, chain share bars, latest-remarks select. Unit tests 68, e2e 47.
 
 ## Known limits
 

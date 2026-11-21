@@ -11,10 +11,10 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 | Item | Details | R1 |
 |---|---|---|
 | Skip link | "Gå til indhold" -> `#indhold`, visible on focus | = |
-| Header | Mark (two linked map tiles) + live wordmark "Smileykortet" -> `/`; nav Kæder, Seneste, Kantiner, Metode (ink) | ~ current page marked with `aria-current` |
-| Footer | Independent tool, official source findsmiley.dk; not affiliated; results can be appealed; no cookies; link to /metode | ~ adds the data stamp ("Data hentet ...") |
-| Source line | `data-testid="source"` under every block with figures: publisher, Smileydata link, extra scope, "Data hentet", full variant adds Last-Modified + "kan være ændret" + findsmiley.dk | ~ full variant adds the data age ("for n dage siden") after hydration |
-| Metadata | Unique title + description per page, canonical from `SITE_URL`, OG image `/og.png`, `lang="da"`, robots noindex until a real domain | ~ twitter title/description per page; 404 has its own title and no canonical |
+| Header | Mark (two linked map tiles) + live wordmark "Smileykortet" -> `/`; nav Kæder, Seneste, Kantiner, Metode (ink) | ~ current section marked with `aria-current` + underline (chain pages = Kæder) |
+| Footer | Independent tool, official source findsmiley.dk; not affiliated; results can be appealed; no cookies; link to /metode | ~ adds the data stamp ("Data hentet fra Fødevarestyrelsen ..."); pinned to the bottom on short pages |
+| Source line | `data-testid="source"` under every block with figures: publisher, Smileydata link, extra scope, "Data hentet", full variant adds Last-Modified + "kan være ændret" + findsmiley.dk | ~ full variant adds the data age ("for n dage siden") after hydration; one hairline after lists; capped at 40rem; extra short line under the intro of /kaeder and /seneste |
+| Metadata | Unique title + description per page, canonical from `SITE_URL`, OG image `/og.png`, `lang="da"`, robots noindex until a real domain | ~ Twitter title/description per page (`pageMeta`); 404 has its own title, no canonical, noindex |
 | Sitemap / robots | `sitemap.xml` with all static pages (1.260 URLs); robots disallow until domain | ~ `lastmod` = data fetch date |
 | Dark mode | `prefers-color-scheme: dark` tokens | = |
 | Privacy | No cookies, no third-party requests, typed text never sent | = |
@@ -24,17 +24,18 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 | Item | Details | R1 |
 |---|---|---|
 | H1 + lead | "Fødevarekontrol i dit postnummer"; lead with total units (`data-figure="units"`) | = |
+| Postcode summary | (new) after choosing: share bar over units with a result + "Ingen anmærkninger ...: x % af n", remarks, no result | + |
 | Postcode search | Label "Postnummer eller by", input (inputmode search, placeholder "fx 2200 eller Aarhus"), button "Vis" | = |
 | Suggestions | Up to 8 postcodes by prefix (digits) or town prefix (accent/Danish-letter folding), with unit count | = |
 | Quick picks | Six postcodes with most units, 2 cols phone / 3 cols >= 640px | ~ real links to `/postnummer/<nr>` (work without JS); JS opens the list inline as before |
 | Unknown 4-digit postcode | "Der er ingen fødevarevirksomheder med postnummer N i datasættet." | = |
 | No match for a town | (missing before R1: pressing Vis did nothing) | + "Ingen postnumre eller byer matcher ..." |
 | Index load error | LoadError "Postnumrene kunne ikke hentes" | = |
-| Chosen postcode | H2 "2200 København N", link to postcode page, UnitList (filter, status, rows, "Vis 25 flere") | = |
+| Chosen postcode | H2 "2200 København N", link to postcode page, UnitList (filter, status, rows, "Vis 25 flere") | ~ list shares the 40rem measure |
 | Hash state | `#postnummer=2200` restored on load | = |
 | Source line (full) | under search | = |
-| Aside: chain picker | Native select of 297 chains (label, CVR, units) + "Åbn"; link "alle 297 kæder" | = |
-| Aside: Hele landet | Distribution (bar + table: 4 codes + no result, counts, shares, n, total) + short source line | = |
+| Aside: chain picker | Native select of 297 chains (label, CVR, units) + "Åbn"; link "alle 297 kæder" | ~ label "Vælg en kæde" (it never accepted a typed CVR) |
+| Aside: Hele landet | Distribution (bar + table: 4 codes + no result, counts, shares, n, total) + short source line | ~ hidden while a postcode is open (its own summary replaces it); shown on load and after clearing the search |
 | No JS | Page, figures, quick-pick links, chain links readable; search needs JS | ~ quick picks now navigate without JS; `<noscript>` hint |
 
 ## `/postnummer/[nr]` (958 static pages)
@@ -45,7 +46,7 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 | H1 + lead | "2200 København N", unit count | = |
 | Jump link | "Find en enhed blandt de N" -> `#alle` | = |
 | Distribution | "Seneste kontrolresultat", sticky at >= 1024px, full source line | = |
-| Recent remarks | "Anmærkninger de seneste 30 dage", compact rows newest first; empty state `no-recent` | = |
+| Recent remarks | "Anmærkninger de seneste 30 dage", compact rows newest first; empty state `no-recent` | ~ 5 newest shown, the rest behind a native "Vis alle n med anmærkning" (all rows in the HTML); dates as 18.11.2026 |
 | All units | UnitList with first 25 rendered statically (no JS), rest loaded from `/data/pc/<nr>.json` | = |
 | Source lines | 3 (distribution full, recent short, list short) | = |
 
@@ -54,8 +55,8 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 | Item | Details | R1 |
 |---|---|---|
 | H1 + lead | count of CVRs with 10+ units; explanation (CVR = chain, label from names, share of rated, no ranking of single units) | = |
-| Sort | Flest enheder (default, desc), Andel uden anmærkninger, Navn (first click A-Z); `aria-pressed`, direction text for SR | = |
-| Chain rows | Link to `/kaede/<cvr>`, CVR, units, postcodes, share without remarks with n, remarks split 2/3/4, no result | = |
+| Sort | Enheder (default, desc), Andel (accessible name "Andel uden anmærkninger"), Navn (first click A-Z); `aria-pressed`, direction text for SR | ~ shorter visible labels, one row at 375px |
+| Chain rows | Link to `/kaede/<cvr>`, CVR, units, postcodes, share without remarks with n, remarks split 2/3/4, no result | ~ share right-aligned "x % af n", 4px share bar (base n), remarks spelled out, column legend |
 | Source line (full) | | = |
 | No JS | List renders in default order; sort needs JS | = |
 
@@ -67,7 +68,7 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 | H1 + lead | label, CVR, units, postcodes; note on how the label is derived (names with counts) | = |
 | Jump link | "Find en enhed blandt de N" -> `#enheder` | = |
 | Distribution | full source line | = |
-| Industry table | when > 1 industry: units (>= 480px), share without remarks with "af n", remarks count | = |
+| Industry table | when > 1 industry: units (>= 480px), share without remarks with "af n", remarks count | ~ share on one line, headers spelled out, missing share "–" (SR: "Intet kontrolresultat") |
 | Units | UnitList grouped by postcode with sticky group headers and counts; first 25 static | = |
 | Mobile order | distribution, units, industries | = |
 
@@ -77,7 +78,7 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 |---|---|---|
 | H1 + lead + rule note | canteen count, name-based rule, what is excluded | = |
 | National distribution | + full source line | = |
-| By postcode area | 9 areas: units, share without remarks with n, remarks, no result | = |
+| By postcode area | 9 areas: units, share without remarks with n, remarks, no result | ~ 4px share bar; "af n" wording; short source line |
 | Find a canteen | UnitList over canteens, label "Søg på navn, firma eller adresse", first 25 static | = |
 
 ## `/seneste`
@@ -85,9 +86,9 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 | Item | Details | R1 |
 |---|---|---|
 | H1 + lead | count, window from-to, "Nyeste først"; note "efter dato, ikke en rangering", appeal note | = |
-| Area filter | Hele landet + 9 postcode areas (toggle buttons, `aria-pressed`) | = |
-| Status | "N kontroller med anmærkninger [i område]" (live region); loading text | = |
-| Feed | grouped by day (sticky day heading), rows with name, address, result block, report link; 60 per step, "Vis N flere" | ~ row uses the same info / result / action layout as unit rows |
+| Area filter | Hele landet + 9 postcode areas | ~ native select "Postnummerområde" with counts per option (was 10 toggle chips) |
+| Status | live region; loading text | ~ "Viser n af m enheder [i område], nyeste først" |
+| Feed | grouped by day (sticky day heading), rows with name, address, result block, report link; "Vis N flere" | ~ unit-row anatomy, day heading with count, 25 per step (was 60), space reserved while loading (CLS 0) |
 | Empty / error | "Ingen kontroller med anmærkninger i dette område i perioden."; LoadError with retry | = |
 | No JS | (blank feed before R1) | + `<noscript>` note that the list needs JavaScript and links to postcode pages |
 
@@ -95,18 +96,18 @@ Snapshot used for the round 1 audit: data fetched 18.11.2026 kl. 14.17, 58.909 u
 
 | Item | Details | R1 |
 |---|---|---|
-| Kilde | manifest dl: publisher, dataset + XML + Excel links, fetched, Last-Modified, units/with/without, postcodes, chains, canteens, terms | = |
+| Kilde | manifest dl: publisher, dataset + XML + Excel links, fetched, Last-Modified, units/with/without, postcodes, chains, canteens, terms | ~ XML link text "Smileydata.xml" instead of the raw URL; grouped pairs on phones |
 | Refresh note | how the snapshot is made | ~ plain-language copy, no `npm run data` in monospace |
-| Hvad resultaterne betyder | 4 codes + no result with glyphs; retail 3-smiley explanation; own icons note | = |
+| Hvad resultaterne betyder | 4 codes + no result with glyphs; retail 3-smiley explanation; own icons note | ~ retail explanation as a 3-row key/value list (same facts, no new mapping claimed) |
 | Klage | appeal note with link | = |
 | Hvad Smileykortet ikke viser | 6 refusals | = |
-| Egne valg | CONSTANTS list with source and verified date; share rule | = |
+| Egne valg | CONSTANTS list with source and verified date; share rule | ~ hairline list instead of side rules |
 
 ## `404`
 
 | Item | Details | R1 |
 |---|---|---|
-| Copy | "Siden findes ikke", explanation, links to search and chains | ~ adds the six quick-pick links' destination (search) and Seneste/Kantiner |
+| Copy | "Siden findes ikke", explanation, links to search and chains | ~ four hairlined links: search, chains, Seneste, Kantiner |
 | Metadata | (before R1: home title and canonical "/") | ~ own title "Siden findes ikke", no canonical, noindex |
 
 ## Shared states
@@ -126,3 +127,10 @@ Home: total units, national distribution (5 counts, 4 shares, n, total), chain c
 recent rows. Chains: chain count; per chain units, postcodes, share1 + n, remarks 2/3/4, none. Chain: units, postcodes,
 name counts, distribution, industry table. Canteens: total, national distribution, 9 areas. Recent: count, window.
 Method: manifest figures. Every unit row: result, date, report link, earlier results.
+
+## Round 1 re-check (21.11.2026, end of round)
+
+Walked every row above against the built site: every route, control, state, figure and source line is still present.
+One near-miss caught during the re-check: hiding the industry table's "Enheder" column at >= 1024px (to cut
+hyphenation) would have dropped a figure, so it was reverted. The column is shown from 480px as before. The national
+distribution on home is hidden only while a postcode list is open, and it is back on reload or when the search is cleared.
