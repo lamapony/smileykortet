@@ -4,9 +4,44 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
 import { fold } from "@/lib/search";
-import { num } from "@/lib/format";
+import { num, pct } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
+import { DistBar } from "./Distribution";
+import { share } from "@/lib/smiley-core.mjs";
+import type { Dist, Unit } from "@/lib/types";
+
+/** Latest-result counts of a loaded shard (same rule as the build: latest inspection, no result counted apart). */
+function distOf(units: Unit[]): Dist {
+  const counts = { 1: 0, 2: 0, 3: 0, 4: 0 };
+  let none = 0;
+  for (const u of units) {
+    const r = u.inspections[0]?.result;
+    if (r) counts[r]++;
+    else none++;
+  }
+  return { total: units.length, rated: units.length - none, none, counts };
+}
+
+/**
+ * One-line summary of the chosen postcode above its list, so the result is not only a list next to national figures.
+ * Bar over the units with a result (the share's base); the full table is on the postcode page.
+ */
+function PostcodeSummary({ dist, postcode }: { dist: Dist; postcode: string }) {
+  const anm = dist.counts[2] + dist.counts[3] + dist.counts[4];
+  return (
+    <div className="grid gap-2" data-testid="pc-summary">
+      {dist.rated ? <DistBar dist={{ total: dist.rated, none: 0, counts: dist.counts }} height={8} /> : null}
+      <p className="text-small text-muted">
+        Ingen anmærkninger ved seneste kontrol:{" "}
+        <b className="text-ink" data-figure="share1">{pct(share(dist.counts[1], dist.rated)) ?? "ikke beregnet"}</b> af{" "}
+        <span data-figure="rated">{num(dist.rated)}</span> med resultat. Med anmærkning: {num(anm)}.
+        {dist.none ? ` Uden resultat: ${num(dist.none)}.` : ""} Hele fordelingen står på{" "}
+        <Link href={`/postnummer/${postcode}`}>siden for {postcode}</Link>.
+      </p>
+    </div>
+  );
+}
 
 type Pc = [postcode: string, city: string, units: number];
 
@@ -16,6 +51,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
   const [chosen, setChosen] = useState<Pc | null>(null);
+  const [summary, setSummary] = useState<Dist | null>(null);
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
@@ -51,6 +87,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   }, [index, q, chosen]);
 
   const choose = (p: Pc, scroll = true) => {
+    if (!chosen || chosen[0] !== p[0]) setSummary(null);
     setChosen(p);
     setQ(p[0]);
     history.replaceState(null, "", `#postnummer=${p[0]}`);
@@ -63,9 +100,8 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const noMatch = index && q.trim() !== "" && !/^\d{4}$/.test(q.trim()) && suggestions.length === 0 && !chosen;
 
   return (
-    <div className="grid gap-4">
-      {/* Form and quick picks share one 40rem cap, so the grid's right edge lines up with the button. */}
-      <div className="grid max-w-[40rem] gap-4">
+    // Form, quick picks and the chosen list share one 40rem measure, so their edges line up.
+    <div className="grid max-w-[40rem] gap-4">
       <form
         className="grid gap-2"
         role="search"
@@ -91,7 +127,10 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
             onFocus={() => loadIndex()}
             onChange={(e) => {
               setQ(e.target.value);
-              if (chosen && e.target.value !== chosen[0]) setChosen(null);
+              if (chosen && e.target.value !== chosen[0]) {
+                setChosen(null);
+                setSummary(null);
+              }
             }}
           />
           <button type="submit" className="btn min-h-[52px] bg-accent text-surface">
@@ -159,7 +198,6 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           </ul>
         </div>
       )}
-      </div>
 
       {chosen && (
         <section aria-labelledby="pc-title" className="grid scroll-mt-2 gap-3" data-testid="pc-result">
@@ -171,7 +209,15 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
-          <UnitList key={chosen[0]} src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
+          {summary && <PostcodeSummary dist={summary} postcode={chosen[0]} />}
+          <UnitList
+            key={chosen[0]}
+            src={`/data/pc/${chosen[0]}.json`}
+            kind="shard"
+            total={chosen[2]}
+            showPostcode={false}
+            onLoad={(units) => setSummary(distOf(units))}
+          />
         </section>
       )}
     </div>

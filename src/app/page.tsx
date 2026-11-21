@@ -31,7 +31,7 @@ export default function Home() {
           <SourceLine />
         </div>
 
-        <aside className="grid content-start gap-10 lg:border-l lg:border-rule lg:pl-8" aria-label="Kæder og hele landet">
+        <aside className="grid max-w-[40rem] content-start gap-10 lg:max-w-none lg:border-l lg:border-rule lg:pl-8" aria-label="Kæder og hele landet">
           <div className="grid gap-2">
             <ChainPicker chains={list} />
             <p className="text-small text-muted">

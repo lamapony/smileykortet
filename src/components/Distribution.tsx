@@ -24,8 +24,8 @@ export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "non
 export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
   const codes: ResultCode[] = [1, 2, 3, 4];
   return (
-    // Capped near 36rem: in a wide column the counts would sit far from their labels.
-    <figure className="grid max-w-[36rem] gap-3">
+    // Capped at 40rem (the form measure): in a wide column the counts would sit far from their labels.
+    <figure className="grid max-w-[40rem] gap-3">
       <DistBar dist={dist} />
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>
