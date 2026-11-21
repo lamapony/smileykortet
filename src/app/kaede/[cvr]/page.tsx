@@ -38,7 +38,7 @@ export default async function ChainPage({ params }: Params) {
   );
   return (
     <Page>
-      <header className="grid max-w-[44rem] gap-2">
+      <header className="grid max-w-[40rem] gap-2">
         <p className="text-small text-muted">
           <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
         </p>

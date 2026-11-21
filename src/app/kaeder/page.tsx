@@ -18,7 +18,7 @@ export default function ChainsPage() {
   const rows = chains().map((c) => ({ cvr: c.cvr, label: chainLabel(c), units: c.units, rated: c.rated, none: c.none, counts: c.counts, share1: c.share1, postcodes: c.postcodes }));
   return (
     <Page>
-      <div className="grid max-w-[44rem] gap-6">
+      <div className="grid max-w-[40rem] gap-6">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Kæder og CVR-numre</h1>
           <p className="text-lead text-muted">

@@ -18,7 +18,7 @@ export default function RecentPage() {
   from.setUTCDate(from.getUTCDate() - (r.days - 1));
   return (
     <Page>
-      <div className="grid max-w-[44rem] gap-6">
+      <div className="grid max-w-[40rem] gap-6">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Seneste anmærkninger</h1>
           <p className="text-lead text-muted">

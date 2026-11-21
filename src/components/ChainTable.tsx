@@ -80,7 +80,7 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
               </p>
               <div className="crow-bar">
                 {/* Over the units with a result only, the same base as the share next to it ("af n"); no-result units are in the text. */}
-                {c.rated ? <DistBar dist={{ total: c.rated, none: 0, counts: c.counts }} height={6} /> : null}
+                {c.rated ? <DistBar dist={{ total: c.rated, none: 0, counts: c.counts }} height={4} /> : null}
               </div>
               <p className="crow-meta meta">
                 CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i {num(c.postcodes)} postnumre.{" "}

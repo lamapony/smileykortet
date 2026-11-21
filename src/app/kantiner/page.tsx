@@ -25,7 +25,7 @@ export default function CanteensPage() {
     .slice(0, PAGE_SIZE);
   return (
     <Page>
-      <div className="grid max-w-[44rem] gap-10">
+      <div className="grid max-w-[40rem] gap-10">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Kantiner</h1>
           <p className="text-lead text-muted">
@@ -67,7 +67,7 @@ export default function CanteensPage() {
               );
             })}
           </ul>
-          <SourceLine extra="enheder med kantine i navnet" />
+          <SourceLine extra="enheder med kantine i navnet" short />
         </section>
 
         <section aria-labelledby="soeg" className="grid gap-3">
@@ -75,7 +75,7 @@ export default function CanteensPage() {
             Find en kantine
           </h2>
           <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse" />
-          <SourceLine extra="enheder med kantine i navnet" />
+          <SourceLine extra="enheder med kantine i navnet" short />
         </section>
       </div>
     </Page>

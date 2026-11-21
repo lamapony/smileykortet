@@ -44,7 +44,7 @@ export function RecentFeed() {
   return (
     <div className="grid gap-4">
       {/* A native select instead of ten toggle chips: at 375px the chips filled the first screen. Counts per area in the options. */}
-      <div className="grid max-w-[24rem] gap-1">
+      <div className="grid gap-1">
         <label htmlFor="area" className="text-body font-bold">
           Postnummerområde
         </label>

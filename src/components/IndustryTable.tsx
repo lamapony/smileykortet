@@ -12,7 +12,7 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
       <thead>
         <tr className="border-b border-rule text-left align-bottom text-muted">
           <th scope="col" className="py-2 pr-2 font-normal">Branche</th>
-          <th scope="col" className="hidden py-2 px-1.5 text-right font-normal min-[480px]:table-cell">Enheder</th>
+          <th scope="col" className="hidden py-2 px-1.5 text-right font-normal min-[480px]:table-cell lg:hidden">Enheder</th>
           <th scope="col" className="py-2 px-1.5 text-right font-normal">
             <abbr title="Ingen anmærkninger" className="no-underline">Uden anm.</abbr>
           </th>
@@ -26,10 +26,10 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
           const p = pct(share(r.counts[1], r.rated));
           return (
             <tr key={r.industry} className="border-b border-rule align-top">
-              <th scope="row" className="py-2 pr-2 text-left font-normal hyphens-auto">
+              <th scope="row" className="py-2 pr-2 text-left font-normal hyphens-auto lg:hyphens-manual">
                 {r.industry}
               </th>
-              <td className="num hidden py-2 px-1.5 text-right whitespace-nowrap min-[480px]:table-cell" data-figure="units">
+              <td className="num hidden py-2 px-1.5 text-right whitespace-nowrap min-[480px]:table-cell lg:hidden" data-figure="units">
                 {num(r.units)}
               </td>
               <td className="num py-2 px-1.5 text-right whitespace-nowrap">

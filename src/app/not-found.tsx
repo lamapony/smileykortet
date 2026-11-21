@@ -13,14 +13,14 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <Page>
-      <div className="grid max-w-[44rem] gap-4">
+      <div className="grid max-w-[40rem] gap-4">
         <h1 className="text-display font-bold">Siden findes ikke</h1>
         <p className="text-lead text-muted">
           Adressen passer ikke til et postnummer eller en kæde i datasættet. Postnumre uden fødevarevirksomheder har ingen side.
         </p>
         <ul className="border-t border-rule [&>li]:border-b [&>li]:border-rule">
           <li>
-            <Link href="/" className="tap font-bold">Søg på postnummer eller by</Link>
+            <Link href="/" className="tap">Søg på postnummer eller by</Link>
           </li>
           <li>
             <Link href="/kaeder" className="tap">Alle kæder med mindst 10 enheder</Link>

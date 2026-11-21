@@ -20,7 +20,7 @@ export default function MethodPage() {
   const codes: ResultCode[] = [1, 2, 3, 4];
   return (
     <Page>
-      <article className="grid max-w-[44rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
+      <article className="grid max-w-[40rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Data og metode</h1>
           <p className="text-lead text-muted">
@@ -75,14 +75,14 @@ export default function MethodPage() {
           <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet (den nummererede liste for engrosvirksomheder):</p>
           <ul className="grid gap-2">
             {codes.map((c) => (
-              <li key={c} className={`rb t-r${c}`}>
+              <li key={c} className={`rb t-r${c} text-body`}>
                 <ResultGlyph code={c} />
                 <span>
                   <b>{c}:</b> {RESULT_TEXT[c]}
                 </span>
               </li>
             ))}
-            <li className="rb t-none">
+            <li className="rb t-none text-body">
               <ResultGlyph code={null} />
               <span>
                 Intet kontrolresultat offentliggjort: enheden er registreret, men har ifølge findsmiley.dk &ldquo;enten endnu ikke fået kontrol,
@@ -94,7 +94,7 @@ export default function MethodPage() {
             For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys, men datasættet bruger stadig kode 1
             til 4. Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Derfor:
           </p>
-          <dl className="grid gap-x-4 border-t border-rule sm:grid-cols-[12rem_1fr] [&>dd]:border-b [&>dd]:border-rule [&>dd]:pb-3 [&>dt]:pt-3 sm:[&>dt]:border-b sm:[&>dt]:border-rule sm:[&>dt]:pb-3 sm:[&>dd]:pt-3">
+          <dl className="grid border-t border-rule sm:grid-cols-[12rem_1fr] sm:[&>dt]:pr-4 [&>dd]:border-b [&>dd]:border-rule [&>dd]:pb-3 [&>dt]:pt-3 sm:[&>dt]:border-b sm:[&>dt]:border-rule sm:[&>dt]:pb-3 sm:[&>dd]:pt-3">
             <dt className="font-bold">Kode 1 og 4</dt>
             <dd>Samme tekst på begge skalaer: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;.</dd>
             <dt className="font-bold">Kode 2 og 3, detail</dt>

@@ -30,8 +30,8 @@ function distOf(units: Unit[]): Dist {
 function PostcodeSummary({ dist, postcode }: { dist: Dist; postcode: string }) {
   const anm = dist.counts[2] + dist.counts[3] + dist.counts[4];
   return (
-    <div className="grid gap-2" data-testid="pc-summary">
-      {dist.rated ? <DistBar dist={{ total: dist.rated, none: 0, counts: dist.counts }} height={8} /> : null}
+    <div className="mb-3 grid gap-2" data-testid="pc-summary">
+      {dist.rated ? <DistBar dist={{ total: dist.rated, none: 0, counts: dist.counts }} height={4} /> : null}
       <p className="text-small text-muted">
         Ingen anmærkninger ved seneste kontrol:{" "}
         <b className="text-ink" data-figure="share1">{pct(share(dist.counts[1], dist.rated)) ?? "ikke beregnet"}</b> af{" "}
