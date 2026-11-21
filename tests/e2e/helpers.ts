@@ -39,3 +39,8 @@ export function expectedResultText(r: number | null, type: string): string {
   return RESULT_TEXT[r];
 }
 export const isoToDk = (iso: string) => iso.split("-").reverse().join(".");
+
+/** Wait until a page's client-loaded unit list has its file (controls are usable before that, by design since v2 r2). */
+export async function listLoaded(page: import("@playwright/test").Page) {
+  await page.locator('[data-list-state="loaded"]').first().waitFor({ state: "attached" });
+}

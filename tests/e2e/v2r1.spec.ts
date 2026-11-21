@@ -1,7 +1,7 @@
 // v2 round 1 (task-first structure): T3 (a typed place name is not a dead end), T8 (the country on the same basis), no
 // layout shift while typing on home, and the per-area split on /seneste.
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { readData, listLoaded } from "./helpers";
 
 type Manifest = { rows: { withResult: number; latestCounts: Record<string, number> } };
 const m = readData<Manifest>("manifest.json");
@@ -52,6 +52,7 @@ test("result pages show the country on the same basis in the header, with a sour
 test("/seneste: with an area chosen, the status line splits that area by code", async ({ page }) => {
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
+  await listLoaded(page);
   await page.getByLabel("Postnummerområde", { exact: true }).selectOption("8");
   await expect(page.getByTestId("feed-status")).toContainText(/\(kode \d: [\d.]+/);
 });

@@ -1,7 +1,7 @@
 // Data honesty audit: for 30 pseudo-random units, the rendered result text, inspection date and report link must equal
 // the committed record in data/units (not the built client files), and the source line must show "Data hentet".
 import { expect, test } from "@playwright/test";
-import { committedUnits, expectedResultText, isoToDk } from "./helpers";
+import { committedUnits, expectedResultText, isoToDk, listLoaded } from "./helpers";
 
 const all = committedUnits();
 let seed = 20261118;
@@ -16,7 +16,7 @@ test("30 random units: rendered result, date and report link equal the committed
     await page.goto(`/postnummer/${u.postcode}`);
     await expect(page.getByTestId("source").first(), label).toContainText("Data hentet");
     const filter = page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ });
-    await expect(filter).toBeEnabled();
+    await listLoaded(page);
     await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
     const row = page.locator(`[data-unit-id="${u.id}"]`).last();
     await expect(row, label).toBeVisible();

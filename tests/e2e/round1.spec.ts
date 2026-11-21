@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { readData, listLoaded } from "./helpers";
 
 // Redesign round 1 (21.11.2026): empty states, no-JS paths, SEO basics and freshness cues found in the audit.
 const manifest = readData<{ fetchDate: string }>("manifest.json");
@@ -69,6 +69,7 @@ test("header marks the current section; a chain page belongs to Kæder", async (
 
 test("latest remarks: area select shows counts and the empty and status lines agree", async ({ page }) => {
   await page.goto("/seneste");
+  await listLoaded(page);
   const select = page.getByLabel("Postnummerområde", { exact: true });
   await expect(select.locator("option").first()).toHaveText(/^Hele landet \(\d/);
   await select.selectOption("8");

@@ -114,7 +114,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const order = groupByPostcode ? "postnummer og navn" : "navn";
 
   return (
-    <div className="grid gap-3">
+    // data-list-state: lets tests (and nothing else) wait for the file; the controls are never disabled while it loads.
+    <div className="grid gap-3" data-list-state={units ? "loaded" : error ? "error" : "loading"}>
       {/* Name filter and (on postcode pages) industry select side by side from 640px, fields bottom-aligned (only the name filter has a hint). */}
       <div className={industryFilter ? "grid gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] sm:items-end" : "grid"}>
         <div className="grid content-start gap-1">

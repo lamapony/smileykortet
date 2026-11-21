@@ -70,7 +70,7 @@ export function RecentFeed({ initial, total, dayTotals }: { initial: Row[]; tota
   return (
     // No reserved screen of height any more (v2 r2): the static first page already fills the space the loaded feed takes,
     // so nothing jumps when it arrives (the reason for the old min-h-dvh, Lighthouse CLS 0.28 in round 1).
-    <div className="grid content-start gap-4" ref={listRef}>
+    <div className="grid content-start gap-4" ref={listRef} data-list-state={feed ? "loaded" : error ? "error" : "loading"}>
       {/* A native select instead of ten toggle chips: at 375px the chips filled the first screen. Counts per area in the options. */}
       <div className="grid gap-1">
         <label htmlFor="area" className="text-body font-bold">

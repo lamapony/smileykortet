@@ -1,7 +1,7 @@
 // Regression tests for the second-opinion reviews of PR #1 and PR #2 (postcode totals, retail wording, snapshot-pinned
 // data paths, aggregate labels, chain sort).
 import { expect, test } from "@playwright/test";
-import { committedUnits, expectedResultText, readData, RESULT_TEXT } from "./helpers";
+import { committedUnits, expectedResultText, readData, RESULT_TEXT, listLoaded } from "./helpers";
 
 type Pc = { postcode: string; units: number; rated: number };
 const postcodes = readData<Pc[]>("postcodes.json");
@@ -32,7 +32,7 @@ test("retail codes 2 and 3 show the published number with the report note; whole
     const retail23 = u.type === "Detail" && (u.r1 === 2 || u.r1 === 3);
     await page.goto(`/postnummer/${u.postcode}`);
     const filter = page.getByRole("searchbox", { name: /^Find et sted i \d{4}/ });
-    await expect(filter).toBeEnabled();
+    await listLoaded(page);
     await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
     const row = page.locator(`#alle [data-unit-id="${u.id}"]`);
     await expect(row.locator('[data-figure="result"]'), `${u.type} ${u.id}`).toHaveText(retail23 ? `Resultatkode ${u.r1}` : RESULT_TEXT[u.r1!]);
@@ -54,6 +54,7 @@ test("every client data request is pinned to this build's snapshot folder", asyn
   await page.getByLabel("Postnummer eller by").fill("2200");
   await page.getByRole("button", { name: "Vis", exact: true }).click();
   await expect(page.locator("#alle").getByTestId("list-status")).toContainText("Viser 25 af");
+  await listLoaded(page);
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
   expect(paths.length).toBeGreaterThanOrEqual(3);

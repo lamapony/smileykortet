@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { listLoaded, readData } from "./helpers";
 
 type Pc = { postcode: string; units: number; counts: Record<string, number> };
 const pc2200 = readData<Pc[]>("postcodes.json").find((x) => x.postcode === "2200")!;
@@ -12,7 +12,7 @@ test("postcode page: the industry select filters the list and its counts add up"
   await page.goto("/postnummer/2200");
   const list = page.locator("#alle");
   const select = list.getByLabel("Branche");
-  await expect(select).toBeEnabled();
+  await listLoaded(page);
   const options = await select.locator("option").allTextContents();
   const n = (t: string) => Number(t.match(/\(([\d.]+)\)$/)![1].replace(/\./g, ""));
   expect(options[0]).toBe(`Alle brancher (${dk(pc2200.units)})`);
@@ -25,7 +25,7 @@ test("postcode page: the industry select filters the list and its counts add up"
 
 test("'Vis 25 flere' says which rows come next", async ({ page }) => {
   await page.goto("/postnummer/2200");
-  await expect(page.locator("#alle").getByLabel("Branche")).toBeEnabled();
+  await listLoaded(page);
   await expect(page.getByRole("button", { name: /^Vis 25 flere/ })).toHaveText(new RegExp(`Vis 25 flere\\s*\\(26–50 af ${dk(pc2200.units).replace(".", "\\.")}\\)`));
 });
 

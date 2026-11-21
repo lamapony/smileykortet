@@ -1,7 +1,7 @@
 // v2 round 2 (review and fix round): fixes from the five checkers. Honest chain labels, home search order and messages,
 // /seneste with the area in the address and rows without JavaScript, no dead controls, focus after paging and toggles.
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { listLoaded, readData } from "./helpers";
 
 type Chain = { cvr: string; names: { name: string; count: number }[]; units: number; rated: number; share1: number | null };
 const chains = readData<Chain[]>("chains.json");
@@ -96,7 +96,7 @@ test.describe("without JavaScript", () => {
 
 test("postcode page: 'Vis 25 flere' moves focus to the first new row", async ({ page }) => {
   await page.goto("/postnummer/2200");
-  await expect(page.getByTestId("list-status")).toContainText("efter navn");
+  await listLoaded(page);
   await page.getByRole("button", { name: /^Vis 25 flere/ }).click();
   const row26 = page.locator('[data-testid="unit-list"] > li.row').nth(25);
   await expect(row26.locator(":focus")).toHaveCount(1);
@@ -128,7 +128,7 @@ test("/kaeder: the country row sits above the list; sorting by share puts chains
 test("/kantiner: the filter finds a canteen by its postcode", async ({ page }) => {
   await page.goto("/kantiner");
   const box = page.getByRole("searchbox", { name: "Find en kantine" });
-  await expect(page.getByTestId("list-status")).toContainText("efter navn");
+  await listLoaded(page);
   await box.fill("2650");
   await expect(page.getByTestId("unit").first()).toContainText("2650");
 });

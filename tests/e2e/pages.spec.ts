@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { readData, listLoaded } from "./helpers";
 
 type Chain = { cvr: string; units: number; rated: number; share1: number | null };
 const chains = readData<Chain[]>("chains.json");
@@ -35,7 +35,7 @@ test("canteen page: national distribution, areas and search within canteens", as
   await expect(page.locator('[data-figure="canteens"]')).toHaveText(manifest.rows.canteens.toLocaleString("da-DK"));
   await expect(page.getByTestId("area").first()).toContainText("Postnumre 1000–1999");
   const input = page.getByRole("searchbox", { name: "Find en kantine" });
-  await expect(input).toBeEnabled();
+  await listLoaded(page);
   await input.fill("kantine");
   await expect(page.getByTestId("list-status")).toContainText("der matcher");
   for (const t of (await page.getByTestId("unit").locator("h3").allTextContents()).slice(0, 25)) expect(t.toLowerCase()).toContain("kantine");
@@ -44,6 +44,7 @@ test("canteen page: national distribution, areas and search within canteens", as
 test("latest remarks: grouped by date, filter by postcode area", async ({ page }) => {
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
+  await listLoaded(page);
   await page.getByLabel("Postnummerområde", { exact: true }).selectOption("2");
   await expect(page.getByTestId("feed-status")).toContainText("postnumre 2000–2999");
   for (const t of (await page.getByTestId("recent-unit").locator(".meta").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
