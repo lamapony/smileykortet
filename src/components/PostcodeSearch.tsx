@@ -22,6 +22,7 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
   const [index, setIndex] = useState<Pc[] | null>(null);
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
+  const [empty, setEmpty] = useState(false);
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
@@ -89,6 +90,12 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
         role="search"
         onSubmit={(e) => {
           e.preventDefault();
+          if (!q.trim()) {
+            // Never a dead button (round 3 rule): say what is missing and put the cursor in the field.
+            setEmpty(true);
+            document.getElementById("pc")?.focus();
+            return;
+          }
           loadIndex().then((d) => {
             const hit = d?.find((p) => p[0] === q.trim()) ?? suggestions[0];
             if (hit) router.push(pageOf(hit[0]));
@@ -110,9 +117,13 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
             inputMode="search"
             autoComplete="postal-code"
             value={q}
-            aria-describedby="pc-example pc-hint"
+            aria-describedby={empty ? "pc-error pc-example pc-hint" : "pc-example pc-hint"}
             onFocus={() => loadIndex()}
-            onChange={(e) => setQ(e.target.value)}
+            aria-invalid={empty || undefined}
+            onChange={(e) => {
+              setQ(e.target.value);
+              setEmpty(false);
+            }}
             onKeyDown={(e) => {
               if (e.key === "Escape") setQ("");
             }}
@@ -121,6 +132,11 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
             Vis
           </button>
         </div>
+        {empty && (
+          <p id="pc-error" className="text-body font-bold text-[var(--r4)]" data-testid="pc-empty">
+            Skriv et postnummer eller begyndelsen af et bynavn først.
+          </p>
+        )}
         <p id="pc-hint" className="sr-only">
           Åbner siden for postnummeret med fordeling, seneste anmærkninger og alle enheder.
         </p>

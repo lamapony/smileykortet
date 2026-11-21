@@ -43,7 +43,11 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
     const dir = desc ? -1 : 1;
     out.sort((a, b) => {
       if (sort === "name") return dir * a.label.localeCompare(b.label, "da");
-      if (sort === "share1") return dir * ((a.share1 ?? -1) - (b.share1 ?? -1)) || b.rated - a.rated;
+      // Chains without a share ("Ikke beregnet") go last in both directions, so "lowest first" starts with a real share.
+      if (sort === "share1") {
+        if (a.share1 == null || b.share1 == null) return (a.share1 == null ? 1 : 0) - (b.share1 == null ? 1 : 0) || b.rated - a.rated;
+        return dir * (a.share1 - b.share1) || b.rated - a.rated;
+      }
       return dir * (a.units - b.units) || a.label.localeCompare(b.label, "da");
     });
     return out;

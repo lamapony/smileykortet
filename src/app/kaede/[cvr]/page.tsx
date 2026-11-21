@@ -48,9 +48,8 @@ export default async function ChainPage({ params }: Params) {
           </p>
           <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
           <p className="-mt-2 text-body text-muted">
-            CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
-            Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}); datasættet har
-            ikke et kædenavn, kun CVR-nummeret.
+            CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.{" "}
+            <a href="#navn">Om overskriften</a>.
           </p>
           <Answer dist={dist} />
           {c.industries.length > 1 && (
@@ -101,6 +100,14 @@ export default async function ChainPage({ params }: Params) {
             <figure className="grid gap-3" data-testid="dist-table">
               <DistDetails dist={dist} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} />
             </figure>
+            {/* Moved from the header in v2 round 1 (same words), so the finder fits the first phone screen. */}
+            <div id="navn" className="grid scroll-mt-4 gap-2">
+              <h3 className="text-body font-bold">Om overskriften</h3>
+              <p className="text-small text-muted">
+                Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
+                Datasættet har ikke et kædenavn, kun CVR-nummeret.
+              </p>
+            </div>
             <SourceLine extra={`CVR ${c.cvr}`} />
           </section>
         </div>

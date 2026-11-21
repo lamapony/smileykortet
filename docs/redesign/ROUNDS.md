@@ -6,6 +6,101 @@ under `.orchestra/shots/`, not committed), a critic pass by a separate subagent 
 Each pass used a new critic with no memory of earlier scores, except that pass 2 was shown the pass 1 numbers and told
 not to anchor on them.
 
+## v2 round 1 (21.11.2026): task-first structure
+
+Base: `orch/sm-redesign-r3` at 08311d1. Protocol: `~/code/orchestra-1117/design/REDESIGN_ROUND_TEMPLATE.md` (task-first).
+The 1-10 beauty score is retired: every critic scored the reader tasks in `docs/redesign/TASKS.md` (T1-T8, 0-3 each,
+max 24 per width) on Playwright shots and a live build, walking each task with Playwright at 375 x 812 and 1440 x 900.
+Three critics, each a new subagent: baseline, variant walk, after (the after critic saw no earlier report).
+
+### Task scores
+
+| Task | Before 375 | Before 1440 | After 375 | After 1440 |
+|---|---|---|---|---|
+| T1 postcode normal? who got remarks? | 3 | 3 | 3 | 3 |
+| T2 that pizza place on Jagtvej | 2 | 3 | 2 | 3 |
+| T3 place name typed on `/` | **1** | **1** | 3 | 3 |
+| T4 our canteen | 2 | 3 | 2 | 3 |
+| T5 chains, lowest share, vs country | 1 | 1 | 2 | 2 |
+| T6 remarks in the Aarhus area | 2 | 2 | 2 | 3 |
+| T7 source, age, code meaning | 2 | 3 | 2 | 2 |
+| T8 my postcode vs the country | 1 | 1 | 3 | 3 |
+| **Total (max 24)** | **14** | **17** | **19** | **22** |
+
+Before, no page could pass: T3 (a gate task) scored 1. After, T1-T3 are all at 2 or above at both widths. T7 at 1440 went
+3 -> 2 because the code note moved from the left column into the evidence column; a "Hvad koderne betyder" link on the
+country line was added after scoring (not re-scored), with five other post-score fixes listed below.
+
+Reports (not committed): `.orchestra/critic-v2-r1-before.md`, `.orchestra/critic-v2-r1-variants.md`,
+`.orchestra/critic-v2-r1-after.md`. Shots: `.orchestra/shots/v2-r1/before/`, `variant-a/`, `variant-b/`, `after/`.
+
+### Two layout variants (home and the postcode page), chosen by the task walk
+
+| | Variant A "finder first" (chosen) | Variant B "report, answer first" |
+|---|---|---|
+| Home | Tool first: H1, search, quick picks, then "Andre indgange" (chain picker, Seneste, Kantiner with one live figure each); national figures in the right column | The national finding is the H1 ("97,9 % havde ingen anmærkninger"), bar and table, then "Se dit postnummer", then ways in; one column |
+| Postcode page | Answer sentence, bar and country line in the header; the finder right after it; an evidence column (recent remarks, comparison, table) on the right from the top at 1024px, after the list on phones | One 44rem column in question order: distribution and comparison, recent remarks, then the finder; "På denne side" contents on the right |
+| T1 / T2 / T3 / T8 at 375 | 3 / 2 / 2 / 1 | 2 / 1 / 2 / 2 |
+| T1 / T2 / T3 / T8 at 1440 | 3 / 3 / 3 / 2 | 2 / 2 / 2 / 2 |
+| Sum (8 cells) | **19** | **15** (baseline 15) |
+| Decisive y | Filter 649 (375), 504 (1440) | Filter 2599 (375), 2076 (1440); home field at 893 at 1440, below the fold |
+
+A won because it is the only variant with T1-T3 at 2 or more at both widths, and the decisive element for each task is in
+its first viewport. B won only T8, which A then fixed without changing layout (the country line in the header). Four of
+the five references open with the control, not a national figure (REFERENCE.md), and B's home opened with a headline no
+task asks for. B's code stayed on a local branch; its shots are in `variant-b/`.
+
+### What changed
+
+- **One result-page pattern** on `/postnummer/<nr>`, `/kaede/<cvr>` and `/kantiner` (`.result-grid`): header with the
+  place, a count line, the answer (sentence, bar, "Hele landet til sammenligning: 97,9 % af 51.979"), a jump link and a
+  short source line. The finder comes right after it. The evidence column (recent remarks or the breakdown, "Sammenlignet
+  med hele landet" as two share rows on one scale, the open count table, the full source line) runs down the right from
+  the top at 1024px and follows the list on phones. Long notes (canteen rule, chain label) moved to the evidence column in
+  the same words, so the filter is in the first phone screen (y 729 / 757 / 674 at 375; was 896 on the postcode page).
+- **Home:** tool first, with "Andre indgange" giving Seneste and Kantiner a way in with one live figure each (the brief's
+  three unique views were only in the nav before). Typing never moves the page: matches and messages open in a panel over
+  the quick picks (the critic measured +265px at 375 before). A typed place name says what the field takes and how to get
+  to a place; a typed chain name ("Lagkagehuset") links to the chain and "Vis" opens it. Escape clears; one polite live
+  announcement; an empty "Vis" says what is missing.
+- **Language:** the recent-remarks link says how it relates to the sentence ("13 af de 22 med anmærkning fik den de seneste
+  30 dage"); list headings "Find et sted i 2200" and "Find en kantine"; filter hints per page ("Navn, vej eller begge:
+  “pizza jagtvej”").
+- **Secondary:** `/seneste` status line splits the chosen area by code and the header counts say "Hele landet"; `/kaeder`
+  sorts chains without a share last in both directions.
+
+Post-score fixes (not re-scored): chain label note moved (filter 829 -> 757 at 375), the share sort, empty "Vis", the
+code link on the country line, the `/seneste` label, the canteen/chain no-match text.
+
+### Encoded into DESIGN.md
+
+`docs/redesign/DESIGN.md` is new: reader job and order of goals, composition rules per page type (home tool first,
+one result-page pattern), tokens, components (Answer, CountryLine, CompareNational, `.pc-panel`), data-honesty rules,
+"Reject generated-design reflexes", twelve named anti-patterns mined from rounds 1-3 (Evidence before finder, Jumping
+search, Dead-end search, Lonely number, ...) and the checks to run before every push. CLAUDE.md `## taste` points to it.
+
+### Checks at the end of v2 round 1
+
+- Lint and typecheck clean; unit tests 68; e2e 72 (6 new in `tests/e2e/v2r1.spec.ts`, 3 rewritten for the new order).
+  axe: 0 violations on the existing a11y e2e pages, including dark mode. CI green on the PR.
+- Lighthouse (mobile, local `out/`): `/` and `/postnummer/2200` performance 0.99, accessibility 1, best practices 1,
+  CLS 0. SEO 0.66 only because of the deliberate `noindex`; a build with `NEXT_PUBLIC_SITE_URL` set gives 1.
+- No horizontal overflow at 375, 768 or 1440 on any of the 27 shots. No layout shift when typing on `/` (e2e) or opening
+  toggles (critic).
+- Inventory re-checked by script against the built site (every listed selector present on 7 pages); nothing dropped.
+
+### Open for v2 round 2
+
+- T2 at 375: after typing, the matching row is about 260px below the field (the Branche select sits between them).
+- At 375 the recent remark names and the comparison rows come after the 25-row list (reachable by the jump link). A
+  country bar on the same scale in the header would make T8 geometric, not only textual.
+- `/seneste`: the area choice is not kept in the URL; the bold header line stays national.
+- `/kaeder`: the resting "Andel" button shows no direction; the list has no national reference line.
+- A national name index (search a place by name from `/`, as findsmiley.dk, FSA and ABCEats do) needs a new data file
+  (about 3 MB raw for 58.909 names and addresses); a data and performance decision, not a layout patch.
+- Polish pipeline (`baseline-ui`, `fixing-accessibility`, `fixing-motion-performance`) and the five read-only checkers
+  are the v2-r2 review round.
+
 ## Summary of all rounds
 
 | Round | Scope | Pages scored | Before | After | Passes |
@@ -13,6 +108,7 @@ not to anchor on them.
 | 1 | Audit, bugs, top design issues | all 9 | 7.0 | 8.5 | 4 |
 | 2 | Core flow (home, suggestions, postcode page) | 3 core screens | 6.7 | 7.7 | 5 |
 | 3 | Secondary pages, consistency, accessibility | all 9 | 6.6 | 7.4 (7.5 in pass 4) | 5 |
+| v2-1 | Task-first structure (task rubric, not 1-10) | T1-T8 at 375 / 1440 | 14 / 17 of 24 | 19 / 22 of 24 | 3 critics |
 
 Each round's first pass was a new critic who had never seen the product, with a stricter brief each round. So a round's
 "before" is lower than the previous round's "after" even where nothing changed: R3 pass 1 scored the R2 end state at 6.6

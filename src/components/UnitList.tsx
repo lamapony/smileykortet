@@ -161,7 +161,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
       {units && narrowed && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
           {query ? <>Ingen enheder matcher &ldquo;{query}&rdquo;{industry ? <> i branchen &ldquo;{industry}&rdquo;</> : null}. </> : null}
-          Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;{industry ? ", eller vælg alle brancher" : ""}.
+          Prøv en kortere del af navnet eller vejnavnet{industry ? ", eller vælg alle brancher" : ""}.
         </p>
       )}
       <ul className="border-t border-rule" data-testid="unit-list">

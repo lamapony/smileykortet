@@ -153,17 +153,23 @@ it went. `+` added, `~` changed or moved.
 | `/` | Lead | ~ reworded, same figure (`data-figure="units"`) |
 | `/` | Suggestions, not-found and no-match messages, index load error | ~ open in a panel over the quick picks (`.pc-panel`), so typing moves nothing; Escape clears the field; one polite live announcement |
 | `/` | No-match message | ~ says the field takes postcodes and towns and how to find a place by name; + up to 3 chains whose label starts with the typed word, as links; "Vis" opens the first chain when no postcode matches; link to "Andre indgange" |
+| `/` | Empty "Vis" | + "Skriv et postnummer eller begyndelsen af et bynavn først." next to the field, focus back in it (it did nothing before) |
+| Result pages | Code explanation | + "Hvad koderne betyder" link (to `/metode#betyder`) on the country line, in the first viewport |
 | `/` | Quick picks | ~ always rendered; hidden with their space kept and `inert` while the panel is open |
 | `/` | "Andre indgange" | + section: the chain picker and its "alle 297 kæder" link (moved in), + "Seneste anmærkninger" with the 30-day count, + "Kantiner" with the canteen count; short source line |
 | `/postnummer/[nr]` | Header | ~ count line shorter ("888 fødevarevirksomheder i smileydata"); answer; recent link reworded "13 af de 22 med anmærkning fik den de seneste 30 dage" (singular and zero cases handled) |
 | `/postnummer/[nr]` | List | ~ heading "Find et sted i 2200" (was "Alle enheder i 2200"); hint "Navn, vej eller begge: “pizza jagtvej”" |
 | `/postnummer/[nr]` | Evidence column | ~ recent remarks (5 + "Vis alle n"), comparison, count table, full source line |
-| `/kaede/[cvr]` | Header | ~ label note joined to the count line (same words); answer; "Efter branche (n)" jump below 1024px |
+| `/kaede/[cvr]` | Header | ~ count line + link "Om overskriften"; answer; "Efter branche (n)" jump below 1024px |
+| `/kaede/[cvr]` | Label note | ~ moved, same words, to "Om overskriften" at the end of the evidence column (linked from the header), so the filter is in the first phone screen (y 829 -> 757) |
 | `/kaede/[cvr]` | Evidence column | ~ industries (share rows), comparison, count table, full source line |
 | `/kantiner` | Header | ~ one sentence ("1.125 enheder i smileydata har “kantine” i navnet. Sådan er de fundet."); answer; "Efter postnummerområde (9)" jump below 1024px |
 | `/kantiner` | Name rule | ~ moved, same words, to "Hvad tæller som kantine" at the end of the evidence column (linked from the header) |
 | `/kantiner` | List | ~ heading "Find en kantine" (was "Alle kantiner"); hint "Fx firmaets navn, vejnavnet eller begge" |
 | `/seneste` | Status line | ~ with an area chosen, its split by code: "Viser 25 af 94 enheder i postnumre 8000–8999 (kode 2: …), nyeste først" |
+| `/kaeder` | Sort by share | ~ chains without a share ("Ikke beregnet") last in both directions |
+| `/seneste` | Code counts in the header | ~ prefixed "Hele landet:" (the status line carries the area's split) |
+| UnitList | No-match text | ~ "Prøv en kortere del af navnet eller vejnavnet" (the pizza/nørrebrogade examples were wrong on canteen and chain pages) |
 | UnitList | Filter hint | ~ per page (`filterHint`); chain pages "Fx vejnavnet eller en del af navnet" |
 
 Re-check at the end of v2 round 1: walked every row of this file against the built site (`out/`, 21.11.2026). All

@@ -55,3 +55,19 @@ test("/seneste: with an area chosen, the status line splits that area by code", 
   await page.getByLabel("Postnummerområde").selectOption("8");
   await expect(page.getByTestId("feed-status")).toContainText(/\(kode \d: [\d.]+/);
 });
+
+test("home: an empty Vis says what is missing", async ({ page }) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  await expect(page.getByTestId("pc-empty")).toBeVisible();
+  await expect(page.getByLabel("Postnummer eller by")).toBeFocused();
+});
+
+test("/kaeder: lowest share first starts with a chain that has a share", async ({ page }) => {
+  await page.goto("/kaeder");
+  const andel = page.getByRole("button", { name: /^Andel/ });
+  await andel.click();
+  await andel.click();
+  await expect(page.getByTestId("chain-status")).toContainText("laveste andel");
+  await expect(page.locator('[data-cvr] [data-figure="share1"]').first()).not.toHaveText("Ikke beregnet");
+});
