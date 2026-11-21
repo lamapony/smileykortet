@@ -6,6 +6,97 @@ under `.orchestra/shots/`, not committed), a critic pass by a separate subagent 
 Each pass used a new critic with no memory of earlier scores, except that pass 2 was shown the pass 1 numbers and told
 not to anchor on them.
 
+## Round 2 (21.11.2026): core flow (home and the postcode result page)
+
+Base: `orch/sm-redesign-r1` at 85b90f0. Scope: the core journey. A resident types a postcode or town, sees the overall
+picture for that place, and finds one unit's latest result, date and official report link. Each critic pass was a new
+subagent with no memory of earlier scores. It scored the three core screens at 375, 768 and 1440.
+
+### Scores per screen (overall)
+
+| Screen | Before (pass 1) | Pass 2 | Pass 3 | Pass 4 | Pass 5 (final) |
+|---|---|---|---|---|---|
+| `/` before searching | 7.5 | 8.0 | 7.8 | 7.5 | 7.7 |
+| `/` with a postcode chosen (before) / with suggestions (after) | 5.7 | 7.6 | 8.0 | 7.8 | 8.0 |
+| `/postnummer/2200` | 6.8 | 7.2 | 7.3 | 7.0 | 7.5 |
+| **Average** | **6.7** | **7.6** | **7.7** | **7.4** | **7.7** |
+
+The second row is a different screen before and after. Before, choosing a postcode opened a thinner copy of its list on
+the home page. That state no longer exists, because choosing a postcode now opens the postcode page. Its replacement is
+the suggestion state. Passes 3 to 5 moved within about ±0.5 between runs (home went 8.0, 7.8, 7.5, 7.7 with only small
+changes in between), so the scores stopped improving and the round ended at the 4-iteration limit. The 9/10 target was
+not reached. The open items below are what the critics kept marking down.
+
+One bug found by pass 5 was fixed after scoring and not re-scored: the Branche select sat 24px above the name field at
+>= 640px, because only the name field has a hint.
+
+Screenshots: `.orchestra/shots/r2/before/`, `.orchestra/shots/r2/after-1/` (pass 2), `after-2/` (pass 3), `after-3/`
+(pass 4), `after/` (pass 5 and the final state).
+
+### What changed
+
+The flow (pass 1 critic, top issue: "two places show a postcode's list, and the home one is worse"):
+- One result screen. The exact postcode with "Vis", a suggestion or a quick pick opens `/postnummer/<nr>`. This is a
+  real history entry, so Back returns to the search. Old `#postnummer=2200` links open the page; an unknown postcode
+  stays on the search with the not-found message. The home inline list, its summary line and the rule that hid the
+  national block are gone. Everything they showed is on the postcode page.
+- Home: the title spans the page. Below it the search and the chain picker (ways in) sit on the left and "Hele landet"
+  on the right, both starting on one line. Suggestions are hairline link rows with a line above them saying how many
+  postcodes match and which one "Vis" opens. The example moved from the placeholder into hint text above the field.
+
+The postcode page:
+- Finding a unit comes first. On phones the order is distribution, all units, recent remarks. From 1024px the list
+  starts at the top beside the distribution, and the remarks sit under the distribution in the left column. The jump to
+  the list shows only below 1024px. A link to the remarks gives their count. "Søg et andet postnummer" sits on the
+  breadcrumb line and puts the cursor in the home field.
+- The answer in words: "97,2 % af de 795 enheder med et resultat havde ingen anmærkninger ved seneste kontrol. 22
+  havde en anmærkning. 93 har intet offentliggjort resultat." It uses the same base and counts as the table, so it adds
+  no new figure. The home national block has the same sentence at body size.
+- Below 1024px the table and its notes sit behind a native toggle, "Antal og andele pr. resultat". Every figure stays
+  in the HTML. From 1024px the table is always open (`::details-content`, behind `@supports`). At 375 the filter moved
+  from about 1,150px to about 840px down the page.
+- The unit list has a native "Branche" select with counts beside the name filter, and the button reads
+  "Vis 25 flere (26–50 af 888)". Both fields have a 2px ink border, so a field no longer looks like the 1px outlined
+  result block. The filter has a hint, and the status line says "Det du skriver, bliver i din browser."
+- Mixed populations explain "Resultatkode 2 og 3" in one line, with the same facts as `/metode` and a link to it. This
+  applies to every distribution, including chain and canteen pages.
+
+Rows (all lists):
+- Rows follow the width of their list (container query, 600px = the old 640px viewport rule), so the same row stacks in
+  the 420px left column.
+- Inside the result block, text and date are wrapping items: "Ingen anmærkninger  Kontrol 09.09.2026" fits on one line
+  in a full-width phone block.
+- Result 1's outline is now a `--rule` hairline, so codes 2 to 4 stand out.
+
+### Checks at the end of round 2
+
+- Lint and typecheck are clean. Unit tests: 68. e2e: 55, of which 7 are new in `tests/e2e/round2.spec.ts`. The
+  search, quick-pick, hash, snapshot and a11y tests were rewritten for the new flow. axe reports 0 violations, including
+  the postcode page in dark mode.
+- Lighthouse (mobile, local `out/`): `/`, `/postnummer/2200`, `/kaede/35954716` and `/seneste` all score 1 on
+  performance, accessibility and best practices, with CLS 0. SEO is 0.66 only because of the deliberate `noindex`; a
+  build with `NEXT_PUBLIC_SITE_URL` set gives SEO 1 on `/` and `/postnummer/2200`.
+- No horizontal overflow at 320, 375, 768 or 1440. Sticky postcode headers on chain pages still stick inside the new
+  container.
+- `npx impeccable detect`: 0 findings on `/`. On `/postnummer/2200` it flags `first-viewport-column-overflow` (the
+  long list beside the shorter left column). That is the same deliberate layout as `/kaede/<cvr>` since round 1: the
+  list is the content.
+- Inventory re-checked (INVENTORY.md, R2 column): nothing dropped. One feature moved, the home inline list, to the page
+  that already had all of it.
+
+### Open for round 3
+
+- On phones the filter field is still about 150px below the first screen at 375x812. Remaining options are a shorter
+  source line under the distribution, or dropping the "Find en enhed" jump once the field is close.
+- Data stamps: every block keeps its own source line (a product rule), and the critics keep asking for fewer. A
+  consistent short format across blocks would help.
+- Old inspection dates read like new ones. An aggregate line ("for n af 795 er seneste kontrol mere end 2 år gammel")
+  would not rank anyone, but it needs a rule for the cut-off.
+- Breadcrumb "Forside / Postnummer" points to no page. Consider "Forside / 2200 København N" or a single back link.
+- Unit rows at 375 are about 175px tall. The row anatomy is a taste rule, so only the spacing can be tightened.
+- Round 1 items still open: chain labels made of a stop word (pipeline), no industry in the latest-remarks feed
+  (pipeline), and the label "Postnr." on `/kantiner`.
+
 ## Round 1 (21.11.2026): audit, improvements, top design issues
 
 Base: `main` at 05ff131 (MVP plus ship polish, logo, review fixes).

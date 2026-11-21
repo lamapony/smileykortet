@@ -106,6 +106,14 @@ search with no match did nothing; 404 claimed the home canonical; subpages carri
 /seneste; developer copy on /metode. Added: data age and footer data stamp, current nav section, sitemap lastmod, no-JS
 quick picks, postcode summary on home, chain share bars, latest-remarks select. Unit tests 68, e2e 47.
 
+## Redesign round 2 (2026-11-21)
+
+Core flow: the home search, suggestions and quick picks now open the postcode page, the one result screen. Old
+`#postnummer=` links redirect. On the postcode page the list comes right after the distribution (beside it from 1024px),
+the distribution leads with a sentence, and an industry select sits beside the name filter. Rows size to their list.
+Critic average 6.7 -> 7.7 over 5 passes (docs/redesign/ROUNDS.md). Nothing dropped (INVENTORY.md, R2 column).
+Unit tests 68, e2e 55.
+
 ## Known limits
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.
