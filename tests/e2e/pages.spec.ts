@@ -34,7 +34,7 @@ test("canteen page: national distribution, areas and search within canteens", as
   await page.goto("/kantiner");
   await expect(page.locator('[data-figure="canteens"]')).toHaveText(manifest.rows.canteens.toLocaleString("da-DK"));
   await expect(page.getByTestId("area").first()).toContainText("Postnumre 1000–1999");
-  const input = page.getByLabel("Søg på navn, firma eller adresse");
+  const input = page.getByLabel("Filtrer på navn, firma eller adresse");
   await expect(input).toBeEnabled();
   await input.fill("kantine");
   await expect(page.getByTestId("list-status")).toContainText("der matcher");

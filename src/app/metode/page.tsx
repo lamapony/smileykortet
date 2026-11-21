@@ -34,7 +34,7 @@ export default function MethodPage() {
           <p id="indhold-titel" className="font-bold">
             På denne side
           </p>
-          <ul className="grid">
+          <ul className="border-t border-rule [&>li]:border-b [&>li]:border-rule">
             {[
               ["kilde", "Kilde"],
               ["betyder", "Hvad resultaterne betyder"],

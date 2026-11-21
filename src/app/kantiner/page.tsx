@@ -45,7 +45,7 @@ export default function CanteensPage() {
 
         <section aria-labelledby="landet" className="grid max-w-[40rem] gap-3">
           <h2 id="landet" className="text-title font-bold">
-            Hele landet
+            Seneste kontrolresultat
           </h2>
           <Distribution dist={s.national} caption="Kantiner, efter seneste offentliggjorte resultat" summary="lead" collapse />
           <SourceLine extra="enheder med kantine i navnet" />
@@ -69,7 +69,7 @@ export default function CanteensPage() {
           <h2 id="soeg" className="text-title font-bold">
             Find en kantine
           </h2>
-          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse" />
+          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Filtrer på navn, firma eller adresse" />
           <SourceLine extra="enheder med kantine i navnet" short />
         </section>
       </div>

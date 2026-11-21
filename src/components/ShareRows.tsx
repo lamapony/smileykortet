@@ -39,8 +39,9 @@ export function ShareRows({
           const anm = r.counts[2] + r.counts[3] + r.counts[4];
           const p = pct(share(r.counts[1], r.rated));
           return (
-            <li key={r.key} className="crow pt-3" data-testid={testId}>
-              <h3 className="crow-name text-body font-bold">{r.label}</h3>
+            <li key={r.key} className="crow" data-testid={testId}>
+              {/* 44px name line, the same geometry as the linked chain names on /kaeder (bar 12px under the label). */}
+              <h3 className="crow-name tap text-body font-bold">{r.label}</h3>
               <p className="crow-share num text-small">
                 {p ? (
                   <>

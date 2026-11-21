@@ -68,6 +68,7 @@
   h1, h2, h3 { text-wrap: balance; }
   /* Running text: capped at 60ch (Public Sans digits are wide: about 75 rendered characters) and no one-word last lines. */
   p { max-width: 60ch; text-wrap: pretty; }
+  dd, li { text-wrap: pretty; }
 }
 
 @layer components {

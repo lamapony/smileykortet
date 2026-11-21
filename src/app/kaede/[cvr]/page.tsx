@@ -51,7 +51,7 @@ export default async function ChainPage({ params }: Params) {
           Datasættet har ikke et kædenavn, kun CVR-nummeret.
         </p>
         <p>
-          <a href="#enheder" className="tap font-bold">
+          <a href="#enheder" className="tap font-bold lg:hidden">
             Find en enhed blandt de {num(c.units)}
           </a>
         </p>

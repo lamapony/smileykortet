@@ -121,6 +121,10 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             <label htmlFor={industryId} className="text-body font-bold">
               Branche
             </label>
+            {/* Its own hint (round 3), so both labels sit on one line beside each other. */}
+            <p id={`${industryId}-hint`} className="text-small text-muted">
+              Antal enheder står i parentes
+            </p>
             <select
               id={industryId}
               className="field min-h-[44px] text-body"
@@ -130,7 +134,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
                 setIndustry(e.target.value);
                 setShown(pageSize);
               }}
-              aria-describedby={statusId}
+              aria-describedby={`${industryId}-hint ${statusId}`}
             >
               <option value="">Alle brancher{units ? ` (${num(units.length)})` : ""}</option>
               {industries.map(([name, n]) => (

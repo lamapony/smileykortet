@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { num } from "@/lib/format";
 
 /** Native select of all chains (CVR with >= 10 units), alphabetical by label. */
 export function ChainPicker({ chains }: { chains: { cvr: string; label: string; units: number }[] }) {
@@ -23,11 +24,12 @@ export function ChainPicker({ chains }: { chains: { cvr: string; label: string; 
           <option value="">Vælg kæde</option>
           {chains.map((c) => (
             <option key={c.cvr} value={c.cvr}>
-              {c.label} (CVR {c.cvr}, {c.units} enheder)
+              {c.label} (CVR {c.cvr}, {num(c.units)} enheder)
             </option>
           ))}
         </select>
-        <button type="submit" className="btn" disabled={!cvr}>
+        {/* A submit looks like every other submit ("Vis"): filled petrol, pale while nothing is chosen (round 3). */}
+        <button type="submit" className="btn bg-accent text-surface disabled:border-rule disabled:bg-transparent disabled:text-muted" disabled={!cvr}>
           Åbn
         </button>
       </div>
