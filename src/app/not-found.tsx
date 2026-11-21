@@ -8,15 +8,18 @@ export const metadata: Metadata = {
   description: "Adressen passer ikke til en side på Smileykortet.",
   alternates: { canonical: null },
   robots: { index: false, follow: true },
+  openGraph: { title: "Siden findes ikke", description: "Adressen passer ikke til en side på Smileykortet." },
+  twitter: { title: "Siden findes ikke", description: "Adressen passer ikke til en side på Smileykortet." },
 };
 
 export default function NotFound() {
   return (
     <Page>
       <div className="grid max-w-[40rem] gap-4">
-        <h1 className="text-display font-bold">Siden findes ikke</h1>
+        <h1 className="h1">Siden findes ikke</h1>
         <p className="text-lead text-muted">
-          Adressen passer ikke til et postnummer eller en kæde i datasættet. Postnumre uden fødevarevirksomheder har ingen side.
+          Der er ingen side på denne adresse. Var det et postnummer eller en kæde, så findes det ikke i datasættet: postnumre uden
+          fødevarevirksomheder har ingen side, og kæder er CVR-numre med mindst 10 enheder.
         </p>
         <ul className="border-t border-rule [&>li]:border-b [&>li]:border-rule">
           <li>

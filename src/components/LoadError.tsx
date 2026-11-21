@@ -11,7 +11,7 @@ export const failure = (err: unknown): LoadFailure => (err instanceof SnapshotGo
  * Error box for a client data file. "gone" means a newer data fetch has been deployed since the page was opened: the
  * page's own figures belong to the old snapshot, so the only correct fix is a reload (never mix rows from two fetches).
  */
-export function LoadError({ kind, what, onRetry }: { kind: LoadFailure; what: string; onRetry?: () => void }) {
+export function LoadError({ kind, what, text, onRetry }: { kind: LoadFailure; what: string; text?: string; onRetry?: () => void }) {
   return (
     <div className="rounded-md border border-rule bg-surface p-4" role="alert" data-testid="load-error" data-failure={kind}>
       {kind === "gone" ? (
@@ -23,7 +23,7 @@ export function LoadError({ kind, what, onRetry }: { kind: LoadFailure; what: st
         </>
       ) : (
         <>
-          <p className="text-body">{what} kunne ikke hentes. Tjek din forbindelse og prøv igen.</p>
+          <p className="text-body">{text ?? `${what} kunne ikke hentes. Tjek din forbindelse og prøv igen.`}</p>
           {onRetry && (
             <button type="button" className="btn mt-2" onClick={onRetry}>
               Prøv igen

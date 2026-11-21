@@ -6,6 +6,125 @@ under `.orchestra/shots/`, not committed), a critic pass by a separate subagent 
 Each pass used a new critic with no memory of earlier scores, except that pass 2 was shown the pass 1 numbers and told
 not to anchor on them.
 
+## v2 round 2 (21.11.2026): review and fix round
+
+Base: `orch/sm-v2-r1` at de0af7d. Protocol: the review/fix shape of `~/code/orchestra-1117/design/REDESIGN_ROUND_TEMPLATE.md`.
+Five read-only checker subagents ran in parallel on the built site (consistency, mobile, states, live scenario with a
+keyboard-only pass, launch); the live-scenario checker also scored the tasks (before). Then one fix pass in the main
+session, the polish pipeline (`baseline-ui`, `fixing-accessibility`, `fixing-motion-performance`), and a new critic
+subagent for the after scores. It had not seen any earlier score. Secondary pages were in scope for every checker.
+
+### Task scores (TASKS.md, 0-3 per task, max 24 per width)
+
+| Task | Before 375 | Before 1440 | After 375 | After 1440 |
+|---|---|---|---|---|
+| T1 postcode normal? who got remarks? | 3 | 3 | 3 | 3 |
+| T2 that pizza place on Jagtvej | 2 | 3 | 2 | 3 |
+| T3 place name typed on `/` | 3 | 3 | 3 | 3 |
+| T4 our canteen | 2 | 3 | 2 | 3 |
+| T5 chains, lowest share, vs country | 2 | 3 | 2 | 2 |
+| T6 remarks in my area | 2 | 3 | 3 | 3 |
+| T7 source, age, code meaning | 3 | 3 | 2 | 3 |
+| T8 my postcode vs the country | 3 | 3 | 3 | 3 |
+| **Total** | **20** | **24** | **20** | **23** |
+
+Totals moved by at most one point, within the noise between two critics (each was a new subagent). Two cells changed
+for reasons that are real:
+- **T6 at 375, 2 -> 3:** the area is now in the address (`?omraade=8`) and the page has the result-page order, so the first
+  row of the chosen area is in the first screen.
+- **T5 at 1440, 3 -> 2, and T7 at 375, 3 -> 2:** the after critic was stricter about two things that were the same
+  before. T5: "lowest first" took two presses on "Andel". T7: `/metode#betyder` opened with the wholesale list on a phone.
+  Both were fixed after scoring and not re-scored. One press on "Andel" now sorts lowest first, and `/metode#betyder`
+  opens with a one-line summary plus a link to the retail note.
+
+The task scores were already near the ceiling. Most of this round's work is in what the task rubric does not count: trust,
+states, keyboard and text size. Those findings and their fixes:
+
+| Checker | Before (found) | After |
+|---|---|---|
+| Launch | Chain H1s and titles named third parties: "ISS, Nordea, The" for 164 ISS units, "Kantine, Coor, Rigspolitiet", "AAU, 4050, CBS" | Label rule: distinctive first words covering 30 % of units, else "CVR 12345678" (169 named, 128 by CVR) |
+| Mobile | Every page scrolled sideways at 200 % text (home 535px wide at 375) | 0px at 375 on all nine pages |
+| Mobile, states | Focus hidden under sticky group headings; lost after "Vis alle" and the last "Vis 25 flere" | `scroll-margin-top`; toggle stays and flips its label; focus to the first new row |
+| States | Without JavaScript: "Henter ..." forever, disabled filters, a dead pager; `/seneste` empty with a blank screen | First 25 rows, a correct status line and a noscript note on every list; no disabled control |
+| States | Home: a failed index covered the quick picks on focus, with no retry; empty "Vis" pushed the page 56px | Error only after typing, with "Prøv igen"; a typed postcode still opens; empty "Vis" opens in the panel |
+| Live | "Frederiksberg" opened 1800 (28 units), "København" opened 1001 (4); "pizza" routed to a chain; "8000 Aarhus" no match | Towns by unit count; the typed word must start one of a chain's own names; postcode plus town works |
+| Live, states | No-match was silent for screen readers; "Ikke beregnet af 0"; "1 enheder"; "kommune" hint matched nothing | No-match in the status line; singular forms; hint "netto, matas" |
+| Consistency | H1 40px on four pages, 32px on four; three link texts for `/metode#betyder`; breadcrumb on two of three result pages; a 52px select among 44px ones; sort buttons 1-2px wider when pressed | One `.h1`; "Hvad resultaterne betyder"; breadcrumbs from "Forside"; 44px; reserved bold width |
+| Live, mobile | Status line grew from one line to two while typing and pushed the list 20px | Shorter status, two lines reserved on phones |
+
+Reports (not committed): the five checker reports and both critic reports are in the session transcript; shots
+`.orchestra/shots/v2-r2/before/`, `fix1/` to `fix3/`, `after/`.
+
+### Structural changes (not polish)
+
+- **Heading is the label:** on postcode, chain and canteen pages the H2 wraps the filter's `<label>` ("Find et sted i 2200",
+  "Find en enhed", "Find en kantine"); one element instead of two, and the privacy sentence moved into the hint.
+- **`/seneste` joins the result-page pattern:** answer in the header (502 with the split by code), the area select and feed
+  next, an evidence column with "Efter postnummerområde" (counts per area in fixed order), "Om listen" and the full source.
+  The first 25 rows are in the static HTML; the area is kept in the address.
+- **`/kaeder` reference row:** "Hele landet 97,9 % af 51.979" sits above the chains in every sort, on the same scale, so
+  T5's comparison is on the list itself. Chains with under 10 rated units sort after the others by share.
+- **Honest chain labels** (above).
+
+### Encoded into DESIGN.md
+
+Rules: heading as label; breadcrumbs; jump links that are text where the target is on screen; `/seneste` pattern; first
+25 rows in static HTML; focus after paging; toggles that stay; field never disabled while loading; status line behaviour;
+hover; sort control; chain label rule; one `.h1`; z-index and motion inventory. Nine new named anti-patterns (Borrowed
+name, Endless loading, Dead pager, Lost focus, Hidden under sticky, Mid-label hit, Smallest first, Wide word, Silent
+no-match) and two new checks before every push (200 % text at 375, no-JS).
+
+### Polish pipeline
+
+- `baseline-ui`: no violations. No `h-screen`, no letter-spacing, no gradients or glows, no arbitrary z-index (1 and 5
+  only), one 120ms transform transition with a reduced-motion opt-out. The stack rules about `cn`, Base UI and motion did
+  not apply: the project uses native elements and has no animation library, and none was added.
+- `fixing-accessibility`: axe 0 violations on all eight pages (existing a11y e2e). Fixes from the skill and the checkers:
+  `role="alert"` on both submit errors, `aria-invalid` with a visible border, Escape closing the panel from any element in
+  it, sort direction in the accessible name (`aria-label` that starts with the visible label), heading levels under group
+  headings (unit names h4 under h3), focus management after paging, retry and toggles, no-match announced.
+- `fixing-motion-performance`: nothing to fix. No scroll listeners, no layout reads in animation, no rAF loops; the one
+  transition is on `transform`.
+
+### Checks at the end of v2 round 2
+
+- Lint and typecheck clean; unit tests 68; e2e 87 (15 new in `tests/e2e/v2r2.spec.ts`, 8 updated for the new labels and
+  sort default). axe 0 violations on every page.
+- Lighthouse (mobile, local `out/`): `/`, `/postnummer/2200`, `/seneste` and `/kaeder` all score performance 0.99,
+  accessibility 1 and best practices 1, with CLS 0. SEO is 0.66 only because of the deliberate `noindex`. A build with
+  `NEXT_PUBLIC_SITE_URL` set gives SEO 1 on `/`.
+- No horizontal overflow at 375, 768 or 1440 on any of the 27 shots, and none at 375 with 200 % text. Typing in any
+  filter moves nothing above the list (e2e and critic). No control under 44px except inline text links.
+- Inventory: `.orchestra/inventory-check.mjs` found every listed element on 9 pages (see INVENTORY.md, v2-R2 section).
+  Nothing dropped.
+
+### Open after v2 round 2
+
+- T2 at 375: after typing, the match is about 190px below the field (Branche select and status line between). With the
+  phone keyboard open it is hidden. A structural option is a combined "Find" row (field and Branche on one line on phones),
+  or results that open in place above the select.
+- `/kaeder`: the sort is not in the address, so a sorted view cannot be linked.
+- Launch decisions for Dima: who is named as the maker (footer or `/metode`); the production domain for
+  `NEXT_PUBLIC_SITE_URL` (canonical, OG, sitemap and indexing all depend on it); trailing-slash behaviour on the host.
+- Low: footer stamp right after the full source line at the end of result pages; nav RSC prefetch (60-110 KB per page);
+  no `favicon.ico` or web manifest; the `/postnummer/<nr>` shard is fetched even when the reader never filters; "Kbh"
+  as a town alias; area options carry no place names (a product rule: no invented region names).
+
+## v2 summary (rounds 1 and 2)
+
+v2 replaced the 1-10 beauty loop with reader tasks. Round 1 changed the structure. It compared two layouts ("finder
+first" beat "answer first" 19 to 15 on the gate tasks), applied one result-page pattern, made home tool-first and put the
+country on the same basis into every result header. That took the gate tasks T1-T3 from failing (T3 = 1) to passing at
+both widths, and the task totals from 14/17 to 19/22. Round 2 ran five independent checkers over every page and fixed what
+the rubric cannot see. A chain heading had named the wrong company. Text at 200 % scrolled sideways. Pages without
+JavaScript stalled. Keyboard focus got lost. Town search put the smallest postcode first. Round 2 also extended the
+pattern to `/seneste` and added a country reference row to `/kaeder`. Task totals ended at 20/23 of 24 (375/1440), and
+every task now scores 2 or more at both widths.
+
+What made the difference, compared with the visual rounds 1-3: a fixed task rubric instead of a taste score, a structural
+variant test instead of retuning, and recurring complaints written into DESIGN.md as named anti-patterns, so the next
+round starts from the rules instead of rediscovering them.
+
 ## v2 round 1 (21.11.2026): task-first structure
 
 Base: `orch/sm-redesign-r3` at 08311d1. Protocol: `~/code/orchestra-1117/design/REDESIGN_ROUND_TEMPLATE.md` (task-first).
@@ -109,6 +228,7 @@ search, Dead-end search, Lonely number, ...) and the checks to run before every 
 | 2 | Core flow (home, suggestions, postcode page) | 3 core screens | 6.7 | 7.7 | 5 |
 | 3 | Secondary pages, consistency, accessibility | all 9 | 6.6 | 7.4 (7.5 in pass 4) | 5 |
 | v2-1 | Task-first structure (task rubric, not 1-10) | T1-T8 at 375 / 1440 | 14 / 17 of 24 | 19 / 22 of 24 | 3 critics |
+| v2-2 | Review and fix (five checkers, polish pipeline) | T1-T8 at 375 / 1440 | 20 / 24 of 24 | 20 / 23 of 24 | 5 checkers + 1 critic |
 
 Each round's first pass was a new critic who had never seen the product, with a stricter brief each round. So a round's
 "before" is lower than the previous round's "after" even where nothing changed: R3 pass 1 scored the R2 end state at 6.6

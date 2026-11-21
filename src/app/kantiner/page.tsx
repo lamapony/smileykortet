@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
@@ -13,7 +14,7 @@ import { PAGE_SIZE } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
 export const metadata: Metadata = pageMeta({
-  title: "Kantiner: kontrolresultater for arbejdspladskantiner",
+  title: "Kantiner: kontrolresultater for enheder med “kantine” i navnet",
   description: "Fødevarestyrelsens seneste kontrolresultater for enheder med “kantine” i navnet, for hele landet og pr. postnummerområde, med søgning.",
   path: "/kantiner",
 });
@@ -29,10 +30,13 @@ export default function CanteensPage() {
       {/* v2 round 1: the result-page pattern (answer in the header, finder next, evidence column on the right from 1024px). */}
       <div className="result-grid">
         <header className="grid max-w-[44rem] content-start gap-3 [grid-area:head]">
-          <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Kantiner</h1>
+          <p className="text-small text-muted">
+            <Link href="/" className="tap">Forside</Link> / Kantiner
+          </p>
+          <h1 className="h1">Kantiner</h1>
           <p className="-mt-2 text-body text-muted">
             <span data-figure="canteens">{num(s.national.total)}</span> enheder i smileydata har &ldquo;kantine&rdquo; i navnet.{" "}
-            <a href="#regel">Sådan er de fundet</a>.
+            <a href="#regel">Hvad tæller som kantine</a>.
           </p>
           <Answer dist={s.national} />
           <p className="lg:hidden">
@@ -43,11 +47,8 @@ export default function CanteensPage() {
           <SourceLine extra="enheder med kantine i navnet" short bare />
         </header>
 
-        <section aria-labelledby="soeg" id="soeg-kantine" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
-          <h2 id="soeg" className="text-title font-bold">
-            Find en kantine
-          </h2>
-          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Filtrer på navn, firma eller adresse" filterHint="Fx firmaets navn, vejnavnet eller begge" />
+        <section aria-labelledby="soeg" id="soeg-kantine" className="grid min-w-0 max-w-[40rem] scroll-mt-4 content-start gap-3 [grid-area:units]">
+          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} heading={{ id: "soeg", text: "Find en kantine" }} filterHint="Firmaets navn, vejnavn, postnummer eller by. Det du skriver, bliver i din browser." />
           <SourceLine extra="enheder med kantine i navnet" short />
         </section>
 

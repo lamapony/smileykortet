@@ -69,7 +69,7 @@ export function Page({ children }: { children: React.ReactNode }) {
         Gå til indhold
       </a>
       <Header />
-      <main id="indhold" className="mx-auto w-full max-w-6xl flex-1 px-4 pt-8 sm:px-6">
+      <main id="indhold" className="mx-auto w-full max-w-6xl flex-1 px-4 pt-6 sm:px-6 sm:pt-8">
         {children}
       </main>
       <Footer />

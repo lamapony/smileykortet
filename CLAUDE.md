@@ -61,3 +61,10 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Home is tool first, never a national headline. "Andre indgange": chain picker, Seneste, Kantiner, one live figure each.
 - Typing never moves the page: home matches and messages open in `.pc-panel` over the quick picks. A typed place name gets
   a message that says what the field takes; a typed chain name links to the chain page and "Vis" opens it.
+- Redesign v2 round 2 (21.11.2026, review and fix round): chain labels only from distinctive first words that cover
+  30 % of a CVR's units, otherwise "CVR 12345678" (a label once read "ISS, Nordea, The"). On result pages the section
+  heading is the filter label ("Find et sted i 2200"). Every result page has a breadcrumb from "Forside". `/seneste`
+  uses the result-page pattern and keeps the area in the address. `/kaeder` has a fixed "Hele landet" reference row.
+- Server HTML must read right without JavaScript: first 25 rows of every list, no "Henter ...", no disabled control, no
+  dead pager. Focus goes to the first new row after "Vis 25 flere"; toggles that open lists stay and flip their label.
+- Text at 200 % never scrolls sideways at 375. One H1 size per width on every page (`.h1`).

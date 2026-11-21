@@ -49,11 +49,26 @@ Two reading speeds on every page with figures:
   pr. resultat" (table, code note, n note) and the full source line. On phones the same blocks follow the list in that
   order. The table is open at every width on result pages; only home keeps it behind "Antal og andele pr. resultat".
 - Never put the full table, the breakdown or the recent remarks between the answer and the finder.
+- **The section heading is the field's label** (v2 r2): "Find et sted i 2200", "Find en enhed", "Find en kantine" are an
+  H2 that wraps the `<label>`, followed by the hint (which also says that typing stays in the browser). One element, not an
+  H2 plus a second bold label (saved about 40px at 375, so the field sits higher in the first screen).
+- **Breadcrumb on every result page:** "Forside / 2200", "Forside / Kæder / CVR 35954716", "Forside / Kantiner". Top-level
+  nav pages (`/kaeder`, `/seneste`, `/metode`) have none.
+- A jump link whose target is already on screen at this width is plain text there (`lg:hidden` link + `hidden lg:inline` text).
+- `/seneste` follows the same pattern (v2 r2): H1, muted period line, the answer ("502 enheder i hele landet: 436 med kode 2,
+  12 med kode 3 og 54 med kode 4"), short source; then the area select and the feed; the evidence column holds "Efter
+  postnummerområde" (counts per area in fixed area order), "Om listen" (order, retail wording, appeal) and the full source.
+  The chosen area is in the address (`?omraade=8`).
 
 ### Lists and feeds
 - Rows with hairlines, never card grids. Unit row anatomy is fixed (name, address, industry, then one line with
   "Kontrolrapport på findsmiley.dk" and "Tidligere (n)"; result block right from 600px of list width, by container query).
-- Every list pages by 25 ("Vis 25 flere (26–50 af 888)"); all rows stay in the static HTML where they are static.
+- Every list pages by 25 ("Vis 25 flere (26–50 af 888)"); all rows stay in the static HTML where they are static. The
+  first 25 rows of every client-loaded list (postcode, chain, canteen pages and `/seneste`) are in the static HTML.
+- After "Vis 25 flere", focus moves to the first new row. A toggle that opens a list stays where it is and flips its label
+  ("Vis alle 13 med anmærkning" / "Skjul de 8 ældre"); it is never hidden, or keyboard focus falls to the page top.
+- `/kaeder` has a fixed "Hele landet" reference row (same anatomy, muted name, no link) above the chains in every sort.
+  Sorting by share puts chains with fewer than 10 units with a result after the others ("100 % af 1" is one unit's result).
 - Units are alphabetical (or by date in the feed). Never sort, filter or highlight single named units by result.
 
 ## 3. Tokens (values in root DESIGN.md and `src/app/globals.css`)
@@ -61,19 +76,24 @@ Two reading speeds on every page with figures:
 | Kind | Rule |
 |---|---|
 | Colour | Paper `#f4f6f5`, surface white, ink `#16201f`, muted `#4a5654` (7:1), rule `#d5dcda`, accent petrol `#0b5563`. Result tones r1-r4 + none, each with a pale tint. Dark mode mirrors every token. Colour is never the only signal. |
-| Type | Public Sans 400/700 only. Six sizes: display 32/38 (40/46 from 1024px), title 22/28, lead 18/27, body 16/24, small 14/20, tiny 12/16 (legend only). Sentence case. Tabular figures for counts and shares. |
+| Type | Public Sans 400/700 only. Six sizes: display 32/38 (40/46 from 1024px), title 22/28, lead 18/27, body 16/24, small 14/20, tiny 12/16 (legend only). Every H1 uses `.h1` (one size per width on every page). Sentence case. Tabular figures for counts and shares. A word breaks only when it cannot fit a line of its own (`overflow-wrap: break-word` on text; `anywhere` on chain-row names and quick picks). |
 | Spacing | 4, 8, 12, 16, 24, 32, 48, 64 px. Section gap 40px; header to finder 24px. |
 | Radius | 10px fields, buttons and the search panel; 6px result block; 2px bars. |
-| Shadow | None, except the functional shadow of the layer that covers content (`.pc-panel`). |
+| Shadow | None, except the functional shadow of the layer that covers content (`.pc-panel`, token `--shadow` with a dark value). |
+| z-index | 1 (sticky group headings, focused segment), 5 (search panel). Nothing else. |
+| Motion | One: the 120ms chevron turn on "Tidligere" (transform only, off with reduced motion). No hover transitions. |
 | Targets | 44px minimum for every control that is not an inline text link. |
 
 ## 4. Components
 
 | Component | Rule |
 |---|---|
-| Field (`.field`) | 2px ink border, label above in bold, hint under the label (never a placeholder), 44-52px high. |
-| Submit | Filled petrol, verb label ("Vis", "Åbn"). Never disabled: an empty choice shows an error next to the field. |
-| Toggle | Sort is one segmented control (`.seg`), pressed = pale accent fill. A filled petrol button always means submit. |
+| Field (`.field`) | 2px ink border, label above in bold, hint under the label (never a placeholder). 44px for filters and selects; 52px only for the home search. Never disabled while its data loads (what is typed applies when the file arrives); the only disabled state is a replaced data snapshot, explained by the box above it. `aria-invalid` turns the border r4. |
+| Submit | Filled petrol, verb label ("Vis", "Åbn"). Never disabled: an empty choice shows an error (`role="alert"`) next to the field; on home it opens in the panel so nothing moves. |
+| Buttons | Hover: outline buttons take the pale accent, filled submits darken a step. A pager ("Vis 25 flere") exists only once its data has loaded, never as a dead button. |
+| Toggle | Sort is one segmented control (`.seg`) with a bold label "Sorter efter" beside it; pressed = pale accent fill; the bold width is reserved (`data-label`), so pressing never changes the button size. The accessible name carries the direction ("Andel uden anmærkninger, stigende"). A filled petrol button always means submit. |
+| Status line | `role="status"` under every filter. Reserves two lines on phones, so "der matcher" never pushes the list. Says no-match in words ("Ingen enheder matcher “zzqq”."), so screen readers hear it; the box under it gives the next action. Without JavaScript it reads "Viser 25 af 888 enheder, efter navn." plus a noscript line on what needs JavaScript. |
+| Chain label | `chainLabel()`: the distinctive first words of the unit names (generic words such as "Børnehuset", "Kantine", "The" and numbers removed) when the first covers at least 30 % of the units, further names at 5 % and 3 units; otherwise "CVR 12345678". "Om overskriften" lists the counted first words. |
 | Result block (`.rb`) | Glyph + official wording + "Kontrol dd.mm.åååå". Result 1 outline only (`--rule` hairline), 2-4 warm tints, "no result" pale grey fill. Retail codes 2/3: "Resultatkode N" + "Ordlyden står i kontrolrapporten". |
 | Answer sentence (`DistSummary`) | "97,2 % af de 795 enheder med et resultat havde ingen anmærkninger ved seneste kontrol. 22 havde en anmærkning (14 med kode 2, 2 med kode 3, 6 med kode 4). 93 har intet offentliggjort resultat." |
 | Country line (`CountryLine`) | One line after the bar on result pages: "Hele landet til sammenligning: 97,9 % af 51.979." Same rule and base as the sentence. |
@@ -122,7 +142,7 @@ The critic fails a page that shows any of these:
 - Tiny muted prose for content the reader needs; a narrow table floating in a wide column; a wide table hyphenated at 375.
 - A disabled submit button; a placeholder used as the label.
 
-## 8. Named anti-patterns from rounds 1-3 (recurring complaints)
+## 8. Named anti-patterns (rounds 1-3 and v2 r2)
 
 | Name | What it looked like | Rule now |
 |---|---|---|
@@ -138,12 +158,23 @@ The critic fails a page that shows any of these:
 | Colour-only link | Petrol text next to muted grey without underline | Body links underlined |
 | Disabled submit | Grey "Åbn" with no reason | Never disabled; error next to the field |
 | Jumping page edge | Narrow pages centred, content jumped 200px between nav items | One left edge |
+| Borrowed name | "ISS, Nordea, The" as the H1 of 164 ISS units; "Kantine, Coor, Rigspolitiet" | Chain label rule (section 4) |
+| Endless loading | "Henter enheder ..." and disabled controls in the static HTML, forever without JavaScript | Server text reads right; loading wording only after hydration |
+| Dead pager | A disabled "Vis 25 flere" before load, after an error, and without JavaScript | Pager only when its data has loaded |
+| Lost focus | Opening "Vis alle" or the last "Vis 25 flere" dropped focus to the page top | Focus to the first new row; toggles stay |
+| Hidden under sticky | Shift+Tab put the focused link under the sticky group heading | `scroll-margin-top: 56px` on row links |
+| Mid-label hit | "pizza" matched the second word of an auto label and "Vis" opened that chain | Typed word must start one of the chain's own names |
+| Smallest first | "Frederiksberg" opened 1800 (28 units), "København" opened 1001 (4 units) | Town matches by unit count, most first |
+| Wide word | At 200 % text "fødevarevirksomheder" and nbsp-joined quick picks pushed every page sideways | Shrinkable grid column, scrollable count table, breakable names |
+| Silent no-match | The no-match box sat outside the live region | No-match sentence in the status line |
 
 ## 9. Checks before every push
 
 - `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`, `npm run e2e` green.
 - `node scripts/screenshots.mjs <round>/<tag>`: no horizontal overflow at 375, 768, 1440; no control under 44px
   except inline text links.
+- At 375 with `html { font-size: 32px }` (200 % text): no horizontal overflow on any page (`.orchestra/zoom.mjs` in r2).
+- Without JavaScript: every list shows its first 25 rows, no "Henter ...", no disabled control, no dead button.
 - On `/` and every result page at 375 x 812: the answer sentence and the finder are both in the first viewport.
 - Typing in any field and opening any toggle: no element outside the panel or the opened region moves.
 - Lighthouse on `/` (mobile, local `out/`): 0.9 or higher in every category (SEO is 0.66 only because of the deliberate

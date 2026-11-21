@@ -5,7 +5,7 @@ import { useState } from "react";
 import { num } from "@/lib/format";
 
 /** Native select of all chains (CVR with >= 10 units), alphabetical by label. */
-export function ChainPicker({ chains }: { chains: { cvr: string; label: string; units: number }[] }) {
+export function ChainPicker({ chains }: { chains: { cvr: string; label: string; keys: string[]; units: number }[] }) {
   const router = useRouter();
   const [cvr, setCvr] = useState("");
   const [missing, setMissing] = useState(false);
@@ -39,7 +39,7 @@ export function ChainPicker({ chains }: { chains: { cvr: string; label: string; 
           <option value="">Vælg kæde</option>
           {chains.map((c) => (
             <option key={c.cvr} value={c.cvr}>
-              {c.label} (CVR {c.cvr}, {num(c.units)} enheder)
+              {c.keys.length ? `${c.label} (CVR ${c.cvr}, ${num(c.units)} enheder)` : `${c.label} (${num(c.units)} enheder)`}
             </option>
           ))}
         </select>
@@ -48,8 +48,13 @@ export function ChainPicker({ chains }: { chains: { cvr: string; label: string; 
           Åbn
         </button>
       </div>
+      <noscript>
+        <p className="text-small text-muted">
+          Uden JavaScript: se <a href="/kaeder">alle kæder</a>.
+        </p>
+      </noscript>
       {missing && (
-        <p id="chain-error" className="text-body font-bold text-[var(--r4)]" data-testid="chain-error">
+        <p id="chain-error" role="alert" className="text-body font-bold text-[var(--r4)]" data-testid="chain-error">
           Vælg en kæde på listen først.
         </p>
       )}

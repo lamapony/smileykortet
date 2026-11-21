@@ -5,12 +5,12 @@ import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
 /** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
-export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: Unit; showPostcode?: boolean; compact?: boolean }) {
+export function UnitRow({ unit, showPostcode = true, compact = false, nameTag: Name = "h3" }: { unit: Unit; showPostcode?: boolean; compact?: boolean; nameTag?: "h3" | "h4" }) {
   const earlier = compact ? [] : unit.inspections.slice(1).filter((i) => i.result != null || i.date != null);
   return (
     <li className="row" data-unit-id={unit.id} data-testid="unit">
       <div className="info">
-        <h3>{unit.name}</h3>
+        <Name>{unit.name}</Name>
         <p className="meta">
           {unit.address}
           {showPostcode ? `, ${unit.postcode} ${unit.city}` : ""}
