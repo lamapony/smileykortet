@@ -10,8 +10,8 @@ list is long (up to ~1,300 units in a postcode) and rows scan faster than a grid
 geometric glyph, the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. A thick
 left rule was tried first and dropped (impeccable flagged it as the generic "side-tab" pattern). Everything else stays quiet.
 At >= 1024px the page becomes two columns: main content plus a 400px side column with the other views and the data
-stamp, so the list line length stays under 80 characters. On the postcode page the summary column is sticky beside the
-long list.
+stamp, so the list line length stays under 80 characters. On the postcode page the summary column sat sticky beside the
+long list until round 2; it now holds the distribution and the recent remarks and scrolls with the page.
 
 Unit row (polish pass 19.11.2026): name, address, industry, then one action line with "Kontrolrapport på findsmiley.dk"
 and "Tidligere (n)" (both 44px targets; the shorter link text lets both fit on one line at 375px). The opened history
@@ -24,6 +24,16 @@ Chain rows: name left, share right ("99,0 % af 1.007", tabular), a 4px share bar
 native select with counts per area; rows use the unit-row anatomy. Home with a postcode open: a summary line with a 4px
 share bar above the list; the national block beside it is hidden.
 
+Redesign round 2 (21.11.2026, core flow): the postcode page is the one result screen; the home search, suggestions and
+quick picks open it. Home: the title spans the page; below it the search and chain picker (ways in) sit left and the
+national figures right, both starting on one line. Postcode page: `.pc-grid` areas "dist" "units" "recent" on phones;
+from 1024px "dist units" / "recent units" (420px left column, list on the right from the top). The distribution leads
+with one sentence (lead size; body size in the 400px home column) and, below 1024px, keeps its table behind a native
+toggle that is always open from 1024px (`::details-content`, behind `@supports`). Unit rows use a container query
+(`ul:has(> .row)` is the container, 600px threshold), so the same row stacks in a narrow column. The result block lays
+out its text and date as wrapping items: one line in a full-width phone block, two lines in the 17rem column. The unit
+list on postcode pages has a native "Branche" select with counts beside the name filter.
+
 ## Colour
 | Token | Light | Dark | Use |
 |---|---|---|---|
@@ -33,13 +43,15 @@ share bar above the list; the national block beside it is hidden.
 | `--muted` | `#4f5b59` | `#a3b0ad` | secondary text (>= 7:1 on paper) |
 | `--rule` | `#d5dcda` | `#2a3533` | hairlines, borders |
 | `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
-| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block uses outline only, no tint) |
+| `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block is transparent with a `--rule` hairline outline since round 2) |
 | `--r2` | `#7a4b00` on `#fbf0d9` | `#f0c46d` on `#2d2414` | result 2 |
 | `--r3` | `#8f3a0b` on `#fde3cc` | `#f5a36f` on `#301c12` | result 3 |
 | `--r4` | `#981b1b` on `#fbe5e5` | `#ff9b9b` on `#341515` | result 4 |
 | `--none` | `#55605e` on `#eceeed` | `#a3b0ad` on `#1c2322` | no published result |
 Result tones always come with the official text and a glyph; colour is never the only signal. Result 3's tint moved from
 `#fbe6d9` to `#fde3cc` in round 1 (it read as result 4's pink); its tone text stays at 6.1:1.
+
+Fields (`.field`): 2px `--ink` border since round 2 (GOV.UK input rule), `--rule` while disabled.
 
 ## Spacing scale (px)
 4, 8, 12, 16, 24, 32, 48, 64. Tap targets >= 44px.

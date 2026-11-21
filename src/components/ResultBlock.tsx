@@ -12,23 +12,20 @@ export function ResultBlock({ inspection, type }: { inspection: Inspection | und
   const code = (inspection?.result ?? null) as ResultCode | null;
   const d = date(inspection?.date);
   return (
+    // Text and date are wrapping items (round 2): "Ingen anmærkninger  Kontrol 09.09.2026" fits one line in a full-width
+    // block on a phone; long wording pushes the date to its own line. The retail note always takes a line of its own.
     <p className={`rb t-${tone(code)}`} data-testid="result">
       <ResultGlyph code={code} />
-      <span>
+      <span className="rb-text">
         <b data-figure="result" data-code={code ?? ""}>
           {unitResultText(code, type)}
         </b>
-        {code && !wordingVerified(code, type) ? (
-          <>
-            <br />
-            <span data-testid="wording-note">Ordlyden står i kontrolrapporten</span>
-          </>
-        ) : null}
+        {/* Spaces between the flex items: not rendered in a flex box, but keep the words apart for screen readers and copy. */}{" "}
+        {code && !wordingVerified(code, type) ? <span data-testid="wording-note" className="rb-note">Ordlyden står i kontrolrapporten</span> : null}{" "}
         {d ? (
-          <>
-            <br />
+          <span className="rb-date">
             Kontrol <span data-figure="date">{d}</span>
-          </>
+          </span>
         ) : null}
       </span>
     </p>

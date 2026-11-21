@@ -36,3 +36,13 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Long filters are native selects with counts (latest remarks), not rows of chips. Lists page by 25 everywhere.
 - A long remarks list on a postcode page shows 5, then a native `<details>` "Vis alle n"; never hide rows from the HTML.
 - Main design reference: GOV.UK Design System rules (docs/redesign/REFERENCE.md), not its look.
+- Redesign round 2 (21.11.2026, core flow): one result screen. Choosing a postcode on `/` opens `/postnummer/<nr>`
+  (old `#postnummer=` links redirect); home never shows a second, thinner copy of the list.
+- Postcode page order: distribution, all units, recent remarks on phones; from 1024px the list starts at the top beside
+  the distribution, remarks under the distribution. Below 1024px the distribution table sits in a native `<details>`
+  ("Antal og andele pr. resultat"); the sentence, bar and source line stay visible.
+- Distributions on home and postcode pages lead with one sentence: "97,2 % af de 795 enheder med et resultat havde
+  ingen anmærkninger ved seneste kontrol. 22 havde en anmærkning." Mixed populations add one line on "Resultatkode 2 og 3".
+- Form fields: 2px ink border, so a field never looks like the 1px outlined result block. Result 1's outline is a
+  `--rule` hairline.
+- Unit rows follow the width of their list (container query at 600px), not the viewport.

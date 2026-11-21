@@ -72,10 +72,12 @@
 
 @layer components {
   .field {
-    width: 100%; min-height: 52px; border: 1px solid var(--muted); border-radius: 10px; background: var(--surface);
+    /* 2px ink border (round 2, GOV.UK input rule): a field must not look like the 1px outlined result block below it. */
+    width: 100%; min-height: 52px; border: 2px solid var(--ink); border-radius: 10px; background: var(--surface);
     padding: 0 16px; font-size: 1.125rem; color: var(--ink);
   }
   .field::placeholder { color: var(--muted); opacity: 1; }
+  .field:disabled { border-color: var(--rule); }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px;
     border: 1px solid var(--accent); border-radius: 10px; color: var(--accent); background: var(--surface); font-weight: 700;
@@ -99,7 +101,10 @@
 /* Row classes: short names keep the static HTML (and its RSC copy) small on long lists. */
 @layer components {
   .row { display: grid; grid-template-areas: "info" "block" "actions"; gap: 8px 24px; border-bottom: 1px solid var(--rule); padding: 12px 0 4px; }
-  @media (min-width: 640px) {
+  /* Rows follow the width of their list, not the viewport (round 2): the same row stacks in the 420px side column of a
+     postcode page and puts the result block on the right in a wide list. 600px of list = the old 640px viewport rule. */
+  ul:has(> .row) { container-type: inline-size; }
+  @container (min-width: 600px) {
     /* Report link and "Tidligere" sit on the line right under name/address/industry; the result block spans both rows. */
     .row { grid-template-columns: minmax(0, 1fr) 17rem; grid-template-rows: auto 1fr; grid-template-areas: "info block" "actions block";
       row-gap: 0; padding: 16px 0 4px; }
@@ -130,7 +135,11 @@
     border: 1px solid color-mix(in srgb, currentColor 45%, transparent);
     font-size: var(--text-small); line-height: var(--text-small--line-height); }
   .rb > span { color: var(--ink); }
-  .rb.t-r1 { background: transparent; }
+  .rb-text { display: flex; flex-wrap: wrap; column-gap: 12px; min-width: 0; }
+  .rb-note { flex-basis: 100%; }
+  .rb-date { white-space: nowrap; }
+  /* Result 1 (about 98 % of rows): transparent with a hairline outline (round 2), so codes 2-4 stand out by contrast. */
+  .rb.t-r1 { background: transparent; border-color: var(--rule); }
   .rb b { font-weight: 700; }
   .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
 }
@@ -148,10 +157,15 @@
     background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-small); line-height: var(--text-small--line-height);
     font-weight: 700; color: var(--muted); }
   .num { font-variant-numeric: tabular-nums; }
-  /* Home: once a postcode is open, its own summary replaces the national figures beside it (back on reload or a new search). */
-  /* display lives here, not as a `grid` utility: utilities would beat this hide rule. */
-  .national { display: grid; }
-  main:has([data-testid="pc-result"]) .national { display: none; }
+  /* Distribution table behind a toggle below 1024px (postcode page); always open from 1024px where the browser can style
+     the details content. Older browsers keep the toggle at every width (nothing is lost, it just needs a tap). */
+  .dist-more > summary { margin-top: -8px; }
+  @supports selector(::details-content) {
+    @media (min-width: 1024px) {
+      .dist-more > summary { display: none; }
+      .dist-more::details-content { content-visibility: visible; display: contents; }
+    }
+  }
   .more-list > summary { list-style: none; width: fit-content; margin-top: 12px; }
   .more-list > summary::-webkit-details-marker { display: none; }
   .more-list[open] > summary { display: none; }
@@ -161,6 +175,13 @@
   :is(ul, ol, table) + .src, div:has(> :is(ul, ol):last-child) + .src { margin-top: 0; border-top: 0; padding-top: 0; }
 }
 @layer components {
+  /* Postcode page (round 2): phones read distribution, all units, then recent remarks; from 1024px the distribution and the
+     remarks share the left column and the unit list starts at the top on the right. */
+  .pc-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "recent"; max-width: 40rem; }
+  @media (min-width: 1024px) {
+    .pc-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
+      grid-template-areas: "dist units" "recent units"; }
+  }
   /* Chain page: phones read distribution, units, then industries; desktop puts the summary column on the left. */
   .chain-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "ind"; max-width: 40rem; }
   @media (min-width: 1024px) {

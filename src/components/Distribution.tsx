@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Dist } from "@/lib/types";
 import { num, pct } from "@/lib/format";
 import { share } from "@/lib/smiley-core.mjs";
@@ -21,12 +22,58 @@ export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "non
   );
 }
 
-export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
-  const codes: ResultCode[] = [1, 2, 3, 4];
+/**
+ * The answer in words, above the bar (round 2): the share without remarks with its base, the units with a remark and the
+ * units without a result.
+ * Same counts and base as the table under it, so no new figure.
+ */
+export function DistSummary({ dist, size = "lead" }: { dist: Dist; size?: "lead" | "body" }) {
+  const cls = size === "lead" ? "text-lead" : "text-body";
+  const anm = dist.counts[2] + dist.counts[3] + dist.counts[4];
+  if (!dist.rated) {
+    return (
+      <p className={cls} data-testid="dist-summary">
+        Ingen af de <span data-figure="sum-total">{num(dist.total)}</span> enheder har et offentliggjort kontrolresultat.
+      </p>
+    );
+  }
+  // Units without a result are named too: below 1024px the table is behind a toggle, and a missing value is shown as missing.
   return (
-    // Capped at 40rem (the form measure): in a wide column the counts would sit far from their labels.
-    <figure className="grid max-w-[40rem] gap-3">
-      <DistBar dist={dist} />
+    <p className={cls} data-testid="dist-summary">
+      <b data-figure="sum-share1">{pct(share(dist.counts[1], dist.rated))}</b> af de <span data-figure="sum-rated">{num(dist.rated)}</span> enheder
+      med et resultat havde ingen anmærkninger ved seneste kontrol.{" "}
+      <span data-figure="sum-remarks">{anm === 0 ? "Ingen" : num(anm)}</span> havde en anmærkning.
+      {dist.none ? (
+        <>
+          {" "}
+          <span data-figure="sum-none">{num(dist.none)}</span> har intet offentliggjort resultat.
+        </>
+      ) : null}
+    </p>
+  );
+}
+
+export function Distribution({
+  dist,
+  caption,
+  wholesaleOnly = false,
+  summary,
+  collapse = false,
+}: {
+  dist: Dist;
+  caption: string;
+  wholesaleOnly?: boolean;
+  /** Lead the figure with the one-sentence answer (DistSummary) at this size. */
+  summary?: "lead" | "body";
+  /**
+   * Below 1024px put the table and its notes behind a native toggle (all figures stay in the HTML), so the sentence, bar
+   * and source line come first and the unit list follows sooner on phones. From 1024px the table is always open.
+   */
+  collapse?: boolean;
+}) {
+  const codes: ResultCode[] = [1, 2, 3, 4];
+  const details = (
+    <>
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>
         <thead className="sr-only">
@@ -74,10 +121,34 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
           </tr>
         </tbody>
       </table>
+      {wholesaleOnly ? null : (
+        // Round 2: "Resultatkode 2" next to code 4's full wording read as an unexplained gap. Same facts as /metode.
+        <p className="text-small text-muted" data-testid="code-note">
+          Resultatkode 2 og 3: for detailvirksomheder oplyser Fødevarestyrelsen ikke, hvilken af de tre smileys på findsmiley.dk koden
+          svarer til. Ordlyden står i kontrolrapporten (<Link href="/metode#betyder">om resultaterne</Link>).
+        </p>
+      )}
       <p className="text-small text-pretty text-muted">
         Andele er af de <span data-figure="rated">{num(dist.rated)}</span> enheder med et offentliggjort resultat (n). I&nbsp;alt{" "}
         <span data-figure="total">{num(dist.total)}</span> enheder.
       </p>
+    </>
+  );
+  return (
+    // Capped at 40rem (the form measure): in a wide column the counts would sit far from their labels.
+    <figure className="grid max-w-[40rem] gap-3">
+      {summary ? <DistSummary dist={dist} size={summary} /> : null}
+      <DistBar dist={dist} />
+      {collapse ? (
+        <details className="more dist-more" data-testid="dist-more">
+          <summary>
+            <span>Antal og andele pr. resultat</span>
+          </summary>
+          <div className="grid gap-3">{details}</div>
+        </details>
+      ) : (
+        details
+      )}
     </figure>
   );
 }

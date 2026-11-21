@@ -10,18 +10,18 @@ test("a town that matches nothing says so instead of doing nothing", async ({ pa
   await input.fill("Qwxyz");
   await expect(page.getByTestId("pc-nomatch")).toContainText("Ingen postnumre eller byer begynder med");
   await page.getByRole("button", { name: "Vis", exact: true }).click();
-  await expect(page.getByTestId("pc-result")).toHaveCount(0);
+  await expect(page).toHaveURL(/\/$/);
   await input.fill("Odense");
   await expect(page.getByTestId("pc-nomatch")).toHaveCount(0);
 });
 
-test("quick picks are links to the postcode page and open the list inline with JS", async ({ page }) => {
+test("quick picks are links to the postcode page", async ({ page }) => {
   await page.goto("/");
   const pick = page.getByRole("link", { name: /^2200 København N$/ });
   await expect(pick).toHaveAttribute("href", "/postnummer/2200");
   await pick.click();
-  await expect(page).toHaveURL(/\/#postnummer=2200$/);
-  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "2200 København N" })).toBeVisible();
+  await expect(page).toHaveURL(/\/postnummer\/2200$/);
+  await expect(page.getByRole("heading", { level: 1, name: "2200 København N" })).toBeVisible();
 });
 
 test.describe("without JavaScript", () => {
@@ -84,17 +84,21 @@ test("chain rows: the bar has the same base as the share (units with a result), 
   await expect(row.locator(".bar-r1")).toHaveCount(1);
 });
 
-test("home: a chosen postcode gets its own summary that matches the postcode data", async ({ page }) => {
+// Round 2: the postcode page and the national block state the answer in words; same base and counts as the table.
+test("distribution summary sentence matches the data (postcode page and home)", async ({ page }) => {
   type Pc = { postcode: string; rated: number; counts: Record<string, number> };
   const p = readData<Pc[]>("postcodes.json").find((x) => x.postcode === "2200")!;
-  await page.goto("/#postnummer=2200");
-  const s = page.getByTestId("pc-summary");
-  await expect(s.locator('[data-figure="rated"]')).toHaveText(p.rated.toLocaleString("da-DK"));
-  const share = ((p.counts["1"] / p.rated) * 100).toLocaleString("da-DK", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  await expect(s.locator('[data-figure="share1"]')).toHaveText(`${share} %`);
-  // The national figures beside the list give way to the postcode's own (two "ingen anmærkninger" shares at once confused).
-  for (const width of [768, 1440]) {
-    await page.setViewportSize({ width, height: 900 });
-    await expect(page.getByRole("heading", { name: "Hele landet" })).toBeHidden();
-  }
+  const fmt = (n: number) => n.toLocaleString("da-DK");
+  const pctOf = (a: number, b: number) => `${((a / b) * 100).toLocaleString("da-DK", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}\u00a0%`;
+  await page.goto("/postnummer/2200");
+  const s = page.getByTestId("dist-summary");
+  await expect(s.locator('[data-figure="sum-rated"]')).toHaveText(fmt(p.rated));
+  await expect(s.locator('[data-figure="sum-share1"]')).toHaveText(pctOf(p.counts["1"], p.rated));
+  await expect(s.locator('[data-figure="sum-remarks"]')).toHaveText(fmt(p.counts["2"] + p.counts["3"] + p.counts["4"]));
+  await expect(s.locator('[data-figure="sum-none"]')).toHaveText(fmt((p as Pc & { none: number }).none));
+  await expect(page.locator('figure [data-figure="count-1"]')).toHaveText(fmt(p.counts["1"]));
+  // The national block on home is always there now (no inline postcode list replaces it).
+  await page.goto("/");
+  await expect(page.getByRole("heading", { name: "Hele landet" })).toBeVisible();
+  await expect(page.getByTestId("dist-summary")).toContainText("havde ingen anmærkninger ved seneste kontrol");
 });

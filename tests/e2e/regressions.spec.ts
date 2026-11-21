@@ -34,7 +34,7 @@ test("retail codes 2 and 3 show the published number with the report note; whole
     const filter = page.getByLabel("Filtrer på navn eller adresse");
     await expect(filter).toBeEnabled();
     await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
-    const row = page.locator(`[data-unit-id="${u.id}"]`).last();
+    const row = page.locator(`#alle [data-unit-id="${u.id}"]`);
     await expect(row.locator('[data-figure="result"]'), `${u.type} ${u.id}`).toHaveText(retail23 ? `Resultatkode ${u.r1}` : RESULT_TEXT[u.r1!]);
     if (retail23) await expect(row.getByTestId("wording-note")).toBeVisible();
     else await expect(row.getByTestId("wording-note")).toHaveCount(0);
@@ -50,8 +50,10 @@ test("every client data request is pinned to this build's snapshot folder", asyn
     const u = new URL(r.url());
     if (u.pathname.startsWith("/data/")) paths.push(u.pathname + u.search);
   });
-  await page.goto("/#postnummer=2200");
-  await expect(page.getByTestId("unit").first()).toBeVisible();
+  await page.goto("/");
+  await page.getByLabel("Postnummer eller by").fill("2200");
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  await expect(page.locator("#alle").getByTestId("list-status")).toContainText("Viser 25 af");
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
   expect(paths.length).toBeGreaterThanOrEqual(3);
@@ -64,20 +66,22 @@ test("a tab still open on an older snapshot fails explicitly for an uncached fil
     const u = new URL(r.url());
     if (u.pathname.startsWith("/data/") && !u.pathname.startsWith(`/data/${SNAPSHOT}/`)) outside.push(u.pathname);
   });
-  // Snapshot A is open: index and 2200 load normally.
-  await page.goto("/#postnummer=2200");
-  await expect(page.getByTestId("unit").first()).toBeVisible();
+  // Snapshot A is open: the postcode index loads normally.
+  await page.goto("/");
+  await page.getByLabel("Postnummer eller by").fill("105");
+  await expect(page.getByTestId("pc-suggestions")).toBeVisible();
   // Snapshot B is deployed: data:build empties public/data, so A's folder is gone (404) and B lives in another folder.
   await page.route(new RegExp(`/data/${SNAPSHOT}/`), (r) => r.fulfill({ status: 404, body: "Not found" }));
   await page.getByLabel("Postnummer eller by").fill("1051");
   await page.getByRole("button", { name: "Vis", exact: true }).click();
-  const result = page.getByTestId("pc-result");
-  await expect(result.getByRole("heading", { name: /^1051 / })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: /^1051 / })).toBeVisible();
+  const result = page.locator("#alle");
   const error = result.getByTestId("load-error");
   await expect(error).toHaveAttribute("data-failure", "gone");
   await expect(error).toContainText("Data er blevet opdateret, siden du åbnede siden");
   await expect(error.getByRole("button", { name: "Genindlæs siden" })).toBeVisible();
-  await expect(result.getByTestId("unit")).toHaveCount(0);
+  // Only the page's own static first rows: nothing was loaded from any other snapshot, and the filter stays off.
+  await expect(result.getByLabel("Filtrer på navn eller adresse")).toBeDisabled();
   expect(outside).toEqual([]);
 });
 

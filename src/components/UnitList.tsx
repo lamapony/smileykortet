@@ -19,17 +19,22 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
-  /** Called once with the decoded units when the file has loaded (home uses it for the postcode summary). */
+  /** Called once with the decoded units when the file has loaded. */
   onLoad?: (units: Unit[]) => void;
+  /** Add a native "Branche" select with counts next to the name filter (postcode pages). */
+  industryFilter?: boolean;
 };
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", onLoad }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", onLoad, industryFilter = false }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
+  const [industry, setIndustry] = useState("");
+  const industryId = useId();
+  const hintId = useId();
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();
@@ -63,7 +68,19 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     load();
   }, [load, pageSize]);
 
-  const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
+  // Industries of the loaded file with unit counts, alphabetical (a filter, never an order of the units).
+  const industries = useMemo(() => {
+    if (!industryFilter || !units) return [];
+    const m = new Map<string, number>();
+    for (const u of units) m.set(u.industry, (m.get(u.industry) ?? 0) + 1);
+    return [...m].sort((a, b) => a[0].localeCompare(b[0], "da"));
+  }, [industryFilter, units]);
+  const filtered = useMemo(() => {
+    if (!units) return null;
+    const byText = filterUnits(units, query);
+    return industry ? byText.filter((u) => u.industry === industry) : byText;
+  }, [units, query, industry]);
+  const narrowed = !!query || !!industry;
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
@@ -74,38 +91,71 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
 
   return (
     <div className="grid gap-3">
-      <div className="grid gap-1">
-        <label htmlFor={inputId} className="text-body font-bold">
-          {filterLabel}
-        </label>
-        <input
-          id={inputId}
-          className="field min-h-[44px] text-body"
-          type="search"
-          autoComplete="off"
-          spellCheck={false}
-          value={query}
-          disabled={!units}
-          onChange={(e) => {
-            setQuery(e.target.value);
-            setShown(pageSize);
-          }}
-          aria-describedby={statusId}
-        />
+      {/* Name filter and (on postcode pages) industry select side by side from 640px, fields bottom-aligned (only the name filter has a hint). */}
+      <div className={industryFilter ? "grid gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] sm:items-end" : "grid"}>
+        <div className="grid content-start gap-1">
+          <label htmlFor={inputId} className="text-body font-bold">
+            {filterLabel}
+          </label>
+          {/* Hint above the field (GOV.UK), not a placeholder that disappears on typing. */}
+          <p id={hintId} className="text-small text-muted">
+            Fx en del af navnet eller vejnavnet
+          </p>
+          <input
+            id={inputId}
+            className="field min-h-[44px] text-body"
+            type="search"
+            autoComplete="off"
+            spellCheck={false}
+            value={query}
+            disabled={!units}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setShown(pageSize);
+            }}
+            aria-describedby={`${hintId} ${statusId}`}
+          />
+        </div>
+        {industryFilter && (
+          <div className="grid content-start gap-1">
+            <label htmlFor={industryId} className="text-body font-bold">
+              Branche
+            </label>
+            <select
+              id={industryId}
+              className="field min-h-[44px] text-body"
+              value={industry}
+              disabled={!units}
+              onChange={(e) => {
+                setIndustry(e.target.value);
+                setShown(pageSize);
+              }}
+              aria-describedby={statusId}
+            >
+              <option value="">Alle brancher{units ? ` (${num(units.length)})` : ""}</option>
+              {industries.map(([name, n]) => (
+                <option key={name} value={name}>
+                  {name} ({num(n)})
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
       </div>
       <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
         {error
           ? ""
           : !units
             ? "Henter enheder ..."
-            : query && count === 0
+            : narrowed && count === 0
               ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
+              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${narrowed ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Det du skriver, bliver i din browser.`}
       </p>
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
-      {units && query && count === 0 && (
+      {units && narrowed && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
-          Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+          {query ? <>Ingen enheder matcher &ldquo;{query}&rdquo;{industry ? <> i branchen &ldquo;{industry}&rdquo;</> : null}. </> : null}
+          Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;{industry ? ", eller vælg alle brancher" : ""}.
         </p>
       )}
       <ul className="border-t border-rule" data-testid="unit-list">
@@ -121,6 +171,9 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
       {count > shown && (filtered || initial.length > 0) && (
         <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
           Vis {num(Math.min(pageSize, count - shown))} flere
+          <span className="ml-1 font-normal">
+            ({num(shown + 1)}&ndash;{num(Math.min(shown + pageSize, count))} af {num(count)})
+          </span>
         </button>
       )}
     </div>
