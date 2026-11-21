@@ -113,3 +113,9 @@ Open design defects (not fixed, 2-round limit):
 - English version; share-card image generator; LinkedIn/Reddit post drafts.
 - Domain, Cloudflare Pages project, DNS, analytics decision (Dima).
 - Alerts, maps, history beyond four results, per-unit pages (all out of scope).
+
+## Funnel fix (2026-11-21)
+
+- Home town search: Danish letters typed as plain ones ("Kobenhavn", "Koge", "Arhus") found nothing, so 153 of the 219
+  town names with æ, ø or å were out of reach from a keyboard without them. Town suggestions now use the same loose
+  spelling as the name filter, exact spellings first (`matchTowns` in `src/lib/search.ts`). Unit tests 70, e2e 37.
