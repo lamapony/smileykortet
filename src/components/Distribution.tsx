@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Dist } from "@/lib/types";
 import { num, pct } from "@/lib/format";
 import { share } from "@/lib/smiley-core.mjs";
@@ -109,6 +110,13 @@ export function Distribution({
           </tr>
         </tbody>
       </table>
+      {wholesaleOnly ? null : (
+        // Round 2: "Resultatkode 2" next to code 4's full wording read as an unexplained gap. Same facts as /metode.
+        <p className="text-small text-muted" data-testid="code-note">
+          Resultatkode 2 og 3: for detailvirksomheder oplyser Fødevarestyrelsen ikke, hvilken af de tre smileys på findsmiley.dk koden
+          svarer til. Ordlyden står i kontrolrapporten (<Link href="/metode#betyder">om resultaterne</Link>).
+        </p>
+      )}
       <p className="text-small text-pretty text-muted">
         Andele er af de <span data-figure="rated">{num(dist.rated)}</span> enheder med et offentliggjort resultat (n). I&nbsp;alt{" "}
         <span data-figure="total">{num(dist.total)}</span> enheder.

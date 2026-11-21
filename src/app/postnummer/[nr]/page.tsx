@@ -46,8 +46,14 @@ export default async function PostcodePage({ params }: Params) {
   return (
     <Page>
       <header className="grid max-w-[40rem] gap-2">
-        <p className="text-small text-muted">
-          <Link href="/" className="tap">Forside</Link> / Postnummer
+        {/* Breadcrumb and the way back to the search share one line (it fits at 375px). */}
+        <p className="flex flex-wrap justify-between gap-x-4 text-small text-muted">
+          <span>
+            <Link href="/" className="tap">Forside</Link> / Postnummer
+          </span>
+          <Link href="/#soeg" className="tap">
+            Søg et andet postnummer
+          </Link>
         </p>
         <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">
           {p.postcode} {p.city}
@@ -56,7 +62,8 @@ export default async function PostcodePage({ params }: Params) {
           <span data-figure="units">{num(p.units)}</span> fødevarevirksomheder i Fødevarestyrelsens smileydata.
         </p>
         <p className="flex flex-wrap gap-x-6">
-          <a href="#alle" className="tap font-bold">
+          {/* From 1024px the list already starts beside the distribution: the jump is only needed on narrower screens. */}
+          <a href="#alle" className="tap font-bold lg:hidden">
             Find en enhed blandt de {num(p.units)}
           </a>
           <a href="#seneste" className="tap">
@@ -78,14 +85,15 @@ export default async function PostcodePage({ params }: Params) {
             wholesaleOnly={isWholesaleOnly(units)}
             summary
           />
-          <SourceLine extra={`postnummer ${p.postcode}`} />
+          {/* Short here, so the list starts sooner on phones; the full line (file date, "kan være ændret") closes the page. */}
+          <SourceLine extra={`postnummer ${p.postcode}`} short />
         </section>
 
         <section aria-labelledby="alle-titel" id="alle" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
           <h2 id="alle-titel" className="text-title font-bold">
             Alle enheder i {p.postcode}
           </h2>
-          <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} />
+          <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} industryFilter />
           <SourceLine extra={`postnummer ${p.postcode}`} short />
         </section>
 
@@ -120,7 +128,7 @@ export default async function PostcodePage({ params }: Params) {
               Ingen kontroller med anmærkninger i {p.postcode} de seneste {RECENT_DAYS} dage (til og med {date(m.fetchDate)}).
             </p>
           )}
-          <SourceLine extra={`postnummer ${p.postcode}`} short />
+          <SourceLine extra={`postnummer ${p.postcode}`} />
         </section>
       </div>
     </Page>

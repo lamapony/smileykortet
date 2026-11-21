@@ -72,10 +72,12 @@
 
 @layer components {
   .field {
-    width: 100%; min-height: 52px; border: 1px solid var(--muted); border-radius: 10px; background: var(--surface);
+    /* 2px ink border (round 2, GOV.UK input rule): a field must not look like the 1px outlined result block below it. */
+    width: 100%; min-height: 52px; border: 2px solid var(--ink); border-radius: 10px; background: var(--surface);
     padding: 0 16px; font-size: 1.125rem; color: var(--ink);
   }
   .field::placeholder { color: var(--muted); opacity: 1; }
+  .field:disabled { border-color: var(--rule); }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px;
     border: 1px solid var(--accent); border-radius: 10px; color: var(--accent); background: var(--surface); font-weight: 700;

@@ -38,7 +38,9 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   };
 
   // Links from before round 2 carried the postcode in the hash (#postnummer=2200): open its page instead.
+  // "Søg et andet postnummer" on a postcode page links to /#soeg: put the cursor in the field.
   useEffect(() => {
+    if (window.location.hash === "#soeg") document.getElementById("pc")?.focus();
     const m = /postnummer=(\d{4})/.exec(window.location.hash);
     if (!m) return;
     loadIndex().then((d) => {
@@ -48,13 +50,14 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const suggestions = useMemo(() => {
+  const matches = useMemo(() => {
     const s = q.trim();
     if (!index || !s) return [];
-    if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, 8);
+    if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s));
     const f = fold(s);
-    return index.filter((p) => fold(p[1]).startsWith(f)).slice(0, 8);
+    return index.filter((p) => fold(p[1]).startsWith(f));
   }, [index, q]);
+  const suggestions = matches.slice(0, 8);
 
   const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
   // A town (or partial number) that matches nothing: before round 1, pressing "Vis" did nothing at all.
@@ -114,8 +117,17 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         </p>
       )}
       {suggestions.length > 0 && (
+        // Same slot as the quick-pick label, so nothing below the field jumps by more than the list itself.
+        <p className="text-small text-muted" id="sugg-label" data-testid="pc-match">
+          {matches.length === 1 ? "1 postnummer" : `${num(matches.length)} postnumre`}{" "}
+          {/^\d+$/.test(q.trim()) ? "begynder med" : "hører til en by der begynder med"} &ldquo;{q.trim()}&rdquo;
+          {matches.length > suggestions.length ? `, her de første ${suggestions.length}` : ""}. &ldquo;Vis&rdquo; åbner {suggestions[0][0]}{" "}
+          {suggestions[0][1]}.
+        </p>
+      )}
+      {suggestions.length > 0 && (
         // Rows with hairlines (like every list), each a link to the postcode page.
-        <ul className="border-t border-rule" aria-label="Forslag" data-testid="pc-suggestions">
+        <ul className="-mt-2 border-t border-rule" aria-labelledby="sugg-label" data-testid="pc-suggestions">
           {suggestions.map((p) => (
             <li key={p[0]} className="border-b border-rule">
               <Link href={pageOf(p[0])} prefetch={false} className="flex min-h-[48px] items-center justify-between gap-3 text-body no-underline">
