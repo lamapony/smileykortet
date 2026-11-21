@@ -80,15 +80,18 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         <label htmlFor="pc" className="text-lead font-bold">
           Postnummer eller by
         </label>
+        {/* Hint above the field (GOV.UK), not a placeholder that disappears on typing. */}
+        <p id="pc-example" className="-mt-1 text-small text-muted">
+          Fx 2200 eller Aarhus
+        </p>
         <div className="flex gap-2">
           <input
             id="pc"
             className="field min-w-0 flex-1"
             inputMode="search"
             autoComplete="postal-code"
-            placeholder="fx 2200 eller Aarhus"
             value={q}
-            aria-describedby="pc-hint"
+            aria-describedby="pc-example pc-hint"
             onFocus={() => loadIndex()}
             onChange={(e) => setQ(e.target.value)}
           />

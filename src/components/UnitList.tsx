@@ -34,6 +34,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const [query, setQuery] = useState("");
   const [industry, setIndustry] = useState("");
   const industryId = useId();
+  const hintId = useId();
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();
@@ -96,6 +97,10 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           <label htmlFor={inputId} className="text-body font-bold">
             {filterLabel}
           </label>
+          {/* Hint above the field (GOV.UK), not a placeholder that disappears on typing. */}
+          <p id={hintId} className="text-small text-muted">
+            Fx en del af navnet eller vejnavnet
+          </p>
           <input
             id={inputId}
             className="field min-h-[44px] text-body"
@@ -108,7 +113,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
               setQuery(e.target.value);
               setShown(pageSize);
             }}
-            aria-describedby={statusId}
+            aria-describedby={`${hintId} ${statusId}`}
           />
         </div>
         {industryFilter && (
@@ -144,7 +149,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             ? "Henter enheder ..."
             : narrowed && count === 0
               ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${narrowed ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
+              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${narrowed ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Det du skriver, bliver i din browser.`}
       </p>
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
       {units && narrowed && count === 0 && (

@@ -23,7 +23,8 @@ export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "non
 }
 
 /**
- * The answer in words, above the bar (round 2): the share without remarks with its base, then the units with a remark.
+ * The answer in words, above the bar (round 2): the share without remarks with its base, the units with a remark and the
+ * units without a result.
  * Same counts and base as the table under it, so no new figure.
  */
 export function DistSummary({ dist, size = "lead" }: { dist: Dist; size?: "lead" | "body" }) {
@@ -36,12 +37,18 @@ export function DistSummary({ dist, size = "lead" }: { dist: Dist; size?: "lead"
       </p>
     );
   }
-  // Units without a result are left to the table row right under it: the sentence stays two lines in a 400px column.
+  // Units without a result are named too: below 1024px the table is behind a toggle, and a missing value is shown as missing.
   return (
     <p className={cls} data-testid="dist-summary">
       <b data-figure="sum-share1">{pct(share(dist.counts[1], dist.rated))}</b> af de <span data-figure="sum-rated">{num(dist.rated)}</span> enheder
       med et resultat havde ingen anmærkninger ved seneste kontrol.{" "}
       <span data-figure="sum-remarks">{anm === 0 ? "Ingen" : num(anm)}</span> havde en anmærkning.
+      {dist.none ? (
+        <>
+          {" "}
+          <span data-figure="sum-none">{num(dist.none)}</span> har intet offentliggjort resultat.
+        </>
+      ) : null}
     </p>
   );
 }

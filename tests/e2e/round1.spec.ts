@@ -95,6 +95,7 @@ test("distribution summary sentence matches the data (postcode page and home)", 
   await expect(s.locator('[data-figure="sum-rated"]')).toHaveText(fmt(p.rated));
   await expect(s.locator('[data-figure="sum-share1"]')).toHaveText(pctOf(p.counts["1"], p.rated));
   await expect(s.locator('[data-figure="sum-remarks"]')).toHaveText(fmt(p.counts["2"] + p.counts["3"] + p.counts["4"]));
+  await expect(s.locator('[data-figure="sum-none"]')).toHaveText(fmt((p as Pc & { none: number }).none));
   await expect(page.locator('figure [data-figure="count-1"]')).toHaveText(fmt(p.counts["1"]));
   // The national block on home is always there now (no inline postcode list replaces it).
   await page.goto("/");
