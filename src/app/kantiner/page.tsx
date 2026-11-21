@@ -31,9 +31,8 @@ export default function CanteensPage() {
         <header className="grid max-w-[44rem] content-start gap-3 [grid-area:head]">
           <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Kantiner</h1>
           <p className="-mt-2 text-body text-muted">
-            <span data-figure="canteens">{num(s.national.total)}</span> enheder i smileydata har &ldquo;kantine&rdquo; i navnet: personalekantiner,
-            skole- og hospitalskantiner og kantiner drevet af cateringfirmaer. Datasættet har ingen branchekode for kantiner, så vi bruger
-            navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
+            <span data-figure="canteens">{num(s.national.total)}</span> enheder i smileydata har &ldquo;kantine&rdquo; i navnet.{" "}
+            <a href="#regel">Sådan er de fundet</a>.
           </p>
           <Answer dist={s.national} />
           <p className="lg:hidden">
@@ -80,6 +79,15 @@ export default function CanteensPage() {
             <figure className="grid gap-3" data-testid="dist-table">
               <DistDetails dist={s.national} caption="Kantiner, efter seneste offentliggjorte resultat" />
             </figure>
+            {/* The full name rule (v2 round 1: moved from the header so the finder fits the first phone screen; same words). */}
+            <div id="regel" className="grid scroll-mt-4 gap-2">
+              <h3 className="text-body font-bold">Hvad tæller som kantine</h3>
+              <p className="text-small text-muted">
+                Enheder med &ldquo;kantine&rdquo; i navnet: personalekantiner, skole- og hospitalskantiner og kantiner drevet af cateringfirmaer.
+                Datasættet har ingen branchekode for kantiner, så vi bruger navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos
+                ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
+              </p>
+            </div>
             <SourceLine extra="enheder med kantine i navnet" />
           </section>
         </div>
