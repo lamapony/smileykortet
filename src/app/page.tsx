@@ -3,9 +3,10 @@ import { Page } from "@/components/Site";
 import { PostcodeSearch } from "@/components/PostcodeSearch";
 import { ChainPicker } from "@/components/ChainPicker";
 import { SourceLine } from "@/components/SourceLine";
-import { chainLabel, chains, manifest, postcodes } from "@/lib/data";
+import { canteenSummary, chainLabel, chains, manifest, postcodes, recent } from "@/lib/data";
 import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
+import { RECENT_DAYS } from "@/lib/constants";
 
 export default function Home() {
   const m = manifest();
@@ -16,28 +17,53 @@ export default function Home() {
     .sort((a, b) => b.units - a.units)
     .slice(0, 6)
     .map((p) => [p.postcode, p.city, p.units] as [string, string, number]);
+  const r = recent();
+  const canteens = canteenSummary().national.total;
   return (
     <Page>
-      {/* Title across the page; below it the search and the national figures start on one line (GOV.UK two-thirds + one-third). */}
+      {/* v2 round 1, variant A ("tool first"): the search is the job, so it leads; the three views findsmiley.dk does not have
+          follow as ways in with one live figure each; the national picture sits beside them as context. */}
       <div className="grid max-w-[44rem] gap-3">
         <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">Fødevarekontrol i dit postnummer</h1>
         <p className="text-lead text-muted">
-          Alle <span data-figure="units">{num(m.rows.units)}</span> fødevarevirksomheder fra Fødevarestyrelsens smileydata, med
-          seneste kontrolresultat, dato og link til den officielle rapport.
+          Seneste kontrolresultat, dato og link til den officielle rapport for alle <span data-figure="units">{num(m.rows.units)}</span>{" "}
+          fødevarevirksomheder i Fødevarestyrelsens smileydata.
         </p>
       </div>
       <div className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-10">
-        <div className="grid content-start gap-6">
+        <div className="grid content-start gap-10">
           <PostcodeSearch largest={largest} />
-          {/* The second way in: a chain (CVR). Left column = ways in, right column = the national picture. */}
-          <div className="grid max-w-[40rem] gap-2 pt-4">
-            <ChainPicker chains={list} />
-            <p className="text-small text-muted">
-              Eller se <Link href="/kaeder">alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
-            </p>
-          </div>
-          {/* Short under the ways in; the full line closes the page under the national figures (round 3). */}
-          <SourceLine short />
+          <section aria-labelledby="andre" className="grid max-w-[40rem] gap-3">
+            <h2 id="andre" className="text-title font-bold">
+              Andre indgange
+            </h2>
+            <ul className="border-t border-rule" data-testid="ways-in">
+              <li className="grid gap-2 border-b border-rule py-4">
+                <ChainPicker chains={list} />
+                <p className="text-small text-muted">
+                  Eller se <Link href="/kaeder">alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
+                </p>
+              </li>
+              <li className="grid gap-1 border-b border-rule py-3">
+                <Link href="/seneste" className="tap text-body font-bold">
+                  Seneste anmærkninger
+                </Link>
+                <p className="text-small text-muted">
+                  <span data-figure="recent">{num(r.units.length)}</span> enheder fik en anmærkning ved en kontrol de seneste {RECENT_DAYS} dage.
+                  Efter dato, pr. postnummerområde.
+                </p>
+              </li>
+              <li className="grid gap-1 border-b border-rule py-3">
+                <Link href="/kantiner" className="tap text-body font-bold">
+                  Kantiner
+                </Link>
+                <p className="text-small text-muted">
+                  <span data-figure="canteens">{num(canteens)}</span> enheder med &ldquo;kantine&rdquo; i navnet, fordelt på postnummerområder.
+                </p>
+              </li>
+            </ul>
+            <SourceLine short />
+          </section>
         </div>
 
         <aside className="grid max-w-[40rem] content-start gap-10 lg:max-w-none lg:border-l lg:border-rule lg:pl-8" aria-label="Hele landet">

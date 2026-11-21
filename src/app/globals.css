@@ -201,6 +201,11 @@
     .pc-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
       grid-template-areas: "dist units" "recent units"; }
   }
+  /* v2 round 1 variant A: the finder (list) first, the evidence column beside it from 1024px, after it on phones. */
+  .pa-grid { display: grid; gap: 40px; grid-template-areas: "units" "side"; max-width: 40rem; }
+  @media (min-width: 1024px) {
+    .pa-grid { max-width: none; grid-template-columns: minmax(0, 1fr) 400px; column-gap: 40px; grid-template-areas: "units side"; }
+  }
   /* Chain page and, since round 3, /kantiner: phones read distribution, units, then the breakdown (industries or areas);
      desktop puts the summary column on the left. */
   .chain-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "ind"; max-width: 40rem; }
