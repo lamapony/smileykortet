@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
-import { Distribution } from "@/components/Distribution";
+import { DistBar, Distribution } from "@/components/Distribution";
 import { UnitList } from "@/components/UnitList";
 import { allUnits, canteenSummary } from "@/lib/data";
 import { share } from "@/lib/smiley-core.mjs";
@@ -11,12 +11,11 @@ import { areaLabel } from "@/lib/areas";
 import { PAGE_SIZE } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Kantiner: kontrolresultater for arbejdspladskantiner",
   description: "Fødevarestyrelsens seneste kontrolresultater for enheder med “kantine” i navnet, for hele landet og pr. postnummerområde, med søgning.",
-  alternates: { canonical: "/kantiner" },
-  openGraph: openGraph("Kantiner: kontrolresultater for arbejdspladskantiner", "/kantiner"),
-};
+  path: "/kantiner",
+});
 
 export default function CanteensPage() {
   const s = canteenSummary();
@@ -26,7 +25,7 @@ export default function CanteensPage() {
     .slice(0, PAGE_SIZE);
   return (
     <Page>
-      <div className="mx-auto grid max-w-[44rem] gap-10">
+      <div className="grid max-w-[40rem] gap-10">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Kantiner</h1>
           <p className="text-lead text-muted">
@@ -39,7 +38,7 @@ export default function CanteensPage() {
           </p>
         </header>
 
-        <section aria-labelledby="landet" className="grid gap-3">
+        <section aria-labelledby="landet" className="grid max-w-[40rem] gap-3">
           <h2 id="landet" className="text-title font-bold">
             Hele landet
           </h2>
@@ -57,18 +56,19 @@ export default function CanteensPage() {
               return (
                 <li key={a.area} className="grid gap-1 border-b border-rule py-3" data-testid="area">
                   <h3 className="text-body font-bold">{areaLabel(a.area)}</h3>
+                  {a.rated ? <DistBar dist={{ total: a.rated, none: 0, counts: a.counts }} height={4} /> : null}
                   <p className="text-small text-muted">
                     <span data-figure="units">{num(a.total)}</span> kantiner. Ingen anmærkninger:{" "}
                     <span className="font-bold text-ink" data-figure="share1">
                       {pct(share(a.counts[1], a.rated)) ?? "ikke beregnet"}
                     </span>{" "}
-                    af n = {num(a.rated)} med resultat. Med anmærkning: {num(anm)}.{a.none ? ` Uden resultat: ${num(a.none)}.` : ""}
+                    af {num(a.rated)} med resultat. Med anmærkning: {num(anm)}.{a.none ? ` Uden resultat: ${num(a.none)}.` : ""}
                   </p>
                 </li>
               );
             })}
           </ul>
-          <SourceLine extra="enheder med kantine i navnet" />
+          <SourceLine extra="enheder med kantine i navnet" short />
         </section>
 
         <section aria-labelledby="soeg" className="grid gap-3">
@@ -76,7 +76,7 @@ export default function CanteensPage() {
             Find en kantine
           </h2>
           <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse" />
-          <SourceLine extra="enheder med kantine i navnet" />
+          <SourceLine extra="enheder med kantine i navnet" short />
         </section>
       </div>
     </Page>

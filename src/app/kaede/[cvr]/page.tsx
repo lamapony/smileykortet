@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { Distribution } from "@/components/Distribution";
 import { IndustryTable } from "@/components/IndustryTable";
 import { SourceLine } from "@/components/SourceLine";
@@ -22,13 +22,11 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { cvr } = await params;
   const c = chain(cvr);
   if (!c) return {};
-  const title = `${chainLabel(c)} (CVR ${c.cvr}): kontrolresultater for ${num(c.units)} enheder`;
-  return {
-    title,
+  return pageMeta({
+    title: `${chainLabel(c)} (CVR ${c.cvr}): kontrolresultater for ${num(c.units)} enheder`,
     description: `Fødevarestyrelsens seneste kontrolresultater for alle ${num(c.units)} enheder under CVR ${c.cvr} (${chainLabel(c)}), samlet og fordelt på branche og postnummer.`,
-    alternates: { canonical: `/kaede/${c.cvr}` },
-    openGraph: openGraph(title, `/kaede/${c.cvr}`),
-  };
+    path: `/kaede/${c.cvr}`,
+  });
 }
 
 export default async function ChainPage({ params }: Params) {
@@ -40,7 +38,7 @@ export default async function ChainPage({ params }: Params) {
   );
   return (
     <Page>
-      <header className="grid max-w-[44rem] gap-2">
+      <header className="grid max-w-[40rem] gap-2">
         <p className="text-small text-muted">
           <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
         </p>

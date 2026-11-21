@@ -18,6 +18,12 @@ and "Tidligere (n)" (both 44px targets; the shorter link text lets both fit on o
 is a sibling list shown with `.more[open] ~ .earlier`, so the toggle never jumps. At >= 640px the result block sits in a
 17rem right column spanning the row. Result 1 is outline-only (transparent); 2-4 and "no result" keep their tints.
 
+Redesign round 1 (21.11.2026, see docs/redesign/ROUNDS.md): every page starts on the logo's left edge (narrow pages are
+no longer centred). Forms, lists, distributions and source lines share one 40rem measure; running text is capped at 60ch.
+Chain rows: name left, share right ("99,0 % af 1.007", tabular), a 4px share bar, then CVR and counts. Latest remarks: a
+native select with counts per area; rows use the unit-row anatomy. Home with a postcode open: a summary line with a 4px
+share bar above the list; the national block beside it is hidden.
+
 ## Colour
 | Token | Light | Dark | Use |
 |---|---|---|---|
@@ -29,10 +35,11 @@ is a sibling list shown with `.more[open] ~ .earlier`, so the toggle never jumps
 | `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
 | `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block uses outline only, no tint) |
 | `--r2` | `#7a4b00` on `#fbf0d9` | `#f0c46d` on `#2d2414` | result 2 |
-| `--r3` | `#8f3a0b` on `#fbe6d9` | `#f5a36f` on `#301c12` | result 3 |
+| `--r3` | `#8f3a0b` on `#fde3cc` | `#f5a36f` on `#301c12` | result 3 |
 | `--r4` | `#981b1b` on `#fbe5e5` | `#ff9b9b` on `#341515` | result 4 |
 | `--none` | `#55605e` on `#eceeed` | `#a3b0ad` on `#1c2322` | no published result |
-Result tones always come with the official text and a glyph; colour is never the only signal.
+Result tones always come with the official text and a glyph; colour is never the only signal. Result 3's tint moved from
+`#fbe6d9` to `#fde3cc` in round 1 (it read as result 4's pink); its tone text stays at 6.1:1.
 
 ## Spacing scale (px)
 4, 8, 12, 16, 24, 32, 48, 64. Tap targets >= 44px.

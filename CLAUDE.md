@@ -29,3 +29,10 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Percentages always with n next to them ("97,9 % af 1.007").
 - Danish number and date formats: 1.234 and 18.11.2026.
 - Logo: the approved Recraft direction A mark (two linked map tiles, one petrol) is the mark everywhere: header, favicons, OG. Live text beside it, never the outlined lockup.
+- Redesign round 1 (21.11.2026, docs/redesign/): one left page edge (no centred pages); one 40rem measure for forms, lists,
+  distributions and source lines; running text <= 60ch with `text-wrap: pretty` (Public Sans digits are wide).
+- Two bar kinds: full distributions span all units and end in the pale outlined "no result" segment; 4px share bars
+  (chain rows, postcode summary, canteen areas) span only units with a result, the same base as "x % af n" beside them.
+- Long filters are native selects with counts (latest remarks), not rows of chips. Lists page by 25 everywhere.
+- A long remarks list on a postcode page shows 5, then a native `<details>` "Vis alle n"; never hide rows from the HTML.
+- Main design reference: GOV.UK Design System rules (docs/redesign/REFERENCE.md), not its look.

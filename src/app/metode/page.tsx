@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { ResultGlyph } from "@/components/ResultGlyph";
 import { manifest } from "@/lib/data";
 import { dateTime, num } from "@/lib/format";
 import { CONSTANTS, RESULT_TEXT, RESULT_TEXT_SOURCE, RETAIL_SMILEY_TEXT, SOURCE, type ResultCode } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Data og metode",
-  description: "Hvor data kommer fra, hvad de fire kontrolresultater betyder, hvordan man klager, og hvad Smileykortet ikke viser.",
-  alternates: { canonical: "/metode" },
-  openGraph: openGraph("Data og metode", "/metode"),
-};
+  description: "Hvor data kommer fra, hvornår de er hentet, hvad de fire kontrolresultater betyder, hvordan man klager, og hvad Smileykortet ikke viser.",
+  path: "/metode",
+});
 
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
@@ -21,7 +20,7 @@ export default function MethodPage() {
   const codes: ResultCode[] = [1, 2, 3, 4];
   return (
     <Page>
-      <article className="mx-auto grid max-w-[44rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
+      <article className="grid max-w-[40rem] gap-8 text-body [&_h2]:text-title [&_h2]:font-bold [&_section]:grid [&_section]:gap-3">
         <header className="grid gap-2">
           <h1 className="text-display font-bold">Data og metode</h1>
           <p className="text-lead text-muted">
@@ -32,13 +31,14 @@ export default function MethodPage() {
 
         <section aria-labelledby="kilde">
           <h2 id="kilde">Kilde</h2>
-          <dl className="grid gap-2 sm:grid-cols-[12rem_1fr]" data-testid="manifest">
+          {/* Phones: label and value grouped (4px), 16px between pairs. >= 640px: two columns. */}
+          <dl className="grid gap-x-4 sm:grid-cols-[12rem_1fr] sm:gap-y-2 [&_dd]:mb-4 sm:[&_dd]:mb-0 [&_dt]:mb-1 sm:[&_dt]:mb-0" data-testid="manifest">
             <dt className="font-bold">Udgiver</dt>
             <dd>{m.source.publisher}</dd>
             <dt className="font-bold">Datasæt</dt>
             <dd>
               <a href={SOURCE.page} {...ext}>Hent smileydata</a> (filen{" "}
-              <a href={m.source.url} {...ext} className="break-all">{m.source.url}</a>, også som{" "}
+              <a href={m.source.url} {...ext}>Smileydata.xml</a> fra pub.fvst.dk, også som{" "}
               <a href={m.source.alternateUrl} {...ext}>Excel</a>)
             </dd>
             <dt className="font-bold">Data hentet</dt>
@@ -63,8 +63,9 @@ export default function MethodPage() {
             </dd>
           </dl>
           <p>
-            Datasættet hentes med <code>npm run data</code> og offentliggøres her uændret. Siden bygges ikke automatisk hver dag, så et
-            resultat kan være ændret, siden data blev hentet. Klik altid videre til kontrolrapporten.
+            Datasættet hentes fra Fødevarestyrelsen og vises her uændret. Smileykortet opdateres ikke automatisk hver dag: et nyt
+            udtræk hentes og kontrolleres, før det kommer på siden. Et resultat kan derfor være ændret, siden data blev hentet. Klik altid
+            videre til kontrolrapporten.
           </p>
           <SourceLine />
         </section>
@@ -74,14 +75,14 @@ export default function MethodPage() {
           <p>Fødevarestyrelsens egne ord for resultatkoderne 1 til 4 i datasættet (den nummererede liste for engrosvirksomheder):</p>
           <ul className="grid gap-2">
             {codes.map((c) => (
-              <li key={c} className={`rb t-r${c}`}>
+              <li key={c} className={`rb t-r${c} text-body`}>
                 <ResultGlyph code={c} />
                 <span>
                   <b>{c}:</b> {RESULT_TEXT[c]}
                 </span>
               </li>
             ))}
-            <li className="rb t-none">
+            <li className="rb t-none text-body">
               <ResultGlyph code={null} />
               <span>
                 Intet kontrolresultat offentliggjort: enheden er registreret, men har ifølge findsmiley.dk &ldquo;enten endnu ikke fået kontrol,
@@ -90,13 +91,25 @@ export default function MethodPage() {
             </li>
           </ul>
           <p>
-            For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;,
-            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4, og
-            Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Har en detailvirksomhed kode 2 eller 3, viser Smileykortet
-            derfor kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. Kode 1 og 4 har samme tekst på begge skalaer. Vi viser
-            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode. Er der
-            detailvirksomheder blandt dem, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og &ldquo;Resultatkode 3&rdquo;; teksten fra listen
-            ovenfor bruges kun, når alle enhederne er engrosvirksomheder. Kilde:{" "}
+            For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys, men datasættet bruger stadig kode 1
+            til 4. Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Derfor:
+          </p>
+          <dl className="grid border-t border-rule sm:grid-cols-[12rem_1fr] sm:[&>dt]:pr-4 [&>dd]:border-b [&>dd]:border-rule [&>dd]:pb-3 [&>dt]:pt-3 sm:[&>dt]:border-b sm:[&>dt]:border-rule sm:[&>dt]:pb-3 sm:[&>dd]:pt-3">
+            <dt className="font-bold">Kode 1 og 4</dt>
+            <dd>Samme tekst på begge skalaer: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;.</dd>
+            <dt className="font-bold">Kode 2 og 3, detail</dt>
+            <dd>
+              Smileykortet viser kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. De tre smileys på findsmiley.dk
+              hedder &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;, &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;.
+            </dd>
+            <dt className="font-bold">Fordelinger</dt>
+            <dd>
+              Tælles efter kode. Er der detailvirksomheder blandt enhederne, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og
+              &ldquo;Resultatkode 3&rdquo;; teksten fra listen ovenfor bruges kun, når alle enhederne er engrosvirksomheder.
+            </dd>
+          </dl>
+          <p>
+            Vi viser aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Kilde:{" "}
             <a href={RESULT_TEXT_SOURCE} {...ext}>Det betyder ikonerne</a>.
           </p>
           <p>
@@ -131,9 +144,9 @@ export default function MethodPage() {
         <section aria-labelledby="valg">
           <h2 id="valg">Smileykortets egne valg</h2>
           <p>Værdier, der ikke står i datasættet:</p>
-          <ul className="grid gap-3" data-testid="constants">
+          <ul className="border-t border-rule" data-testid="constants">
             {CONSTANTS.map((c) => (
-              <li key={c.name} className="border-l-2 border-rule pl-3">
+              <li key={c.name} className="grid gap-1 border-b border-rule py-3">
                 <p className="font-bold">{c.name}</p>
                 <p>{c.value}</p>
                 <p className="text-small text-muted">

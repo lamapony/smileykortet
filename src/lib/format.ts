@@ -31,5 +31,23 @@ export function dateTime(instant: string | Date): string {
       .formatToParts(d)
       .map((p) => [p.type, p.value]),
   );
-  return `${parts.day}.${parts.month}.${parts.year} kl. ${parts.hour}.${parts.minute}`;
+  // No-break space after "kl.": the time never wraps away from it.
+  return `${parts.day}.${parts.month}.${parts.year} kl.\u00a0${parts.hour}.${parts.minute}`;
+}
+
+/** Calendar date (YYYY-MM-DD) of an instant in Copenhagen time. */
+function cphDay(d: Date): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Copenhagen", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+}
+
+/**
+ * Age of the data snapshot in calendar days (Copenhagen): "i dag", "i går", "for 3 dage siden". null when `now` is
+ * before the fetch (wrong device clock): better no age than a wrong one.
+ */
+export function ageText(fetchedAt: string, now: Date): string | null {
+  const days = Math.round((Date.parse(cphDay(now)) - Date.parse(cphDay(new Date(fetchedAt)))) / 86_400_000);
+  if (!Number.isFinite(days) || days < 0) return null;
+  if (days === 0) return "i dag";
+  if (days === 1) return "i går";
+  return `for ${nf.format(days)} dage siden`;
 }

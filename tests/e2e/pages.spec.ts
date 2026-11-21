@@ -13,7 +13,7 @@ test("/kaeder lists only CVRs with >= 10 units, n next to every percentage, sort
   for (const li of (await items.all()).slice(0, 60)) {
     const cvr = await li.getAttribute("data-cvr");
     const c = chains.find((x) => x.cvr === cvr)!;
-    await expect(li.locator("[data-n]")).toContainText(`n = ${c.rated.toLocaleString("da-DK")}`);
+    await expect(li.locator("[data-n]")).toHaveText(`af ${c.rated.toLocaleString("da-DK")}`);
   }
   await page.getByRole("button", { name: /Andel uden anmærkninger/ }).click();
   await expect(page.getByRole("button", { name: /Andel uden anmærkninger/ })).toHaveAttribute("aria-pressed", "true");
@@ -44,7 +44,8 @@ test("canteen page: national distribution, areas and search within canteens", as
 test("latest remarks: grouped by date, filter by postcode area", async ({ page }) => {
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
-  await page.getByRole("button", { name: "2000-2999" }).click();
+  await page.getByLabel("Postnummerområde").selectOption("2");
+  await expect(page.getByTestId("feed-status")).toContainText("postnr. 2000-2999");
   for (const t of (await page.getByTestId("recent-unit").locator(".meta").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
   for (const code of await page.locator('[data-figure="result"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-code"))))
     expect(["2", "3", "4"]).toContain(code);

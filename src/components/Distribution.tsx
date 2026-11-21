@@ -11,14 +11,22 @@ import type { ResultCode } from "@/lib/constants";
  * Codes 2 and 3 get the numbered (wholesale) wording only when `wholesaleOnly` is set; mixed or retail populations show
  * "Resultatkode 2" and "Resultatkode 3" (see distributionText).
  */
+/** The stacked bar alone (decorative: the same counts are always printed next to it). */
+export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "none" | "counts">; height?: number }) {
+  const segments = [...([1, 2, 3, 4] as const).map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
+  return (
+    <div className="flex w-full gap-px overflow-hidden rounded-sm bg-paper" style={{ height }} aria-hidden="true" data-testid="dist-bar">
+      {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: 4 }} /> : null))}
+    </div>
+  );
+}
+
 export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
   const codes: ResultCode[] = [1, 2, 3, 4];
-  const segments = [...codes.map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
   return (
-    <figure className="grid gap-3">
-      <div className="flex h-3 w-full gap-px overflow-hidden rounded-sm bg-paper" aria-hidden="true">
-        {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: 4 }} /> : null))}
-      </div>
+    // Capped at 40rem (the form measure): in a wide column the counts would sit far from their labels.
+    <figure className="grid max-w-[40rem] gap-3">
+      <DistBar dist={dist} />
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>
         <thead className="sr-only">

@@ -5,12 +5,13 @@ import { loadJson } from "@/lib/client-data";
 import { longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
+import { PAGE_SIZE } from "@/lib/constants";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
 type Feed = { today: string; days: number; rows: Row[] };
-const STEP = 60;
+const STEP = PAGE_SIZE; // same page size as every other list
 
 /** Chronological feed of recent remarks (newest first). Not a ranking: order is by date, then postcode and name. */
 export function RecentFeed() {
@@ -33,37 +34,77 @@ export function RecentFeed() {
     else groups.push({ day: r[6], rows: [r] });
   }
 
+  // Count for the whole day in the current area (not only the rows shown so far), like the postcode groups on chain pages.
+  const dayCount = (day: string) => {
+    const n = rows.filter((r) => r[6] === day).length;
+    return n === 1 ? "1 enhed" : `${num(n)} enheder`;
+  };
+  const countIn = (a: string) => (feed ? feed.rows.filter((r) => r[3][0] === a).length : null);
+
   return (
-    <div className="grid gap-4">
-      <div role="group" aria-label="Filtrer på postnummerområde" className="flex flex-wrap gap-2">
-        <button type="button" className="btn text-small" aria-pressed={area === ""} onClick={() => (setArea(""), setShown(STEP))}>
-          Hele landet
-        </button>
-        {AREAS.map((a) => (
-          <button key={a} type="button" className="btn text-small" aria-pressed={area === a} onClick={() => (setArea(a), setShown(STEP))}>
-            {a}000-{a}999
-          </button>
-        ))}
+    // While the feed loads, reserve a screen of height: the rows arrive above the source line and footer, which otherwise
+    // jump down (Lighthouse CLS 0.28 on /seneste). Once loaded the list is taller than this anyway.
+    <div className={`grid content-start gap-4 ${feed || error ? "" : "min-h-dvh"}`}>
+      {/* A native select instead of ten toggle chips: at 375px the chips filled the first screen. Counts per area in the options. */}
+      <div className="grid gap-1">
+        <label htmlFor="area" className="text-body font-bold">
+          Postnummerområde
+        </label>
+        <select
+          id="area"
+          className="field text-body"
+          value={area}
+          onChange={(e) => {
+            setArea(e.target.value);
+            setShown(STEP);
+          }}
+        >
+          <option value="">Hele landet{feed ? ` (${num(feed.rows.length)})` : ""}</option>
+          {AREAS.map((a) => {
+            const n = countIn(a);
+            return (
+              <option key={a} value={a}>
+                {a}000-{a}999{n != null ? ` (${num(n)})` : ""}
+              </option>
+            );
+          })}
+        </select>
       </div>
-      <p className="text-small text-muted" role="status" aria-live="polite">
-        {error ? "" : !feed ? "Henter seneste anmærkninger ..." : `${num(rows.length)} kontroller med anmærkninger${area ? ` i ${areaLabel(area).toLowerCase()}` : ""}.`}
+      <p className="text-small text-muted" role="status" aria-live="polite" data-testid="feed-status">
+        {error
+          ? ""
+          : !feed
+            ? "Henter seneste anmærkninger ..."
+            : rows.length
+              ? `Viser ${num(visible.length)} af ${num(rows.length)} enheder${area ? ` i ${areaLabel(area).toLowerCase()}` : ""}, nyeste først.`
+              : ""}
       </p>
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
-      {feed && rows.length === 0 && <p className="text-body">Ingen kontroller med anmærkninger i dette område i perioden.</p>}
+      {feed && rows.length === 0 && (
+        <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="feed-empty">
+          Ingen kontroller med anmærkninger i {areaLabel(area).toLowerCase()} i perioden.
+        </p>
+      )}
       {groups.map((g) => (
-        <div key={g.day} role="group" aria-label={longDate(g.day)} className="grid gap-1">
-          <h2 className="sticky top-0 border-b border-rule bg-paper py-2 text-title font-bold">{longDate(g.day)}</h2>
+        <div key={g.day} role="group" aria-label={longDate(g.day)} className="grid">
+          <h2 className="grp text-body">
+            <span className="text-ink">{longDate(g.day)}</span>
+            <span className="font-normal">{dayCount(g.day)}</span>
+          </h2>
           <ul>
             {g.rows.map((r) => (
+              // Same anatomy as a unit row: name and address left, result block right, report link under the address.
               <li key={r[0]} className="row" data-unit-id={r[0]} data-testid="recent-unit">
-                <div>
+                <div className="info">
                   <h3>{r[1]}</h3>
                   <p className="meta">
                     {r[2]}, {r[3]} {r[4]}
                   </p>
                 </div>
-                <div className="grid content-start gap-1">
+                <div className="block-area">
                   <ResultBlock inspection={{ result: r[5], date: r[6] }} type={r[8]} />
+                </div>
+                <div className="actions">
                   <ReportLink url={r[7] ?? reportUrl(r[0])} name={r[1]} />
                 </div>
               </li>

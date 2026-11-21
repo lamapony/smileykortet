@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Design-loop helper: screenshots key pages at 375 and 1440 px into .orchestra/shots/<tag>/ (gitignored) and reports
+// Design-loop helper: screenshots key pages at 375, 768 and 1440 px into .orchestra/shots/<tag>/ (gitignored) and reports
 // horizontal overflow and visible tap targets smaller than 44 px. Needs a built out/. Usage: node scripts/screenshots.mjs <tag>
 import { chromium } from "@playwright/test";
 import { spawn } from "node:child_process";
@@ -18,13 +18,14 @@ const pages = [
   ["kantiner", "/kantiner"],
   ["seneste", "/seneste"],
   ["metode", "/metode"],
+  ["404", "/findes-ikke"],
 ];
 const dir = `.orchestra/shots/${tag}`;
 await mkdir(dir, { recursive: true });
 const browser = await chromium.launch();
-for (const width of [375, 1440]) {
+for (const width of [375, 768, 1440]) {
   for (const [name, path] of pages) {
-    const page = await browser.newPage({ viewport: { width, height: width === 375 ? 812 : 900 } });
+    const page = await browser.newPage({ viewport: { width, height: width === 375 ? 812 : width === 768 ? 1024 : 900 } });
     await page.goto(`http://localhost:${PORT}${path}`);
     await page.waitForLoadState("networkidle");
     await page.waitForTimeout(300);

@@ -19,12 +19,14 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
+  /** Called once with the decoded units when the file has loaded (home uses it for the postcode summary). */
+  onLoad?: (units: Unit[]) => void;
 };
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", onLoad }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -34,6 +36,11 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
 
   // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
   const gate = useRef(latestGate());
+  // Kept in a ref so a new callback identity on every parent render does not refetch the file.
+  const onLoadRef = useRef(onLoad);
+  useEffect(() => {
+    onLoadRef.current = onLoad;
+  });
   const load = useCallback(() => {
     const isCurrent = gate.current();
     setError(null);
@@ -43,6 +50,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         const list = kind === "shard" ? decodeShard(d as ClientShard) : decodeList(d as ClientList);
         list.sort(groupByPostcode ? (a, b) => a.postcode.localeCompare(b.postcode) || byName(a, b) : byName);
         setUnits(list);
+        onLoadRef.current?.(list);
       })
       .catch((err) => {
         if (isCurrent()) setError(failure(err));
