@@ -151,7 +151,7 @@ export function ChainTable({ rows, national }: { rows: ChainRow[]; national: Nat
           {/* Reference row (v2 r2): the country on the same basis and scale as every chain below, fixed above the list in
               every sort order. Not a chain and not a link, so it is set apart by a muted label and no CVR line. */}
           <div className="crow" data-testid="chain-national">
-            <p className="crow-name tap text-body text-muted">Hele landet til sammenligning</p>
+            <p className="crow-name tap text-body text-muted">Hele landet</p>
             <p className="crow-share num text-small">
               <span className="sr-only">Ingen anmærkninger: </span>
               <span className="font-bold" data-figure="dk-share1">

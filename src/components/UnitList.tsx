@@ -177,7 +177,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         )}
       </div>
       {/* Two lines reserved, so "der matcher" or a longer count never pushes the list down while typing (v2 r2: 20px). */}
-      <p id={statusId} className="min-h-10 text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
+      <p id={statusId} className="min-h-10 text-small text-muted sm:min-h-5" role="status" aria-live="polite" data-testid="list-status">
         {error
           ? ""
           : !units

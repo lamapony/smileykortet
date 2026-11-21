@@ -84,9 +84,9 @@ export default function RecentPage() {
             <p className="text-small text-muted">Antal enheder med anmærkning i perioden. Et område er postnumrene med samme første ciffer.</p>
             <ul className="border-t border-rule" data-testid="recent-areas">
               {areas.map((a) => (
-                <li key={a.area} className="grid gap-x-4 border-b border-rule py-2 sm:grid-cols-[minmax(0,1fr)_auto]">
+                <li key={a.area} className="grid border-b border-rule py-2">
                   <span className="text-body">{areaLabel(a.area)}</span>
-                  <span className="num text-small sm:text-right">
+                  <span className="num text-small">
                     <b data-figure="area-n">{num(a.n)}</b>
                     {a.split ? <span className="text-muted">: {a.split}</span> : null}
                   </span>

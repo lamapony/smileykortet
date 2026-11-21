@@ -73,7 +73,7 @@ export default async function PostcodePage({ params }: Params) {
           {p.postcode} {p.city}
         </h1>
         <p className="-mt-2 text-body text-muted">
-          <span data-figure="units">{num(p.units)}</span> {p.units === 1 ? "enhed" : "enheder"} (fødevarevirksomheder) i smileydata.
+          <span data-figure="units">{num(p.units)}</span> {p.units === 1 ? "enhed" : "enheder"} i smileydata.
         </p>
         <Answer dist={dist} />
         {/* A jump link below 1024px; from 1024px the recent remarks already start at the top of the right column, so the

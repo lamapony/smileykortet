@@ -99,7 +99,7 @@ export function RecentFeed({ initial, total, dayTotals }: { initial: Row[]; tota
           })}
         </select>
       </div>
-      <p className="min-h-10 text-small text-muted" role="status" aria-live="polite" data-testid="feed-status">
+      <p className="min-h-10 text-small text-muted sm:min-h-5" role="status" aria-live="polite" data-testid="feed-status">
         {error
           ? ""
           : !feed
