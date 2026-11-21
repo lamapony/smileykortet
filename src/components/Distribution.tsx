@@ -17,7 +17,7 @@ export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "non
   const segments = [...([1, 2, 3, 4] as const).map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
   return (
     <div className="flex w-full gap-px overflow-hidden rounded-sm bg-paper" style={{ height }} aria-hidden="true" data-testid="dist-bar">
-      {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: 4 }} /> : null))}
+      {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: s.key === "none" ? 8 : height >= 12 ? 6 : 4 }} /> : null))}
     </div>
   );
 }
@@ -42,7 +42,19 @@ export function DistSummary({ dist, size = "lead" }: { dist: Dist; size?: "lead"
     <p className={cls} data-testid="dist-summary">
       <b data-figure="sum-share1">{pct(share(dist.counts[1], dist.rated))}</b> af de <span data-figure="sum-rated">{num(dist.rated)}</span> enheder
       med et resultat havde ingen anmærkninger ved seneste kontrol.{" "}
-      <span data-figure="sum-remarks">{anm === 0 ? "Ingen" : num(anm)}</span> havde en anmærkning.
+      <span data-figure="sum-remarks">{anm === 0 ? "Ingen" : num(anm)}</span> havde en anmærkning
+      {anm ? (
+        // Split by code (round 3), as on the chain rows: a fine or police report (code 4) is not folded into "en anmærkning".
+        <span data-testid="sum-split">
+          {" "}
+          ({([2, 3, 4] as const)
+            .filter((c) => dist.counts[c])
+            .map((c) => `${num(dist.counts[c])} med kode\u00a0${c}`)
+            .join(", ")}
+          )
+        </span>
+      ) : null}
+      .
       {dist.none ? (
         <>
           {" "}

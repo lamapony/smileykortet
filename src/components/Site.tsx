@@ -9,8 +9,8 @@ import { dateTime } from "@/lib/format";
 function Mark({ size }: { size: number }) {
   return (
     <svg width={size} height={size} viewBox={MARK_VIEWBOX} aria-hidden="true" focusable="false" data-testid="mark">
-      <path fill="var(--ink)" d={MARK_INK_PATH} />
-      <path fill="var(--accent)" d={MARK_ACCENT_PATH} />
+      <path className="mark-ink" fill="var(--ink)" d={MARK_INK_PATH} />
+      <path className="mark-accent" fill="var(--accent)" d={MARK_ACCENT_PATH} />
     </svg>
   );
 }

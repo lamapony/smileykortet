@@ -6,6 +6,134 @@ under `.orchestra/shots/`, not committed), a critic pass by a separate subagent 
 Each pass used a new critic with no memory of earlier scores, except that pass 2 was shown the pass 1 numbers and told
 not to anchor on them.
 
+## Summary of all rounds
+
+| Round | Scope | Pages scored | Before | After | Passes |
+|---|---|---|---|---|---|
+| 1 | Audit, bugs, top design issues | all 9 | 7.0 | 8.5 | 4 |
+| 2 | Core flow (home, suggestions, postcode page) | 3 core screens | 6.7 | 7.7 | 5 |
+| 3 | Secondary pages, consistency, accessibility | all 9 | 6.6 | 7.4 (7.5 in pass 4) | 5 |
+
+Each round's first pass was a new critic who had never seen the product, with a stricter brief each round. So a round's
+"before" is lower than the previous round's "after" even where nothing changed: R3 pass 1 scored the R2 end state at 6.6
+across all nine pages. Between critics, scores for the same screens move by about ±0.5. The 8.5 target was reached only
+in round 1, under the gentlest brief. Rounds 2 and 3 stopped when the scores stopped improving, at the iteration limit.
+
+## Round 3 (21.11.2026): secondary pages, consistency and accessibility
+
+Base: `orch/sm-redesign-r2` at 27203f0. Scope: `/kaeder`, `/kaede/<cvr>`, `/kantiner`, `/seneste`, `/metode` and 404,
+one consistency pass across all pages, and accessibility (contrast, focus, forced colours, reduced motion), plus a
+performance re-check. Every pass was a new critic subagent with the same written brief (`.orchestra/critic-brief.md`, not
+committed). It scored all nine screens at 375, 768 and 1440 and had no memory of earlier scores. From pass 3 on, the
+brief named the known pipeline limits (chain labels, no industry in the feed) so they were not counted twice. From pass
+4 on, it also named the fixed product rules (percentages with n, postcode groups on chain pages).
+
+### Scores per page (overall)
+
+| Page | Before (pass 1) | Pass 2 | Pass 3 | Pass 4 | Pass 5 (final) |
+|---|---|---|---|---|---|
+| `/` | 7 | 7 | 7.5 | 7.5 | 7.5 |
+| `/` typing "Aarhus" | 7 | 8 | 8 | 8 | 8 |
+| `/postnummer/2200` | 7 | 7 | 7.5 | 7.5 | 7.5 |
+| `/kaeder` | 5 | 6 | 7 | 7 | 7 |
+| `/kaede/35954716` | 6 | 7 | 6.5 | 7.5 | 7 |
+| `/kantiner` | 6 | 6 | 6.5 | 7.5 | 7 |
+| `/seneste` | 7 | 7 | 7 | 7 | 7 |
+| `/metode` | 7 | 8 | 8 | 7.5 | 8 |
+| 404 | 7 | 7 | 7 | 8 | 8 |
+| **Average** | **6.6** | **7.0** | **7.2** | **7.5** | **7.4** |
+
+The biggest gains were on the weakest pages: `/kaeder` 5 -> 7, `/kantiner` 6 -> 7, `/kaede` 6 -> 7. Pass 5 was 0.1 below
+pass 4, within critic noise, so the round ended at the 4-iteration limit. Three items from pass 5 were fixed after scoring
+and not re-scored: the body-size definitions on `/kaeder`, `/kantiner` and `/kaede` are muted again, so they no longer
+outrank the lead; jump links to "Efter postnummerområde" and "Efter branche" show below 1024px; and the area caption is a
+sentence, not "=".
+
+Screenshots: `.orchestra/shots/r3/before/` (pass 1), `after-1/` (pass 2), `after-2/` (pass 3), `after-3/` (pass 4),
+`after/` (pass 5 and the final state). Forced colours and dark mode: `.orchestra/shots/r3/a11y-before/` and `a11y-after/`.
+
+### What changed
+
+Consistency (pass 1 critic, top issue: "the same component is done three ways"):
+- One distribution pattern on home, postcode, chain and canteen pages: the sentence, the bar, and the table behind
+  "Antal og andele pr. resultat" below 1024px. Since pass 4 the sentence splits the remarks by code, as chain rows do:
+  "10 havde en anmærkning (9 med kode 2, 1 med kode 4)". A fine or a police report is no longer folded into
+  "en anmærkning". Bar segments are at least 6px (no result 8px), so tiny shares no longer show as a stray "(".
+- Breakdowns are share rows (`ShareRows`) with the `/kaeder` row anatomy: name, share right ("98,9 % af 696"), a 4px bar
+  and counts. Chain industries were a 4-column table that hyphenated almost every label at 375. Canteen areas were a
+  similar list with different wording. Same figures as before: units, share with n, remarks, no result.
+- `/kantiner` uses the chain-page layout: distribution and areas on the left from 1024px, the list on the right from the
+  top. On phones the order is distribution, list, then areas. The heading reads "Seneste kontrolresultat" (it said "Hele
+  landet", which means all units on home), and the list is "Alle kantiner".
+- Source lines follow one rule: a short line under each block and the full line once per page. This also fixed a CLS
+  regression from pass 2: the full line gains "(for n dage siden)" after hydration, and on `/kantiner` it had moved into
+  the first screen (CLS 0.022, now 0).
+- Group headings on chain pages (postcodes) and on `/seneste` (days) share one style at body size: the label in ink, the
+  count small. Day headings read "Onsdag 18.11.2026" (the 18.11.2026 format; "18. november 2026" before). The long date
+  stays the group's accessible name.
+- One submit style (filled petrol, "Vis" and "Åbn"), one toggle style (segmented sort control), one link-list style
+  (hairline rows on 404 and the `/metode` contents). The pressed sort button used to be the same filled petrol as "Vis".
+- Filter labels: "Filtrer på navn, firma eller adresse" on `/kantiner` (was "Søg på ..."). The "Branche" select has its
+  own hint, so the two labels line up. Area labels read "Postnumre 1000–1999" (was "Postnr. 1000-1999"), and ranges use
+  an en dash everywhere.
+
+Secondary pages:
+- `/kaeder`: 25 rows at a time with "Vis 25 flere (26–50 af 297)" (it was 297 rows, 35.761px on a phone). Added a
+  "Filtrer på navn eller CVR-nummer" field, a status line that names the order ("flest enheder først") and an empty
+  state. The static HTML still lists all 297 chains (no-JS test). The arrow glyph on the sort button is gone, because the
+  direction is in the status line.
+- `/seneste`: counts per code under the lead ("Kode 2: 436, kode 3: 12 og kode 4: 54"); "Vis 25 flere (26–50 af 502)";
+  one note instead of two.
+- `/metode`: a "På denne side" contents list (5 sections).
+- 404: adds "Data og metode" to the links.
+- Home: the chain picker shows unit counts in Danish format (it showed "1072").
+
+Accessibility:
+- Links: Tailwind's preflight removed every underline, so links in source lines, notes and the footer were marked by
+  colour alone. Petrol next to muted grey is about 1.4:1 (WCAG 1.4.1). Body links are underlined again; the header nav
+  and the wordmark opt out. The fault was found by the pass 3 critic.
+- Contrast: `--muted` `#4f5b59` -> `#4a5654` (6.5 -> 7.0:1 on paper, 7.6:1 on surface), so DESIGN.md's ">= 7:1" is true.
+  Every token pair was re-measured in light and dark mode: all text is at least 6:1 and every result tone at least 6.1:1
+  on its tint.
+- Forced colours (Windows contrast themes): bar segments, the pressed sort button and the mark disappeared or lost
+  contrast, because the browser drops backgrounds and box shadows. They now use system colours (CanvasText, Highlight,
+  SelectedItem, LinkText).
+- No disabled submit: "Åbn" with no chain chosen says "Vælg en kæde på listen først.", moves focus to the select and sets
+  `aria-invalid` (GOV.UK).
+- Focus: tabbed through the first 14 stops on `/`, `/postnummer/2200` and `/kaeder`. Each stop shows the 3px petrol ring.
+- Reduced motion: the only transition (the "Tidligere" chevron) is off; a test asserts that no transition or animation
+  runs under `prefers-reduced-motion: reduce`.
+- `dd` and `li` get `text-wrap: pretty`, which removed impeccable's single-word line on `/metode`.
+
+### Checks at the end of round 3
+
+- Lint and typecheck are clean. Unit tests: 68. e2e: 66, of which 11 are new in `tests/e2e/round3.spec.ts` (chain
+  paging, filter and no-JS list, the distribution toggle on chain, canteen and home pages, share rows, `/seneste`
+  headings, range and counts, `/metode` contents, forced colours, reduced motion, the chain picker error, underlined
+  links). axe reports 0 serious violations on all 8 pages and in dark mode.
+- Lighthouse (mobile, local `out/`): `/`, `/postnummer/2200`, `/kaeder`, `/kaede/35954716`, `/kantiner`, `/seneste` and
+  `/metode` score 0.98–0.99 on performance, 1 on accessibility and 1 on best practices, with CLS 0. Desktop (checked on `/`, `/kaede/35954716` and `/kantiner`) scores 1 on performance.
+  SEO is 0.66 only because of the deliberate `noindex`; a build with `NEXT_PUBLIC_SITE_URL` set gives SEO 1 on `/`,
+  `/kaeder` and `/kantiner`.
+- No horizontal overflow at 320, 375, 768 or 1440 on any page.
+- `npx impeccable detect`: 0 findings on `/`, `/kaeder`, `/seneste` and `/metode`. It flags
+  `first-viewport-column-overflow` on `/kaede/<cvr>` and now on `/kantiner`. This is the deliberate chain-page layout,
+  where the list is the content beside a shorter summary column.
+- Inventory re-checked (INVENTORY.md, R3 column): nothing dropped. The industry table became share rows with the same
+  figures. Every source line is still there; only short and full swapped places on home, chain and canteen pages.
+
+### Open after round 3
+
+- Pipeline: chain labels made of stop words or near-duplicates ("The", "De", "Circle, Cicrle"), and the latest-remarks
+  feed has no industry, so remark rows cannot show an industry line or "Tidligere".
+- Control heights: the home search and the `/seneste` select are 52px, while list filters and the chain picker are 44px.
+- "No result" has several wordings ("Intet kontrolresultat offentliggjort", "Uden resultat", "Ikke beregnet", "–").
+  A single term needs a copy decision.
+- Chain pages have no "Branche" select, although postcode pages do (the data is there).
+- The 404 page could carry the postcode field itself, not only a link.
+- Critics keep asking to drop the date from the footer, since every block has its own source line. The footer stamp is
+  an inventory item, so it needs a product decision.
+
 ## Round 2 (21.11.2026): core flow (home and the postcode result page)
 
 Base: `orch/sm-redesign-r1` at 85b90f0. Scope: the core journey. A resident types a postcode or town, sees the overall

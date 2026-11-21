@@ -2,13 +2,13 @@
 
 /*
  * Palette "Rapport": cool report paper, petrol ink accent, four result tones (see DESIGN.md).
- * Contrast (light): ink 15:1, muted 7:1 on paper; accent 7.9:1 on surface; result tone text >= 6:1 on its tint (block body text is ink, >= 13:1).
+ * Contrast (light): ink 15:1, muted 7.0:1 on paper (7.6:1 on surface; was #4f5b59 at 6.5:1 until round 3); accent 7.9:1 on surface; result tone text >= 6:1 on its tint (block body text is ink, >= 13:1).
  */
 :root {
   --paper: #f4f6f5;
   --surface: #ffffff;
   --ink: #16201f;
-  --muted: #4f5b59;
+  --muted: #4a5654;
   --rule: #d5dcda;
   --accent: #0b5563;
   --accent-soft: #e3eff1;
@@ -62,12 +62,15 @@
 @layer base {
   html { -webkit-text-size-adjust: 100%; }
   body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); }
-  a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  /* Underlined by default (round 3, WCAG 1.4.1): Tailwind's preflight removes it, and petrol next to muted grey is far below
+     3:1, so colour alone did not mark a link. Header nav and the wordmark opt out. */
+  a { color: var(--accent); text-decoration-line: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   a:hover { text-decoration-thickness: 2px; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   h1, h2, h3 { text-wrap: balance; }
   /* Running text: capped at 60ch (Public Sans digits are wide: about 75 rendered characters) and no one-word last lines. */
   p { max-width: 60ch; text-wrap: pretty; }
+  dd, li { text-wrap: pretty; }
 }
 
 @layer components {
@@ -83,8 +86,18 @@
     border: 1px solid var(--accent); border-radius: 10px; color: var(--accent); background: var(--surface); font-weight: 700;
     text-decoration: none; cursor: pointer;
   }
-  .btn[aria-pressed="true"] { background: var(--accent); color: var(--surface); }
+  /* Pressed (sort) is a selected state, not a filled primary button like "Vis" (round 3): pale accent fill and a 2px edge
+     drawn with an inset shadow, so the button keeps its size when it toggles. */
+  .btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--accent); }
   .tap { display: inline-flex; align-items: center; min-height: 44px; }
+  /* Sort toggles as one segmented control (round 3): ink text, joined edges, so they do not read as action buttons. */
+  .seg { display: inline-flex; }
+  .seg > .btn { border-color: var(--muted); color: var(--ink); font-weight: 400; border-radius: 0; }
+  .seg > .btn + .btn { margin-left: -1px; }
+  .seg > .btn:first-child { border-radius: 10px 0 0 10px; }
+  .seg > .btn:last-child { border-radius: 0 10px 10px 0; }
+  .seg > .btn[aria-pressed="true"] { position: relative; border-color: var(--accent); font-weight: 700; }
+  .seg > .btn:focus-visible { position: relative; z-index: 1; }
   /* Header nav: ink, no underline; the current section gets a 2px ink underline (aria-current="page"). */
   .nav-link { text-decoration: none; }
   .nav-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
@@ -140,6 +153,8 @@
   .rb-date { white-space: nowrap; }
   /* Result 1 (about 98 % of rows): transparent with a hairline outline (round 2), so codes 2-4 stand out by contrast. */
   .rb.t-r1 { background: transparent; border-color: var(--rule); }
+  /* "No result" keeps its pale grey fill but only a hairline edge (round 3): a darker grey border read as a disabled button. */
+  .rb.t-none { border-color: var(--rule); }
   .rb b { font-weight: 700; }
   .rl { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--text-small); }
 }
@@ -153,9 +168,13 @@
   .crow-meta { grid-area: meta; }
 }
 @layer components {
-  .grp { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; gap: 12px; padding: 10px 0 6px;
-    background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-small); line-height: var(--text-small--line-height);
-    font-weight: 700; color: var(--muted); }
+  /* Body size since round 3: a 14px group heading sat under 16px bold unit names (inverted hierarchy). The count stays small. */
+  .grp { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 12px 0 8px; background: var(--paper); border-bottom: 1px solid var(--rule); font-size: var(--text-body);
+    line-height: var(--text-body--line-height); font-weight: 700; color: var(--muted); }
+  .grp > :last-child:not(:first-child) { font-size: var(--text-small); }
+  /* Group label in ink, its count muted: day headings on /seneste and postcode headings on chain pages look the same. */
+  .grp > :first-child { color: var(--ink); }
   .num { font-variant-numeric: tabular-nums; }
   /* Distribution table behind a toggle below 1024px (postcode page); always open from 1024px where the browser can style
      the details content. Older browsers keep the toggle at every width (nothing is lost, it just needs a tap). */
@@ -182,10 +201,31 @@
     .pc-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
       grid-template-areas: "dist units" "recent units"; }
   }
-  /* Chain page: phones read distribution, units, then industries; desktop puts the summary column on the left. */
+  /* Chain page and, since round 3, /kantiner: phones read distribution, units, then the breakdown (industries or areas);
+     desktop puts the summary column on the left. */
   .chain-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "ind"; max-width: 40rem; }
   @media (min-width: 1024px) {
     .chain-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
       grid-template-areas: "dist units" "ind units"; }
+  }
+}
+
+/*
+ * Forced colours (Windows contrast themes, round 3). The browser drops background colours and box shadows, so the bars
+ * (decorative: every count is printed next to them) and the pressed sort button would vanish. They switch to system
+ * colours instead: results with a remark in Highlight, result 1 in CanvasText, "no result" as an outlined empty segment.
+ * Result blocks need nothing: glyph and official text carry the meaning, and the outline is kept as a border.
+ */
+@layer components {
+  @media (forced-colors: active) {
+    /* Only the segments opt out of forced colours; the track keeps the forced Canvas background. */
+    .bar-r1, .bar-r2, .bar-r3, .bar-r4, .bar-none { forced-color-adjust: none; }
+    .bar-r1 { background: CanvasText; }
+    .bar-r2, .bar-r3, .bar-r4 { background: Highlight; }
+    .bar-none { background: Canvas; box-shadow: inset 0 0 0 1px CanvasText; }
+    .btn[aria-pressed="true"] { forced-color-adjust: none; background: SelectedItem; color: SelectedItemText; border-color: SelectedItem; }
+    .mark-ink { fill: CanvasText; }
+    .mark-accent { fill: LinkText; }
+    .g-cut { stroke: Canvas; }
   }
 }

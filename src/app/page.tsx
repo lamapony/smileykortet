@@ -36,7 +36,8 @@ export default function Home() {
               Eller se <Link href="/kaeder">alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
             </p>
           </div>
-          <SourceLine />
+          {/* Short under the ways in; the full line closes the page under the national figures (round 3). */}
+          <SourceLine short />
         </div>
 
         <aside className="grid max-w-[40rem] content-start gap-10 lg:max-w-none lg:border-l lg:border-rule lg:pl-8" aria-label="Hele landet">
@@ -48,8 +49,9 @@ export default function Home() {
               dist={{ total: m.rows.units, rated: m.rows.withResult, none: m.rows.withoutResult, counts: m.rows.latestCounts }}
               caption="Alle enheder, efter seneste offentliggjorte resultat"
               summary="body"
+              collapse
             />
-            <SourceLine short />
+            <SourceLine />
           </section>
         </aside>
       </div>

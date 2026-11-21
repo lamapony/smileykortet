@@ -29,6 +29,28 @@ export default function MethodPage() {
           </p>
         </header>
 
+        {/* Contents (GOV.UK pattern, round 3): the page is about 5 screens long on a phone. */}
+        <nav aria-labelledby="indhold-titel" className="grid gap-1" data-testid="contents">
+          <p id="indhold-titel" className="font-bold">
+            På denne side
+          </p>
+          <ul className="border-t border-rule [&>li]:border-b [&>li]:border-rule">
+            {[
+              ["kilde", "Kilde"],
+              ["betyder", "Hvad resultaterne betyder"],
+              ["klage", "Resultater kan påklages og ændres"],
+              ["ikke", "Hvad Smileykortet ikke viser, og hvorfor"],
+              ["valg", "Smileykortets egne valg"],
+            ].map(([id, label]) => (
+              <li key={id}>
+                <a href={`#${id}`} className="tap">
+                  {label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
         <section aria-labelledby="kilde">
           <h2 id="kilde">Kilde</h2>
           {/* Phones: label and value grouped (4px), 16px between pairs. >= 640px: two columns. */}

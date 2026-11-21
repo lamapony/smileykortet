@@ -46,3 +46,10 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
 - Form fields: 2px ink border, so a field never looks like the 1px outlined result block. Result 1's outline is a
   `--rule` hairline.
 - Unit rows follow the width of their list (container query at 600px), not the viewport.
+- Redesign round 3 (21.11.2026, secondary pages + a11y): every distribution uses the same pattern (sentence with the
+  remarks split by code, bar, table behind a toggle below 1024px). Breakdowns are share rows with the chain-row anatomy,
+  never a table that hyphenates at 375. /kantiner uses the chain-page layout. Every list pages by 25 (/kaeder too, with
+  a name/CVR filter; all rows stay in the static HTML).
+- Filled petrol = submit only; sort toggles are a segmented control. Never a disabled submit: say what is missing.
+- Body links are underlined (colour alone fails WCAG 1.4.1). Group headings at body size, above 16px unit names.
+- Source lines: short under each block, the full line once per page. Forced colours must keep bars and pressed states.
