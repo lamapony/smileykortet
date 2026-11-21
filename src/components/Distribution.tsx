@@ -78,13 +78,17 @@ export function DistDetails({ dist, caption, wholesaleOnly = false }: { dist: Di
   const codes: ResultCode[] = [1, 2, 3, 4];
   return (
     <>
+      {/* Scrolls sideways only if it cannot fit (200 % text on a phone); at normal sizes it always fits. */}
+      <div className="relative overflow-x-auto">
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>
-        <thead className="sr-only">
+        {/* Header cells for screen readers only. The text is hidden inside each cell (v2 r2): an sr-only <thead> still laid
+            out its cells and widened the table past the screen at 200 % text. */}
+        <thead>
           <tr>
-            <th scope="col">Seneste resultat</th>
-            <th scope="col">Antal enheder</th>
-            <th scope="col">Andel af enheder med resultat</th>
+            <th scope="col" className="p-0"><span className="sr-only">Seneste resultat</span></th>
+            <th scope="col" className="p-0"><span className="sr-only">Antal enheder</span></th>
+            <th scope="col" className="p-0"><span className="sr-only">Andel af enheder med resultat</span></th>
           </tr>
         </thead>
         <tbody>
@@ -125,6 +129,7 @@ export function DistDetails({ dist, caption, wholesaleOnly = false }: { dist: Di
           </tr>
         </tbody>
       </table>
+      </div>
       {wholesaleOnly ? null : (
         // Round 2: "Resultatkode 2" next to code 4's full wording read as an unexplained gap. Same facts as /metode.
         <p className="text-small text-muted" data-testid="code-note">

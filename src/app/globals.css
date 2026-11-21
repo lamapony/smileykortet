@@ -76,6 +76,9 @@
   /* v2 r2: at 200 % text a long Danish word ("fødevarevirksomheder") made every page scroll sideways. Break a word only
      when it cannot fit on a line of its own; at normal size nothing changes. */
   h1, h2, h3, h4, p, li, dd, dt, th, td, label, summary { overflow-wrap: break-word; }
+  /* A bare grid's one implicit column is sized by its longest word, so at 200 % text the column outgrew the screen. One
+     shrinkable column by default; any grid-cols utility or component template still wins (base layer, zero specificity). */
+  :where(.grid) { grid-template-columns: minmax(0, 1fr); }
   /* Running text: capped at 60ch (Public Sans digits are wide: about 75 rendered characters) and no one-word last lines. */
   p { max-width: 60ch; text-wrap: pretty; }
   dd, li { text-wrap: pretty; }
@@ -110,7 +113,7 @@
   }
   .tap { display: inline-flex; align-items: center; min-height: 44px; }
   /* Sort toggles as one segmented control (round 3): ink text, joined edges, so they do not read as action buttons. */
-  .seg { display: inline-flex; }
+  .seg { display: inline-flex; flex-wrap: wrap; }
   .seg > .btn { border-color: var(--muted); color: var(--ink); font-weight: 400; border-radius: 0; }
   .seg > .btn + .btn { margin-left: -1px; }
   .seg > .btn:first-child { border-radius: 10px 0 0 10px; }
@@ -197,8 +200,11 @@
   /* Chain row: name and share on one line (share right-aligned, tabular), a slim bar, then CVR and counts. */
   .crow { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name share" "bar bar" "meta meta";
     gap: 0 16px; align-items: center; border-bottom: 1px solid var(--rule); padding: 4px 0 14px; overflow-wrap: anywhere; }
-  .crow-name { grid-area: name; }
-  .crow-share { grid-area: share; text-align: right; white-space: nowrap; }
+  /* `anywhere` lets the (inline-flex) name shrink below its longest word, and the share may wrap: at 200 % text an
+     industry name like "Dagligvareforretninger" beside "98,9 % af 696" pushed the page sideways (v2 r2). At normal size
+     the share column still takes its one-line width. */
+  .crow-name { grid-area: name; overflow-wrap: anywhere; }
+  .crow-share { grid-area: share; text-align: right; }
   .crow-bar { grid-area: bar; padding-bottom: 8px; }
   .crow-meta { grid-area: meta; }
 }

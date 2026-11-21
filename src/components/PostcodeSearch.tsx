@@ -249,8 +249,9 @@ export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains
             {largest.map((p) => (
               <li key={p[0]}>
                 {/* A real link to the postcode page, with or without JS. No prefetch: six large pages for one tap. */}
-                <Link href={pageOf(p[0])} prefetch={false} className="btn w-full justify-start bg-transparent px-3 text-small font-normal">
-                  <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
+                <Link href={pageOf(p[0])} prefetch={false} className="btn w-full flex-wrap justify-start gap-x-1 bg-transparent px-3 text-small font-normal [overflow-wrap:anywhere]">
+                  <span className="font-bold">{p[0]}</span>
+                  <span>{p[1]}</span>
                 </Link>
               </li>
             ))}
