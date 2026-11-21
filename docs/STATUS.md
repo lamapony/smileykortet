@@ -114,6 +114,14 @@ the distribution leads with a sentence, and an industry select sits beside the n
 Critic average 6.7 -> 7.7 over 5 passes (docs/redesign/ROUNDS.md). Nothing dropped (INVENTORY.md, R2 column).
 Unit tests 68, e2e 55.
 
+## Redesign round 3 (2026-11-21)
+
+Secondary pages, consistency and accessibility. One distribution pattern everywhere; chain industries and canteen areas
+as share rows; /kantiner on the chain-page layout; /kaeder pages by 25 with a name/CVR filter; /seneste per-code counts,
+weekday day headings and page range; /metode contents list. Accessibility: links underlined (WCAG 1.4.1), muted text at
+7:1, forced-colours bars and pressed state, no disabled submit, reduced motion verified by test. Critic average 6.6 -> 7.5
+(docs/redesign/ROUNDS.md). Nothing dropped (INVENTORY.md, R3 column). Unit tests 68, e2e 66.
+
 ## Known limits
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.

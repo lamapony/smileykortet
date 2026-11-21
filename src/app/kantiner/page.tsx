@@ -32,14 +32,18 @@ export default function CanteensPage() {
             <span data-figure="canteens">{num(s.national.total)}</span> enheder i smileydata har &ldquo;kantine&rdquo; i navnet: personalekantiner,
             skole- og hospitalskantiner og kantiner drevet af cateringfirmaer.
           </p>
-          {/* Body size since round 3: the name rule decides how the figures are read. */}
-          <p className="text-body">
+          {/* Body size since round 3 (the name rule decides how the figures are read), muted so it ranks below the lead. */}
+          <p className="text-body text-muted">
             Datasættet har ingen branchekode for kantiner, så vi bruger navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos
             ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
           </p>
-          <p>
-            <a href="#soeg-kantine" className="tap font-bold lg:hidden">
+          {/* Below 1024px the list and the areas come after the distribution: jump links to both (round 3). */}
+          <p className="flex flex-wrap gap-x-6 lg:hidden">
+            <a href="#soeg-kantine" className="tap font-bold">
               Find en kantine blandt de {num(s.national.total)}
+            </a>
+            <a href="#omraader" className="tap">
+              Efter postnummerområde
             </a>
           </p>
         </header>
@@ -62,14 +66,14 @@ export default function CanteensPage() {
             <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Filtrer på navn, firma eller adresse" />
             <SourceLine extra="enheder med kantine i navnet" />
           </section>
-          <section aria-labelledby="omraader" className="grid content-start gap-3 [grid-area:ind]">
+          <section aria-labelledby="omraader" className="grid scroll-mt-4 content-start gap-3 [grid-area:ind]">
             <h2 id="omraader" className="text-title font-bold">
               Efter postnummerområde
             </h2>
             <ShareRows
               rows={s.byArea.map((a) => ({ key: a.area, label: areaLabel(a.area), total: a.total, rated: a.rated, none: a.none, counts: a.counts }))}
               what={["kantine", "kantiner"]}
-              caption="Postnummerområde = første ciffer i postnummeret. Andelen er af kantinerne med et offentliggjort resultat (n)."
+              caption="Et postnummerområde er postnumrene med samme første ciffer. Andelen er af kantinerne med et offentliggjort resultat (n)."
               legend="Område"
               testId="area"
             />

@@ -34,13 +34,23 @@ toggle that is always open from 1024px (`::details-content`, behind `@supports`)
 out its text and date as wrapping items: one line in a full-width phone block, two lines in the 17rem column. The unit
 list on postcode pages has a native "Branche" select with counts beside the name filter.
 
+Redesign round 3 (21.11.2026, secondary pages and accessibility): one distribution pattern on every page (sentence, bar,
+table behind "Antal og andele pr. resultat" below 1024px); the sentence splits the remarks by code ("10 havde en anmærkning
+(9 med kode 2, 1 med kode 4)"). Breakdowns (chain industries, canteen areas) use the chain-row anatomy as `ShareRows`
+(name, share right, 4px bar, counts), not a table. `/kantiner` uses the chain-page grid (`.chain-grid`). `/kaeder` pages
+by 25 with a name/CVR filter. Sort toggles are one segmented control (`.seg`: ink text, `--muted` edges, pale accent
+fill when pressed), so a filled petrol button always means submit ("Vis", "Åbn"). Submit buttons are never disabled; an
+empty choice shows an error. Group headings (`.grp`, chain postcodes and seneste days "Onsdag 18.11.2026") are body
+bold with a small count. Body links are underlined (Tailwind's preflight removed it). Source lines: short under each
+block, the full line once per page. Forced colours: bar segments and the pressed toggle switch to system colours.
+
 ## Colour
 | Token | Light | Dark | Use |
 |---|---|---|---|
 | `--paper` | `#f4f6f5` | `#0f1514` | page background (cool report paper, not cream) |
 | `--surface` | `#ffffff` | `#161e1d` | fields, result block |
 | `--ink` | `#16201f` | `#e8eeec` | text |
-| `--muted` | `#4f5b59` | `#a3b0ad` | secondary text (>= 7:1 on paper) |
+| `--muted` | `#4a5654` | `#a3b0ad` | secondary text (7.0:1 on paper, 7.6:1 on surface; `#4f5b59` until round 3 was 6.5:1) |
 | `--rule` | `#d5dcda` | `#2a3533` | hairlines, borders |
 | `--accent` | `#0b5563` | `#7cc4d2` | links, focus, wordmark tile (petrol; not cobalt, not the official smiley green #007953) |
 | `--r1` | `#2f4f4a` on `#e9f0ee` | `#a8d0c8` on `#1a2725` | result 1 (quiet: no remark needs no alarm; the result block is transparent with a `--rule` hairline outline since round 2) |

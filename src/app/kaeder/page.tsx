@@ -25,8 +25,8 @@ export default function ChainsPage() {
             <span data-figure="chains">{num(rows.length)}</span> CVR-numre har mindst {CHAIN_MIN_UNITS} enheder i smileydata. Her er deres
             seneste kontrolresultater lagt sammen.
           </p>
-          {/* Body size since round 3: this decides how every row is read. */}
-          <p className="text-body">
+          {/* Body size since round 3 (this decides how every row is read), muted so it ranks below the lead. */}
+          <p className="text-body text-muted">
             En kæde er et CVR-nummer: en butikskæde, et cateringfirma eller en kommune med mange køkkener. Navnet er de hyppigste første ord i
             enhedernes navne. Enkelte virksomheder rangeres ikke (<Link href="/metode#valg">metode</Link>).
           </p>

@@ -46,14 +46,19 @@ export default async function ChainPage({ params }: Params) {
         <p className="text-lead text-muted">
           CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
         </p>
-        <p className="text-body">
+        <p className="text-body text-muted">
           Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
           Datasættet har ikke et kædenavn, kun CVR-nummeret.
         </p>
-        <p>
-          <a href="#enheder" className="tap font-bold lg:hidden">
+        <p className="flex flex-wrap gap-x-6 lg:hidden">
+          <a href="#enheder" className="tap font-bold">
             Find en enhed blandt de {num(c.units)}
           </a>
+          {c.industries.length > 1 && (
+            <a href="#brancher" className="tap">
+              Efter branche
+            </a>
+          )}
         </p>
       </header>
 
@@ -68,7 +73,7 @@ export default async function ChainPage({ params }: Params) {
           </section>
 
           {c.industries.length > 1 && (
-            <section aria-labelledby="brancher" className="grid content-start gap-3 [grid-area:ind]">
+            <section aria-labelledby="brancher" className="grid scroll-mt-4 content-start gap-3 [grid-area:ind]">
               <h2 id="brancher" className="text-title font-bold">
                 Efter branche
               </h2>
