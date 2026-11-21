@@ -65,26 +65,10 @@ export function DistSummary({ dist, size = "lead" }: { dist: Dist; size?: "lead"
   );
 }
 
-export function Distribution({
-  dist,
-  caption,
-  wholesaleOnly = false,
-  summary,
-  collapse = false,
-}: {
-  dist: Dist;
-  caption: string;
-  wholesaleOnly?: boolean;
-  /** Lead the figure with the one-sentence answer (DistSummary) at this size. */
-  summary?: "lead" | "body";
-  /**
-   * Below 1024px put the table and its notes behind a native toggle (all figures stay in the HTML), so the sentence, bar
-   * and source line come first and the unit list follows sooner on phones. From 1024px the table is always open.
-   */
-  collapse?: boolean;
-}) {
+/** The audit part of a distribution: table with counts and shares per code, the code 2/3 note and the n note. */
+export function DistDetails({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
   const codes: ResultCode[] = [1, 2, 3, 4];
-  const details = (
+  return (
     <>
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>
@@ -146,6 +130,27 @@ export function Distribution({
       </p>
     </>
   );
+}
+
+export function Distribution({
+  dist,
+  caption,
+  wholesaleOnly = false,
+  summary,
+  collapse = false,
+}: {
+  dist: Dist;
+  caption: string;
+  wholesaleOnly?: boolean;
+  /** Lead the figure with the one-sentence answer (DistSummary) at this size. */
+  summary?: "lead" | "body";
+  /**
+   * Below 1024px put the table and its notes behind a native toggle (all figures stay in the HTML), so the sentence, bar
+   * and source line come first and the unit list follows sooner on phones. From 1024px the table is always open.
+   */
+  collapse?: boolean;
+}) {
+  const details = <DistDetails dist={dist} caption={caption} wholesaleOnly={wholesaleOnly} />;
   return (
     // Capped at 40rem (the form measure): in a wide column the counts would sit far from their labels.
     <figure className="grid max-w-[40rem] gap-3">

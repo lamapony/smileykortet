@@ -114,10 +114,15 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         </p>
       )}
       {noMatch && (
-        <p className="text-body" data-testid="pc-nomatch">
-          Ingen postnumre eller byer begynder med &ldquo;{q.trim()}&rdquo;. Skriv et postnummer med fire cifre eller begyndelsen af et bynavn,
-          fx &ldquo;Odense&rdquo;.
-        </p>
+        // T3 (v2 round 1): findsmiley.dk's one field takes names, so people type a place's name here. Say what the field
+        // takes and how to reach a place by name, instead of a bare "no match".
+        <div className="grid gap-1" data-testid="pc-nomatch">
+          <p className="text-body font-bold">Ingen postnumre eller byer begynder med &ldquo;{q.trim()}&rdquo;.</p>
+          <p className="text-body">
+            Feltet tager postnumre og bynavne, ikke navne på steder. Leder du efter et bestemt sted, så skriv dets postnummer: på
+            postnummerets side kan du filtrere på navn og vejnavn. En kæde kan du vælge under &ldquo;Andre indgange&rdquo;.
+          </p>
+        </div>
       )}
       {suggestions.length > 0 && (
         // Same slot as the quick-pick label, so nothing below the field jumps by more than the list itself.
