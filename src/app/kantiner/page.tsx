@@ -38,7 +38,7 @@ export default function CanteensPage() {
           </p>
         </header>
 
-        <section aria-labelledby="landet" className="grid gap-3">
+        <section aria-labelledby="landet" className="grid max-w-[40rem] gap-3">
           <h2 id="landet" className="text-title font-bold">
             Hele landet
           </h2>
@@ -61,7 +61,7 @@ export default function CanteensPage() {
                     <span className="font-bold text-ink" data-figure="share1">
                       {pct(share(a.counts[1], a.rated)) ?? "ikke beregnet"}
                     </span>{" "}
-                    af n = {num(a.rated)} med resultat. Med anmærkning: {num(anm)}.{a.none ? ` Uden resultat: ${num(a.none)}.` : ""}
+                    af {num(a.rated)} med resultat. Med anmærkning: {num(anm)}.{a.none ? ` Uden resultat: ${num(a.none)}.` : ""}
                   </p>
                 </li>
               );

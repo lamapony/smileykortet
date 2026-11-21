@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
@@ -25,9 +26,8 @@ export default function ChainsPage() {
             seneste kontrolresultater lagt sammen.
           </p>
           <p className="text-small text-muted">
-            En kæde er her et CVR-nummer. Det kan være en butikskæde, en cateringvirksomhed eller en kommune med mange køkkener.
-            Navnet er de hyppigste første ord i enhedernes navne. Andelen er af enhederne med et offentliggjort resultat (n). Enkelte
-            virksomheder rangeres ikke.
+            En kæde er et CVR-nummer: en butikskæde, et cateringfirma eller en kommune med mange køkkener. Navnet er de hyppigste første ord i
+            enhedernes navne. Enkelte virksomheder rangeres ikke (<Link href="/metode#valg">metode</Link>).
           </p>
           <SourceLine extra={`CVR-numre med mindst ${CHAIN_MIN_UNITS} enheder`} short bare />
         </header>

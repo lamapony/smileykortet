@@ -13,7 +13,7 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
         <tr className="border-b border-rule text-left align-bottom text-muted">
           <th scope="col" className="py-2 pr-2 font-normal">Branche</th>
           <th scope="col" className="hidden py-2 px-1.5 text-right font-normal min-[480px]:table-cell">Enheder</th>
-          <th scope="col" className="w-[7rem] py-2 px-1.5 text-right font-normal">
+          <th scope="col" className="py-2 px-1.5 text-right font-normal">
             <abbr title="Ingen anmærkninger" className="no-underline">Uden anm.</abbr>
           </th>
           <th scope="col" className="w-[5rem] py-2 pl-1.5 text-right font-normal">
@@ -35,11 +35,11 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
               <td className="num py-2 px-1.5 text-right whitespace-nowrap">
                 {p ? (
                   <>
-                    <span className="font-bold" data-figure="share1">{p}</span>
-                    <span className="block text-muted">af {num(r.rated)}</span>
+                    {/* One line, "98,9 % af 696", like every other share on the site. */}
+                    <span className="font-bold" data-figure="share1">{p}</span> <span className="text-muted">af {num(r.rated)}</span>
                   </>
                 ) : (
-                  <span className="text-muted">Ingen resultater</span>
+                  <span className="text-muted">Intet kontrolresultat</span>
                 )}
               </td>
               <td className="num py-2 pl-1.5 text-right whitespace-nowrap" data-figure="remarks">
