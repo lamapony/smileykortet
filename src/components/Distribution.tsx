@@ -17,7 +17,7 @@ export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "non
   const segments = [...([1, 2, 3, 4] as const).map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
   return (
     <div className="flex w-full gap-px overflow-hidden rounded-sm bg-paper" style={{ height }} aria-hidden="true" data-testid="dist-bar">
-      {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: s.key === "none" ? 8 : 4 }} /> : null))}
+      {segments.map((s) => (s.n ? <span key={s.key} className={`bar-${s.key} h-full`} style={{ width: `${(s.n / dist.total) * 100}%`, minWidth: s.key === "none" ? 8 : height >= 12 ? 6 : 4 }} /> : null))}
     </div>
   );
 }

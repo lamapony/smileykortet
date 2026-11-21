@@ -62,7 +62,9 @@
 @layer base {
   html { -webkit-text-size-adjust: 100%; }
   body { background: var(--paper); color: var(--ink); font-family: var(--font-sans); }
-  a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+  /* Underlined by default (round 3, WCAG 1.4.1): Tailwind's preflight removes it, and petrol next to muted grey is far below
+     3:1, so colour alone did not mark a link. Header nav and the wordmark opt out. */
+  a { color: var(--accent); text-decoration-line: underline; text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   a:hover { text-decoration-thickness: 2px; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   h1, h2, h3 { text-wrap: balance; }
@@ -88,6 +90,14 @@
      drawn with an inset shadow, so the button keeps its size when it toggles. */
   .btn[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); box-shadow: inset 0 0 0 1px var(--accent); }
   .tap { display: inline-flex; align-items: center; min-height: 44px; }
+  /* Sort toggles as one segmented control (round 3): ink text, joined edges, so they do not read as action buttons. */
+  .seg { display: inline-flex; }
+  .seg > .btn { border-color: var(--rule); color: var(--ink); font-weight: 400; border-radius: 0; }
+  .seg > .btn + .btn { margin-left: -1px; }
+  .seg > .btn:first-child { border-radius: 10px 0 0 10px; }
+  .seg > .btn:last-child { border-radius: 0 10px 10px 0; }
+  .seg > .btn[aria-pressed="true"] { position: relative; border-color: var(--accent); font-weight: 700; }
+  .seg > .btn:focus-visible { position: relative; z-index: 1; }
   /* Header nav: ink, no underline; the current section gets a 2px ink underline (aria-current="page"). */
   .nav-link { text-decoration: none; }
   .nav-link:hover { text-decoration: underline; text-decoration-thickness: 1px; }
@@ -189,7 +199,8 @@
     .pc-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;
       grid-template-areas: "dist units" "recent units"; }
   }
-  /* Chain page: phones read distribution, units, then industries; desktop puts the summary column on the left. */
+  /* Chain page and, since round 3, /kantiner: phones read distribution, units, then the breakdown (industries or areas);
+     desktop puts the summary column on the left. */
   .chain-grid { display: grid; gap: 40px; grid-template-areas: "dist" "units" "ind"; max-width: 40rem; }
   @media (min-width: 1024px) {
     .chain-grid { max-width: none; grid-template-columns: 420px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 48px;

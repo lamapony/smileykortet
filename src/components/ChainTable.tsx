@@ -10,7 +10,8 @@ import { PAGE_SIZE } from "@/lib/constants";
 
 export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
 type Sort = "units" | "share1" | "name";
-// Short visible labels keep the three buttons on one row at 375px; `more` completes the accessible name.
+// Short visible labels keep the three buttons on one row at 375px; `more` completes the accessible name. The direction is
+// spelled out in the status line ("flest enheder først"), not as an arrow glyph (round 3).
 const SORTS: { key: Sort; label: string; more?: string }[] = [
   { key: "units", label: "Enheder" },
   { key: "share1", label: "Andel", more: " uden anmærkninger" },
@@ -76,27 +77,28 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
       </div>
       <div role="group" aria-label="Sorter kæder" className="flex flex-wrap items-center gap-2">
         <span className="text-small text-muted">Sorter efter</span>
-        {SORTS.map((s) => (
-          <button
-            key={s.key}
-            type="button"
-            className="btn text-small"
-            aria-pressed={sort === s.key}
-            onClick={() => {
-              if (sort === s.key) setDesc(!desc);
-              else {
-                setSort(s.key);
-                setDesc(s.key !== "name");
-              }
-              if (paged) setShown(PAGE_SIZE);
-            }}
-          >
-            {s.label}
-            {s.more ? <span className="sr-only">{s.more}</span> : null}
-            {sort === s.key ? <span className="ml-1" aria-hidden="true">{desc ? "↓" : "↑"}</span> : null}
-            {sort === s.key ? <span className="sr-only">{desc ? ", faldende" : ", stigende"}</span> : null}
-          </button>
-        ))}
+        <span className="seg">
+          {SORTS.map((s) => (
+            <button
+              key={s.key}
+              type="button"
+              className="btn text-small"
+              aria-pressed={sort === s.key}
+              onClick={() => {
+                if (sort === s.key) setDesc(!desc);
+                else {
+                  setSort(s.key);
+                  setDesc(s.key !== "name");
+                }
+                if (paged) setShown(PAGE_SIZE);
+              }}
+            >
+              {s.label}
+              {s.more ? <span className="sr-only">{s.more}</span> : null}
+              {sort === s.key ? <span className="sr-only">{desc ? ", faldende" : ", stigende"}</span> : null}
+            </button>
+          ))}
+        </span>
       </div>
       <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="chain-status">
         {count

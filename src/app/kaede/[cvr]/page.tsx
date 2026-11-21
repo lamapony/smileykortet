@@ -63,7 +63,8 @@ export default async function ChainPage({ params }: Params) {
               Seneste kontrolresultat
             </h2>
             <Distribution dist={{ total: c.units, rated: c.rated, none: c.none, counts: c.counts }} caption={`Alle ${num(c.units)} enheder under CVR ${c.cvr}`} wholesaleOnly={isWholesaleOnly(units)} summary="lead" collapse />
-            <SourceLine extra={`CVR ${c.cvr}`} />
+            {/* Short here; the full line closes the unit list (round 3, as on postcode pages). */}
+            <SourceLine extra={`CVR ${c.cvr}`} short />
           </section>
 
           {c.industries.length > 1 && (
@@ -87,7 +88,7 @@ export default async function ChainPage({ params }: Params) {
             Alle enheder, efter postnummer
           </h2>
           <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
-          <SourceLine extra={`CVR ${c.cvr}`} short />
+          <SourceLine extra={`CVR ${c.cvr}`} />
         </section>
       </div>
     </Page>
