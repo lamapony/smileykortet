@@ -21,11 +21,46 @@ export function DistBar({ dist, height = 12 }: { dist: Pick<Dist, "total" | "non
   );
 }
 
-export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
+/**
+ * The answer in words, above the bar (round 2): the share without remarks with its base, then the units with a remark.
+ * Same counts and base as the table under it, so no new figure.
+ */
+export function DistSummary({ dist }: { dist: Dist }) {
+  const anm = dist.counts[2] + dist.counts[3] + dist.counts[4];
+  if (!dist.rated) {
+    return (
+      <p className="text-lead" data-testid="dist-summary">
+        Ingen af de <span data-figure="sum-total">{num(dist.total)}</span> enheder har et offentliggjort kontrolresultat.
+      </p>
+    );
+  }
+  // Units without a result are left to the table row right under it: the sentence stays two lines in a 400px column.
+  return (
+    <p className="text-lead" data-testid="dist-summary">
+      <b data-figure="sum-share1">{pct(share(dist.counts[1], dist.rated))}</b> af de <span data-figure="sum-rated">{num(dist.rated)}</span> enheder
+      med et resultat havde ingen anmærkninger ved seneste kontrol.{" "}
+      <span data-figure="sum-remarks">{anm === 0 ? "Ingen" : num(anm)}</span> havde en anmærkning.
+    </p>
+  );
+}
+
+export function Distribution({
+  dist,
+  caption,
+  wholesaleOnly = false,
+  summary = false,
+}: {
+  dist: Dist;
+  caption: string;
+  wholesaleOnly?: boolean;
+  /** Lead the figure with the one-sentence answer (DistSummary). */
+  summary?: boolean;
+}) {
   const codes: ResultCode[] = [1, 2, 3, 4];
   return (
     // Capped at 40rem (the form measure): in a wide column the counts would sit far from their labels.
     <figure className="grid max-w-[40rem] gap-3">
+      {summary ? <DistSummary dist={dist} /> : null}
       <DistBar dist={dist} />
       <table className="w-full text-small">
         <caption className="mb-1 text-left text-small text-muted">{caption}</caption>

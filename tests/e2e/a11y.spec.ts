@@ -20,9 +20,10 @@ for (const path of ["/", "/postnummer/2200", `/kaede/${chain}`, "/kaeder", "/kan
   });
 }
 
-test("axe: home with a loaded postcode list, dark mode", async ({ page }) => {
+test("axe: postcode page with its loaded list, dark mode", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "dark" });
-  await page.goto("/#postnummer=2200");
+  await page.goto("/postnummer/2200");
+  await expect(page.locator("#alle").getByTestId("list-status")).toContainText("Viser");
   await expect(page.getByTestId("unit").first()).toBeVisible();
   await axe(page);
 });
@@ -30,7 +31,7 @@ test("axe: home with a loaded postcode list, dark mode", async ({ page }) => {
 for (const width of [320, 375]) {
   test(`no horizontal scroll at ${width}px and tap targets >= 44px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 740 });
-    for (const path of ["/#postnummer=2200", "/postnummer/8000", `/kaede/${chain}`, "/kaeder", "/kantiner", "/seneste", "/metode"]) {
+    for (const path of ["/", "/postnummer/2200", "/postnummer/8000", `/kaede/${chain}`, "/kaeder", "/kantiner", "/seneste", "/metode"]) {
       await page.goto("/");
       await page.goto(path);
       await page.waitForLoadState("networkidle");

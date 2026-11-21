@@ -11,7 +11,7 @@ const server = spawn("node", ["scripts/serve-out.mjs", String(PORT)], { stdio: "
 await new Promise((r) => setTimeout(r, 800));
 const pages = [
   ["home", "/"],
-  ["home-2200", "/#postnummer=2200"],
+  ["home-aarhus", "/"], // types "Aarhus" (suggestions); since round 2 a chosen postcode opens its page
   ["postnummer-2200", "/postnummer/2200"],
   ["kaeder", "/kaeder"],
   ["kaede", "/kaede/35954716"],
@@ -28,6 +28,10 @@ for (const width of [375, 768, 1440]) {
     const page = await browser.newPage({ viewport: { width, height: width === 375 ? 812 : width === 768 ? 1024 : 900 } });
     await page.goto(`http://localhost:${PORT}${path}`);
     await page.waitForLoadState("networkidle");
+    if (name === "home-aarhus") {
+      await page.getByLabel("Postnummer eller by").fill("Aarhus");
+      await page.getByTestId("pc-suggestions").waitFor();
+    }
     await page.waitForTimeout(300);
     const report = await page.evaluate(() => {
       const overflow = document.documentElement.scrollWidth - window.innerWidth;
@@ -43,7 +47,7 @@ for (const width of [375, 768, 1440]) {
     console.log(`${width} ${name}: overflow ${report.overflow}px; small targets: ${report.small.join("; ") || "none"}`);
     await page.screenshot({ path: `${dir}/${name}-${width}.png`, fullPage: true });
     await page.screenshot({ path: `${dir}/${name}-${width}-fold.png` });
-    if (name === "home-2200") {
+    if (name === "postnummer-2200") {
       await page.locator('[data-testid="unit"]').first().scrollIntoViewIfNeeded();
       await page.screenshot({ path: `${dir}/${name}-${width}-list.png` });
     }

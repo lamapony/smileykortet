@@ -55,66 +55,73 @@ export default async function PostcodePage({ params }: Params) {
         <p className="text-lead text-muted">
           <span data-figure="units">{num(p.units)}</span> fødevarevirksomheder i Fødevarestyrelsens smileydata.
         </p>
-        <p>
+        <p className="flex flex-wrap gap-x-6">
           <a href="#alle" className="tap font-bold">
             Find en enhed blandt de {num(p.units)}
+          </a>
+          <a href="#seneste" className="tap">
+            {recent.length ? `${num(recent.length)} med anmærkning de seneste ${RECENT_DAYS} dage` : `Anmærkninger de seneste ${RECENT_DAYS} dage`}
           </a>
         </p>
       </header>
 
-      <div className="mt-8 grid max-w-[40rem] gap-10 lg:max-w-none lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-12">
-        <section aria-labelledby="fordeling" className="grid content-start gap-3 lg:sticky lg:top-6 lg:self-start">
+      {/* Round 2: finding a unit is the main job, so the list sits right after the distribution on phones and beside it from
+          1024px (left column: distribution, then recent remarks). DOM order = phone order (see .pc-grid). */}
+      <div className="pc-grid mt-8">
+        <section aria-labelledby="fordeling" className="grid content-start gap-3 [grid-area:dist]">
           <h2 id="fordeling" className="text-title font-bold">
             Seneste kontrolresultat
           </h2>
-          <Distribution dist={postcodeDist(p)} caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`} wholesaleOnly={isWholesaleOnly(units)} />
+          <Distribution
+            dist={postcodeDist(p)}
+            caption={`Alle enheder i ${p.postcode}, efter seneste offentliggjorte resultat`}
+            wholesaleOnly={isWholesaleOnly(units)}
+            summary
+          />
           <SourceLine extra={`postnummer ${p.postcode}`} />
         </section>
 
-        <div className="grid content-start gap-10">
-          <section aria-labelledby="seneste" className="grid gap-3">
-            <h2 id="seneste" className="text-title font-bold">
-              Anmærkninger de seneste {RECENT_DAYS} dage
-            </h2>
-            {recent.length ? (
-              <>
-                <p className="text-small text-muted">
-                  Kontroller fra {RECENT_DAYS} dage op til {date(m.fetchDate)} med resultat 2, 3 eller 4. Nyeste først.
-                </p>
-                <ul className="border-t border-rule" data-testid="recent-list">
-                  {recent.slice(0, RECENT_SHOWN).map((u) => (
-                    <UnitRow key={u.id} unit={u} showPostcode={false} compact />
-                  ))}
-                </ul>
-                {/* The newest few first; the rest behind a native toggle (no JS), so the full list of units is not pushed
-                    two screens down on phones. Nothing is dropped: all rows are in the HTML. */}
-                {recent.length > RECENT_SHOWN && (
-                  <details className="more-list">
-                    <summary className="btn justify-self-start">Vis alle {num(recent.length)} med anmærkning</summary>
-                    <ul data-testid="recent-rest">
-                      {recent.slice(RECENT_SHOWN).map((u) => (
-                        <UnitRow key={u.id} unit={u} showPostcode={false} compact />
-                      ))}
-                    </ul>
-                  </details>
-                )}
-              </>
-            ) : (
-              <p className="text-body text-muted" data-testid="no-recent">
-                Ingen kontroller med anmærkninger i {p.postcode} de seneste {RECENT_DAYS} dage (til og med {date(m.fetchDate)}).
-              </p>
-            )}
-            <SourceLine extra={`postnummer ${p.postcode}`} short />
-          </section>
+        <section aria-labelledby="alle-titel" id="alle" className="grid min-w-0 scroll-mt-4 content-start gap-3 [grid-area:units]">
+          <h2 id="alle-titel" className="text-title font-bold">
+            Alle enheder i {p.postcode}
+          </h2>
+          <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} />
+          <SourceLine extra={`postnummer ${p.postcode}`} short />
+        </section>
 
-          <section aria-labelledby="alle-titel" id="alle" className="grid scroll-mt-4 gap-3">
-            <h2 id="alle-titel" className="text-title font-bold">
-              Alle enheder i {p.postcode}
-            </h2>
-            <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} />
-            <SourceLine extra={`postnummer ${p.postcode}`} short />
-          </section>
-        </div>
+        <section aria-labelledby="seneste-titel" id="seneste" className="grid scroll-mt-4 content-start gap-3 [grid-area:recent]">
+          <h2 id="seneste-titel" className="text-title font-bold">
+            Anmærkninger de seneste {RECENT_DAYS} dage
+          </h2>
+          {recent.length ? (
+            <>
+              <p className="text-small text-muted">
+                Kontroller fra {RECENT_DAYS} dage op til {date(m.fetchDate)} med resultat 2, 3 eller 4. Nyeste først.
+              </p>
+              <ul className="border-t border-rule" data-testid="recent-list">
+                {recent.slice(0, RECENT_SHOWN).map((u) => (
+                  <UnitRow key={u.id} unit={u} showPostcode={false} compact />
+                ))}
+              </ul>
+              {/* The newest few first; the rest behind a native toggle (no JS). Nothing is dropped: all rows are in the HTML. */}
+              {recent.length > RECENT_SHOWN && (
+                <details className="more-list">
+                  <summary className="btn justify-self-start">Vis alle {num(recent.length)} med anmærkning</summary>
+                  <ul data-testid="recent-rest">
+                    {recent.slice(RECENT_SHOWN).map((u) => (
+                      <UnitRow key={u.id} unit={u} showPostcode={false} compact />
+                    ))}
+                  </ul>
+                </details>
+              )}
+            </>
+          ) : (
+            <p className="text-body text-muted" data-testid="no-recent">
+              Ingen kontroller med anmærkninger i {p.postcode} de seneste {RECENT_DAYS} dage (til og med {date(m.fetchDate)}).
+            </p>
+          )}
+          <SourceLine extra={`postnummer ${p.postcode}`} short />
+        </section>
       </div>
     </Page>
   );
