@@ -1,5 +1,15 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync, readdirSync } from "node:fs";
+import path from "node:path";
 import { readData } from "./helpers";
+
+/** Postcode of every unit in a chain's built client file (first field of each row). */
+function chainPostcodes(cvr: string): string[] {
+  const root = path.resolve(__dirname, "../../public/data");
+  const snap = readdirSync(root).find((d) => /^\d+$/.test(d))!;
+  const list = JSON.parse(readFileSync(path.join(root, snap, "chain", `${cvr}.json`), "utf8")) as { rows: unknown[][] };
+  return list.rows.map((r) => String(r[0]));
+}
 
 type Chain = { cvr: string; units: number; rated: number; share1: number | null };
 const chains = readData<Chain[]>("chains.json");
@@ -31,19 +41,31 @@ test("chain page: distribution with n and units grouped by postcode", async ({ p
 });
 
 test("chain page: the filter finds units by postcode and town, not only by name or street", async ({ page }) => {
-  await page.goto("/kaede/35954716");
+  // Netto's CVR (Salling Group): 1,000+ units in 300+ postcodes. Before, "8000" found none and "aarhus" only the
+  // few with Aarhus in the name. Expected counts come from the chain's own rows, by postcode, not from the filter code.
+  const cvr = "35954716";
+  const aarhus = new Set(readData<{ postcode: string; city: string }[]>("postcodes.json").filter((p) => p.city.startsWith("Aarhus")).map((p) => p.postcode));
+  const pcs = chainPostcodes(cvr);
+  const in8000 = pcs.filter((p) => p === "8000").length;
+  const inAarhus = pcs.filter((p) => aarhus.has(p)).length;
+  expect(in8000).toBeGreaterThan(0);
+  expect(inAarhus).toBeGreaterThan(in8000);
+  const da = (n: number) => n.toLocaleString("da-DK");
+
+  await page.goto(`/kaede/${cvr}`);
   const filter = page.getByLabel("Filtrer på navn, adresse, postnummer eller by");
   await expect(filter).toBeEnabled();
-  const groups = page.getByTestId("unit-list").getByRole("heading", { level: 3 });
+  const status = page.getByTestId("list-status");
 
   await filter.fill("8000");
-  await expect(page.getByTestId("list-status")).toContainText("der matcher");
-  await expect(groups).toHaveText(["8000 Aarhus C"]);
+  await expect(status).toContainText(`af ${da(in8000)} enheder der matcher`);
+  await expect(page.getByTestId("unit-list").locator("li.grp h3")).toHaveText(["8000 Aarhus C"]);
 
   await filter.fill("aarhus");
-  await expect(page.getByTestId("list-status")).toContainText("der matcher");
-  expect(await groups.count()).toBeGreaterThan(1);
-  for (const t of await groups.allTextContents()) expect(t).toContain("Aarhus");
+  // At least every unit in an Aarhus postcode; a few more may carry "Aarhus" in the name or street.
+  const matched = async () => Number(((await status.textContent()) ?? "").match(/af ([\d.]+) enheder der matcher/)?.[1].replace(/\./g, ""));
+  await expect.poll(matched).toBeGreaterThanOrEqual(inAarhus);
+  expect(await matched()).toBeLessThan(inAarhus + 5);
 
   await filter.fill("zzqqxx");
   await expect(page.getByTestId("empty")).toContainText("vejnavnet eller byen");

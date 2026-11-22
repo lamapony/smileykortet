@@ -74,7 +74,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   return (
     <div className="grid gap-3">
       <div className="grid gap-1">
-        <label htmlFor={inputId} className="text-body font-bold">
+        <label htmlFor={inputId} className="text-body font-bold text-balance">
           {label}
         </label>
         <input
