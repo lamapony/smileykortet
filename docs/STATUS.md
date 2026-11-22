@@ -98,6 +98,19 @@ Open design defects (not fixed, 2-round limit):
 - Chain page on phones is long (about 8,500 px); a jump link to "Efter branche" under the distribution would help.
 - Industry table names wrap to three lines in the 420 px desktop column; "af 696" could read "n = 696".
 
+## Funnel: find a place by name from the home search (2026-11-22)
+
+- The home field took only a postcode or the start of a town. A place's name gave nothing and "Vis" did nothing. Measured
+  on all 58,905 units with a postcode: typing the unit's own name opened its postcode for 6.
+- Now a text that is no postcode and no town prefix (3+ characters) is looked up in a nationwide name list
+  (`public/data/names/0..7.json`, unit names by postcode, about 1.4 MB, 8 files under 190 KB). It is loaded whole on
+  the first name query, so no request depends on the text. Matching is the list filter's rule on the name
+  (`findByName`, a unit test checks both agree). Rows show postcode, town, the matching names and a count, in postcode
+  order (never ranked), max 8. A row, or "Vis" when there is one postcode, opens the postcode with the name as filter.
+- After: 58,877 of 58,905 find their own postcode (the other 28 names are themselves the start of a town name, so the town suggestions show instead);
+  55,954 within the 8 rows shown; 48,458 are in one postcode, so "Vis" opens them directly. About 2.5 ms per query.
+- Text that matches nothing says so ("Ingen by eller fødevarevirksomhed matcher ...").
+
 ## Known limits
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.

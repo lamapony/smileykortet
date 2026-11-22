@@ -4,6 +4,9 @@
 /** Result codes Fødevarestyrelsen publishes in the dump. Anything else is a data error. */
 export const RESULT_CODES = /** @type {const} */ ([1, 2, 3, 4]);
 
+/** The nationwide name list for the home search is split into this many files (public/data/names/<i>.json). */
+export const NAME_PARTS = 8;
+
 /** Position names in the dump, latest first. */
 export const POSITIONS = /** @type {const} */ (["Seneste", "Næstseneste", "Tredjeseneste", "Fjerdeseneste"]);
 

@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { dataUrl, decodeList, decodeShard, latestGate, loadJson, SnapshotGoneError } from "@/lib/client-data";
-import { snapshotId } from "@/lib/smiley-core.mjs";
+import { NAME_PARTS, snapshotId } from "@/lib/smiley-core.mjs";
 import { allUnits, chains, manifest, postcode, postcodeDist, postcodes, recent, unitsOfChain } from "@/lib/data";
 import { sitemapEntries } from "@/lib/sitemap";
 import type { ClientList, ClientShard } from "@/lib/types";
@@ -45,6 +45,23 @@ describe("public/data (built by npm run data:build, which runs before tests)", (
     expect(feed.rows.length).toBe(recent().units.length);
     for (const r of feed.rows) expect(r[8], String(r[0])).toBe(byId.get(String(r[0]))!.type);
     expect(new Set(allUnits().map((u) => u.type))).toEqual(new Set(["Detail", "Engros"]));
+  });
+
+  it("the name list parts hold every unit name with a valid postcode exactly once", () => {
+    const got: string[] = [];
+    const seen = new Set<string>();
+    for (let i = 0; i < NAME_PARTS; i++) {
+      for (const [pc, names] of read<[string, string[]][]>(`names/${i}.json`)) {
+        expect(seen.has(pc), `postcode ${pc} in two parts`).toBe(false);
+        seen.add(pc);
+        for (const n of names) got.push(`${pc} ${n}`);
+      }
+    }
+    expect(readdirSync(path.join(PUB, "names")).sort()).toEqual(Array.from({ length: NAME_PARTS }, (_, i) => `${i}.json`).sort());
+    const expected = allUnits()
+      .filter((u) => /^\d{4}$/.test(u.postcode))
+      .map((u) => `${u.postcode} ${u.name}`);
+    expect(got.sort()).toEqual(expected.sort());
   });
 
   it("no file over 300 KB and the folder under 20 MB", () => {

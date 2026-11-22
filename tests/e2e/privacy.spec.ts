@@ -8,6 +8,9 @@ test("no request leaves the origin and the typed name never appears in a request
   page.on("request", (r) => requests.push(`${r.method()} ${r.url()} ${r.postData() ?? ""}`));
 
   await page.goto("/");
+  // A name typed on the home search is looked up in the whole name list; no request depends on the text.
+  await page.getByLabel("Postnummer eller by").fill(SECRET);
+  await expect(page.getByTestId("name-none")).toBeVisible();
   await page.getByLabel("Postnummer eller by").fill("2200");
   await page.getByRole("button", { name: "Vis", exact: true }).click();
   await expect(page.getByTestId("unit").first()).toBeVisible();

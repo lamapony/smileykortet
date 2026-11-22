@@ -36,6 +36,40 @@ test("town name suggests postcodes; unknown postcode says so", async ({ page }) 
   await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999");
 });
 
+test("a place's name typed on the home search finds its postcode and opens it with the name as the filter", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  await field.fill("hvepsereden");
+  const hits = page.getByTestId("name-hits");
+  await expect(hits).toContainText("Navne med “hvepsereden”: 1 enhed i 1 postnummer");
+  await expect(hits.getByRole("button", { name: /2200 København N/ })).toContainText("Café Hvepsereden");
+  // One postcode: "Vis" opens it.
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  const result = page.getByTestId("pc-result");
+  await expect(result.getByRole("heading", { name: "2200 København N" })).toBeVisible();
+  await expect(page.getByLabel("Filtrer på navn eller adresse")).toHaveValue("hvepsereden");
+  await expect(result.getByTestId("unit")).toHaveCount(1);
+  await expect(result.getByTestId("unit")).toContainText("Café Hvepsereden");
+  await expect(page).toHaveURL(/#postnummer=2200$/);
+
+  // Many postcodes: at most 8 rows, the count says how many, and a row opens its postcode filtered.
+  await field.fill("joe the juice");
+  await expect(page.getByTestId("name-hits")).toContainText(/i \d+ postnumre\. Her er de første 8/);
+  const rows = page.getByTestId("name-hits").getByRole("button");
+  await expect(rows).toHaveCount(8);
+  const label = (await rows.first().locator("span.font-bold").textContent())!;
+  await rows.first().click();
+  await expect(result.getByRole("heading", { name: new RegExp(`^${label} `) })).toBeVisible();
+  for (const t of await result.getByTestId("unit").allTextContents()) expect(t.toLowerCase()).toMatch(/joe.*the.*juice/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});
+
+test("text that is no postcode, town or name says so", async ({ page }) => {
+  await page.goto("/");
+  await page.getByLabel("Postnummer eller by").fill("zzqqxx");
+  await expect(page.getByTestId("name-none")).toContainText("Ingen by eller fødevarevirksomhed matcher “zzqqxx”");
+});
+
 test("a postcode in the URL hash is restored on load", async ({ page }) => {
   await page.goto("/#postnummer=5000");
   await expect(page.getByTestId("pc-result").getByRole("heading", { name: "5000 Odense C" })).toBeVisible();
