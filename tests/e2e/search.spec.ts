@@ -36,6 +36,20 @@ test("town name suggests postcodes; unknown postcode says so", async ({ page }) 
   await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999");
 });
 
+test("a pasted address opens its postcode with the street in the name filter", async ({ page }) => {
+  await page.goto("/");
+  await page.getByLabel("Postnummer eller by").fill("Jægersborggade 41, 2200 København N");
+  await expect(page.getByRole("button", { name: /2200 København N/ })).toBeVisible();
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  const result = page.getByTestId("pc-result");
+  await expect(result.getByRole("heading", { name: "2200 København N" })).toBeVisible();
+  await expect(page.getByLabel("Filtrer på navn eller adresse")).toHaveValue("Jægersborggade");
+  await expect(result.getByTestId("list-status")).toContainText("der matcher");
+  const rows = result.getByTestId("unit");
+  await expect(rows.first()).toBeVisible();
+  for (const t of await rows.allTextContents()) expect(t).toContain("Jægersborggade");
+});
+
 test("a postcode in the URL hash is restored on load", async ({ page }) => {
   await page.goto("/#postnummer=5000");
   await expect(page.getByTestId("pc-result").getByRole("heading", { name: "5000 Odense C" })).toBeVisible();
