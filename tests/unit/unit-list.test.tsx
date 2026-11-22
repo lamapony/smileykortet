@@ -102,3 +102,42 @@ describe("UnitList: a late response for an earlier source never changes the newe
     await act(async () => root.unmount());
   });
 });
+
+describe("UnitList: industry filter", () => {
+  it("narrows the loaded list to one Smileybranche, counts in the options, reset on 'Alle brancher'", async () => {
+    mockFetch();
+    const el = document.createElement("div");
+    document.body.append(el);
+    const root = createRoot(el);
+    await act(async () => root.render(createElement(UnitList, { src: "/data/pc/2200.json", kind: "shard", total: 1 })));
+    pending[0].ok(shard("2200"));
+    await flush();
+
+    const select = el.querySelector<HTMLSelectElement>('[data-testid="industry"]')!;
+    expect(select.disabled).toBe(false);
+    const parsed = JSON.parse(shard("2200")) as ClientShard;
+    const total = parsed.rows.length;
+    expect(select.options[0].value).toBe("");
+    expect(select.options[0].textContent).toContain(`(${total.toLocaleString("da-DK")})`);
+    const counts = [...select.options].slice(1).map((o) => Number(/\(([\d.]+)\)$/.exec(o.textContent!)![1].replace(/\./g, "")));
+    expect(counts.reduce((a, b) => a + b, 0)).toBeLessThanOrEqual(total);
+    expect([...counts].sort((a, b) => b - a)).toEqual(counts);
+
+    const pick = select.options[1];
+    const want = counts[0];
+    await act(async () => {
+      select.value = pick.value;
+      select.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+    const status = el.querySelector('[data-testid="list-status"]')!.textContent!;
+    expect(status).toContain(`af ${want.toLocaleString("da-DK")} enheder i branchen ${pick.value}`);
+    expect(shownIds(el).length).toBe(Math.min(25, want));
+
+    await act(async () => {
+      select.value = "";
+      select.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+    expect(el.querySelector('[data-testid="list-status"]')!.textContent).toContain(`af ${total.toLocaleString("da-DK")} enheder,`);
+    await act(async () => root.unmount());
+  });
+});

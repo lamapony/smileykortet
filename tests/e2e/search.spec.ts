@@ -48,3 +48,23 @@ test("shows an error with retry when the postcode file cannot load", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });
+
+test("industry filter on a postcode page keeps only that Smileybranche, combined with the name filter", async ({ page }) => {
+  await page.goto("/postnummer/2200");
+  const list = page.locator("#alle");
+  const select = list.getByLabel("Branche");
+  await expect(select).toBeEnabled();
+  const label = (await select.locator("option").nth(1).textContent())!;
+  const [, name, n] = /^(.*) \(([\d.]+)\)$/.exec(label)!;
+  await select.selectOption(name);
+  await expect(list.getByTestId("list-status")).toContainText(`af ${n} enheder i branchen ${name}`);
+  const rows = list.getByTestId("unit");
+  await expect(rows).toHaveCount(Math.min(25, Number(n.replace(/\./g, ""))));
+  for (const row of await rows.all()) await expect(row.locator(".info .meta").nth(1)).toHaveText(name);
+
+  await list.getByLabel("Filtrer på navn eller adresse").fill("zzqqxx");
+  await expect(list.getByTestId("empty")).toContainText(`i branchen ${name}`);
+  await select.selectOption("");
+  await expect(list.getByTestId("empty")).not.toContainText("i branchen");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});
