@@ -113,3 +113,12 @@ Open design defects (not fixed, 2-round limit):
 - English version; share-card image generator; LinkedIn/Reddit post drafts.
 - Domain, Cloudflare Pages project, DNS, analytics decision (Dima).
 - Alerts, maps, history beyond four results, per-unit pages (all out of scope).
+
+## Funnel: chain and canteen filter matches postcode and town (2026-11-22)
+
+- On `/kaede/[cvr]` and `/kantiner` the filter matched only name and street, so the natural query for a chain ("my
+  local Netto": a town or postcode) was a dead end. Netto's CVR 35954716 (1,072 units, 313 postcodes): "aarhus" found 2
+  of 44 units in Aarhus postcodes, "8000" found 0 of 31; canteens "2300" found 0 of 21. Now lists that span many
+  postcodes (rows show their postcode, or are grouped by it) also match postcode and town; postcode pages are unchanged.
+- Label names the new fields; the empty state suggests a town or postcode. Unit tests for place matching; e2e on the
+  Netto chain page with counts taken from the chain's own rows.

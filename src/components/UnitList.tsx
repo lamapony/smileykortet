@@ -18,13 +18,20 @@ type Props = {
   pageSize?: number;
   showPostcode?: boolean;
   groupByPostcode?: boolean;
+  /** Defaults to "navn eller adresse", plus "postnummer eller by" when the list spans many postcodes. */
   filterLabel?: string;
 };
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
-/** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+/**
+ * Alphabetical list (never sorted by result) with a local filter and "show more" paging. The filter matches name and
+ * address; when the list spans many postcodes (each row shows its postcode, or rows are grouped by it) it also matches
+ * postcode and town, so "Netto Aarhus" or "8000" finds the units there.
+ */
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel }: Props) {
+  const place = showPostcode || groupByPostcode;
+  const label = filterLabel ?? (place ? "Filtrer på navn, adresse, postnummer eller by" : "Filtrer på navn eller adresse");
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -55,7 +62,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     load();
   }, [load, pageSize]);
 
-  const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
+  const filtered = useMemo(() => (units ? filterUnits(units, query, { place }) : null), [units, query, place]);
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
@@ -67,8 +74,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   return (
     <div className="grid gap-3">
       <div className="grid gap-1">
-        <label htmlFor={inputId} className="text-body font-bold">
-          {filterLabel}
+        <label htmlFor={inputId} className="text-body font-bold text-balance">
+          {label}
         </label>
         <input
           id={inputId}
@@ -97,7 +104,10 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
       {units && query && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
-          Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+          Ingen enheder matcher &ldquo;{query}&rdquo;.{" "}
+          {place
+            ? <>Prøv en del af navnet, vejnavnet eller byen, fx &ldquo;nørrebrogade&rdquo;, &ldquo;aarhus&rdquo; eller &ldquo;8000&rdquo;.</>
+            : <>Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.</>}
         </p>
       )}
       <ul className="border-t border-rule" data-testid="unit-list">

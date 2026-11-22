@@ -22,7 +22,7 @@ test("no request leaves the origin and the typed name never appears in a request
     await page.waitForLoadState("networkidle");
   }
   await page.goto("/kantiner");
-  await page.getByLabel("Søg på navn, firma eller adresse").fill(SECRET);
+  await page.getByLabel("Søg på navn, firma, adresse, postnummer eller by").fill(SECRET);
   await page.waitForTimeout(500);
 
   for (const r of requests) {
