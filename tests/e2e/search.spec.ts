@@ -48,3 +48,35 @@ test("shows an error with retry when the postcode file cannot load", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });
+
+test("a street without a postcode lists its postcodes and opens the list filtered to that street", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  // One postcode: "Vis" opens it straight away, with the street and house number in the filter.
+  await field.fill("Jægersborggade 41");
+  await expect(page.getByTestId("street-hits")).toContainText("Jægersborggade har fødevarevirksomheder i 1 postnummer");
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  const result = page.getByTestId("pc-result");
+  await expect(result.getByRole("heading", { name: "2200 København N" })).toBeVisible();
+  await expect(page.getByLabel("Filtrer på navn eller adresse")).toHaveValue("Jægersborggade 41");
+  await expect(result.getByTestId("list-status")).toContainText("der matcher");
+  await expect(result.getByTestId("unit").first()).toContainText("Jægersborggade 41");
+  for (const t of await result.getByTestId("unit").allTextContents()) expect(t).toContain("Jægersborggade 41");
+  await expect(page).toHaveURL(/#postnummer=2200$/);
+
+  // Several postcodes: the reader picks one, nothing opens by itself.
+  await field.fill("jagtvej");
+  const hits = page.getByTestId("street-hits");
+  await expect(hits).toContainText(/Jagtvej har fødevarevirksomheder i \d+ postnumre/);
+  await hits.getByRole("button", { name: /2200 København N.*Jagtvej, \d+ enheder/ }).click();
+  await expect(result.getByRole("heading", { name: "2200 København N" })).toBeVisible();
+  await expect(page.getByLabel("Filtrer på navn eller adresse")).toHaveValue("Jagtvej");
+  const rows = result.getByTestId("unit");
+  await expect(rows.first()).toBeVisible();
+  for (const t of await rows.allTextContents()) expect(t.toLowerCase()).toContain("jagtvej");
+  expect(page.url()).not.toMatch(/jagtvej/i);
+
+  await field.fill("Zzqqxx");
+  await expect(page.getByTestId("street-none")).toContainText("Ingen by eller vej med fødevarevirksomheder begynder med “Zzqqxx”");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});

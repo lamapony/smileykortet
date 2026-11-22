@@ -98,6 +98,16 @@ Open design defects (not fixed, 2-round limit):
 - Chain page on phones is long (about 8,500 px); a jump link to "Efter branche" under the distribution would help.
 - Industry table names wrap to three lines in the 420 px desktop column; "af 696" could read "n = 696".
 
+## Home search by street (2026-11-22, funnel pass j)
+
+- Text that is not a postcode and not the start of a town is looked up as a street ("Jagtvej", "Jægersborggade 41"):
+  rows "2200 København N · Jagtvej, 53 enheder", typed street first, postcodes in number order, max 8. A row (or "Vis"
+  when the street is in one postcode only) opens the postcode with the street and house number in the name filter.
+- `public/data/streets/{0,1}.json` (about 205 KB each, 62 KB gzipped): street -> postcodes with unit counts, built by
+  `src/lib/street-core.mjs`. Both files are always fetched whole, so no request depends on the typed text; the street is
+  never put in the URL hash.
+- All 58.894 units with a street are found from their own street (unit test on the committed data).
+
 ## Known limits
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.

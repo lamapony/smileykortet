@@ -8,6 +8,7 @@
 //   postcodes.json       [postcode, city, units] for the postcode picker
 //   chains.json          [cvr, label, units] for the chain picker
 //   recent.json          latest remarks (result 2-4, last 30 days) for /seneste, with Virksomhedstype per row
+//   streets/<n>.json     street -> postcodes with unit counts, for the home search (src/lib/street-core.mjs)
 // Values are copied unchanged. A report URL equal to https://findsmiley.dk/<id> is stored as null and rebuilt by the
 // client with the same pattern (tests/unit/client-data.test.ts proves the round trip for every unit).
 // Fails if any file is over 300 KB or public/data/ is over 20 MB. Run with: npm run data:build
@@ -15,6 +16,7 @@ import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
+import { streetFiles } from "../src/lib/street-core.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -84,6 +86,7 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
     };
   }
   files["chains.json"] = chains.map((c) => [c.cvr, c.names.map((n) => n.name).join(", "), c.units]);
+  streetFiles(units).forEach((rows, i) => (files[`streets/${i}.json`] = rows));
   return files;
 }
 
