@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
-import { fold } from "@/lib/search";
+import { fold, placeInQuery } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -16,6 +16,8 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
   const [chosen, setChosen] = useState<Pc | null>(null);
+  // Name filter carried over from a longer query, e.g. "Jægersborggade" from a pasted address.
+  const [carried, setCarried] = useState("");
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
@@ -46,11 +48,17 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     const s = q.trim();
     if (!index || !s || (chosen && s === chosen[0])) return [];
     if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, 8);
+    // A postcode inside a pasted address or "2200 København N": suggest that postcode.
+    const place = placeInQuery(s, (pc) => index.find((p) => p[0] === pc)?.[1]);
+    if (place) return index.filter((p) => p[0] === place.postcode);
     const f = fold(s);
     return index.filter((p) => fold(p[1]).startsWith(f)).slice(0, 8);
   }, [index, q, chosen]);
 
   const choose = (p: Pc, scroll = true) => {
+    // Words typed beside the postcode (street, name) go on into the name filter.
+    const place = placeInQuery(q, (pc) => (pc === p[0] ? p[1] : undefined));
+    setCarried(place?.filter ?? "");
     setChosen(p);
     setQ(p[0]);
     history.replaceState(null, "", `#postnummer=${p[0]}`);
@@ -148,7 +156,14 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
-          <UnitList key={chosen[0]} src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
+          <UnitList
+            key={`${chosen[0]}|${carried}`}
+            src={`/data/pc/${chosen[0]}.json`}
+            kind="shard"
+            total={chosen[2]}
+            showPostcode={false}
+            initialQuery={carried}
+          />
         </section>
       )}
     </div>

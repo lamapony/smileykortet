@@ -98,6 +98,14 @@ Open design defects (not fixed, 2-round limit):
 - Chain page on phones is long (about 8,500 px); a jump link to "Efter branche" under the distribution would help.
 - Industry table names wrap to three lines in the 420 px desktop column; "af 696" could read "n = 696".
 
+## Funnel: address in the home search (2026-11-22)
+
+- The home field took a postcode or the start of a town name only. "Jægersborggade 41, 2200 København N", "2200 København N"
+  or "2200 pizza" gave no suggestion, and "Vis" did nothing. Now `placeInQuery()` in `src/lib/search.ts` finds the last
+  known 4-digit postcode in the text, suggests it, and carries the remaining words (street or name, minus town, house
+  number, floor and country) into the name filter. Over all 58.905 units with a postcode, "address, postcode town" opened
+  nothing before and opens the right postcode with the unit in the filtered list after. Unit tests 71, e2e 37.
+
 ## Known limits
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.
