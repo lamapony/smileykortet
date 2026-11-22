@@ -27,6 +27,22 @@ test("search postcode 2200, see results with date and official report link, then
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 });
 
+test("a name typed without its punctuation still finds the unit", async ({ page }) => {
+  await page.goto("/#postnummer=2100");
+  const result = page.getByTestId("pc-result");
+  const filter = page.getByLabel("Filtrer på navn eller adresse");
+  await expect(filter).toBeEnabled();
+  for (const [typed, name] of [
+    ["mcdonalds", "McDonald's Østerbrogade"],
+    ["7eleven butik 1", "7-Eleven Butik 1"],
+    ["joe and the juice osterport", "JOE & THE JUICE - Østerport Station"],
+  ]) {
+    await filter.fill(typed);
+    await expect(result.getByTestId("list-status")).toContainText("der matcher");
+    await expect(result.getByTestId("unit").filter({ hasText: name }).first()).toBeVisible();
+  }
+});
+
 test("town name suggests postcodes; unknown postcode says so", async ({ page }) => {
   await page.goto("/");
   await page.getByLabel("Postnummer eller by").fill("Aarhus");

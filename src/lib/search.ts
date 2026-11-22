@@ -21,13 +21,27 @@ function loose(s: string): string {
 
 export type Searchable = { name: string; address: string };
 
+/**
+ * The name and address in every spelling a query word may hit. Besides the plain and loose spellings, a copy without
+ * spaces lets a word typed without the punctuation match ("mcdonalds" finds McDonald's, "7eleven" 7-Eleven, "hc" H.C.
+ * Andersen), and "&" also reads as "og" and "and" ("joe and the juice" finds JOE & THE JUICE).
+ */
+function haystacks(u: Searchable): [compact: string, compactLoose: string, hayLoose: string] {
+  const hay = fold(`${u.name} ${u.address}`.replace(/&/g, " og and "));
+  const compact = hay.replace(/ /g, "");
+  // A word found in `hay` is also found in `compact`, so the spaced copy is only needed in its loose spelling.
+  return [compact, loose(compact), loose(hay)];
+}
+
 /** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
 export function matches(u: Searchable, query: string): boolean {
   const q = fold(query);
   if (!q) return true;
-  const hay = fold(`${u.name} ${u.address}`);
-  const hayLoose = loose(hay);
-  return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)));
+  const [compact, compactLoose, hayLoose] = haystacks(u);
+  return q.split(" ").every((w) => {
+    const wl = loose(w);
+    return compact.includes(w) || compactLoose.includes(wl) || hayLoose.includes(wl);
+  });
 }
 
 export function filterUnits<T extends Searchable>(units: T[], query: string): T[] {

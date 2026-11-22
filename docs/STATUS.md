@@ -113,3 +113,11 @@ Open design defects (not fixed, 2-round limit):
 - English version; share-card image generator; LinkedIn/Reddit post drafts.
 - Domain, Cloudflare Pages project, DNS, analytics decision (Dima).
 - Alerts, maps, history beyond four results, per-unit pages (all out of scope).
+
+## Funnel fix (2026-11-22)
+
+- Name filter: a name with punctuation typed without it found nothing ("mcdonalds", "7eleven", "hc andersen", "joe and
+  the juice"). Measured on `data/units`: of the 6,163 units whose name has an apostrophe, hyphen, dot inside a word or
+  "&", only 199 were found when the name was typed without that punctuation (and "&" as "og"). Now all 6,163 are. The
+  filter also matches a copy of the name and address without spaces, and reads "&" as "og" and "and"
+  (`matches` in `src/lib/search.ts`). Nothing the old filter matched is lost; every unit is still found by its own name.
