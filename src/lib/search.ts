@@ -24,7 +24,7 @@ export type Searchable = { name: string; address: string; postcode?: string; cit
 /** `place`: also match the postcode and town, for lists that span many postcodes (a chain, the canteens). */
 export type MatchOptions = { place?: boolean };
 
-/** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
+/** Every query word must appear in the name or the address (or, with `place`, the postcode or town), anywhere in it. */
 export function matches(u: Searchable, query: string, { place = false }: MatchOptions = {}): boolean {
   const q = fold(query);
   if (!q) return true;
