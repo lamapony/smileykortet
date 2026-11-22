@@ -153,9 +153,9 @@ export function PostcodeSearch({ largest, towns = [] }: { largest: Pc[]; towns?:
                 {"town" in s ? (
                   <>
                     <span>
-                      <span className="font-bold">{s.town.city}</span>, alle {num(s.town.postcodes)} postnumre
+                      <span className="font-bold">{s.town.city}</span>, {num(s.town.postcodes)} postnumre
                     </span>
-                    <span className="text-small text-muted">{num(s.town.units)} enheder</span>
+                    <span className="shrink-0 text-small text-muted">{num(s.town.units)} enheder</span>
                   </>
                 ) : (
                   <>

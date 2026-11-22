@@ -54,12 +54,12 @@ test("a town spread over many postcodes is one suggestion that opens all its uni
   await page.getByLabel("Postnummer eller by").fill("København");
   const list = page.getByRole("list", { name: "Forslag" });
   // København K (189 postcodes) and V are one row each, so N, Ø and S are no longer pushed out of the list.
-  await expect(list.getByRole("button", { name: /^København K, alle [\d.]+ postnumre/ })).toBeVisible();
-  await expect(list.getByRole("button", { name: /^København V, alle [\d.]+ postnumre/ })).toBeVisible();
+  await expect(list.getByRole("button", { name: /^København K, [\d.]+ postnumre/ })).toBeVisible();
+  await expect(list.getByRole("button", { name: /^København V, [\d.]+ postnumre/ })).toBeVisible();
   await expect(list.getByRole("button", { name: /^2200 København N/ })).toBeVisible();
   await expect(list.getByRole("button", { name: /^2100 København Ø/ })).toBeVisible();
 
-  await list.getByRole("button", { name: /^København K, alle/ }).click();
+  await list.getByRole("button", { name: /^København K, \d/ }).click();
   await expect(page).toHaveURL(/#by=koebenhavn-k$/);
   const result = page.getByTestId("pc-result");
   await expect(result.getByRole("heading", { name: "København K", level: 2 })).toBeVisible();
