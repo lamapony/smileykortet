@@ -19,15 +19,17 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
+  /** filter text to start with (the home search passes a place name it found in this list) */
+  initialQuery?: string;
 };
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", initialQuery = "" }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(initialQuery);
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();

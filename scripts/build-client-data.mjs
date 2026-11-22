@@ -8,13 +8,15 @@
 //   postcodes.json       [postcode, city, units] for the postcode picker
 //   chains.json          [cvr, label, units] for the chain picker
 //   recent.json          latest remarks (result 2-4, last 30 days) for /seneste, with Virksomhedstype per row
+//   names/<0..7>.json    every unit name as [[postcode, [names]], ...], split by postcode into NAME_PARTS files. The
+//                        home search loads all parts at once to find a place by name, so no request depends on the text.
 // Values are copied unchanged. A report URL equal to https://findsmiley.dk/<id> is stored as null and rebuilt by the
 // client with the same pattern (tests/unit/client-data.test.ts proves the round trip for every unit).
 // Fails if any file is over 300 KB or public/data/ is over 20 MB. Run with: npm run data:build
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
+import { fromRow, NAME_PARTS, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -83,8 +85,27 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
       rows: recent.units.map((u) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === `https://findsmiley.dk/${u.id}` ? null : u.url, typeById.get(u.id) ?? ""]),
     };
   }
+  Object.assign(files, nameParts(byPc));
   files["chains.json"] = chains.map((c) => [c.cvr, c.names.map((n) => n.name).join(", "), c.units]);
   return files;
+}
+
+/**
+ * Unit names by postcode, cut into NAME_PARTS files of about equal size (postcodes in order, never split). Which part
+ * holds a name has nothing to do with the name, and the client always fetches every part.
+ * @param {Map<string, { name: string }[]>} byPc
+ */
+export function nameParts(byPc) {
+  const entries = [...byPc.keys()].sort().map((pc) => [pc, byPc.get(pc).map((u) => u.name)]);
+  const total = entries.reduce((a, e) => a + JSON.stringify(e).length, 0);
+  const parts = Array.from({ length: NAME_PARTS }, () => []);
+  let size = 0;
+  for (const e of entries) {
+    const i = Math.min(NAME_PARTS - 1, Math.floor((size * NAME_PARTS) / total));
+    parts[i].push(e);
+    size += JSON.stringify(e).length;
+  }
+  return Object.fromEntries(parts.map((p, i) => [`names/${i}.json`, p]));
 }
 
 async function main() {

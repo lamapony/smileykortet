@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterUnits, fold, matches } from "@/lib/search";
+import { filterUnits, findByName, fold, matches, nameEntries } from "@/lib/search";
 import { loadFixture } from "./fixture";
 
 const u = (name: string, address = "Nørrebrogade 1") => ({ name, address });
@@ -42,4 +42,36 @@ describe("search over a loaded shard (fixture)", async () => {
       expect(filterUnits(units, ascii)).toContain(x);
     }
   });
+});
+
+describe("findByName (nationwide name list on the home search)", async () => {
+  const { units } = await loadFixture();
+  const byPc = new Map<string, string[]>();
+  for (const x of units) byPc.set(x.postcode, [...(byPc.get(x.postcode) ?? []), x.name]);
+  const entries = nameEntries([[...byPc]]);
+
+  /** What the postcode page's own filter would find, on names only, grouped the same way. */
+  const viaFilter = (q: string) => {
+    const m = new Map<string, number>();
+    for (const x of filterUnits(units.map((x) => ({ ...x, address: "" })), q)) m.set(x.postcode, (m.get(x.postcode) ?? 0) + 1);
+    return [...m].sort(([a], [b]) => a.localeCompare(b));
+  };
+
+  it("finds the same units as the list filter (on the name), for every fixture name and some partial queries", () => {
+    const queries = [...units.map((x) => x.name), "pizza", "cafe", "noerre", "norre", "kobenhavn", "aps", "zzqqxx"];
+    for (const q of queries) expect(findByName(entries, q).map((h) => [h.postcode, h.units]), q).toEqual(viaFilter(q));
+  });
+
+  it("returns postcodes in number order with distinct names and a unit count", () => {
+    const hits = findByName(
+      nameEntries([[["8000", ["Netto", "Netto", "Netto Søndergade"]], ["2200", ["Netto", "Bager"]]]]),
+      "netto",
+    );
+    expect(hits).toEqual([
+      { postcode: "2200", names: ["Netto"], units: 1 },
+      { postcode: "8000", names: ["Netto", "Netto Søndergade"], units: 3 },
+    ]);
+  });
+
+  it("an empty query finds nothing", () => expect(findByName(entries, " ,. ")).toEqual([]));
 });
