@@ -29,6 +29,25 @@ describe("matches", () => {
   it("an empty query matches everything", () => expect(filterUnits([u("a"), u("b")], "  ")).toHaveLength(2));
 });
 
+describe("place matching (lists across many postcodes: a chain, the canteens)", () => {
+  const netto = (address: string, postcode: string, city: string) => ({ name: "Netto", address, postcode, city });
+  const units = [netto("Jagtvej 12", "2200", "København N"), netto("Søndergade 1", "8000", "Aarhus C"), netto("Vestergade 9", "8210", "Aarhus V"), netto("Algade 4", "5000", "Odense C")];
+  it("finds units by town, with or without Danish letters", () => {
+    expect(filterUnits(units, "aarhus", { place: true }).map((x) => x.postcode)).toEqual(["8000", "8210"]);
+    expect(filterUnits(units, "netto aarhus", { place: true })).toHaveLength(2);
+    expect(filterUnits(units, "kobenhavn", { place: true }).map((x) => x.postcode)).toEqual(["2200"]);
+  });
+  it("finds units by postcode", () => {
+    expect(filterUnits(units, "8000", { place: true }).map((x) => x.postcode)).toEqual(["8000"]);
+    expect(filterUnits(units, "netto 5000", { place: true }).map((x) => x.city)).toEqual(["Odense C"]);
+  });
+  it("still requires every word", () => expect(filterUnits(units, "aarhus jagtvej", { place: true })).toHaveLength(0));
+  it("is off by default, so a postcode page does not match every unit on its own town", () => {
+    expect(filterUnits(units, "aarhus")).toHaveLength(0);
+    expect(matches(units[1], "8000")).toBe(false);
+  });
+});
+
 describe("search over a loaded shard (fixture)", async () => {
   const { units } = await loadFixture();
   it("finds every fixture unit by its own name", () => {

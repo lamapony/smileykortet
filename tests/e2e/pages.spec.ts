@@ -30,11 +30,30 @@ test("chain page: distribution with n and units grouped by postcode", async ({ p
   await expect(page.getByTestId("source").first()).toContainText("Data hentet");
 });
 
+test("chain page: the filter finds units by postcode and town, not only by name or street", async ({ page }) => {
+  await page.goto("/kaede/35954716");
+  const filter = page.getByLabel("Filtrer på navn, adresse, postnummer eller by");
+  await expect(filter).toBeEnabled();
+  const groups = page.getByTestId("unit-list").getByRole("heading", { level: 3 });
+
+  await filter.fill("8000");
+  await expect(page.getByTestId("list-status")).toContainText("der matcher");
+  await expect(groups).toHaveText(["8000 Aarhus C"]);
+
+  await filter.fill("aarhus");
+  await expect(page.getByTestId("list-status")).toContainText("der matcher");
+  expect(await groups.count()).toBeGreaterThan(1);
+  for (const t of await groups.allTextContents()) expect(t).toContain("Aarhus");
+
+  await filter.fill("zzqqxx");
+  await expect(page.getByTestId("empty")).toContainText("vejnavnet eller byen");
+});
+
 test("canteen page: national distribution, areas and search within canteens", async ({ page }) => {
   await page.goto("/kantiner");
   await expect(page.locator('[data-figure="canteens"]')).toHaveText(manifest.rows.canteens.toLocaleString("da-DK"));
   await expect(page.getByTestId("area").first()).toContainText("Postnr.");
-  const input = page.getByLabel("Søg på navn, firma eller adresse");
+  const input = page.getByLabel("Søg på navn, firma, adresse, postnummer eller by");
   await expect(input).toBeEnabled();
   await input.fill("kantine");
   await expect(page.getByTestId("list-status")).toContainText("der matcher");

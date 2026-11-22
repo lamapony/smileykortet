@@ -19,18 +19,21 @@ function loose(s: string): string {
   return s.replace(/aa/g, "a").replace(/ae/g, "a").replace(/oe/g, "o");
 }
 
-export type Searchable = { name: string; address: string };
+export type Searchable = { name: string; address: string; postcode?: string; city?: string };
+
+/** `place`: also match the postcode and town, for lists that span many postcodes (a chain, the canteens). */
+export type MatchOptions = { place?: boolean };
 
 /** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
-export function matches(u: Searchable, query: string): boolean {
+export function matches(u: Searchable, query: string, { place = false }: MatchOptions = {}): boolean {
   const q = fold(query);
   if (!q) return true;
-  const hay = fold(`${u.name} ${u.address}`);
+  const hay = fold(place ? `${u.name} ${u.address} ${u.postcode ?? ""} ${u.city ?? ""}` : `${u.name} ${u.address}`);
   const hayLoose = loose(hay);
   return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)));
 }
 
-export function filterUnits<T extends Searchable>(units: T[], query: string): T[] {
+export function filterUnits<T extends Searchable>(units: T[], query: string, opts: MatchOptions = {}): T[] {
   if (!fold(query)) return units;
-  return units.filter((u) => matches(u, query));
+  return units.filter((u) => matches(u, query, opts));
 }
