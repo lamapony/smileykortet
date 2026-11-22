@@ -98,6 +98,13 @@ Open design defects (not fixed, 2-round limit):
 - Chain page on phones is long (about 8,500 px); a jump link to "Efter branche" under the distribution would help.
 - Industry table names wrap to three lines in the 420 px desktop column; "af 696" could read "n = 696".
 
+## Funnel: Enter in the name filter (2026-11-22)
+
+- Enter ("Søg" on a phone keyboard) in the list filter now moves focus to the matches and puts the field at the top of
+  the screen, so a phone keyboard closes instead of covering the match. Before, Enter did nothing. With no match the
+  cursor stays in the field. Applies to every `UnitList` (home, postcode, chain and canteen pages). The list's
+  accessible name is the status line ("Viser 1 af 1 enheder der matcher ..."). E2E regression test at 375x568.
+
 ## Known limits
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.

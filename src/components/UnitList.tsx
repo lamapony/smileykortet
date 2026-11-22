@@ -31,6 +31,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();
+  const fieldRef = useRef<HTMLDivElement>(null);
+  const listRef = useRef<HTMLUListElement>(null);
 
   // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
   const gate = useRef(latestGate());
@@ -66,7 +68,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
 
   return (
     <div className="grid gap-3">
-      <div className="grid gap-1">
+      <div ref={fieldRef} className="grid scroll-mt-2 gap-1">
         <label htmlFor={inputId} className="text-body font-bold">
           {filterLabel}
         </label>
@@ -78,9 +80,18 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           spellCheck={false}
           value={query}
           disabled={!units}
+          enterKeyHint="search"
           onChange={(e) => {
             setQuery(e.target.value);
             setShown(pageSize);
+          }}
+          onKeyDown={(e) => {
+            // Enter ("Søg" on a phone keyboard) goes to the results: focus leaves the field, so the keyboard closes and
+            // stops covering the matches, and the field moves to the top of the screen with the matches right under it.
+            if (e.key !== "Enter" || e.nativeEvent.isComposing || !filtered?.length) return;
+            e.preventDefault();
+            listRef.current?.focus({ preventScroll: true });
+            fieldRef.current?.scrollIntoView({ block: "start" });
           }}
           aria-describedby={statusId}
         />
@@ -100,7 +111,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
         </p>
       )}
-      <ul className="border-t border-rule" data-testid="unit-list">
+      {/* tabIndex -1: the target of Enter in the field. No ring on the list itself; the next Tab lands on the first row's link. */}
+      <ul ref={listRef} tabIndex={-1} aria-labelledby={statusId} className="border-t border-rule focus:outline-none" data-testid="unit-list">
         {visible.map((u, i) => {
           const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
           return (
