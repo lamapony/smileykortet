@@ -10,7 +10,7 @@ import { num } from "@/lib/format";
 export default function Home() {
   const m = manifest();
   const list = chains()
-    .map((c) => ({ cvr: c.cvr, label: chainLabel(c), units: c.units }))
+    .map((c) => ({ cvr: c.cvr, label: chainLabel(c), names: c.names.map((n) => n.name), units: c.units }))
     .sort((a, b) => a.label.localeCompare(b.label, "da"));
   const largest = [...postcodes()]
     .sort((a, b) => b.units - a.units)
