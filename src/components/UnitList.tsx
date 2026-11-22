@@ -9,8 +9,8 @@ import { UnitRow } from "./UnitRow";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Props = {
-  /** public/data file to load, e.g. /data/pc/2200.json */
-  src: string;
+  /** public/data file to load, e.g. /data/pc/2200.json, or several files whose units make one list (a town in parts) */
+  src: string | string[];
   kind: "shard" | "list";
   /** first page rendered at build time, shown until the file has loaded */
   initial?: Unit[];
@@ -34,20 +34,22 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
 
   // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
   const gate = useRef(latestGate());
+  // A string key, so a new array with the same files does not start a new load.
+  const srcKey = typeof src === "string" ? src : src.join("\n");
   const load = useCallback(() => {
     const isCurrent = gate.current();
     setError(null);
-    loadJson<ClientShard | ClientList>(src)
-      .then((d) => {
+    Promise.all(srcKey.split("\n").map((s) => loadJson<ClientShard | ClientList>(s)))
+      .then((files) => {
         if (!isCurrent()) return;
-        const list = kind === "shard" ? decodeShard(d as ClientShard) : decodeList(d as ClientList);
+        const list = files.flatMap((d) => (kind === "shard" ? decodeShard(d as ClientShard) : decodeList(d as ClientList)));
         list.sort(groupByPostcode ? (a, b) => a.postcode.localeCompare(b.postcode) || byName(a, b) : byName);
         setUnits(list);
       })
       .catch((err) => {
         if (isCurrent()) setError(failure(err));
       });
-  }, [src, kind, groupByPostcode]);
+  }, [srcKey, kind, groupByPostcode]);
 
   useEffect(() => {
     setUnits(null);

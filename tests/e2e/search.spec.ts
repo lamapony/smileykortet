@@ -48,3 +48,32 @@ test("shows an error with retry when the postcode file cannot load", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });
+
+test("a town spread over many postcodes is one suggestion that opens all its units", async ({ page }) => {
+  await page.goto("/");
+  await page.getByLabel("Postnummer eller by").fill("København");
+  const list = page.getByRole("list", { name: "Forslag" });
+  // København K (189 postcodes) and V are one row each, so N, Ø and S are no longer pushed out of the list.
+  await expect(list.getByRole("button", { name: /^København K, [\d.]+ postnumre/ })).toBeVisible();
+  await expect(list.getByRole("button", { name: /^København V, [\d.]+ postnumre/ })).toBeVisible();
+  await expect(list.getByRole("button", { name: /^2200 København N/ })).toBeVisible();
+  await expect(list.getByRole("button", { name: /^2100 København Ø/ })).toBeVisible();
+
+  await list.getByRole("button", { name: /^København K, \d/ }).click();
+  await expect(page).toHaveURL(/#by=koebenhavn-k$/);
+  const result = page.getByTestId("pc-result");
+  await expect(result.getByRole("heading", { name: "København K", level: 2 })).toBeVisible();
+  await expect(result.getByTestId("list-status")).toContainText(/Viser 25 af 1\.\d{3} enheder, sorteret efter postnummer og navn/);
+  await page.getByLabel("Filtrer på navn eller adresse").fill("nyhavn");
+  await expect(result.getByTestId("list-status")).toContainText("der matcher");
+  const rows = result.getByTestId("unit");
+  expect(await rows.count()).toBeGreaterThan(1);
+  for (const t of await rows.allTextContents()) expect(t.toLowerCase()).toContain("nyhavn");
+  // Postcode group headers say where each unit is.
+  await expect(result.locator("li.grp").first()).toContainText(/^1\d{3} København K/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+
+  await page.goto("/#by=koebenhavn-k");
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "København K", level: 2 })).toBeVisible();
+  await expect(page.getByTestId("unit").first()).toBeVisible();
+});

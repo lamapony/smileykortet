@@ -4,6 +4,7 @@
 // open on an older snapshot gets 404 for files it has not loaded yet, never rows from another snapshot (dataUrl()).
 //   pc/<postcode>.json   units of one postcode (the home search and postcode pages load one of these)
 //   chain/<cvr>.json     units of one chain (CVR with >= 10 units)
+//   town/<slug>/<n>.json units of a town with more postcodes than the home search lists (bigTowns), in parts
 //   canteens.json        units flagged as canteens (for the canteen search)
 //   postcodes.json       [postcode, city, units] for the postcode picker
 //   chains.json          [cvr, label, units] for the chain picker
@@ -14,7 +15,7 @@
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
+import { bigTowns, fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -57,6 +58,16 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
       industries: industryTable(list, industries),
       rows: list.map((u) => toRow(u, { compactUrl: true })),
     };
+  }
+  // A town such as København K (189 postcodes) is one suggestion on the home search; its units come in parts.
+  for (const t of bigTowns(postcodes)) {
+    t.parts.forEach((part, i) => {
+      const list = part.flatMap((pc) => byPc.get(pc) ?? []);
+      files[`town/${t.slug}/${i}.json`] = {
+        industries: industryTable(list, industries),
+        rows: list.map((u) => [u.postcode, ...toRow(u, { compactUrl: true })]),
+      };
+    });
   }
   const chainCvrs = new Set(chains.map((c) => c.cvr));
   const byCvr = new Map();

@@ -6,6 +6,7 @@ import { SourceLine } from "@/components/SourceLine";
 import { chainLabel, chains, manifest, postcodes } from "@/lib/data";
 import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
+import { bigTowns } from "@/lib/smiley-core.mjs";
 
 export default function Home() {
   const m = manifest();
@@ -16,6 +17,7 @@ export default function Home() {
     .sort((a, b) => b.units - a.units)
     .slice(0, 6)
     .map((p) => [p.postcode, p.city, p.units] as [string, string, number]);
+  const towns = bigTowns(postcodes()).map((t) => ({ city: t.city, slug: t.slug, postcodes: t.postcodes.length, units: t.units, parts: t.parts.length }));
   return (
     <Page>
       <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-10">
@@ -27,7 +29,7 @@ export default function Home() {
               seneste kontrolresultat, dato og link til den officielle rapport.
             </p>
           </div>
-          <PostcodeSearch largest={largest} />
+          <PostcodeSearch largest={largest} towns={towns} />
           <SourceLine />
         </div>
 

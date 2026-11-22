@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { dataUrl, decodeList, decodeShard, latestGate, loadJson, SnapshotGoneError } from "@/lib/client-data";
-import { snapshotId } from "@/lib/smiley-core.mjs";
+import { bigTowns, snapshotId } from "@/lib/smiley-core.mjs";
 import { allUnits, chains, manifest, postcode, postcodeDist, postcodes, recent, unitsOfChain } from "@/lib/data";
 import { sitemapEntries } from "@/lib/sitemap";
 import type { ClientList, ClientShard } from "@/lib/types";
@@ -34,6 +34,22 @@ describe("public/data (built by npm run data:build, which runs before tests)", (
       const expected = unitsOfChain(c.cvr).map((u) => u.id).sort();
       expect(ids, c.cvr).toEqual(expected);
       expect(ids, c.cvr).toHaveLength(c.units);
+    }
+  });
+
+  it("town files hold exactly the units of the town's postcodes, unchanged (every big town, all parts)", () => {
+    const byId = new Map(allUnits().map((u) => [u.id, u]));
+    for (const t of bigTowns(postcodes())) {
+      const got = t.parts.flatMap((_, i) => decodeList(read<ClientList>(`town/${t.slug}/${i}.json`)));
+      const expected = allUnits().filter((u) => t.postcodes.includes(u.postcode));
+      expect(got.map((u) => u.id).sort(), t.city).toEqual(expected.map((u) => u.id).sort());
+      expect(got, t.city).toHaveLength(t.units);
+      for (const c of got) {
+        const u = byId.get(c.id)!;
+        expect(c.postcode).toBe(u.postcode);
+        expect([c.name, c.address, c.url, c.type]).toEqual([u.name, u.address, u.url, u.type]);
+        expect(c.inspections).toEqual(u.inspections);
+      }
     }
   });
 
