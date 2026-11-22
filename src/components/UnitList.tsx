@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
 import type { ClientList, ClientShard, Unit } from "@/lib/types";
 import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
-import { filterUnits } from "@/lib/search";
+import { filterUnits, nearUnits } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitRow } from "./UnitRow";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -56,13 +56,17 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   }, [load, pageSize]);
 
   const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
+  // Nothing matches: list the units one small typo away instead of a dead end ("hvepserden" finds "Café Hvepsereden").
+  const near = useMemo(() => (units && filtered?.length === 0 ? nearUnits(units, query) : []), [units, filtered, query]);
+  const isNear = filtered?.length === 0 && near.length > 0;
+  const listed = isNear ? near : filtered;
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
-    for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
+    for (const u of listed ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
     return m;
-  }, [filtered]);
-  const visible = (filtered ?? initial).slice(0, shown);
-  const count = filtered ? filtered.length : total;
+  }, [listed]);
+  const visible = (listed ?? initial).slice(0, shown);
+  const count = listed ? listed.length : total;
 
   return (
     <div className="grid gap-3">
@@ -92,12 +96,18 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
             ? "Henter enheder ..."
             : query && count === 0
               ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
+              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${isNear ? " der ligner" : query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
       </p>
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
       {units && query && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
           Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+        </p>
+      )}
+      {isNear && (
+        <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty" data-near="">
+          Ingen enheder matcher &ldquo;{query}&rdquo;. Måske en stavefejl? Herunder{" "}
+          {near.length === 1 ? "er 1 enhed" : `er ${num(near.length)} enheder`} med et navn eller en adresse, der ligner.
         </p>
       )}
       <ul className="border-t border-rule" data-testid="unit-list">
@@ -110,8 +120,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           );
         })}
       </ul>
-      {count > shown && (filtered || initial.length > 0) && (
-        <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
+      {count > shown && (listed || initial.length > 0) && (
+        <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!listed}>
           Vis {num(Math.min(pageSize, count - shown))} flere
         </button>
       )}

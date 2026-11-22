@@ -22,8 +22,18 @@ test("search postcode 2200, see results with date and official report link, then
   await expect(result.getByTestId("list-status")).toContainText("der matcher");
   for (const t of await rows.allTextContents()) expect(t.toLowerCase()).toContain("nørrebrogade");
 
+  // One typo in the name: no exact match, so the units that nearly match are listed with a note, not a dead end.
+  await page.getByLabel("Filtrer på navn eller adresse").fill("hvepserden");
+  await expect(result.getByTestId("empty")).toContainText("Ingen enheder matcher “hvepserden”. Måske en stavefejl?");
+  await expect(result.getByTestId("list-status")).toContainText("Viser 1 af 1 enheder der ligner");
+  await expect(rows).toHaveCount(1);
+  await expect(rows.first().getByRole("heading")).toContainText("Café Hvepsereden");
+  await expect(rows.first().getByTestId("report-link")).toBeVisible();
+
   await page.getByLabel("Filtrer på navn eller adresse").fill("zzqqxx");
   await expect(result.getByTestId("empty")).toContainText("Ingen enheder matcher");
+  await expect(result.getByTestId("empty")).toContainText("Prøv en del af navnet");
+  await expect(rows).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 });
 

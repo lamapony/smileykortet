@@ -113,3 +113,14 @@ Open design defects (not fixed, 2-round limit):
 - English version; share-card image generator; LinkedIn/Reddit post drafts.
 - Domain, Cloudflare Pages project, DNS, analytics decision (Dima).
 - Alerts, maps, history beyond four results, per-unit pages (all out of scope).
+
+## Funnel: typo in the name filter (2026-11-22)
+
+- A name or street typed with one typo ("hvepserden", "norebrogade") matched nothing, and the list ended in "Ingen enheder
+  matcher". Now, only when nothing matches, `nearUnits()` lists the units whose name or address words are a small typo
+  away (1 edit for 4-7 letters, 2 from 8; none for short words or numbers; a word typed in part counts). The list keeps
+  its alphabetical order, never ranked by closeness, under the note "Måske en stavefejl? Herunder er N enheder ... der
+  ligner". Applies to every `UnitList` (home, postcode, chain and canteen pages).
+- Measured on all committed units (one random typo in the longest name word, 53.345 queries that matched nothing before):
+  52.902 now list the unit (99,2 %), median 1 row, 90th percentile 13; about 1,2 ms per query. Random letters of the same
+  length showed near matches in 273 of 53.328 cases.
