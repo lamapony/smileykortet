@@ -317,3 +317,53 @@ export function fromRow(row, postcode, industries) {
     canteen: canteen === 1,
   };
 }
+
+/** The home search lists at most this many suggestions. */
+export const SUGGESTION_LIMIT = 8;
+/** Units per town file part (keeps every part well under the 300 KB file budget). */
+export const TOWN_PART_UNITS = 1000;
+
+/** URL-safe slug of a town name: "København K" -> "koebenhavn-k". */
+export function townSlug(/** @type {string} */ city) {
+  return city
+    .toLocaleLowerCase("da")
+    .replace(/æ/g, "ae")
+    .replace(/ø/g, "oe")
+    .replace(/å/g, "aa")
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+/**
+ * Towns whose name covers more postcodes than the home search can list (København K has 189). The search shows such a
+ * town as one suggestion that opens all its units; the browser loads them from `town/<slug>/<part>.json`. Parts are
+ * whole postcodes in number order, cut so no part holds more than TOWN_PART_UNITS units (a single larger postcode
+ * gets a part of its own).
+ * @param {{ postcode: string, city: string, units: number }[]} postcodes
+ * @returns {{ city: string, slug: string, postcodes: string[], units: number, parts: string[][] }[]}
+ */
+export function bigTowns(postcodes) {
+  /** @type {Map<string, { postcode: string, units: number }[]>} */
+  const byCity = new Map();
+  for (const p of postcodes) byCity.set(p.city, [...(byCity.get(p.city) ?? []), p]);
+  const towns = [];
+  for (const [city, list] of byCity) {
+    if (list.length <= SUGGESTION_LIMIT) continue;
+    const sorted = [...list].sort((a, b) => a.postcode.localeCompare(b.postcode));
+    /** @type {string[][]} */
+    const parts = [];
+    let size = Infinity;
+    for (const p of sorted) {
+      if (size + p.units > TOWN_PART_UNITS) {
+        parts.push([]);
+        size = 0;
+      }
+      parts[parts.length - 1].push(p.postcode);
+      size += p.units;
+    }
+    towns.push({ city, slug: townSlug(city), postcodes: sorted.map((p) => p.postcode), units: sorted.reduce((s, p) => s + p.units, 0), parts });
+  }
+  return towns.sort((a, b) => a.postcodes[0].localeCompare(b.postcodes[0]));
+}

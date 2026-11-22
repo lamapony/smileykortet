@@ -113,3 +113,12 @@ Open design defects (not fixed, 2-round limit):
 - English version; share-card image generator; LinkedIn/Reddit post drafts.
 - Domain, Cloudflare Pages project, DNS, analytics decision (Dima).
 - Alerts, maps, history beyond four results, per-unit pages (all out of scope).
+
+## Funnel: big towns in the home search (2026-11-22)
+
+- København K (189 postcodes, 1.888 units), København V (111, 1.330) and Frederiksberg C (58, 328) filled the 8 home
+  suggestions with their smallest postcodes: "København" listed 1001 (4 units) to 1057, and N, Ø, S never showed.
+  Typing the town reached 8 of 189 postcodes (149 of 1.888 units) in København K, 77 of 1.330 in V, 45 of 328 in C.
+- Such a town (more postcodes than the 8 suggestions, `bigTowns()`) is now one suggestion "København K, alle 189
+  postnumre" that opens all its units grouped by postcode, with the name filter (`#by=koebenhavn-k`, restored on load).
+  `npm run data:build` writes them as `town/<slug>/<n>.json` parts of at most 1.000 units (largest 163 KB).
