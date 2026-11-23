@@ -7,7 +7,7 @@
 //   canteens.json        units flagged as canteens (for the canteen search)
 //   postcodes.json       [postcode, city, units] for the postcode picker
 //   chains.json          [cvr, label, units] for the chain picker
-//   recent.json          latest remarks (result 2-4, last 30 days) for /seneste, with Virksomhedstype per row
+//   recent.json          latest remarks (result 2-4, last 30 days) for /seneste, with Virksomhedstype and Smileybranche per row
 // Values are copied unchanged. A report URL equal to https://findsmiley.dk/<id> is stored as null and rebuilt by the
 // client with the same pattern (tests/unit/client-data.test.ts proves the round trip for every unit).
 // Fails if any file is over 300 KB or public/data/ is over 20 MB. Run with: npm run data:build
@@ -75,12 +75,13 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
   };
   files["postcodes.json"] = postcodes.map((p) => [p.postcode, p.city, p.units]);
   if (recent) {
-    // Virksomhedstype per unit decides the result wording (retail codes 2 and 3 are shown as numbers only).
-    const typeById = new Map(units.map((u) => [u.id, u.type]));
+    // Virksomhedstype per unit decides the result wording (retail codes 2 and 3 are shown as numbers only); Smileybranche
+    // tells a restaurant from a warehouse or a meat plant in the feed, as on every other unit row.
+    const byId = new Map(units.map((u) => [u.id, u]));
     files["recent.json"] = {
       today: recent.today,
       days: recent.days,
-      rows: recent.units.map((u) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === `https://findsmiley.dk/${u.id}` ? null : u.url, typeById.get(u.id) ?? ""]),
+      rows: recent.units.map((u) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === `https://findsmiley.dk/${u.id}` ? null : u.url, byId.get(u.id)?.type ?? "", byId.get(u.id)?.industry ?? ""]),
     };
   }
   files["chains.json"] = chains.map((c) => [c.cvr, c.names.map((n) => n.name).join(", "), c.units]);

@@ -47,6 +47,15 @@ describe("public/data (built by npm run data:build, which runs before tests)", (
     expect(new Set(allUnits().map((u) => u.type))).toEqual(new Set(["Detail", "Engros"]));
   });
 
+  it("every recent-remarks row carries the unit's published Smileybranche, unchanged", () => {
+    const byId = new Map(allUnits().map((u) => [u.id, u]));
+    const feed = read<{ rows: (string | number | null)[][] }>("recent.json");
+    for (const r of feed.rows) {
+      expect(r[9], String(r[0])).toBe(byId.get(String(r[0]))!.industry);
+      expect(r[9], String(r[0])).not.toBe("");
+    }
+  });
+
   it("no file over 300 KB and the folder under 20 MB", () => {
     let total = 0;
     const walk = (d: string) => {

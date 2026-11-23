@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { committedUnits, readData } from "./helpers";
 
 type Chain = { cvr: string; units: number; rated: number; share1: number | null };
 const chains = readData<Chain[]>("chains.json");
@@ -45,7 +45,7 @@ test("latest remarks: grouped by date, filter by postcode area", async ({ page }
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
   await page.getByRole("button", { name: "2000-2999" }).click();
-  for (const t of (await page.getByTestId("recent-unit").locator(".meta").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
+  for (const t of (await page.getByTestId("recent-unit").locator("p.meta:first-of-type").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
   for (const code of await page.locator('[data-figure="result"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-code"))))
     expect(["2", "3", "4"]).toContain(code);
 });
@@ -56,4 +56,22 @@ test("method page carries the appeal note, findsmiley.dk link and the manifest",
   await expect(page.locator('a[href="https://www.findsmiley.dk"]').first()).toBeVisible();
   await expect(page.getByTestId("manifest")).toContainText("Fødevarestyrelsen");
   await expect(page.getByTestId("constants")).toContainText("Mindste antal enheder for en kæde");
+});
+
+test("latest remarks show each unit's industry, so a restaurant reads apart from a warehouse or a meat plant", async ({ page }) => {
+  const industryOf = new Map(committedUnits().map((u) => [u.id, u.industry]));
+  // The postcode page's 30-day remarks (compact rows) and the national feed both carry the published Smileybranche.
+  for (const path of ["/seneste", "/postnummer/8000"]) {
+    await page.goto(path);
+    const rows = page.getByTestId(path === "/seneste" ? "recent-unit" : "unit");
+    await expect(rows.first()).toBeVisible();
+    const scope = path === "/seneste" ? rows : page.locator("section[aria-labelledby=seneste]").getByTestId("unit");
+    const n = Math.min(await scope.count(), 40);
+    expect(n, path).toBeGreaterThan(0);
+    for (let i = 0; i < n; i++) {
+      const row = scope.nth(i);
+      const id = (await row.getAttribute("data-unit-id"))!;
+      await expect(row.getByTestId("industry"), `${path} ${id}`).toHaveText(industryOf.get(id)!);
+    }
+  }
 });
