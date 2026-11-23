@@ -51,6 +51,15 @@ export function unitsOfChain(cvr: string): Unit[] {
   return allUnits().filter((u) => u.cvr === cvr);
 }
 
+/**
+ * CVR -> number of units, for the chains (CVR with >= 10 units) that occur in `units`, or for every chain when no units
+ * are given. Unit rows use it to link a unit to its chain page; pages pass only the CVRs they show.
+ */
+export function chainSizes(units?: Pick<Unit, "cvr">[]): Record<string, number> {
+  const wanted = units ? new Set(units.map((u) => u.cvr)) : null;
+  return Object.fromEntries(chains().filter((c) => !wanted || wanted.has(c.cvr)).map((c) => [c.cvr, c.units]));
+}
+
 /** Display label for a chain: most common leading words of its unit names (the dump has no company name). */
 export function chainLabel(c: Pick<Chain, "names">): string {
   return c.names.map((n) => n.name).join(", ");

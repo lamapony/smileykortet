@@ -3,7 +3,7 @@ import { Page } from "@/components/Site";
 import { PostcodeSearch } from "@/components/PostcodeSearch";
 import { ChainPicker } from "@/components/ChainPicker";
 import { SourceLine } from "@/components/SourceLine";
-import { chainLabel, chains, manifest, postcodes } from "@/lib/data";
+import { chainLabel, chainSizes, chains, manifest, postcodes } from "@/lib/data";
 import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
 
@@ -27,7 +27,7 @@ export default function Home() {
               seneste kontrolresultat, dato og link til den officielle rapport.
             </p>
           </div>
-          <PostcodeSearch largest={largest} />
+          <PostcodeSearch largest={largest} chains={chainSizes()} />
           <SourceLine />
         </div>
 

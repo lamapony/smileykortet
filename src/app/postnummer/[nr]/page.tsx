@@ -7,7 +7,7 @@ import { Distribution } from "@/components/Distribution";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
-import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
+import { chainSizes, manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
@@ -98,7 +98,7 @@ export default async function PostcodePage({ params }: Params) {
             <h2 id="alle-titel" className="text-title font-bold">
               Alle enheder i {p.postcode}
             </h2>
-            <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} />
+            <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} chains={chainSizes(units)} />
             <SourceLine extra={`postnummer ${p.postcode}`} short />
           </section>
         </div>

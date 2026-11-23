@@ -57,3 +57,37 @@ test("method page carries the appeal note, findsmiley.dk link and the manifest",
   await expect(page.getByTestId("manifest")).toContainText("Fødevarestyrelsen");
   await expect(page.getByTestId("constants")).toContainText("Mindste antal enheder for en kæde");
 });
+
+test("a unit whose CVR is a chain links to the chain page from postcode, home and canteen lists; other units do not", async ({ page }) => {
+  type Shard = { fields: string[]; rows: (string | number | null)[][] };
+  const shard = readData<Shard>("units/2200.json");
+  const at = (k: string) => shard.fields.indexOf(k);
+  const byCvr = new Map(chains.map((c) => [c.cvr, c]));
+  const rows = shard.rows.map((r) => ({ id: String(r[at("id")]), name: String(r[at("name")]), cvr: r[at("cvr")] == null ? null : String(r[at("cvr")]) }));
+  const unique = (u: { name: string }) => rows.filter((x) => x.name === u.name).length === 1;
+  const inChain = rows.find((u) => u.cvr && byCvr.has(u.cvr) && unique(u))!;
+  const solo = rows.find((u) => (!u.cvr || !byCvr.has(u.cvr)) && unique(u))!;
+  const c = byCvr.get(inChain.cvr!)!;
+  const linkText = `Samme CVR: ${c.units.toLocaleString("da-DK")} enheder`;
+
+  await page.goto("/postnummer/2200");
+  const filter = page.getByLabel("Filtrer på navn eller adresse");
+  await expect(filter).toBeEnabled();
+  await filter.fill(inChain.name);
+  const link = page.locator(`[data-unit-id="${inChain.id}"]`).getByTestId("chain-link");
+  await expect(link).toHaveAttribute("href", `/kaede/${c.cvr}`);
+  await expect(link).toContainText(linkText);
+  await filter.fill(solo.name);
+  await expect(page.locator(`[data-unit-id="${solo.id}"]`)).toBeVisible();
+  await expect(page.locator(`[data-unit-id="${solo.id}"]`).getByTestId("chain-link")).toHaveCount(0);
+
+  await page.goto("/#postnummer=2200");
+  await page.getByLabel("Filtrer på navn eller adresse").fill(inChain.name);
+  await expect(page.locator(`[data-unit-id="${inChain.id}"]`).getByTestId("chain-link")).toHaveAttribute("href", `/kaede/${c.cvr}`);
+  await page.locator(`[data-unit-id="${inChain.id}"]`).getByTestId("chain-link").click();
+  await expect(page).toHaveURL(new RegExp(`/kaede/${c.cvr}/?$`));
+  await expect(page.locator('header [data-figure="units"]')).toHaveText(c.units.toLocaleString("da-DK"));
+  // The chain page itself does not repeat a link to the page the reader is on.
+  await expect(page.getByTestId("unit").first()).toBeVisible();
+  await expect(page.getByTestId("chain-link")).toHaveCount(0);
+});
