@@ -31,16 +31,28 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
       });
   };
 
-  // Restore a postcode from the hash (#postnummer=2200) on load.
-  useEffect(() => {
+  // Restore a postcode from the hash (#postnummer=2200) on load, and again from "Prøv igen" if the index failed, so a
+  // shared link never ends in a dead end. A postcode without units goes into the field, which shows the not-found note.
+  // Returns false when the hash holds no postcode (the index then stays lazy: it loads on focus or submit).
+  const restoreFromHash = () => {
     const m = /postnummer=(\d{4})/.exec(window.location.hash);
-    if (!m) return;
+    if (!m) return false;
     loadIndex().then((d) => {
-      const hit = d?.find((p) => p[0] === m[1]);
+      if (!d) return;
+      const hit = d.find((p) => p[0] === m[1]);
       if (hit) choose(hit);
+      else setQ(m[1]);
     });
+    return true;
+  };
+  useEffect(() => {
+    restoreFromHash();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+  // Retry: reopen the linked postcode unless the reader has already typed something else.
+  const retryIndex = () => {
+    if (q.trim() || !restoreFromHash()) void loadIndex();
+  };
 
   const suggestions = useMemo(() => {
     const s = q.trim();
@@ -96,7 +108,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         </div>
       </form>
 
-      {indexError && <LoadError kind={indexError} what="Postnumrene" />}
+      {indexError && <LoadError kind={indexError} what="Postnumrene" onRetry={retryIndex} />}
       {notFound && !chosen && (
         <p className="text-body" data-testid="pc-notfound">
           Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.

@@ -48,3 +48,23 @@ test("shows an error with retry when the postcode file cannot load", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });
+
+test("a shared postcode link survives a failed postcode index: Prøv igen retries and opens the postcode", async ({ page }) => {
+  let fail = true;
+  await page.route(/\/data\/\d{14}\/postcodes\.json$/, (r) => (fail ? r.fulfill({ status: 500, body: "" }) : r.continue()));
+  await page.goto("/#postnummer=2200");
+  const alert = page.getByRole("alert").filter({ hasText: "Postnumrene" });
+  await expect(alert).toContainText("Postnumrene kunne ikke hentes");
+  fail = false;
+  await alert.getByRole("button", { name: "Prøv igen" }).click();
+  await expect(alert).toHaveCount(0);
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "2200 København N" })).toBeVisible();
+  await expect(page.getByTestId("unit").first()).toBeVisible();
+  await expect(page).toHaveURL(/#postnummer=2200$/);
+});
+
+test("a shared link to a postcode without units says so instead of showing nothing", async ({ page }) => {
+  await page.goto("/#postnummer=0999");
+  await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999");
+  await expect(page.getByLabel("Postnummer eller by")).toHaveValue("0999");
+});
