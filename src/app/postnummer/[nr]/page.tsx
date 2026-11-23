@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { Distribution } from "@/components/Distribution";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
@@ -24,12 +24,11 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = postcode(nr);
   if (!p) return {};
   const title = `Smiley og fødevarekontrol i ${p.postcode} ${p.city}`;
-  return {
+  return pageMeta({
     title,
     description: `Seneste kontrolresultat for ${num(p.units)} fødevarevirksomheder i ${p.postcode} ${p.city}: fordeling, seneste anmærkninger og link til hver officielle kontrolrapport.`,
-    alternates: { canonical: `/postnummer/${p.postcode}` },
-    openGraph: openGraph(title, `/postnummer/${p.postcode}`),
-  };
+    path: `/postnummer/${p.postcode}`,
+  });
 }
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);

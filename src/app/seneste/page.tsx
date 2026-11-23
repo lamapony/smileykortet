@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { RecentFeed } from "@/components/RecentFeed";
 import { recent } from "@/lib/data";
 import { longDate, num } from "@/lib/format";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Seneste anmærkninger fra fødevarekontrollen",
   description: "Kontroller fra de seneste 30 dage, hvor Fødevarestyrelsen gav en anmærkning, efter dato og postnummerområde.",
-  alternates: { canonical: "/seneste" },
-  openGraph: openGraph("Seneste anmærkninger fra fødevarekontrollen", "/seneste"),
-};
+  path: "/seneste",
+});
 
 export default function RecentPage() {
   const r = recent();

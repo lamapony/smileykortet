@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Page } from "@/components/Site";
 import { PostcodeSearch } from "@/components/PostcodeSearch";
@@ -6,6 +7,9 @@ import { SourceLine } from "@/components/SourceLine";
 import { chainLabel, chains, manifest, postcodes } from "@/lib/data";
 import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
+import { HOME_TITLE, pageMeta, SITE_DESCRIPTION } from "@/lib/seo";
+
+export const metadata: Metadata = pageMeta({ title: HOME_TITLE, description: SITE_DESCRIPTION, path: "/", absolute: true });
 
 export default function Home() {
   const m = manifest();

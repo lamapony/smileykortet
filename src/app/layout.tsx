@@ -1,25 +1,19 @@
 import type { Metadata, Viewport } from "next";
 import { Public_Sans } from "next/font/google";
 import { INDEXABLE, SITE_URL } from "@/lib/constants";
+import { defaultSocial, HOME_TITLE, SITE_DESCRIPTION, SITE_NAME } from "@/lib/seo";
 import "./globals.css";
 
 // Self-hosted at build time by next/font (no request to Google at runtime). "optional": no layout shift on slow phones.
 const brand = Public_Sans({ subsets: ["latin"], weight: ["400", "700"], display: "optional", variable: "--font-brand" });
 
-const description =
-  "Se Fødevarestyrelsens kontrolresultater for alle fødevarevirksomheder i et postnummer, for kæder og for kantiner. Med dato og link til den officielle kontrolrapport.";
-
+// Site-wide defaults only. Every page sets its own canonical, Open Graph and Twitter card with pageMeta() (src/lib/seo.ts).
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: "Smileykortet: kontrolresultater pr. postnummer, kæde og kantine", template: "%s | Smileykortet" },
-  description,
-  alternates: { canonical: "/" },
+  title: { default: HOME_TITLE, template: `%s | ${SITE_NAME}` },
+  description: SITE_DESCRIPTION,
   robots: INDEXABLE ? { index: true, follow: true } : { index: false, follow: false },
-  openGraph: {
-    type: "website", locale: "da_DK", siteName: "Smileykortet", title: "Smileykortet", description, url: "/",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Smileykortet: kontrolresultater pr. postnummer, kæde og kantine" }],
-  },
-  twitter: { card: "summary_large_image", title: "Smileykortet", description, images: ["/og.png"] },
+  ...defaultSocial,
 };
 
 export const viewport: Viewport = {
