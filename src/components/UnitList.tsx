@@ -6,6 +6,7 @@ import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data
 import { filterUnits } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitRow } from "./UnitRow";
+import { PostcodeLink } from "./PostcodeLink";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Props = {
@@ -104,7 +105,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         {visible.map((u, i) => {
           const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
           return (
-            <Fragment key={u.id} header={header ? `${u.postcode} ${u.city}` : null} count={groupCounts.get(u.postcode)}>
+            <Fragment key={u.id} header={header ? u : null} count={groupCounts.get(u.postcode)}>
               <UnitRow unit={u} showPostcode={showPostcode && !groupByPostcode} />
             </Fragment>
           );
@@ -119,12 +120,15 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   );
 }
 
-function Fragment({ header, count, children }: { header: string | null; count?: number; children: React.ReactNode }) {
+/** Group header: the postcode links to its page (all units there, distribution, recent remarks). */
+function Fragment({ header, count, children }: { header: Unit | null; count?: number; children: React.ReactNode }) {
   return (
     <>
       {header && (
         <li className="grp">
-          <h3>{header}</h3>
+          <h3>
+            <PostcodeLink postcode={header.postcode} city={header.city} className="tap" />
+          </h3>
           {count ? <span className="font-normal">{count === 1 ? "1 enhed" : `${num(count)} enheder`}</span> : null}
         </li>
       )}
