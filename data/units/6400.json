@@ -59,7 +59,7 @@
 ["6400","78915","KRIMINALFORSORGEN, Arresthuset","Kongevej 43","Sønderborg","53383211","DD.56.10.99",0,1,"2025-01-08",2,"2024-11-14",1,"2024-04-02",1,"2023-12-04","https://findsmiley.dk/78915"],
 ["6400","78947","Hestehavegård Frugtplantage v/Henrik Petersen","Hestehave 19","Sønderborg","16346640","DD.47.20.99",0,1,"2026-08-12",1,"2025-10-17",1,"2024-11-28",2,"2024-10-03","https://findsmiley.dk/78947"],
 ["6400","78998","Brugsen","Hørtoftvej 1","Sønderborg","20031611","DD.47.10.99",0,1,"2025-01-23",1,"2023-07-19",1,"2021-02-08",1,"2020-07-22","https://findsmiley.dk/78998"],
-["6400","79023","Swienty A/S","Hørtoftvej 16","Sønderborg","19534332","EE.46.30.88",0,1,"2025-09-01",1,"2024-06-10",1,"2023-12-04",1,"2020-11-26","https://findsmiley.dk/79023"],
+["6400","79023","Swienty A/S","Hørtoftvej 16","Sønderborg","19534332","EB.20.16.99",0,1,"2025-09-01",1,"2024-06-10",1,"2023-12-04",1,"2020-11-26","https://findsmiley.dk/79023"],
 ["6400","79082","Områdecenter Dybbøl Plejecenter Dybbøl - Boenhed 5","Gammel Aabenraavej 24","Sønderborg","29189773","DD.56.29.00",0,1,"2025-01-16",1,"2019-01-07",1,"2017-10-18",1,"2017-03-23","https://findsmiley.dk/79082"],
 ["6400","79094","Plejecenter Tandsbjerg, Boenhed 1 - 4","Tandsbjerg 10","Sønderborg","29189773","DD.56.29.00",0,1,"2025-11-12",2,"2025-09-19",1,"2024-01-08",1,"2023-08-18","https://findsmiley.dk/79094"],
 ["6400","79175","Vaffelboden v/Lejla Dedic","Perlegade 42","Sønderborg","32589677","DD.56.10.99",0,1,"2026-03-11",1,"2025-05-22",2,"2025-03-27",1,"2024-06-19","https://findsmiley.dk/79175"],
@@ -173,7 +173,7 @@
 ["6400","934985","Babysam Sønderborg","Stenager 17","Sønderborg","31370450","DD.47.10.99",0,1,"2020-06-17",null,null,null,null,null,null,"https://findsmiley.dk/934985"],
 ["6400","935936","Visselulles Vinbar ApS","Sønder Havnegade 14 st","Sønderborg","40966692","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/935936"],
 ["6400","936487","Elgiganten Sønderborg","Grundtvigs Plads 14 st","Sønderborg","17237977","DD.47.10.99",0,1,"2022-05-10",null,null,null,null,null,null,"https://findsmiley.dk/936487"],
-["6400","940075","Bistro Grand Mere","Sønder Havnegade 20 st.","Sønderborg","40944990","DD.56.10.99",0,1,"2026-03-30",2,"2026-02-11",1,"2024-11-25",1,"2021-10-22","https://findsmiley.dk/940075"],
+["6400","940075","Bistro Grand Mere","Sønder Havnegade 20-22 st.","Sønderborg","40944990","DD.56.10.99",0,1,"2026-03-30",2,"2026-02-11",1,"2024-11-25",1,"2021-10-22","https://findsmiley.dk/940075"],
 ["6400","940768","Kina Grill og Cafeteria","Jernbanegade 33","Sønderborg","40187243","DD.56.10.99",0,1,"2026-02-13",1,"2025-05-27",1,"2024-01-25",1,"2022-06-14","https://findsmiley.dk/940768"],
 ["6400","944123","BLÆKSPRUTTERNE","Perlegade 69","Sønderborg","20237333","DD.56.10.99",0,1,"2020-06-17",null,null,null,null,null,null,"https://findsmiley.dk/944123"],
 ["6400","944657","DANSK GIGTHOSPITAL","Engelshøjgade 9A","Sønderborg","42061611","DD.56.10.99",0,1,"2023-08-14",1,"2022-01-12",1,"2020-07-22",null,null,"https://findsmiley.dk/944657"],
@@ -322,5 +322,6 @@
 ["6400","1599998","Pizza Verona 1","Perlegade 68","Sønderborg","25654234","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599998"],
 ["6400","1602221","Stenbideren ApS","Amtsvejen 15 st","Sønderborg","43109545","DE.56.20.00",0,1,"2026-11-02",1,"2026-08-12",1,"2026-01-21",1,"2025-10-29","https://findsmiley.dk/1602221"],
 ["6400","1602224","Hestehave Madhus","Hestehave 29","Sønderborg","34808333","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602224"],
-["6400","1605237","AGRAMKOW FLUID SYSTEMS A/S","Elholm 8","Sønderborg","12245599","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605237"]
+["6400","1605237","AGRAMKOW FLUID SYSTEMS A/S","Elholm 8","Sønderborg","12245599","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605237"],
+["6400","1797676","Restaurant Syttende","Nørre Havnegade 21","Sønderborg",null,"00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797676"]
 ]}

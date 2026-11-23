@@ -32,7 +32,7 @@
 ["3200","97521","Solstien, 1. sal","Parkvænget 20A","Helsinge","29188440","DD.56.29.00",0,1,"2023-02-13",1,"2022-01-31",1,"2020-09-07",1,"2019-02-01","https://findsmiley.dk/97521"],
 ["3200","97522","Søstien, St.","Parkvænget 20A","Helsinge","29188440","DD.56.29.00",0,1,"2024-11-18",1,"2022-06-21",1,"2021-05-03",1,"2020-02-28","https://findsmiley.dk/97522"],
 ["3200","108069","Mødestedet","Kirkegade 14","Helsinge","29188440","DD.56.10.99",0,1,"2026-05-04",1,"2023-04-21",1,"2022-02-22",1,"2018-01-08","https://findsmiley.dk/108069"],
-["3200","109257","Heldgård Økologisk gårdbutik","Kæderupvej 8","Helsinge","15255447","DD.47.10.99",0,1,"2023-08-18",1,"2022-04-07",1,"2021-11-05",1,"2021-04-23","https://findsmiley.dk/109257"],
+["3200","109257","Heldgård Økologisk gårdbutik","Kæderupvej 8","Helsinge","15255447","DD.47.10.99",0,1,"2026-11-20",1,"2023-08-18",1,"2022-04-07",1,"2021-11-05","https://findsmiley.dk/109257"],
 ["3200","130313","Ørbyvingaard Vineri / Butik / Cafe´","Maglebjergvej 16","Helsinge","50123758","DD.47.20.99",0,1,"2025-11-25",1,"2024-11-27",1,"2024-05-31",1,"2024-01-05","https://findsmiley.dk/130313"],
 ["3200","130657","Centralkøkken Helsingegården PlejeGribskov","Parkvænget 20A","Helsinge","29188440","DE.56.20.00",0,1,"2026-07-31",1,"2026-04-15",1,"2026-01-19",1,"2025-10-16","https://findsmiley.dk/130657"],
 ["3200","503836","Netto 7852","Ellemosevej 2","Helsinge","35954716","DD.47.10.99",0,1,"2024-09-26",1,"2023-05-08",1,"2021-11-05",1,"2017-09-15","https://findsmiley.dk/503836"],
@@ -129,11 +129,10 @@
 ["3200","1580941","REMA 1000","Rådhusvej 10","Helsinge","33878524","DD.47.10.99",0,1,"2026-06-29",null,null,null,null,null,null,"https://findsmiley.dk/1580941"],
 ["3200","1584027","Kronborg desserts","Østergade 8","Helsinge","40060502","DD.47.20.99",0,1,"2026-10-22",2,"2026-09-10",null,null,null,null,"https://findsmiley.dk/1584027"],
 ["3200","1584336","ProtienAutomaten","Stæremosevej 6","Helsinge","46393627","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584336"],
-["3200","1591156","grillen","Østergade 11","Helsinge","27137385","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1591156"],
 ["3200","1592858","Den Lilla Bod","Toftevangen 13","Helsinge",null,"00.00.02.T",0,1,"2026-10-22",2,"2026-08-27",null,null,null,null,"https://findsmiley.dk/1592858"],
-["3200","1599076","Ej hvor lækkert","Østergade 11 st","Helsinge","30855078","DD.47.10.99",0,2,"2026-11-02",null,null,null,null,null,null,"https://findsmiley.dk/1599076"],
-["3200","1599684","Første Stop","Østergade 39","Helsinge","46670922","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599684"],
+["3200","1599076","Ej hvor lækkert","Østergade 11 st","Helsinge","30855078","DD.47.10.99",0,1,"2026-11-20",2,"2026-11-02",null,null,null,null,"https://findsmiley.dk/1599076"],
+["3200","1599684","Første Stop","Østergade 39","Helsinge","46670922","00.00.02.T",0,2,"2026-10-27",null,null,null,null,null,null,"https://findsmiley.dk/1599684"],
 ["3200","1599798","FritidogBolig.dk","Fasanvej 1A","Helsinge","35656405","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599798"],
 ["3200","1599925","KT.skythai","Vestergade 7L","Helsinge","46525191","DD.56.10.99",0,1,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1599925"],
-["3200","1603501","Lækkeriet","Østergade 11","Helsinge","46480945","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603501"]
+["3200","1603501","Lækkeriet","Østergade 11","Helsinge","46480945","DD.56.10.99",0,1,"2026-11-20",null,null,null,null,null,null,"https://findsmiley.dk/1603501"]
 ]}

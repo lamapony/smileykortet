@@ -23,7 +23,7 @@
 ["3460","95307","Plejecentret Sjælsø Sjælsøvang 1","Soldraget 37","Birkerød","29188378","DD.56.29.00",0,1,"2025-02-06",1,"2023-11-23",1,"2022-08-22",1,"2021-08-02","https://findsmiley.dk/95307"],
 ["3460","95313","Plejecentret Sjælsø Sjælsøvang 2","Soldraget 37","Birkerød","29188378","DD.56.29.00",0,1,"2025-02-06",1,"2023-02-07",1,"2022-08-22",1,"2022-06-02","https://findsmiley.dk/95313"],
 ["3460","95335","Plejecentret Sjælsø Gruppe 1","Soldraget 37","Birkerød","29188378","DD.56.29.00",0,1,"2026-01-22",1,"2024-07-01",1,"2024-04-03",2,"2024-02-29","https://findsmiley.dk/95335"],
-["3460","95394","KFUMs Soldaterhjem","Hesselgårdsvej 29","Birkerød","55585512","DD.56.10.99",0,2,"2026-09-15",1,"2024-11-11",1,"2023-02-03",1,"2021-06-30","https://findsmiley.dk/95394"],
+["3460","95394","KFUMs Soldaterhjem","Hesselgårdsvej 29","Birkerød","55585512","DD.56.10.99",0,1,"2026-11-19",2,"2026-09-15",1,"2024-11-11",1,"2023-02-03","https://findsmiley.dk/95394"],
 ["3460","95413","Plejecentret Sjælsø Hus C","Soldraget 33C","Birkerød","29188378","DD.56.29.00",0,1,"2026-01-22",1,"2024-10-07",1,"2024-04-03",1,"2023-12-04","https://findsmiley.dk/95413"],
 ["3460","95698","Lions Park Kiosk","Bregnerødvej 83","Birkerød","18141175","DD.47.10.99",0,1,"2024-01-15",1,"2023-12-11",1,"2022-03-30",1,"2021-04-22","https://findsmiley.dk/95698"],
 ["3460","96374","Plejecentret Sjælsø Hus 41","Soldraget 41","Birkerød","29188378","DD.56.29.00",0,1,"2026-02-26",2,"2026-01-22",1,"2023-03-14",1,"2023-02-07","https://findsmiley.dk/96374"],
@@ -135,7 +135,7 @@
 ["3460","1257777","Hartwells Hygge","Biskop Svanes Vej 30","Birkerød","42337390","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1257777"],
 ["3460","1269706","BECKERVINE","Bregnerødvej 132B","Birkerød","26321905","DD.47.20.99",0,1,"2025-09-16",1,"2022-12-19",null,null,null,null,"https://findsmiley.dk/1269706"],
 ["3460","1271210","LittleUnBox","Blokken 67","Birkerød","41307234","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1271210"],
-["3460","1276511","Birkerød Bryghus ApS","Pilehøj Vænge 10","Birkerød","43662198","EB.11.00.00",0,1,"2026-05-18",1,"2025-11-07",1,"2025-06-30",1,"2025-05-06","https://findsmiley.dk/1276511"],
+["3460","1276511","Birkerød Bryghus ApS","Pilehøj Vænge 10","Birkerød","43662198","EB.11.00.00",0,1,"2026-11-19",1,"2026-05-18",1,"2025-11-07",1,"2025-06-30","https://findsmiley.dk/1276511"],
 ["3460","1286246","Birkerød Pakkeshop","Kajerødvej 77","Birkerød","43322079","DD.47.10.99",0,1,"2025-05-14",1,"2025-03-10",1,"2024-04-22",1,"2024-03-06","https://findsmiley.dk/1286246"],
 ["3460","1341736","The Union - Birkerød v/ISS Facility Services A/S","Banevænget 13","Birkerød","14406042","DD.56.10.99",0,1,"2025-10-29",1,"2024-01-23",1,"2023-06-08",null,null,"https://findsmiley.dk/1341736"],
 ["3460","1346548","Loop kantiner","Bregnerødvej 124","Birkerød","37978981","DE.56.20.00",1,1,"2026-10-23",1,"2026-07-15",1,"2026-06-15",2,"2026-04-14","https://findsmiley.dk/1346548"],
@@ -169,7 +169,7 @@
 ["3460","1511660","Kebab House","Vasevej 103","Birkerød","46060849","DD.56.10.99",0,1,"2026-05-21",1,"2025-12-19",null,null,null,null,"https://findsmiley.dk/1511660"],
 ["3460","1511933","3111 HL Invest v. Jespers Torvekøkken ApS","Bregnerødvej 133","Birkerød","24997189","DD.56.10.99",0,1,"2026-01-30",null,null,null,null,null,null,"https://findsmiley.dk/1511933"],
 ["3460","1512213","KLUBKAFFE ApS","Blokken 74","Birkerød","29820651","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1512213"],
-["3460","1514828","Robaro Slagter","Hovedgaden 10B","Birkerød","46037308","DD.47.22.00",0,1,"2026-04-16",2,"2026-02-18",null,null,null,null,"https://findsmiley.dk/1514828"],
+["3460","1514828","Robaro Slagter","Hovedgaden 10B","Birkerød","46037308","DD.47.22.00",0,1,"2026-04-16",2,"2026-02-18",2,"2026-01-19",null,null,"https://findsmiley.dk/1514828"],
 ["3460","1516497","Plejecenter Sjælsø Hus 55","Soldraget 55","Birkerød","29188378","DD.56.29.00",0,1,"2026-02-26",null,null,null,null,null,null,"https://findsmiley.dk/1516497"],
 ["3460","1516522","BSJ INDISK KØKKEN","Hovedgaden 31C","Birkerød","30409701","DD.56.10.99",0,1,"2026-03-25",2,"2026-03-06",null,null,null,null,"https://findsmiley.dk/1516522"],
 ["3460","1520107","La Tre Birkerød","Hovedgaden 41A st","Birkerød","40899987","DD.56.10.99",0,1,"2026-04-09",null,null,null,null,null,null,"https://findsmiley.dk/1520107"],
@@ -182,5 +182,6 @@
 ["3460","1581038","MyGreece ApS","Bregnerødvej 132A","Birkerød","42569003","EE.46.30.88",0,1,"2026-08-10",null,null,null,null,null,null,"https://findsmiley.dk/1581038"],
 ["3460","1581169","Echo Sushi","Hovedgaden 27 st","Birkerød","46242440","00.00.02.T",0,1,"2026-06-19",null,null,null,null,null,null,"https://findsmiley.dk/1581169"],
 ["3460","1588471","Vaso Verde","Vasevej 89D","Birkerød","43035347","00.00.02.T",0,1,"2026-09-07",null,null,null,null,null,null,"https://findsmiley.dk/1588471"],
-["3460","1593151","Pureday Beauty Aps","Rørsangervej 10","Birkerød","37746819","EE.46.30.88",0,1,"2026-10-05",null,null,null,null,null,null,"https://findsmiley.dk/1593151"]
+["3460","1593151","Pureday Beauty Aps","Rørsangervej 10","Birkerød","37746819","EE.46.30.88",0,1,"2026-10-05",null,null,null,null,null,null,"https://findsmiley.dk/1593151"],
+["3460","1797482","From Scratch","Hovedgaden 47","Birkerød","45842207","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797482"]
 ]}

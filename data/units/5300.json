@@ -4,7 +4,7 @@
 ["5300","79743","SuperBrugsen Fisk","Hans Schacksvej 2","Kerteminde","61417818","DD.47.23.00",0,1,"2026-06-11",1,"2024-09-05",1,"2020-10-07",1,"2019-09-26","https://findsmiley.dk/79743"],
 ["5300","79908","Kverneland Kerteminde A/S","Tårupstrandvej 25","Kerteminde","35152113","DD.56.10.99",0,1,"2026-10-20",1,"2024-11-13",1,"2024-08-19",3,"2024-08-14","https://findsmiley.dk/79908"],
 ["5300","79930","Kerteminde Minigolf","Marinavejen 16","Kerteminde","16687790","DD.56.10.99",0,1,"2023-06-20",1,"2022-07-13",1,"2019-05-29",1,"2018-06-01","https://findsmiley.dk/79930"],
-["5300","79950","J CHR JUHL A/S","Dosseringen 35","Kerteminde","10703131","EB.10.20.20",0,1,"2026-07-09",1,"2025-12-11",1,"2025-08-07",1,"2024-09-18","https://findsmiley.dk/79950"],
+["5300","79950","J CHR JUHL A/S","Dosseringen 35","Kerteminde","10703131","EB.10.20.20",0,2,"2026-11-20",1,"2026-07-09",1,"2025-12-11",1,"2025-08-07","https://findsmiley.dk/79950"],
 ["5300","79995","SuperBrugsen Bager","Hans Schacksvej 2","Kerteminde","61417818","DD.10.71.20",0,1,"2025-11-03",1,"2024-11-08",1,"2023-03-07",1,"2021-03-18","https://findsmiley.dk/79995"],
 ["5300","80069","Trollegårdens Pottekone V/Susanne Jensen","Trollegade 2","Kerteminde","77927514","DD.23.00.99",0,1,"2021-05-19",1,"2016-10-21",null,null,null,null,"https://findsmiley.dk/80069"],
 ["5300","80149","FJORDLY","Borgmester Hansensvej 7","Kerteminde","29189706","DD.56.29.00",0,1,"2022-08-24",1,"2019-06-19",1,"2018-06-21",1,"2017-11-01","https://findsmiley.dk/80149"],
@@ -93,5 +93,5 @@
 ["5300","1578856","Zilans pizza ApS","Langegade 19","Kerteminde","46446925","DD.56.10.99",0,1,"2026-05-12",null,null,null,null,null,null,"https://findsmiley.dk/1578856"],
 ["5300","1580264","Anchor Café ved Fjord&Bælt","Margrethes Plads 1","Kerteminde","42630527","DD.56.10.99",0,1,"2026-07-13",null,null,null,null,null,null,"https://findsmiley.dk/1580264"],
 ["5300","1588628","Østerberg Ice Cream","Grønlandsgade13","Kerteminde","32353789","DD.47.20.99",0,1,"2026-08-05",null,null,null,null,null,null,"https://findsmiley.dk/1588628"],
-["5300","1600276","DenRøde ApS","Vestergade 8","Kerteminde","46092236","00.00.02.S",0,2,"2026-10-14",1,"2026-09-24",null,null,null,null,"https://findsmiley.dk/1600276"]
+["5300","1600276","DenRøde ApS","Vestergade 8","Kerteminde","46092236","DD.56.30.99",0,1,"2026-11-19",2,"2026-10-14",1,"2026-09-24",null,null,"https://findsmiley.dk/1600276"]
 ]}

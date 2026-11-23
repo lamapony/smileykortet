@@ -35,7 +35,7 @@
 ["1360","1202790","Rajissimo 7","Frederiksborggade 3","København K","29873909","DD.56.10.99",0,1,"2025-03-10",1,"2023-11-27",1,"2022-03-24",null,null,"https://findsmiley.dk/1202790"],
 ["1360","1218512","The Burger Concept Nørreport","Frederiksborggade 7","København K","39348535","DD.56.10.99",0,1,"2026-02-09",2,"2026-01-15",1,"2024-04-03",1,"2024-01-15","https://findsmiley.dk/1218512"],
 ["1360","1250161","Smag Aps Torvehal 2, Stade C5","Frederiksborggade 21","København K","32450946","DD.56.10.99",0,1,"2025-05-26",2,"2025-05-05",1,"2023-05-08",1,"2022-09-08","https://findsmiley.dk/1250161"],
-["1360","1251567","Level six Restaurant","Frederiksborggade 18","København K","12596774","DD.56.10.99",0,1,"2024-08-22",1,"2023-09-28",1,"2023-08-11",1,"2023-06-14","https://findsmiley.dk/1251567"],
+["1360","1251567","Level six Restaurant","Frederiksborggade 18","København K","12596774","DD.56.10.99",0,1,"2026-11-18",1,"2024-08-22",1,"2023-09-28",1,"2023-08-11","https://findsmiley.dk/1251567"],
 ["1360","1251571","Level six Bar","Frederiksborggade 18","København K","12596774","DD.56.30.99",0,1,"2026-06-25",1,"2025-05-12",1,"2025-01-07",1,"2024-09-16","https://findsmiley.dk/1251571"],
 ["1360","1295620","Normal A/S - København, Nørreport St","Frederiksborggade 15","København K","34883793","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1295620"],
 ["1360","1388655","Søernes Kiosk","Frederiksborggade 44 st","København K","43101323","DD.47.10.99",0,1,"2025-10-03",1,"2025-08-05",4,"2025-06-24",1,"2025-03-11","https://findsmiley.dk/1388655"],
@@ -61,5 +61,7 @@
 ["1360","1585245","KIKO izakaya ApS","Frederiksborggade 21","København K","46428544","DD.56.10.99",0,1,"2026-07-06",null,null,null,null,null,null,"https://findsmiley.dk/1585245"],
 ["1360","1586760","Roots Kitchen","Frederiksborggade 41 st","København K","46557603","DD.56.10.99",0,1,"2026-08-05",null,null,null,null,null,null,"https://findsmiley.dk/1586760"],
 ["1360","1587932","Philly & Burgers Nørreport ApS","Frederiksborggade 35","København K","46522788","DD.56.10.99",0,1,"2026-09-28",2,"2026-08-05",null,null,null,null,"https://findsmiley.dk/1587932"],
-["1360","1603109","SASAA Roots and maked","Frederiksborggade 21","København K","38117491","DD.56.10.99",0,2,"2026-11-12",null,null,null,null,null,null,"https://findsmiley.dk/1603109"]
+["1360","1603109","SASAA Roots and maked","Frederiksborggade 21","København K","38117491","DD.56.10.99",0,2,"2026-11-12",null,null,null,null,null,null,"https://findsmiley.dk/1603109"],
+["1360","1605262","Kimia Naturis","Frederiksborggade 21 1","København K","46370082","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605262"],
+["1360","1797617","l'Acquafarina ApS","Frederiksborggade 3","København K","46924134","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797617"]
 ]}

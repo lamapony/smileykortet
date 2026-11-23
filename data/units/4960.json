@@ -1,7 +1,7 @@
 {"shard":"4960","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4960"],"rows":[
 ["4960","84292","OTTO CHOKOLADE V/PERNILLE OTTO","Alsøvej 3","Holeby","15936991","DD.47.20.99",0,1,"2025-03-21",1,"2023-10-19",1,"2018-11-26",1,"2016-10-27","https://findsmiley.dk/84292"],
 ["4960","84667","United Beet Seeds Denmark ApS","Højbygårdvej 31","Holeby","12618735","DD.56.29.00",0,1,"2024-08-12",1,"2024-04-25",2,"2024-02-26",1,"2020-02-20","https://findsmiley.dk/84667"],
-["4960","86679","Slagter Engdahl Slagteri","Industriparken 10","Holeby","28717121","EB.10.10.99",0,1,"2026-08-31",1,"2026-07-31",1,"2026-06-30",1,"2026-05-31","https://findsmiley.dk/86679"],
+["4960","86679","Slagter Engdahl Slagteri","Industriparken 10","Holeby","28717121","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-07-31",1,"2026-06-30","https://findsmiley.dk/86679"],
 ["4960","86765","Cocotten APS","H. Christoffersensvej 4","Holeby","31481864","DD.56.10.99",0,1,"2025-11-13",1,"2021-09-07",1,"2019-07-17",1,"2018-11-28","https://findsmiley.dk/86765"],
 ["4960","88058","Slagter Engdahl, detail v/Jesper Engdahl","Industriparken 10","Holeby","28717121","DD.47.22.00",0,1,"2026-04-17",1,"2022-02-25",1,"2019-10-24",1,"2018-09-27","https://findsmiley.dk/88058"],
 ["4960","89361","Bøgevængets Modtagekøkken","Bøgevænget 1","Holeby","29188572","DD.56.29.00",0,1,"2025-09-15",1,"2024-06-28",1,"2023-02-20",1,"2019-07-17","https://findsmiley.dk/89361"],
@@ -16,7 +16,7 @@
 ["4960","912882","United Beet Seeds Denmark ApS","Højbygårdvej 31","Holeby","12618735","EE.46.30.88",0,1,"2026-03-11",1,"2025-08-25",1,"2025-02-24",2,"2024-12-04","https://findsmiley.dk/912882"],
 ["4960","1251339","CIC Operations Rødbyhavn ApS Aiden","Fabriksvej 12","Holeby","43100696","DD.56.10.99",0,1,"2025-11-05",2,"2025-09-15",1,"2022-10-04",null,null,"https://findsmiley.dk/1251339"],
 ["4960","1353086","Coma Holeby i/s","Vestervej 3C","Holeby","30622901","DD.56.10.99",0,1,"2026-04-17",1,"2025-03-03",2,"2025-01-21",1,"2023-08-23","https://findsmiley.dk/1353086"],
-["4960","1456761","Slagtehuset Krämer ApS Slagteri","Industriparken 4","Holeby","45116387","EB.10.10.99",0,1,"2026-08-31",1,"2026-07-31",1,"2026-06-30",1,"2026-05-31","https://findsmiley.dk/1456761"],
+["4960","1456761","Slagtehuset Krämer ApS Slagteri","Industriparken 4","Holeby","45116387","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-07-31",1,"2026-06-30","https://findsmiley.dk/1456761"],
 ["4960","1515089","ANTIQUE BORELLA V/HANNE STENTEBJERG-OLESEN","Gl. Holebyvej 8-12","Holeby","17818031","EE.46.30.88",0,1,"2026-03-16",null,null,null,null,null,null,"https://findsmiley.dk/1515089"],
 ["4960","1601242","Danish Quinoa Group F.M.B.A.","Fabriksvej 30","Holeby","39989263","00.00.03.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601242"],
 ["4960","1605646","Stoel Keramik","Sortevej 2","Holeby","45830624","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605646"]

@@ -140,7 +140,7 @@
 ["9220","1456726","DANX A/S","Assensvej 3","Aalborg Øst","20406844","EE.46.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1456726"],
 ["9220","1456891","Hjort Beer Lager","Langerak 17 1","Aalborg Øst","38842803","EE.46.30.88",0,1,"2026-03-20",1,"2025-09-26",1,"2024-12-04",2,"2024-10-11","https://findsmiley.dk/1456891"],
 ["9220","1457824","JBC Spedition ApS","Rørdalsvej 203","Aalborg Øst","44974517","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1457824"],
-["9220","1460400","FOAMY WHITES","Kertemindevej 1 1","Aalborg Øst","42905720","EE.46.30.88",0,1,"2026-07-13",1,"2025-01-09",null,null,null,null,"https://findsmiley.dk/1460400"],
+["9220","1460400","FOAMY WHITES","Kertemindevej 1 1","Aalborg Øst","42905720","EE.46.30.88",0,1,"2026-11-19",1,"2026-07-13",1,"2025-01-09",null,null,"https://findsmiley.dk/1460400"],
 ["9220","1472476","Nordværk I/S","Troensevej 2","Aalborg Øst","46076753","DD.56.10.99",0,1,"2025-04-08",1,"2025-03-10",null,null,null,null,"https://findsmiley.dk/1472476"],
 ["9220","1481991","Boulders Ålborg","Skjernvej 4A st","Aalborg Øst","32777651","DD.56.10.99",0,1,"2025-11-12",null,null,null,null,null,null,"https://findsmiley.dk/1481991"],
 ["9220","1482242","Butik Caféen","Saltumvej 5","Aalborg Øst","29189420","DD.56.10.99",0,1,"2026-09-29",1,"2025-09-10",1,"2025-04-30",null,null,"https://findsmiley.dk/1482242"],
@@ -165,5 +165,6 @@
 ["9220","1600549","Tornhøj Kiosk","Tornhøjvej 4D","Aalborg Øst","46594878","DD.47.10.99",0,1,"2026-10-07",null,null,null,null,null,null,"https://findsmiley.dk/1600549"],
 ["9220","1601639","BOXIT Aalborg Ø","Ølgodvej 2","Aalborg Øst","31051029","EE.46.30.88",0,1,"2026-10-27",2,"2026-10-05",null,null,null,null,"https://findsmiley.dk/1601639"],
 ["9220","1603375","IC Skagen v/Dennis M Christensen","Niels Jernes Vej 10","Aalborg Øst","38391631","00.00.03.C",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603375"],
-["9220","1605215","Atelier Sugar Art","Fyrkildevej 92","Aalborg Øst",null,"00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605215"]
+["9220","1605215","Atelier Sugar Art","Fyrkildevej 92","Aalborg Øst",null,"00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605215"],
+["9220","1797710","Håb & Hygge","Næssundvej 126","Aalborg Øst","42561371","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797710"]
 ]}

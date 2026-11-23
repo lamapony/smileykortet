@@ -76,7 +76,6 @@
 ["9850","540539","M/S Bergensfjord Tax-Free","Dalsagervej 9","Hirtshals","33040695","DD.47.10.99",0,1,"2025-02-06",1,"2024-09-11",1,"2018-09-07",1,"2016-08-01","https://findsmiley.dk/540539"],
 ["9850","543899","Fun-park","Minkvej 10","Hirtshals","25011368","DD.56.10.99",0,1,"2025-09-19",1,"2024-06-04",1,"2022-06-29",1,"2019-07-18","https://findsmiley.dk/543899"],
 ["9850","548633","Hirtshals Museum","Sophus Thomsensgade 6","Hirtshals","45094316","DD.47.20.99",0,1,"2018-08-31",1,"2016-09-07",1,"2015-08-13",1,"2014-12-11","https://findsmiley.dk/548633"],
-["9850","560879","NIELSEN SEAFOOD ApS","Havnegade 18","Hirtshals","36558970","EE.46.17.00",0,1,"2019-05-02",1,"2018-11-13",1,"2017-08-10",1,"2016-05-19","https://findsmiley.dk/560879"],
 ["9850","564440","Vikingbanke - Demensafsnit","Vikingbanke 14","Hirtshals","29189382","DD.56.29.00",0,1,"2025-01-23",1,"2024-11-26",1,"2018-03-02",1,"2017-06-19","https://findsmiley.dk/564440"],
 ["9850","566792","Danish Salmon A/S","Niels Juelsvej 46","Hirtshals","32554393","EB.10.20.20",0,1,"2026-07-06",1,"2025-11-12",1,"2024-08-27",1,"2024-03-05","https://findsmiley.dk/566792"],
 ["9850","567154","Værestedet i Hirtshals","N C Jensensgade 2B","Hirtshals","29189382","DD.56.10.99",0,1,"2023-03-06",1,"2019-01-28",1,"2018-04-20",1,"2017-09-27","https://findsmiley.dk/567154"],
@@ -184,5 +183,6 @@
 ["9850","1584907","Restaurant By The Sea","Kystvejen 53","Hirtshals","41216972","DD.56.10.99",0,1,"2026-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1584907"],
 ["9850","1591130","Runddelens Grill","Nørregade 31","Hirtshals","15176830","DD.56.10.99",0,1,"2026-09-10",null,null,null,null,null,null,"https://findsmiley.dk/1591130"],
 ["9850","1599045","Vic's Cafeteria","Dalsagervej 1","Hirtshals","46467191","DD.56.10.99",0,1,"2026-09-07",null,null,null,null,null,null,"https://findsmiley.dk/1599045"],
-["9850","1602747","No 12 Hirtshals ApS","Hjørringgade 12","Hirtshals","46859677","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602747"]
+["9850","1602747","No 12 Hirtshals ApS","Hjørringgade 12","Hirtshals","46859677","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602747"],
+["9850","1797865","Hawfruen","Vestergade 25A","Hirtshals","44727633","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797865"]
 ]}
