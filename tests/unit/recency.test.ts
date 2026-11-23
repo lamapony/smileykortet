@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { copenhagenDate, minusDays, recentRemarks } from "@/lib/smiley-core.mjs";
+import { copenhagenDate, minusDays, recentChecks, recentRemarks } from "@/lib/smiley-core.mjs";
 import { loadFixture } from "./fixture";
 
 const unit = (id: string, result: 1 | 2 | 3 | 4 | null, date: string | null, postcode = "2200") => ({
@@ -31,6 +31,31 @@ describe("recentRemarks", () => {
     const recent = recentRemarks(units, today, 30);
     expect(recent.length).toBeGreaterThan(0);
     for (const u of recent) expect([2, 3, 4]).toContain(u.inspections[0].result);
+  });
+});
+
+describe("recentChecks", () => {
+  const today = "2026-11-18";
+  it("counts units whose latest result is in the window, and how many of them have a remark", () => {
+    const units = [
+      unit("today", 2, "2026-11-18"),
+      unit("clean", 1, "2026-11-10"),
+      unit("clean29", 1, "2026-10-20"),
+      unit("day30", 1, "2026-10-19"), // outside, same edge as recentRemarks
+      unit("future", 1, "2026-11-19"),
+      unit("noresult", null, "2026-11-10"), // no published result: not counted as checked
+      unit("nodate", 1, null),
+    ];
+    expect(recentChecks(units, today, 30)).toEqual({ checked: 3, remarks: 1 });
+  });
+  it("uses the same window and definition as recentRemarks, so remarks always equals that list's length", async () => {
+    const { units } = await loadFixture();
+    for (const days of [7, 30, 365, 3650]) {
+      expect(recentChecks(units, today, days).remarks).toBe(recentRemarks(units, today, days).length);
+    }
+  });
+  it("is zero for no units", () => {
+    expect(recentChecks([], today, 30)).toEqual({ checked: 0, remarks: 0 });
   });
 });
 
