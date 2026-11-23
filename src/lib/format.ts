@@ -1,3 +1,5 @@
+import { copenhagenDate } from "./smiley-core.mjs";
+
 const nf = new Intl.NumberFormat("da-DK");
 const pf = new Intl.NumberFormat("da-DK", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
@@ -32,4 +34,10 @@ export function dateTime(instant: string | Date): string {
       .map((p) => [p.type, p.value]),
   );
   return `${parts.day}.${parts.month}.${parts.year} kl. ${parts.hour}.${parts.minute}`;
+}
+
+/** Whole calendar days from `fetchDate` (YYYY-MM-DD, Copenhagen) to the Copenhagen date of `now`. */
+export function daysSince(fetchDate: string, now: Date): number {
+  const day = (iso: string) => Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10));
+  return Math.round((day(copenhagenDate(now)) - day(fetchDate)) / 86_400_000);
 }
