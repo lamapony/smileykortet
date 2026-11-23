@@ -20,7 +20,7 @@ test("a postcode in a split town links the town's other postcodes, nearest first
   await expect(page).toHaveURL(/#by$/);
 
   const town = page.getByTestId("town");
-  const nearest = town.getByRole("list", { name: "Nærmeste postnumre i København K" }).getByTestId("sibling");
+  const nearest = town.getByRole("list", { name: "Nærmeste postnumre i København K" }).getByRole("link");
   await expect(nearest).toHaveCount(6);
   const shown = await nearest.evaluateAll((els) => els.map((e) => e.getAttribute("href")));
   expect(shown).not.toContain(`/postnummer/${small.postcode}`);
@@ -31,7 +31,7 @@ test("a postcode in a split town links the town's other postcodes, nearest first
   const toggle = town.getByText(`Alle ${da(kbh.length - 1)} andre postnumre i København K`);
   const before = await toggle.boundingBox();
   await toggle.click();
-  await expect(full.getByTestId("sibling")).toHaveCount(kbh.length - 1);
+  await expect(full.getByRole("link")).toHaveCount(kbh.length - 1);
   expect((await toggle.boundingBox())?.y).toBe(before?.y);
   await expect(town.getByTestId("source")).toContainText("Data hentet");
 
@@ -47,8 +47,8 @@ test("a town with two postcodes lists the other one, no toggle; a one-postcode t
   test.skip(esbjerg.length !== 2, "data no longer has Esbjerg split in two");
   await page.goto(`/postnummer/${esbjerg[1].postcode}`);
   const town = page.getByTestId("town");
-  await expect(town.getByTestId("sibling")).toHaveCount(1);
-  await expect(town.getByTestId("sibling")).toHaveAttribute("href", `/postnummer/${esbjerg[0].postcode}`);
+  await expect(town.getByRole("list", { name: "Nærmeste postnumre i Esbjerg" }).getByRole("link")).toHaveCount(1);
+  await expect(town.getByRole("list", { name: "Nærmeste postnumre i Esbjerg" }).getByRole("link")).toHaveAttribute("href", `/postnummer/${esbjerg[0].postcode}`);
   await expect(town.locator("details")).toHaveCount(0);
 
   await page.goto("/postnummer/2200");
