@@ -4,6 +4,9 @@ import { tone, unitResultText, wordingVerified } from "@/lib/labels";
 import { date } from "@/lib/format";
 import { ResultGlyph } from "./ResultGlyph";
 
+/** Where the codes are explained, incl. why retail codes 2 and 3 have no wording here (metode, section "betyder"). */
+export const CODES_HELP = "/metode#betyder";
+
 /**
  * The current result as published: glyph + official wording + inspection date. `type` is the unit's Virksomhedstype;
  * retail codes 2 and 3 show the number only (see unitResultText) with a pointer to the report.
@@ -21,7 +24,12 @@ export function ResultBlock({ inspection, type }: { inspection: Inspection | und
         {code && !wordingVerified(code, type) ? (
           <>
             <br />
-            <span data-testid="wording-note">Ordlyden står i kontrolrapporten</span>
+            <span data-testid="wording-note">
+              Ordlyden står i kontrolrapporten.{" "}
+              <a href={CODES_HELP} data-testid="codes-link">
+                Hvad betyder kode {code}?
+              </a>
+            </span>
           </>
         ) : null}
         {d ? (
