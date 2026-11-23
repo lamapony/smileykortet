@@ -4,7 +4,12 @@ import path from "node:path";
 const DATA = path.resolve(__dirname, "../../data");
 export const readData = <T,>(f: string): T => JSON.parse(readFileSync(path.join(DATA, f), "utf8")) as T;
 
-export type RawUnit = { postcode: string; id: string; name: string; address: string; r1: number | null; d1: string | null; url: string; type: string };
+export type RawInspection = { r: number | null; d: string | null };
+export type RawUnit = {
+  postcode: string; id: string; name: string; address: string; r1: number | null; d1: string | null; url: string; type: string;
+  /** Inspections 2-4 as committed, empty slots (no result and no date) dropped. */
+  earlier: RawInspection[];
+};
 
 /** Committed records straight from data/units (not the built client files). */
 export function committedUnits(): RawUnit[] {
@@ -18,6 +23,9 @@ export function committedUnits(): RawUnit[] {
         postcode: String(r[at("postcode")]), id: String(r[at("id")]), name: String(r[at("name")]), address: String(r[at("address")]),
         r1: r[at("r1")] as number | null, d1: r[at("d1")] as string | null, url: String(r[at("url")]),
         type: industries[String(r[at("industryCode")])]?.type ?? "",
+        earlier: [2, 3, 4]
+          .map((i) => ({ r: r[at(`r${i}`)] as number | null, d: r[at(`d${i}`)] as string | null }))
+          .filter((x) => x.r != null || x.d != null),
       });
   }
   return out;

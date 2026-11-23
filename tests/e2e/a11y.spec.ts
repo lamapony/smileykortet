@@ -27,6 +27,17 @@ test("axe: home with a loaded postcode list, dark mode", async ({ page }) => {
   await axe(page);
 });
 
+test("axe: postcode page with earlier results opened, light and dark", async ({ page }) => {
+  await page.goto("/postnummer/2200");
+  const toggles = page.getByTestId("unit-list").locator(".more > summary");
+  await expect(toggles.first()).toBeVisible();
+  for (let i = 0; i < 3; i++) await toggles.nth(i).click();
+  await expect(page.getByRole("list", { name: "Tidligere kontroller" }).first()).toBeVisible();
+  await axe(page);
+  await page.emulateMedia({ colorScheme: "dark" });
+  await axe(page);
+});
+
 for (const width of [320, 375]) {
   test(`no horizontal scroll at ${width}px and tap targets >= 44px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 740 });
