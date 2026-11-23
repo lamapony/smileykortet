@@ -31,6 +31,10 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const [shown, setShown] = useState(pageSize);
   const inputId = useId();
   const statusId = useId();
+  // "Vis flere" moves focus to the first row it revealed. Otherwise keyboard and screen reader users stay on the button
+  // (Tab skips every new row) or, on the last page where the button disappears, fall back to the page top.
+  const listRef = useRef<HTMLUListElement>(null);
+  const focusRow = useRef<number | null>(null);
 
   // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
   const gate = useRef(latestGate());
@@ -54,6 +58,16 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     setShown(pageSize);
     load();
   }, [load, pageSize]);
+
+  useEffect(() => {
+    const at = focusRow.current;
+    focusRow.current = null;
+    if (at == null) return;
+    const row = listRef.current?.querySelectorAll<HTMLElement>('[data-testid="unit"]')[at];
+    if (!row) return;
+    row.tabIndex = -1;
+    row.focus();
+  }, [shown]);
 
   const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
   const groupCounts = useMemo(() => {
@@ -100,7 +114,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
         </p>
       )}
-      <ul className="border-t border-rule" data-testid="unit-list">
+      <ul ref={listRef} className="border-t border-rule" data-testid="unit-list">
         {visible.map((u, i) => {
           const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
           return (
@@ -111,7 +125,15 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         })}
       </ul>
       {count > shown && (filtered || initial.length > 0) && (
-        <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
+        <button
+          type="button"
+          className="btn justify-self-start"
+          onClick={() => {
+            focusRow.current = shown;
+            setShown(shown + pageSize);
+          }}
+          disabled={!filtered}
+        >
           Vis {num(Math.min(pageSize, count - shown))} flere
         </button>
       )}
