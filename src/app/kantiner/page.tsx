@@ -4,7 +4,7 @@ import { openGraph } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { Distribution } from "@/components/Distribution";
 import { UnitList } from "@/components/UnitList";
-import { allUnits, canteenSummary } from "@/lib/data";
+import { allUnits, canteenSummary, chainSizes } from "@/lib/data";
 import { share } from "@/lib/smiley-core.mjs";
 import { num, pct } from "@/lib/format";
 import { areaLabel } from "@/lib/areas";
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 
 export default function CanteensPage() {
   const s = canteenSummary();
-  const first = (allUnits() as Unit[])
-    .filter((u) => u.canteen)
+  const canteens = (allUnits() as Unit[]).filter((u) => u.canteen);
+  const first = [...canteens]
     .sort((a, b) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id))
     .slice(0, PAGE_SIZE);
   return (
@@ -75,7 +75,7 @@ export default function CanteensPage() {
           <h2 id="soeg" className="text-title font-bold">
             Find en kantine
           </h2>
-          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse" />
+          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse" chains={chainSizes(canteens)} />
           <SourceLine extra="enheder med kantine i navnet" />
         </section>
       </div>

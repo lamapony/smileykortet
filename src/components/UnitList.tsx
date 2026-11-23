@@ -19,12 +19,14 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
+  /** CVR -> units for chains; rows of those units link to the chain page (see UnitRow). */
+  chains?: Record<string, number>;
 };
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", chains }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -105,7 +107,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           const header = groupByPostcode && (i === 0 || visible[i - 1].postcode !== u.postcode);
           return (
             <Fragment key={u.id} header={header ? `${u.postcode} ${u.city}` : null} count={groupCounts.get(u.postcode)}>
-              <UnitRow unit={u} showPostcode={showPostcode && !groupByPostcode} />
+              <UnitRow unit={u} showPostcode={showPostcode && !groupByPostcode} chains={chains} />
             </Fragment>
           );
         })}

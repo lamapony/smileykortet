@@ -11,7 +11,7 @@ import { failure, LoadError, type LoadFailure } from "./LoadError";
 type Pc = [postcode: string, city: string, units: number];
 
 /** Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash. */
-export function PostcodeSearch({ largest }: { largest: Pc[] }) {
+export function PostcodeSearch({ largest, chains }: { largest: Pc[]; chains?: Record<string, number> }) {
   const [index, setIndex] = useState<Pc[] | null>(null);
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
@@ -148,7 +148,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
-          <UnitList key={chosen[0]} src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} />
+          <UnitList key={chosen[0]} src={`/data/pc/${chosen[0]}.json`} kind="shard" total={chosen[2]} showPostcode={false} chains={chains} />
         </section>
       )}
     </div>
