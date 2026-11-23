@@ -90,7 +90,7 @@ export default async function PostcodePage({ params }: Params) {
                 </ul>
               </>
             ) : (
-              <div className="grid gap-1">
+              <div className="grid max-w-[70ch] gap-1">
                 <p className="text-body text-muted" data-testid="no-recent">
                   {checks.checked ? (
                     <>
