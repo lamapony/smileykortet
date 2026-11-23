@@ -29,6 +29,13 @@ export const RETAIL_SMILEY_TEXT = [
 /** Wording for units the dump lists without a published result (new units, risk group "ultralav"). */
 export const NO_RESULT_TEXT = "Intet kontrolresultat offentliggjort";
 
+/**
+ * Why a registered unit has no published result, in findsmiley.dk's own words (RESULT_TEXT_SOURCE, the "registered"
+ * icon). Checked live 23.11.2026: "Virksomheden har enten endnu ikke fået kontrol, eller også er virksomheden
+ * indplaceret i risikogruppe ultralav".
+ */
+export const NO_RESULT_REASON = "Virksomheden har enten endnu ikke fået kontrol, eller også er virksomheden indplaceret i risikogruppe ultralav";
+
 export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
 export const PAGE_SIZE = 25;
