@@ -4,7 +4,11 @@ import { tone, unitResultText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
-/** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
+/**
+ * One unit: name, address, industry, current result with date, then one line with the official report link and earlier
+ * results. `compact` (the 30-day remarks on a postcode page) drops only the earlier results; the industry stays, because it
+ * is what tells a restaurant from a warehouse.
+ */
 export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: Unit; showPostcode?: boolean; compact?: boolean }) {
   const earlier = compact ? [] : unit.inspections.slice(1).filter((i) => i.result != null || i.date != null);
   return (
@@ -15,7 +19,9 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
           {unit.address}
           {showPostcode ? `, ${unit.postcode} ${unit.city}` : ""}
         </p>
-        {compact ? null : <p className="meta">{unit.industry}</p>}
+        <p className="meta" data-testid="industry">
+          {unit.industry || "Branche ikke oplyst"}
+        </p>
       </div>
       <div className="block-area">
         <ResultBlock inspection={unit.inspections[0]} type={unit.type} />

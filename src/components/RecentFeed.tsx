@@ -8,7 +8,7 @@ import { AREAS, areaLabel } from "@/lib/areas";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
-type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
+type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string, industry: string];
 type Feed = { today: string; days: number; rows: Row[] };
 const STEP = 60;
 
@@ -60,6 +60,9 @@ export function RecentFeed() {
                   <h3>{r[1]}</h3>
                   <p className="meta">
                     {r[2]}, {r[3]} {r[4]}
+                  </p>
+                  <p className="meta" data-testid="industry">
+                    {r[9] || "Branche ikke oplyst"}
                   </p>
                 </div>
                 <div className="grid content-start gap-1">
