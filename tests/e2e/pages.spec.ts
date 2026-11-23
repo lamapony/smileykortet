@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { readData } from "./helpers";
+import { committedUnits, readData } from "./helpers";
 
 type Chain = { cvr: string; units: number; rated: number; share1: number | null };
 const chains = readData<Chain[]>("chains.json");
@@ -56,4 +56,45 @@ test("method page carries the appeal note, findsmiley.dk link and the manifest",
   await expect(page.locator('a[href="https://www.findsmiley.dk"]').first()).toBeVisible();
   await expect(page.getByTestId("manifest")).toContainText("Fødevarestyrelsen");
   await expect(page.getByTestId("constants")).toContainText("Mindste antal enheder for en kæde");
+});
+
+test("postcode page: the remarks section says how many units got a result in the 30 days, also when none had a remark", async ({ page }) => {
+  // Expected counts written out from data/units, independently of src/lib/smiley-core.mjs.
+  const m = readData<{ fetchDate: string; rows: { recent: number } }>("manifest.json");
+  const from = new Date(`${m.fetchDate}T00:00:00Z`);
+  from.setUTCDate(from.getUTCDate() - 30);
+  const fromIso = from.toISOString().slice(0, 10);
+  const byPc = new Map<string, { checked: number; remarks: number }>();
+  for (const u of committedUnits()) {
+    const s = byPc.get(u.postcode) ?? { checked: 0, remarks: 0 };
+    byPc.set(u.postcode, s);
+    if (u.r1 == null || !u.d1 || u.d1 <= fromIso || u.d1 > m.fetchDate) continue;
+    s.checked++;
+    if (u.r1 !== 1) s.remarks++;
+  }
+  const entries = [...byPc.entries()].sort(([a], [b]) => a.localeCompare(b));
+  const withRemarks = entries.find(([, s]) => s.remarks > 0)!;
+  const cleanChecks = entries.find(([, s]) => s.remarks === 0 && s.checked > 1)!;
+  const noChecks = entries.find(([, s]) => s.checked === 0)!;
+  const dk = (n: number) => n.toLocaleString("da-DK");
+
+  await page.goto(`/postnummer/${withRemarks[0]}`);
+  const sec = page.locator("section", { has: page.locator("#seneste") });
+  await expect(sec.locator('[data-figure="recent"]')).toHaveText(dk(withRemarks[1].remarks));
+  await expect(sec.locator('[data-figure="checked"]')).toHaveText(dk(withRemarks[1].checked));
+  await expect(sec.getByTestId("unit")).toHaveCount(withRemarks[1].remarks);
+  await expect(sec.getByTestId("no-recent")).toHaveCount(0);
+
+  await page.goto(`/postnummer/${cleanChecks[0]}`);
+  await expect(page.getByTestId("no-recent")).toContainText(`${dk(cleanChecks[1].checked)} enheder fik et resultat i perioden, alle “Ingen anmærkninger”`);
+  await expect(page.locator('[data-figure="checked"]')).toHaveText(dk(cleanChecks[1].checked));
+
+  await page.goto(`/postnummer/${noChecks[0]}`);
+  await expect(page.getByTestId("no-recent")).toContainText(`Ingen enheder i ${noChecks[0]} har fået et offentliggjort kontrolresultat de seneste 30 dage`);
+  await expect(page.locator('[data-figure="checked"]')).toHaveCount(0);
+  const national = page.getByTestId("recent-national");
+  await expect(national).toHaveText(`Seneste anmærkninger i hele landet (${dk(m.rows.recent)})`);
+  await national.click();
+  await expect(page).toHaveURL(/\/seneste\/?$/);
+  await expect(page.locator('[data-figure="recent"]')).toHaveText(dk(m.rows.recent));
 });

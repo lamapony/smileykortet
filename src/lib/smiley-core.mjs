@@ -181,6 +181,27 @@ export function recentRemarks(units, today, days) {
   );
 }
 
+/**
+ * Same window and definition as recentRemarks: units whose latest published result is dated within `days` days up to
+ * and including `today` (`checked`), and how many of those have result 2, 3 or 4 (`remarks`). Lets an empty remarks list
+ * say whether units were inspected without remarks or not inspected at all.
+ * @param {Iterable<Pick<Unit, "inspections">>} units
+ * @param {string} today YYYY-MM-DD (fetch date, Copenhagen time)
+ * @param {number} days
+ */
+export function recentChecks(units, today, days) {
+  const from = minusDays(today, days);
+  let checked = 0;
+  let remarks = 0;
+  for (const u of units) {
+    const l = latest(u);
+    if (!l || !l.date || l.date <= from || l.date > today) continue;
+    checked++;
+    if (l.result !== 1) remarks++;
+  }
+  return { checked, remarks };
+}
+
 /** YYYY-MM-DD of an instant in Europe/Copenhagen. */
 export function copenhagenDate(/** @type {Date} */ d) {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Copenhagen", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);

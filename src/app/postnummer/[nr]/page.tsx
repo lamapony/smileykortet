@@ -8,10 +8,10 @@ import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
 import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
-import { recentRemarks } from "@/lib/smiley-core.mjs";
+import { recentChecks, recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
-import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
+import { PAGE_SIZE, RECENT_DAYS, RESULT_TEXT } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -41,6 +41,7 @@ export default async function PostcodePage({ params }: Params) {
   const units = unitsIn(nr) as Unit[];
   const m = manifest();
   const recent = recentRemarks(units, m.fetchDate, RECENT_DAYS) as Unit[];
+  const checks = recentChecks(units, m.fetchDate, RECENT_DAYS);
   const first = [...units].sort(byName).slice(0, PAGE_SIZE);
   return (
     <Page>
@@ -78,7 +79,9 @@ export default async function PostcodePage({ params }: Params) {
             {recent.length ? (
               <>
                 <p className="text-small text-muted">
-                  Kontroller fra {RECENT_DAYS} dage op til {longDate(m.fetchDate)} med resultat 2, 3 eller 4. Nyeste først.
+                  Kontroller fra {RECENT_DAYS} dage op til {longDate(m.fetchDate)} med resultat 2, 3 eller 4:{" "}
+                  <span data-figure="recent">{num(checks.remarks)}</span> af de <span data-figure="checked">{num(checks.checked)}</span>{" "}
+                  enheder, der fik et resultat i perioden. Nyeste først.
                 </p>
                 <ul className="border-t border-rule">
                   {recent.map((u) => (
@@ -87,9 +90,27 @@ export default async function PostcodePage({ params }: Params) {
                 </ul>
               </>
             ) : (
-              <p className="text-body text-muted" data-testid="no-recent">
-                Ingen kontroller med anmærkninger i {p.postcode} de seneste {RECENT_DAYS} dage (til og med {longDate(m.fetchDate)}).
-              </p>
+              <div className="grid max-w-[70ch] gap-1">
+                <p className="text-body text-muted" data-testid="no-recent">
+                  {checks.checked ? (
+                    <>
+                      Ingen anmærkninger i {p.postcode} de seneste {RECENT_DAYS} dage (til og med {longDate(m.fetchDate)}).{" "}
+                      <span data-figure="checked">{num(checks.checked)}</span> {checks.checked === 1 ? "enhed" : "enheder"} fik et
+                      resultat i perioden, {checks.checked === 1 ? "og det var" : "alle"} &ldquo;{RESULT_TEXT[1]}&rdquo;.
+                    </>
+                  ) : (
+                    <>
+                      Ingen enheder i {p.postcode} har fået et offentliggjort kontrolresultat de seneste {RECENT_DAYS} dage (til og med{" "}
+                      {longDate(m.fetchDate)}), så der er ingen nye anmærkninger.
+                    </>
+                  )}
+                </p>
+                <p className="text-body">
+                  <Link href="/seneste" className="tap" data-testid="recent-national">
+                    Seneste anmærkninger i hele landet ({num(m.rows.recent)})
+                  </Link>
+                </p>
+              </div>
             )}
             <SourceLine extra={`postnummer ${p.postcode}`} short />
           </section>
