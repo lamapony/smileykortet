@@ -109,6 +109,9 @@ Open design defects (not fixed, 2-round limit):
 
 - Static snapshot: results can change after the fetch; every result shows the fetch date and the file's Last-Modified.
   Rebuild cadence is whatever is merged from the weekly refresh PR (no daily auto-rebuild, by scope).
+- The refresh PR needs the repo setting "Allow GitHub Actions to create and approve pull requests" (Settings > Actions >
+  General). The first scheduled run (23.11.2026, run 45118104058) passed every check on the new data but could not open
+  the PR without it. If GitHub refuses, `scripts/open-refresh-pr.sh` puts a compare link and the PR body in the job summary.
 - Canteen rule is name-based and misses canteens without "kantine" in the name.
 - Chain label is derived from the most common first words of unit names (no company name in the dump).
 - Postcode pages render the first 25 units statically; the rest load from `/data/pc/<nr>.json` in the browser.

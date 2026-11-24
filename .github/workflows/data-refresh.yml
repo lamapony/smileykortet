@@ -48,6 +48,7 @@ jobs:
           npm run build
           npx playwright install --with-deps chromium
           npm run e2e
+      # If GitHub refuses the PR, scripts/open-refresh-pr.sh puts a compare link and the body in the job summary.
       - name: Open a pull request
         if: steps.diff.outputs.changed == 'true'
         env:
@@ -55,6 +56,8 @@ jobs:
         run: |
           branch="data-refresh/$(date -u +%Y-%m-%d)-${{ github.run_id }}"
           title="Update smiley data ($(date -u +%Y-%m-%d))"
+          export BRANCH="$branch" TITLE="$title" BODY_FILE="$RUNNER_TEMP/body.md"
+          export COMPARE_URL="${{ github.server_url }}/${{ github.repository }}/compare/main...$branch?expand=1"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
@@ -70,4 +73,4 @@ jobs:
             echo
             echo "Nothing is deployed by this workflow."
           } > "$RUNNER_TEMP/body.md"
-          gh pr create --base main --head "$branch" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+          bash scripts/open-refresh-pr.sh
