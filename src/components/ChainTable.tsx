@@ -4,9 +4,10 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct } from "@/lib/format";
 import type { Counts } from "@/lib/types";
+import { sortChains, type ChainSort } from "@/lib/chain-sort";
 
 export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
-type Sort = "units" | "share1" | "name";
+type Sort = ChainSort;
 const SORTS: { key: Sort; label: string }[] = [
   { key: "units", label: "Flest enheder" },
   { key: "share1", label: "Andel uden anmærkninger" },
@@ -17,16 +18,7 @@ const SORTS: { key: Sort; label: string }[] = [
 export function ChainTable({ rows }: { rows: ChainRow[] }) {
   const [sort, setSort] = useState<Sort>("units");
   const [desc, setDesc] = useState(true);
-  const sorted = useMemo(() => {
-    const out = [...rows];
-    const dir = desc ? -1 : 1;
-    out.sort((a, b) => {
-      if (sort === "name") return dir * a.label.localeCompare(b.label, "da");
-      if (sort === "share1") return dir * ((a.share1 ?? -1) - (b.share1 ?? -1)) || b.rated - a.rated;
-      return dir * (a.units - b.units) || a.label.localeCompare(b.label, "da");
-    });
-    return out;
-  }, [rows, sort, desc]);
+  const sorted = useMemo(() => sortChains(rows, sort, desc), [rows, sort, desc]);
 
   return (
     <div className="grid gap-3">

@@ -15,8 +15,19 @@ test("/kaeder lists only CVRs with >= 10 units, n next to every percentage, sort
     const c = chains.find((x) => x.cvr === cvr)!;
     await expect(li.locator("[data-n]")).toContainText(`n = ${c.rated.toLocaleString("da-DK")}`);
   }
-  await page.getByRole("button", { name: /Andel uden anmærkninger/ }).click();
-  await expect(page.getByRole("button", { name: /Andel uden anmærkninger/ })).toHaveAttribute("aria-pressed", "true");
+  const share = page.getByRole("button", { name: /Andel uden anmærkninger/ });
+  await share.click();
+  await expect(share).toHaveAttribute("aria-pressed", "true");
+  // Second click: lowest share first. A chain without any published result has no share and must not open that view.
+  await share.click();
+  await expect(share).toContainText("stigende");
+  const withShare = chains.filter((c) => c.share1 != null);
+  const lowest = Math.min(...withShare.map((c) => c.share1!));
+  const firstCvr = await items.first().getAttribute("data-cvr");
+  expect(chains.find((c) => c.cvr === firstCvr)!.share1).toBe(lowest);
+  const noShare = chains.filter((c) => c.share1 == null).map((c) => c.cvr);
+  const tail = await Promise.all((await items.all()).slice(-noShare.length).map((li) => li.getAttribute("data-cvr")));
+  expect(tail.sort()).toEqual([...noShare].sort());
 });
 
 test("chain page: distribution with n and units grouped by postcode", async ({ page }) => {
