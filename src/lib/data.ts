@@ -51,7 +51,7 @@ export function unitsOfChain(cvr: string): Unit[] {
   return allUnits().filter((u) => u.cvr === cvr);
 }
 
-/** Display label for a chain: most common leading words of its unit names (the dump has no company name). */
+/** Display label for a chain: what its unit names most often start with, e.g. "Burger King" (the dump has no company name). */
 export function chainLabel(c: Pick<Chain, "names">): string {
   return c.names.map((n) => n.name).join(", ");
 }

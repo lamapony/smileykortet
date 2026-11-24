@@ -27,7 +27,7 @@ export default function ChainsPage() {
           </p>
           <p className="text-small text-muted">
             En kæde er her et CVR-nummer. Det kan være en butikskæde, en cateringvirksomhed eller en kommune med mange køkkener.
-            Navnet er de hyppigste første ord i enhedernes navne. Andelen er af enhederne med et offentliggjort resultat (n). Enkelte
+            Navnet er det, enhedernes navne oftest begynder med (fx &ldquo;Burger King&rdquo;). Andelen er af enhederne med et offentliggjort resultat (n). Enkelte
             virksomheder rangeres ikke.
           </p>
         </header>

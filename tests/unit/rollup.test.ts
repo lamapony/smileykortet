@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { chainRollup, distribution, leadingNames, share } from "@/lib/smiley-core.mjs";
 import { loadFixture } from "./fixture";
+import { allUnits, chains } from "@/lib/data";
 import type { Unit } from "@/lib/types";
 
 const u = (id: string, cvr: string | null, result: 1 | 2 | 3 | 4 | null, industry = "Dagligvareforretninger"): Unit => ({
@@ -70,5 +71,56 @@ describe("leadingNames", () => {
       { name: "føtex", count: 1 },
       { name: "Bilka", count: 1 },
     ]);
+  });
+});
+
+describe("leadingNames: brand phrases", () => {
+  const many = (n: number, f: (i: number) => string) => Array.from({ length: n }, (_, i) => f(i));
+
+  it("keeps the words most names of a group start with (Burger King, not Burger)", () => {
+    const names = [...many(10, (i) => `Burger King ${["Valby", "Fields", "Lyngby"][i % 3]}`), "Burger King - Taastrup", "King Food Danmark A/S"];
+    expect(leadingNames(names)).toEqual([
+      { name: "Burger King", count: 11 },
+      { name: "King", count: 1 },
+    ]);
+  });
+
+  it("keeps a one-letter first part (7-Eleven, not Eleven) and stops at a branch word", () => {
+    expect(leadingNames(many(12, (i) => `7-Eleven Butik ${i + 60}`))).toEqual([{ name: "7-Eleven", count: 12 }]);
+  });
+
+  it("stops before a company form or a country suffix", () => {
+    expect(leadingNames(many(10, (i) => (i % 2 ? "Harald Nyborg A/S" : `Harald Nyborg A/S ${i}`)))[0].name).toBe("Harald Nyborg");
+    expect(leadingNames(many(10, (i) => `Compass Group DK A/S ${i} hos Kunde ${i}`))[0].name).toBe("Compass Group");
+  });
+
+  it("keeps an ampersand inside the phrase and uses the most common spelling", () => {
+    const names = [...many(9, (i) => `JOE & THE JUICE - Butik ${i}`), "Joe & The Juice - Grønnegade 3", "JOE & THE JUICE Hovedkontor"];
+    expect(leadingNames(names)[0].name).toBe("JOE & THE JUICE");
+    expect(leadingNames(many(10, (i) => `Dagrofa Foodservice Cash & Carry ${i}`))[0].name).toBe("Dagrofa Foodservice Cash & Carry");
+  });
+
+  it("never ends on a small word (Center for ..., not Center for)", () => {
+    expect(leadingNames(many(10, (i) => `Center for ${["Botilbud", "Rehabilitering"][i % 2]}`))[0].name).toBe("Center");
+  });
+
+  it("keeps one word when names differ after it, when under 75 % agree, or when the group has fewer than 10 names", () => {
+    expect(leadingNames(many(12, (i) => `Netto ${i}`))[0].name).toBe("Netto");
+    expect(leadingNames([...many(7, () => "Espresso House"), ...many(4, (i) => `Espresso Bar ${i}`)])[0].name).toBe("Espresso");
+    expect(leadingNames(many(9, () => "Espresso House"))[0].name).toBe("Espresso");
+    expect(leadingNames(many(10, () => "Espresso House"))[0].name).toBe("Espresso House");
+  });
+});
+
+describe("committed chain labels", () => {
+  it("data/chains.json names are what leadingNames gives for the committed units (Burger King, 7-Eleven, Harald Nyborg)", () => {
+    const byCvr = new Map<string, string[]>();
+    for (const x of allUnits()) if (x.cvr) byCvr.set(x.cvr, [...(byCvr.get(x.cvr) ?? []), x.name]);
+    for (const c of chains()) expect(leadingNames(byCvr.get(c.cvr)!), c.cvr).toEqual(c.names);
+    const first = new Map(chains().map((c) => [c.cvr, c.names[0].name]));
+    expect(first.get("19033546")).toBe("Burger King");
+    expect(first.get("27367364")).toBe("7-Eleven");
+    expect(first.get("37783315")).toBe("Harald Nyborg");
+    expect(first.get("35954716")).toBe("Netto");
   });
 });

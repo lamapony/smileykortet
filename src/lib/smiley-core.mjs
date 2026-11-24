@@ -186,27 +186,88 @@ export function copenhagenDate(/** @type {Date} */ d) {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Copenhagen", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 }
 
+/** Words that end a brand phrase: company forms, country suffixes and branch words ("Harald Nyborg A/S", "7-Eleven Butik 69"). */
+const PHRASE_STOP = new Set([
+  "a/s", "aps", "i/s", "k/s", "p/s", "amba", "a.m.b.a.", "smba", "gmbh", "ltd", "dk", "danmark", "denmark", "v/", "hos", "butik", "afd", "afd.", "afdeling",
+]);
+/** Small words that never end a label ("Center for ..." is not a name). They do not count towards PHRASE_MAX_WORDS. */
+const PHRASE_GLUE = /^(&|\+|og|and|for|i|på|ved|af|til|med)$/i;
+/** A label grows past one word only when at least this share, and at least PHRASE_MIN names, of a first-word group start alike. */
+const PHRASE_SHARE = 0.75;
+const PHRASE_MIN = 10;
+/** Longest label in words, not counting PHRASE_GLUE ("JOE & THE JUICE" is three). */
+const PHRASE_MAX_WORDS = 4;
+
+/** Leading words of one unit name up to a separator, a comma or a company form: "Burger King - Taastrup" -> ["Burger", "King"]. */
+function phraseTokens(/** @type {string} */ name) {
+  const out = [];
+  let words = 0;
+  for (const raw of name.trim().split(/\s+/)) {
+    const t = raw.replace(/[,;:\-–]+$/, "");
+    if (!t || /^[-–—|/(]/.test(t) || PHRASE_STOP.has(t.toLocaleLowerCase("da"))) break;
+    out.push(t);
+    if (!PHRASE_GLUE.test(t)) words++;
+    if (t !== raw || words === PHRASE_MAX_WORDS) break;
+  }
+  while (out.length && PHRASE_GLUE.test(out[out.length - 1])) out.pop();
+  return out;
+}
+
 /**
- * Most common leading words of unit names under one CVR, e.g. ["Netto", "føtex", "Bilka"].
+ * The words most names in one first-word group start with, so "Burger" reads "Burger King" and "Eleven" reads
+ * "7-Eleven". Falls back to the single word when fewer than PHRASE_SHARE of the group share a longer start.
+ * @param {string[]} names names of one group
+ * @param {string} key the group's first word, lower case
+ * @param {string} word the group's most common spelling of that word
+ */
+function leadingPhrase(names, key, word) {
+  /** @type {Map<string, { count: number, forms: Map<string, number> }>} */
+  const byPrefix = new Map();
+  for (const n of names) {
+    const tokens = phraseTokens(n);
+    for (let p = 1; p <= tokens.length; p++) {
+      if (PHRASE_GLUE.test(tokens[p - 1])) continue;
+      const form = tokens.slice(0, p).join(" ");
+      const k = form.toLocaleLowerCase("da");
+      const e = byPrefix.get(k) ?? { count: 0, forms: new Map() };
+      e.count++;
+      e.forms.set(form, (e.forms.get(form) ?? 0) + 1);
+      byPrefix.set(k, e);
+    }
+  }
+  const need = Math.max(PHRASE_MIN, Math.ceil(names.length * PHRASE_SHARE));
+  let best = null;
+  for (const [k, e] of byPrefix) {
+    if (e.count < need || !k.includes(key)) continue;
+    if (!best || k.length > best.k.length) best = { k, e };
+  }
+  if (!best) return word;
+  return [...best.e.forms.entries()].sort((a, b) => b[1] - a[1])[0][0];
+}
+
+/**
+ * Most common leading names of units under one CVR, e.g. ["Netto", "føtex", "Bilka"] or ["Burger King"].
+ * Units are grouped by their first word; the label is the words most of a group's names start with.
  * Purely a label aid: the dump has no chain or company name field.
  * @param {string[]} names
  * @param {number} [max]
  */
 export function leadingNames(names, max = 3) {
-  /** @type {Map<string, { count: number, forms: Map<string, number> }>} */
+  /** @type {Map<string, { count: number, forms: Map<string, number>, names: string[] }>} */
   const byKey = new Map();
   for (const n of names) {
     const word = n.split(/[\s,/-]+/).find((w) => w.length > 1) ?? n;
     const key = word.toLocaleLowerCase("da");
-    const e = byKey.get(key) ?? { count: 0, forms: new Map() };
+    const e = byKey.get(key) ?? { count: 0, forms: new Map(), names: [] };
     e.count++;
     e.forms.set(word, (e.forms.get(word) ?? 0) + 1);
+    e.names.push(n);
     byKey.set(key, e);
   }
-  return [...byKey.values()]
-    .sort((a, b) => b.count - a.count)
+  return [...byKey.entries()]
+    .sort((a, b) => b[1].count - a[1].count)
     .slice(0, max)
-    .map((e) => ({ name: [...e.forms.entries()].sort((a, b) => b[1] - a[1])[0][0], count: e.count }));
+    .map(([key, e]) => ({ name: leadingPhrase(e.names, key, [...e.forms.entries()].sort((a, b) => b[1] - a[1])[0][0]), count: e.count }));
 }
 
 /**
