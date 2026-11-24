@@ -58,3 +58,32 @@ test("shows an error with retry when the postcode file cannot load", async ({ pa
   await expect(page.getByRole("alert").filter({ hasText: "Listen" })).toContainText("Listen kunne ikke hentes");
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });
+
+test("Enter in the name filter goes to the matches: focus leaves the field and the match is on screen", async ({ page }) => {
+  // iPhone SE height: before, Enter did nothing, focus (and a phone's keyboard) stayed, and the match began at y 371 of 568.
+  await page.setViewportSize({ width: 375, height: 568 });
+  await page.goto("/postnummer/2200");
+  const field = page.getByLabel("Filtrer på navn eller adresse");
+  await expect(field).toBeEnabled();
+  await expect(field).toHaveAttribute("enterkeyhint", "search");
+  await field.fill("pizza jagtvej");
+  const list = page.getByTestId("unit-list");
+  await expect(page.getByTestId("list-status")).toContainText("Viser 1 af 1 enheder der matcher");
+  await field.press("Enter");
+  await expect(list).toBeFocused();
+  await expect(list).toHaveAccessibleName(/Viser 1 af 1 enheder der matcher/);
+  const box = await list.getByTestId("unit").first().boundingBox();
+  expect(box!.y).toBeGreaterThanOrEqual(0);
+  expect(box!.y + box!.height).toBeLessThanOrEqual(568);
+  // The field stays in view right above, and the next Tab lands on the first match's report link.
+  const fieldBox = await field.boundingBox();
+  expect(fieldBox!.y).toBeGreaterThanOrEqual(0);
+  await page.keyboard.press("Tab");
+  await expect(list.getByTestId("report-link").first()).toBeFocused();
+
+  // No match: Enter keeps the cursor in the field so the reader can correct the text.
+  await field.fill("zzqqxx");
+  await expect(page.getByTestId("empty")).toBeVisible();
+  await field.press("Enter");
+  await expect(field).toBeFocused();
+});
