@@ -13,17 +13,19 @@ const read = <T,>(f: string) => JSON.parse(readFileSync(path.join(PUB, f), "utf8
 
 describe("public/data (built by npm run data:build, which runs before tests)", () => {
   it("every committed unit with a valid postcode appears unchanged in its client shard", () => {
+    // One comparison per shard, not four per unit: ~235,000 single expects took 3 to 7.5 s and timed out under load.
     const byId = new Map(allUnits().map((u) => [u.id, u]));
+    const fields = (u: { id: string; name: string; address: string; url: string; inspections: unknown }) => [u.id, u.name, u.address, u.url, u.inspections];
     let n = 0;
     for (const p of postcodes()) {
-      for (const c of decodeShard(read<ClientShard>(`pc/${p.postcode}.json`))) {
-        const u = byId.get(c.id)!;
-        expect(c.name).toBe(u.name);
-        expect(c.address).toBe(u.address);
-        expect(c.url).toBe(u.url);
-        expect(c.inspections).toEqual(u.inspections);
-        n++;
-      }
+      const shard = decodeShard(read<ClientShard>(`pc/${p.postcode}.json`));
+      const got = shard.map(fields);
+      const want = shard.map((c) => {
+        const u = byId.get(c.id);
+        return u ? fields(u) : [c.id, "not in the committed data"];
+      });
+      expect(got, `postcode ${p.postcode}`).toEqual(want);
+      n += shard.length;
     }
     expect(n).toBe(postcodes().reduce((a, p) => a + p.units, 0));
   });
