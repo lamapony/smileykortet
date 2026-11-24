@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterUnits, fold, matches } from "@/lib/search";
+import { filterUnits, fold, matches, matchTowns } from "@/lib/search";
 import { loadFixture } from "./fixture";
 
 const u = (name: string, address = "Nørrebrogade 1") => ({ name, address });
@@ -42,4 +42,25 @@ describe("search over a loaded shard (fixture)", async () => {
       expect(filterUnits(units, ascii)).toContain(x);
     }
   });
+});
+
+describe("matchTowns", () => {
+  const towns = ["København K", "Køge", "Aarhus C", "Kolding", "Ærøskøbing", "Åbyhøj"];
+  const m = (q: string) => matchTowns(towns, (t) => t, q);
+  it("matches the official spelling", () => expect(m("København")).toEqual(["København K"]));
+  it("matches Danish letters typed as plain ones", () => {
+    expect(m("Kobenhavn")).toEqual(["København K"]);
+    expect(m("koebenhavn")).toEqual(["København K"]);
+    expect(m("Koge")).toEqual(["Køge"]);
+    expect(m("Arhus")).toEqual(["Aarhus C"]);
+    expect(m("Aroskobing")).toEqual(["Ærøskøbing"]);
+    expect(m("Abyhoj")).toEqual(["Åbyhøj"]);
+  });
+  it("lists exact spellings before plain-letter matches", () =>
+    expect(matchTowns(["Køge", "Kogle"], (t) => t, "Kog")).toEqual(["Kogle", "Køge"]));
+  it("is a prefix match and ignores an empty query", () => {
+    expect(m("benhavn")).toEqual([]);
+    expect(m("  ")).toEqual([]);
+  });
+  it("caps the list", () => expect(matchTowns(towns, (t) => t, "a", 2)).toHaveLength(2));
 });

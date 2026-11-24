@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
-import { fold } from "@/lib/search";
+import { matchTowns } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -46,8 +46,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     const s = q.trim();
     if (!index || !s || (chosen && s === chosen[0])) return [];
     if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, 8);
-    const f = fold(s);
-    return index.filter((p) => fold(p[1]).startsWith(f)).slice(0, 8);
+    return matchTowns(index, (p) => p[1], s);
   }, [index, q, chosen]);
 
   const choose = (p: Pc, scroll = true) => {
