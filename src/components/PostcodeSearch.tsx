@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
 import { matchTowns } from "@/lib/search";
@@ -16,6 +16,10 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
   const [chosen, setChosen] = useState<Pc | null>(null);
+  // What to do once the chosen postcode's section has rendered (set by `choose`, consumed by the effect below).
+  const after = useRef({ scroll: false, focus: false });
+  // Bumped on every choice, so choosing the postcode that is already shown still scrolls and focuses.
+  const [turn, setTurn] = useState(0);
 
   const loadIndex = () => {
     if (index) return Promise.resolve(index);
@@ -49,13 +53,31 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     return matchTowns(index, (p) => p[1], s);
   }, [index, q, chosen]);
 
-  const choose = (p: Pc, scroll = true) => {
+  /**
+   * `focus` is for a reader's own choice: the pressed quick pick or suggestion disappears once a postcode is chosen, so
+   * without it keyboard focus fell back to <body> and a screen reader announced nothing. Not used when the hash is
+   * restored on load, which must not steal focus.
+   */
+  const choose = (p: Pc, { scroll = true, focus = false } = {}) => {
+    after.current = { scroll, focus };
+    setTurn((t) => t + 1);
     setChosen(p);
     setQ(p[0]);
     history.replaceState(null, "", `#postnummer=${p[0]}`);
-    // Bring the list to the top of the screen on phones; instant, so reduced-motion users are not affected.
-    if (scroll) requestAnimationFrame(() => document.getElementById("pc-title")?.scrollIntoView({ block: "start" }));
   };
+
+  // Runs after the section exists in the DOM, also when `choose` was called from a promise (form submit, hash restore).
+  useEffect(() => {
+    if (!turn) return;
+    const { scroll, focus } = after.current;
+    after.current = { scroll: false, focus: false };
+    const title = document.getElementById("pc-title");
+    if (!title) return;
+    // Bring the list to the top of the screen on phones; instant, so reduced-motion users are not affected.
+    if (scroll) title.scrollIntoView({ block: "start" });
+    // Moving focus off the field also closes a phone keyboard that would cover the list.
+    if (focus) title.focus({ preventScroll: true });
+  }, [turn]);
 
   const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
 
@@ -68,7 +90,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           e.preventDefault();
           loadIndex().then((d) => {
             const hit = d?.find((p) => p[0] === q.trim()) ?? suggestions[0];
-            if (hit) choose(hit);
+            if (hit) choose(hit, { focus: true });
           });
         }}
       >
@@ -108,7 +130,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
               <button
                 type="button"
                 className="flex min-h-[44px] w-full items-center justify-between gap-3 rounded-md border border-rule bg-surface px-3 text-left text-body"
-                onClick={() => choose(p)}
+                onClick={() => choose(p, { focus: true })}
               >
                 <span>
                   <span className="font-bold">{p[0]}</span> {p[1]}
@@ -128,7 +150,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           <ul className="grid grid-cols-2 gap-2 sm:max-w-[40rem] sm:grid-cols-3" aria-labelledby="largest-label">
             {largest.map((p) => (
               <li key={p[0]}>
-                <button type="button" className="btn w-full justify-start bg-transparent px-3 text-small font-normal" onClick={() => choose(p)}>
+                <button type="button" className="btn w-full justify-start bg-transparent px-3 text-small font-normal" onClick={() => choose(p, { focus: true })}>
                   <span className="font-bold">{p[0]}</span>&nbsp;{p[1]}
                 </button>
               </li>
@@ -140,7 +162,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
       {chosen && (
         <section aria-labelledby="pc-title" className="grid scroll-mt-2 gap-3" data-testid="pc-result">
           <div className="flex flex-wrap items-center justify-between gap-x-4">
-            <h2 id="pc-title" className="scroll-mt-2 text-title font-bold">
+            <h2 id="pc-title" tabIndex={-1} className="scroll-mt-2 text-title font-bold">
               {chosen[0]} {chosen[1]}
             </h2>
             <Link href={`/postnummer/${chosen[0]}`} className="tap text-small">

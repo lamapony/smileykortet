@@ -65,6 +65,9 @@
   a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
   a:hover { text-decoration-thickness: 2px; }
   :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  /* A heading that only receives focus from script (tabindex="-1", e.g. #pc-title after a postcode is chosen) is not a
+     control, so it gets no ring; the screen reader still announces it. */
+  [tabindex="-1"]:focus { outline: none; }
   h1, h2, h3 { text-wrap: balance; }
 }
 
