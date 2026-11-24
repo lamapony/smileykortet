@@ -14,7 +14,7 @@ function Mark({ size }: { size: number }) {
 
 export function Wordmark() {
   return (
-    <Link href="/" className="tap gap-2 text-lead font-bold text-ink no-underline" aria-label="Smileykortet, forside">
+    <Link href="/" prefetch={false} className="tap gap-2 text-lead font-bold text-ink no-underline" aria-label="Smileykortet, forside">
       <Mark size={24} />
       <span>Smileykortet</span>
     </Link>
@@ -28,6 +28,9 @@ const NAV = [
   { href: "/metode", label: "Metode" },
 ];
 
+// Links never prefetch: Next.js would fetch every page a visible link points to (4 to 8 pages, about 50 to 100 KB gzipped, on
+// every page view), and on /kaeder every chain page scrolled past. A tap still navigates in place and loads that one page.
+
 export function Header() {
   return (
     <header className="border-b border-rule bg-surface">
@@ -37,7 +40,7 @@ export function Header() {
           <ul className="flex flex-wrap gap-x-4 text-body">
             {NAV.map((n) => (
               <li key={n.href}>
-                <Link href={n.href} className="tap text-ink">
+                <Link href={n.href} prefetch={false} className="tap text-ink">
                   {n.label}
                 </Link>
               </li>
@@ -62,7 +65,7 @@ export function Footer() {
         </p>
         <p>
           Ikke tilknyttet Fødevarestyrelsen. Kontrolresultater kan påklages og ændres. Ingen cookies, ingen sporing: det du
-          skriver, bliver i din browser. <Link href="/metode">Om data og metode</Link>.
+          skriver, bliver i din browser. <Link href="/metode" prefetch={false}>Om data og metode</Link>.
         </p>
       </div>
     </footer>

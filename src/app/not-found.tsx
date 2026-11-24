@@ -10,7 +10,7 @@ export default function NotFound() {
           Adressen passer ikke til et postnummer eller en kæde i datasættet. Postnumre uden fødevarevirksomheder har ingen side.
         </p>
         <p>
-          <Link href="/" className="tap font-bold">Søg på postnummer</Link> eller se <Link href="/kaeder">alle kæder</Link>.
+          <Link href="/" prefetch={false} className="tap font-bold">Søg på postnummer</Link> eller se <Link href="/kaeder" prefetch={false}>alle kæder</Link>.
         </p>
       </div>
     </Page>

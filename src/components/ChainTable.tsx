@@ -96,7 +96,8 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
           const anm = c.counts[2] + c.counts[3] + c.counts[4];
           return (
             <li key={c.cvr} className="crow" data-cvr={c.cvr}>
-              <Link href={`/kaede/${c.cvr}`} className="tap font-bold">
+              {/* No prefetch: scrolling the 297 rows would fetch all 297 chain pages (3.6 MB on a phone). */}
+              <Link href={`/kaede/${c.cvr}`} prefetch={false} className="tap font-bold">
                 {c.label}
               </Link>
               <p className="meta">

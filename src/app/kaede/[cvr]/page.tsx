@@ -45,7 +45,7 @@ export default async function ChainPage({ params }: Params) {
     <Page>
       <header className="grid max-w-[44rem] gap-2">
         <p className="text-small text-muted">
-          <Link href="/kaeder" className="tap">Kæder</Link> / CVR {c.cvr}
+          <Link href="/kaeder" prefetch={false} className="tap">Kæder</Link> / CVR {c.cvr}
         </p>
         <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
         <p className="text-lead text-muted">

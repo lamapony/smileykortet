@@ -48,7 +48,7 @@ export default async function PostcodePage({ params }: Params) {
     <Page>
       <header className="grid max-w-[44rem] gap-2">
         <p className="text-small text-muted">
-          <Link href="/" className="tap">Forside</Link> / Postnummer
+          <Link href="/" prefetch={false} className="tap">Forside</Link> / Postnummer
         </p>
         <h1 className="text-display font-bold lg:text-[2.5rem] lg:leading-[2.875rem]">
           {p.postcode} {p.city}

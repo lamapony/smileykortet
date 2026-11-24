@@ -39,7 +39,7 @@ export default function Home() {
           <div className="grid gap-2">
             <ChainPicker chains={list} />
             <p className="text-small text-muted">
-              Eller se <Link href="/kaeder">alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
+              Eller se <Link href="/kaeder" prefetch={false}>alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
             </p>
           </div>
           <section aria-labelledby="landet" className="grid gap-3">
