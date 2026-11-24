@@ -34,3 +34,26 @@ export function filterUnits<T extends Searchable>(units: T[], query: string): T[
   if (!fold(query)) return units;
   return units.filter((u) => matches(u, query));
 }
+
+/** Latest-result groups for the list filter. "anm" is codes 2, 3 and 4; "uden" is no published result (never code 1). */
+export type ResultFilter = "alle" | "ingen" | "anm" | "uden";
+export const RESULT_FILTERS: readonly ResultFilter[] = ["alle", "ingen", "anm", "uden"];
+
+type HasLatest = { inspections: { result: number | null }[] };
+
+export function resultGroup(u: HasLatest): Exclude<ResultFilter, "alle"> {
+  const code = u.inspections[0]?.result ?? null;
+  if (code == null) return "uden";
+  return code === 1 ? "ingen" : "anm";
+}
+
+/** Keeps the input order (the lists stay alphabetical; filtering is not ranking). */
+export function filterByResult<T extends HasLatest>(units: T[], f: ResultFilter): T[] {
+  return f === "alle" ? units : units.filter((u) => resultGroup(u) === f);
+}
+
+export function resultGroupCounts(units: HasLatest[]): Record<ResultFilter, number> {
+  const c: Record<ResultFilter, number> = { alle: units.length, ingen: 0, anm: 0, uden: 0 };
+  for (const u of units) c[resultGroup(u)]++;
+  return c;
+}

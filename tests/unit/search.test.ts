@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterUnits, fold, matches } from "@/lib/search";
+import { filterByResult, filterUnits, fold, matches, resultGroup, resultGroupCounts } from "@/lib/search";
 import { loadFixture } from "./fixture";
 
 const u = (name: string, address = "Nørrebrogade 1") => ({ name, address });
@@ -41,5 +41,29 @@ describe("search over a loaded shard (fixture)", async () => {
       const ascii = x.name.toLowerCase().replace(/æ/g, "ae").replace(/ø/g, "oe").replace(/å/g, "aa");
       expect(filterUnits(units, ascii)).toContain(x);
     }
+  });
+});
+
+describe("result filter", () => {
+  // The second inspection is an older code 1: only the latest one may decide the group.
+  const r = (name: string, result: 1 | 2 | 3 | 4 | null) => ({ name, inspections: [{ result }, { result: 1 }] });
+  const list = [r("A", 1), r("B", 2), r("C", null), r("D", 4), r("E", 3), r("F", 1)];
+
+  it("groups by the latest result only: 1, 2-4, none (missing is never counted as 1)", () => {
+    expect(list.map((u) => resultGroup(u))).toEqual(["ingen", "anm", "uden", "anm", "anm", "ingen"]);
+    expect(resultGroup({ inspections: [] })).toBe("uden");
+  });
+
+  it("keeps the input order, so an alphabetical list stays alphabetical", () => {
+    expect(filterByResult(list, "anm").map((u) => u.name)).toEqual(["B", "D", "E"]);
+    expect(filterByResult(list, "ingen").map((u) => u.name)).toEqual(["A", "F"]);
+    expect(filterByResult(list, "uden").map((u) => u.name)).toEqual(["C"]);
+    expect(filterByResult(list, "alle")).toBe(list);
+  });
+
+  it("counts add up to the total", () => {
+    const c = resultGroupCounts(list);
+    expect(c).toEqual({ alle: 6, ingen: 2, anm: 3, uden: 1 });
+    expect(c.ingen + c.anm + c.uden).toBe(c.alle);
   });
 });
