@@ -37,6 +37,11 @@ export default function CanteensPage() {
             Datasættet har ingen branchekode for kantiner, så vi bruger navnet. Kantiner med et andet navn (fx &ldquo;Compass Group hos
             ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
           </p>
+          <p>
+            <a href="#find" className="tap font-bold" data-testid="jump-find">
+              Find en kantine blandt de {num(s.national.total)}
+            </a>
+          </p>
         </header>
 
         <section aria-labelledby="landet" className="grid gap-3">
@@ -71,7 +76,7 @@ export default function CanteensPage() {
           <SourceLine extra="enheder med kantine i navnet" />
         </section>
 
-        <section aria-labelledby="soeg" className="grid gap-3">
+        <section aria-labelledby="soeg" id="find" className="grid scroll-mt-4 gap-3">
           <h2 id="soeg" className="text-title font-bold">
             Find en kantine
           </h2>
