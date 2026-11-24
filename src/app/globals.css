@@ -118,6 +118,17 @@
   .more[open] > summary::before { transform: translateY(-2px) rotate(45deg); }
   @media (prefers-reduced-motion: reduce) { .more > summary::before { transition: none; } }
   .row h3 { font-weight: 700; overflow-wrap: anywhere; }
+  /* A shared unit link (#enhed-<id>) lands below the sticky postcode header and tints that one row. The tint is the
+     row's focus indicator (it gets focus, tabindex -1), so the ring is not drawn on top of it. Box shadows widen the tint
+     without changing the row's layout. */
+  /* The name is the unit's own link; a standalone heading link, so colour and weight mark it, the underline comes on hover.
+     Padding cancelled by a negative margin gives it a 44px tap target without moving the address line. */
+  .row h3 a { display: inline-block; padding-block: 10px; margin-block: -10px; text-decoration: none; }
+  .row h3 a:hover { text-decoration: underline; }
+  .row[id] { scroll-margin-top: 3rem; }
+  .row.is-target { --tint: color-mix(in srgb, var(--accent) 9%, transparent); background: var(--tint);
+    box-shadow: -12px 0 0 var(--tint), 12px 0 0 var(--tint); }
+  .row.is-target:focus-visible { outline: none; }
   .meta { font-size: var(--text-small); line-height: var(--text-small--line-height); color: var(--muted); overflow-wrap: anywhere; }
   /* Result block: an outlined field, like a box on an inspection form (border in the result tone at reduced alpha). */
   .rb { display: flex; align-items: flex-start; gap: 12px; border-radius: 6px; padding: 8px 12px;

@@ -4,13 +4,53 @@ import { tone, unitResultText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
+export const unitAnchor = (id: string) => `enhed-${id}`;
+/**
+ * The unit's own address: its row in the full list on its postcode page (UnitList pages there and highlights it). Null
+ * for the few rows whose postcode is not 4 digits: they have no postcode page.
+ */
+export const unitHref = (postcode: string, id: string) => (/^\d{4}$/.test(postcode) ? `/postnummer/${postcode}#${unitAnchor(id)}` : null);
+
+/** The unit name, as a link to its row when it has one. Plain <a>: on the postcode page itself this is an in-page jump. */
+export function UnitName({ name, postcode, id }: { name: string; postcode: string; id: string }) {
+  const href = unitHref(postcode, id);
+  return (
+    <h3>
+      {href ? (
+        <a href={href} data-testid="unit-link">
+          {name}
+        </a>
+      ) : (
+        name
+      )}
+    </h3>
+  );
+}
+
+type Props = {
+  unit: Unit;
+  showPostcode?: boolean;
+  compact?: boolean;
+  /** Set only in the full list (UnitList), so a page with a second, compact copy of a unit has one element per id. */
+  anchor?: boolean;
+  /** This row is the one the URL hash points to. */
+  target?: boolean;
+};
+
 /** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
-export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: Unit; showPostcode?: boolean; compact?: boolean }) {
+export function UnitRow({ unit, showPostcode = true, compact = false, anchor = false, target = false }: Props) {
   const earlier = compact ? [] : unit.inspections.slice(1).filter((i) => i.result != null || i.date != null);
   return (
-    <li className="row" data-unit-id={unit.id} data-testid="unit">
+    <li
+      className={target ? "row is-target" : "row"}
+      id={anchor ? unitAnchor(unit.id) : undefined}
+      tabIndex={target ? -1 : undefined}
+      aria-current={target ? "true" : undefined}
+      data-unit-id={unit.id}
+      data-testid="unit"
+    >
       <div className="info">
-        <h3>{unit.name}</h3>
+        <UnitName name={unit.name} postcode={unit.postcode} id={unit.id} />
         <p className="meta">
           {unit.address}
           {showPostcode ? `, ${unit.postcode} ${unit.city}` : ""}
