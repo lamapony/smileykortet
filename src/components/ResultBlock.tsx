@@ -1,16 +1,19 @@
-import type { ResultCode } from "@/lib/constants";
+import { OLD_RESULT_YEARS, type ResultCode } from "@/lib/constants";
 import type { Inspection } from "@/lib/types";
 import { tone, unitResultText, wordingVerified } from "@/lib/labels";
-import { date } from "@/lib/format";
+import { ageNote, date } from "@/lib/format";
+import { FETCH_DATE } from "@/lib/client-data";
 import { ResultGlyph } from "./ResultGlyph";
 
 /**
  * The current result as published: glyph + official wording + inspection date. `type` is the unit's Virksomhedstype;
- * retail codes 2 and 3 show the number only (see unitResultText) with a pointer to the report.
+ * retail codes 2 and 3 show the number only (see unitResultText) with a pointer to the report. A date at least
+ * OLD_RESULT_YEARS before the fetch date (`asOf`) also says how old it is, so an old result does not read as current.
  */
-export function ResultBlock({ inspection, type }: { inspection: Inspection | undefined; type: string }) {
+export function ResultBlock({ inspection, type, asOf = FETCH_DATE }: { inspection: Inspection | undefined; type: string; asOf?: string }) {
   const code = (inspection?.result ?? null) as ResultCode | null;
   const d = date(inspection?.date);
+  const age = d ? ageNote(inspection?.date, asOf, OLD_RESULT_YEARS) : null;
   return (
     <p className={`rb t-${tone(code)}`} data-testid="result">
       <ResultGlyph code={code} />
@@ -28,6 +31,11 @@ export function ResultBlock({ inspection, type }: { inspection: Inspection | und
           <>
             <br />
             Kontrol <span data-figure="date">{d}</span>
+            {age ? (
+              <>
+                , <span data-figure="age" className="whitespace-nowrap">{age}</span>
+              </>
+            ) : null}
           </>
         ) : null}
       </span>

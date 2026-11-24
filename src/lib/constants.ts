@@ -32,6 +32,8 @@ export const NO_RESULT_TEXT = "Intet kontrolresultat offentliggjort";
 export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
 export const PAGE_SIZE = 25;
+/** A latest result at least this many whole years before the fetch date gets "for over N år siden" beside its date. */
+export const OLD_RESULT_YEARS = 2;
 
 export const SOURCE = {
   publisher: "Fødevarestyrelsen",
@@ -60,6 +62,12 @@ export const CONSTANTS: Constant[] = [
     value: `Seneste kontrol inden for ${RECENT_DAYS} dage til og med hentedatoen, resultat 2, 3 eller 4`,
     source: "Smileykortets eget valg",
     verifiedOn: "2026-11-18",
+  },
+  {
+    name: "Gammelt resultat",
+    value: `Ligger den seneste kontrol mindst ${OLD_RESULT_YEARS} hele år før hentedatoen, står alderen ved datoen (fx “for over 12 år siden”)`,
+    source: "Smileykortets eget valg: en dato alene siger ikke, hvor gammelt resultatet er",
+    verifiedOn: "2026-11-24",
   },
   {
     name: "Kantine",

@@ -39,3 +39,21 @@ export function expectedResultText(r: number | null, type: string): string {
   return RESULT_TEXT[r];
 }
 export const isoToDk = (iso: string) => iso.split("-").reverse().join(".");
+
+/**
+ * Expected age note beside the latest date, written out independently of src/lib/format.ts: whole years from the
+ * inspection date to the fetch date; shown from 2 years; "over" unless the fetch date is the exact anniversary.
+ */
+export function expectedAgeNote(d1: string | null, fetchDate: string): string | null {
+  if (!d1) return null;
+  const from = new Date(`${d1}T00:00:00Z`);
+  const to = new Date(`${fetchDate}T00:00:00Z`);
+  let years = to.getUTCFullYear() - from.getUTCFullYear();
+  const anniversary = new Date(from);
+  anniversary.setUTCFullYear(from.getUTCFullYear() + years);
+  // setUTCFullYear rolls 29 February into 1 March in a non-leap year, which is the anniversary rule we want.
+  if (anniversary > to) years--;
+  if (years < 2) return null;
+  const exact = from.getUTCMonth() === to.getUTCMonth() && from.getUTCDate() === to.getUTCDate();
+  return exact ? `for ${years} år siden` : `for over ${years} år siden`;
+}
