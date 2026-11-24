@@ -60,3 +60,37 @@ test("postcode page: every 30-day remark row shows its earlier results as publis
   }
   expect(withToggle).toBeGreaterThan(0);
 });
+
+test("latest remarks feed: every row shows its earlier results as published, and opening them never moves the toggle", async ({ page }) => {
+  // /seneste rows used to show only the latest result (454 of 502 rows hid their earlier inspections in the 18.11.2026 snapshot).
+  const all = new Map<string, { earlier: Earlier[]; type: string }>();
+  for (const f of shardFiles) if (/^\d{4}\.json$/.test(f)) for (const [id, rec] of committed(f.slice(0, 4))) all.set(id, rec);
+  await page.goto("/seneste");
+  const rows = page.getByTestId("recent-unit");
+  await expect(rows.first()).toBeVisible();
+  const first = (await rows.all()).slice(0, 60);
+  expect(first.length).toBe(Math.min(60, recent.length));
+
+  let withToggle = 0;
+  for (const row of first) {
+    const rec = all.get((await row.getAttribute("data-unit-id"))!)!;
+    const toggle = row.locator("details.more > summary");
+    await expect(row.getByTestId("report-link")).toHaveCount(1);
+    if (rec.earlier.length === 0) {
+      await expect(toggle).toHaveCount(0);
+      continue;
+    }
+    withToggle++;
+    await expect(toggle).toHaveText(`Tidligere kontroller (${rec.earlier.length})`);
+    const offset = () => toggle.evaluate((el) => {
+      const t = el.getBoundingClientRect(), r = el.closest("li.row")!.getBoundingClientRect();
+      return [t.left - r.left, t.top - r.top];
+    });
+    const before = await offset();
+    await toggle.click();
+    const items = row.getByRole("list", { name: "Tidligere kontroller" }).locator("li");
+    await expect(items).toHaveText(rec.earlier.map((e) => `${e.d ? isoToDk(e.d) : "Ingen dato"}: ${expectedResultText(e.r, rec.type)}`));
+    expect(await offset()).toEqual(before);
+  }
+  expect(withToggle).toBeGreaterThan(0);
+});

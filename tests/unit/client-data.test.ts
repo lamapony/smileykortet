@@ -49,6 +49,22 @@ describe("public/data (built by npm run data:build, which runs before tests)", (
     expect(new Set(allUnits().map((u) => u.type))).toEqual(new Set(["Detail", "Engros"]));
   });
 
+  it("recent.json carries each row's earlier inspections as published (the /seneste Tidligere list)", () => {
+    const byId = new Map(allUnits().map((u) => [u.id, u]));
+    const feed = read<{ rows: (string | number | null | unknown[])[][] }>("recent.json");
+    const got = feed.rows.map((r) => [r[0], r[9]]);
+    const want = feed.rows.map((r) => [
+      r[0],
+      byId.get(String(r[0]))!.inspections
+        .slice(1)
+        .filter((i) => i.result != null || i.date != null)
+        .map((i) => [i.result, i.date]),
+    ]);
+    expect(got).toEqual(want);
+    // 18.11.2026 snapshot: 454 of 502 feed rows have an earlier inspection, 195 of them an earlier remark.
+    expect(got.some(([, e]) => (e as unknown[]).length > 0)).toBe(true);
+  });
+
   it("no file over 300 KB and the folder under 20 MB", () => {
     let total = 0;
     const walk = (d: string) => {
