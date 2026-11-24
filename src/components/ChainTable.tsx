@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct } from "@/lib/format";
+import { filterChains } from "@/lib/chain-filter";
 import type { Counts } from "@/lib/types";
 
 export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
@@ -13,12 +14,14 @@ const SORTS: { key: Sort; label: string }[] = [
   { key: "name", label: "Navn" },
 ];
 
-/** Chains only (CVR with >= 10 units). n is printed next to every percentage. */
-export function ChainTable({ rows }: { rows: ChainRow[] }) {
+/** Chains only (CVR with >= 10 units). n is printed next to every percentage. A name or CVR filter narrows the list. */
+export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: number }) {
   const [sort, setSort] = useState<Sort>("units");
   const [desc, setDesc] = useState(true);
+  const [q, setQ] = useState("");
+  const shown = useMemo(() => filterChains(rows, q), [rows, q]);
   const sorted = useMemo(() => {
-    const out = [...rows];
+    const out = [...shown];
     const dir = desc ? -1 : 1;
     out.sort((a, b) => {
       if (sort === "name") return dir * a.label.localeCompare(b.label, "da");
@@ -26,10 +29,40 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
       return dir * (a.units - b.units) || a.label.localeCompare(b.label, "da");
     });
     return out;
-  }, [rows, sort, desc]);
+  }, [shown, sort, desc]);
+  const filtering = q.trim() !== "";
 
   return (
     <div className="grid gap-3">
+      <form
+        role="search"
+        aria-label="Find en kæde"
+        className="grid gap-2"
+        onSubmit={(e) => {
+          e.preventDefault();
+          // Enter closes the phone keyboard so the matches below are visible.
+          (e.currentTarget.elements.namedItem("kq") as HTMLInputElement | null)?.blur();
+        }}
+      >
+        <label htmlFor="kq" className="text-lead font-bold">
+          Find en kæde
+        </label>
+        <input
+          id="kq"
+          name="kq"
+          type="search"
+          className="field"
+          placeholder="Navn eller CVR-nummer"
+          autoComplete="off"
+          enterKeyHint="search"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+        />
+        {/* Always rendered, so typing never moves the list. */}
+        <p className="text-small text-muted" aria-live="polite" data-testid="chain-count">
+          {filtering ? `${num(shown.length)} af ${num(rows.length)} kæder` : `${num(rows.length)} kæder`}
+        </p>
+      </form>
       <div role="group" aria-label="Sorter kæder" className="flex flex-wrap items-center gap-2">
         <span className="text-small text-muted">Sorter:</span>
         {SORTS.map((s) => (
@@ -52,7 +85,13 @@ export function ChainTable({ rows }: { rows: ChainRow[] }) {
           </button>
         ))}
       </div>
-      <ol className="border-t border-rule" data-testid="chain-list">
+      {filtering && shown.length === 0 ? (
+        <p className="border-t border-rule pt-3 text-body" data-testid="chain-none">
+          Ingen af de {num(rows.length)} kæder har et navn eller CVR-nummer med &ldquo;{q.trim()}&rdquo;. Her er kun CVR-numre med mindst{" "}
+          {minUnits} enheder. En enkelt virksomhed finder du via <Link href="/">postnummer eller by på forsiden</Link>.
+        </p>
+      ) : null}
+      <ol className="border-t border-rule empty:hidden" data-testid="chain-list">
         {sorted.map((c) => {
           const anm = c.counts[2] + c.counts[3] + c.counts[4];
           return (

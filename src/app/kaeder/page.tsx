@@ -30,7 +30,7 @@ export default function ChainsPage() {
             virksomheder rangeres ikke.
           </p>
         </header>
-        <ChainTable rows={rows} />
+        <ChainTable rows={rows} minUnits={CHAIN_MIN_UNITS} />
         <SourceLine extra={`CVR-numre med mindst ${CHAIN_MIN_UNITS} enheder`} />
       </div>
     </Page>
