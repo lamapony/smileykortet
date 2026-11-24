@@ -34,3 +34,27 @@ export function filterUnits<T extends Searchable>(units: T[], query: string): T[
   if (!fold(query)) return units;
   return units.filter((u) => matches(u, query));
 }
+
+type Pc = [postcode: string, city: string, units: number];
+
+/**
+ * Home search suggestions. Digits match the start of a postcode; text matches the start of the town name. Towns spelled
+ * with the Danish letters come first; a town typed with o for ø or a for å ("Kobenhavn O", "Arhus", "Koge") follows, so
+ * the usual spelling keeps its order and the plain-letter spelling is no longer a dead end.
+ */
+export function suggestPostcodes(index: Pc[], query: string, limit = 8): Pc[] {
+  const s = query.trim();
+  if (!s) return [];
+  if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, limit);
+  const f = fold(s);
+  if (!f) return [];
+  const fl = loose(f);
+  const exact: Pc[] = [];
+  const plain: Pc[] = [];
+  for (const p of index) {
+    const city = fold(p[1]);
+    if (city.startsWith(f)) exact.push(p);
+    else if (loose(city).startsWith(fl)) plain.push(p);
+  }
+  return [...exact, ...plain].slice(0, limit);
+}

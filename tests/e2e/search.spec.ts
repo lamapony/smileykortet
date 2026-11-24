@@ -36,6 +36,18 @@ test("town name suggests postcodes; unknown postcode says so", async ({ page }) 
   await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999");
 });
 
+test("a town typed without æ, ø, å still suggests its postcodes, and Vis opens the first", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  await field.fill("Kobenhavn O");
+  await page.getByRole("button", { name: /2100 København Ø/ }).click();
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "2100 København Ø" })).toBeVisible();
+  await field.fill("Koge");
+  await expect(page.getByRole("list", { name: "Forslag" }).getByRole("button", { name: /4600 Køge/ })).toBeVisible();
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "4600 Køge" })).toBeVisible();
+});
+
 test("a postcode in the URL hash is restored on load", async ({ page }) => {
   await page.goto("/#postnummer=5000");
   await expect(page.getByTestId("pc-result").getByRole("heading", { name: "5000 Odense C" })).toBeVisible();
