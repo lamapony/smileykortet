@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   trailingSlash: false,
   images: { unoptimized: true },
   poweredByHeader: false,
-  env: { NEXT_PUBLIC_DATA_VERSION: snapshotId(manifest) },
+  env: { NEXT_PUBLIC_DATA_VERSION: snapshotId(manifest), NEXT_PUBLIC_FETCH_DATE: manifest.fetchDate },
   // Inline the (small) Tailwind CSS into the HTML: one less render-blocking request on slow mobile networks.
   experimental: { inlineCss: true },
 };

@@ -19,6 +19,8 @@ export function decodeList(list: ClientList): Unit[] {
 
 /** Snapshot id of the data this build was made from (set in next.config.ts from data/manifest.json). */
 export const DATA_VERSION = process.env.NEXT_PUBLIC_DATA_VERSION ?? "";
+/** Fetch date of that snapshot, "YYYY-MM-DD" (manifest.fetchDate, set in next.config.ts). Empty outside a build. */
+export const FETCH_DATE = process.env.NEXT_PUBLIC_FETCH_DATE ?? "";
 
 /**
  * The URL of a public/data file in this build's snapshot folder: /data/pc/2200.json -> /data/20261118131728/pc/2200.json.
