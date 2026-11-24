@@ -277,6 +277,16 @@ export const snapshotId = (manifest) => manifest.fetchedAt.replace(/\D/g, "").sl
 export const reportUrl = (/** @type {string} */ id) => `https://findsmiley.dk/${id}`;
 
 /**
+ * One /seneste feed row: [id, name, address, postcode, city, result, date, url, Virksomhedstype]. A URL equal to the
+ * standard pattern is stored as null. Used for recent.json and for the rows /seneste renders into its static HTML, so
+ * the first screen is the same before and after the browser loads the file.
+ * @param {{ id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string }} u
+ * @param {string} type
+ * @returns {[string, string, string, string, string, 2 | 3 | 4, string, string | null, string]}
+ */
+export const recentRow = (u, type) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === reportUrl(u.id) ? null : u.url, type];
+
+/**
  * Unit -> compact row. With `compactUrl`, a URL equal to the standard pattern is stored as null (client files only).
  * @param {Unit} u
  * @param {{ compactUrl?: boolean }} [opts]

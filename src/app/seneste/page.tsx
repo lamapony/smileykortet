@@ -3,7 +3,9 @@ import { Page } from "@/components/Site";
 import { openGraph } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { RecentFeed } from "@/components/RecentFeed";
-import { recent } from "@/lib/data";
+import { allUnits, recent } from "@/lib/data";
+import { recentRow } from "@/lib/smiley-core.mjs";
+import { RECENT_STEP } from "@/lib/constants";
 import { longDate, num } from "@/lib/format";
 
 export const metadata: Metadata = {
@@ -17,6 +19,9 @@ export default function RecentPage() {
   const r = recent();
   const from = new Date(`${r.today}T00:00:00Z`);
   from.setUTCDate(from.getUTCDate() - (r.days - 1));
+  // Same rows as the first step of recent.json (built by recentRow too), so the static page already shows them.
+  const typeById = new Map(allUnits().map((u) => [u.id, u.type]));
+  const initial = r.units.slice(0, RECENT_STEP).map((u) => recentRow(u, typeById.get(u.id) ?? ""));
   return (
     <Page>
       <div className="mx-auto grid max-w-[44rem] gap-6">
@@ -31,7 +36,7 @@ export default function RecentPage() {
             findsmiley.dk.
           </p>
         </header>
-        <RecentFeed />
+        <RecentFeed initial={initial} total={r.units.length} />
         <SourceLine extra={`kontroller ${longDate(from.toISOString())} til ${longDate(r.today)}`} />
       </div>
     </Page>

@@ -32,6 +32,8 @@ export const NO_RESULT_TEXT = "Intet kontrolresultat offentliggjort";
 export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
 export const PAGE_SIZE = 25;
+/** Rows per step on /seneste. The first step is also in the static HTML, so loading the feed never moves the page. */
+export const RECENT_STEP = 60;
 
 export const SOURCE = {
   publisher: "Fødevarestyrelsen",

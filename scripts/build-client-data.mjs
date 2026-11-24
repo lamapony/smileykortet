@@ -14,7 +14,7 @@
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
+import { fromRow, recentRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -80,7 +80,7 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
     files["recent.json"] = {
       today: recent.today,
       days: recent.days,
-      rows: recent.units.map((u) => [u.id, u.name, u.address, u.postcode, u.city, u.result, u.date, u.url === `https://findsmiley.dk/${u.id}` ? null : u.url, typeById.get(u.id) ?? ""]),
+      rows: recent.units.map((u) => recentRow(u, typeById.get(u.id) ?? "")),
     };
   }
   files["chains.json"] = chains.map((c) => [c.cvr, c.names.map((n) => n.name).join(", "), c.units]);
