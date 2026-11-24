@@ -43,6 +43,20 @@ test("canteen page: national distribution, areas and search within canteens", as
   for (const t of (await page.getByTestId("unit").locator("h3").allTextContents()).slice(0, 25)) expect(t.toLowerCase()).toContain("kantine");
 });
 
+test("canteen page: the first screen links to the finder, which sits 2+ screens down on a phone", async ({ page }) => {
+  await page.goto("/kantiner");
+  const jump = page.getByTestId("jump-find");
+  await expect(jump).toHaveText(`Find en kantine blandt de ${manifest.rows.canteens.toLocaleString("da-DK")}`);
+  await expect(jump).toBeInViewport();
+  // By position, not label: #19 rewords the field label.
+  const input = page.locator("#find input[type=search]");
+  await expect(input).not.toBeInViewport();
+  await jump.click();
+  await expect(page).toHaveURL(/#find$/);
+  await expect(page.getByRole("heading", { name: "Find en kantine", level: 2 })).toBeInViewport();
+  await expect(input).toBeInViewport();
+});
+
 test("latest remarks: grouped by date, filter by postcode area", async ({ page }) => {
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
