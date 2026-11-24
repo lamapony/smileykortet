@@ -46,7 +46,8 @@ test("canteen page: the first screen links to the finder, which sits 2+ screens 
   const jump = page.getByTestId("jump-find");
   await expect(jump).toHaveText(`Find en kantine blandt de ${manifest.rows.canteens.toLocaleString("da-DK")}`);
   await expect(jump).toBeInViewport();
-  const input = page.getByLabel("Søg på navn, firma eller adresse");
+  // By position, not label: #19 rewords the field label.
+  const input = page.locator("#find input[type=search]");
   await expect(input).not.toBeInViewport();
   await jump.click();
   await expect(page).toHaveURL(/#find$/);
