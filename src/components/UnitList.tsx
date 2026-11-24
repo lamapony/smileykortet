@@ -1,8 +1,9 @@
 "use client";
 
 import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react";
+import { preload } from "react-dom";
 import type { ClientList, ClientShard, Unit } from "@/lib/types";
-import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
+import { dataUrl, decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
 import { filterUnits } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitRow } from "./UnitRow";
@@ -29,11 +30,19 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
   const [shown, setShown] = useState(pageSize);
+  // The filter takes typing from hydration on, not only once the file has arrived; the query is applied when it lands.
+  const [hydrated, setHydrated] = useState(false);
   const inputId = useId();
   const statusId = useId();
 
   // Only the latest request may commit: a slow response for an earlier `src` must not replace a newer selection.
   const gate = useRef(latestGate());
+  // Start the file download with the HTML (a <link rel="preload"> in the static page) instead of after hydration.
+  // crossOrigin "anonymous" matches fetch()'s default same-origin credentials, so loadJson reuses this response.
+  // An invalid snapshot id is reported by loadJson below as a load error, so it must not throw during render.
+  try {
+    preload(dataUrl(src), { as: "fetch", crossOrigin: "anonymous" });
+  } catch {}
   const load = useCallback(() => {
     const isCurrent = gate.current();
     setError(null);
@@ -50,6 +59,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
   }, [src, kind, groupByPostcode]);
 
   useEffect(() => {
+    setHydrated(true);
     setUnits(null);
     setShown(pageSize);
     load();
@@ -61,7 +71,8 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
     return m;
   }, [filtered]);
-  const visible = (filtered ?? initial).slice(0, shown);
+  // A query typed before the file arrives hides the unfiltered first page rather than showing rows it may not match.
+  const visible = (filtered ?? (query ? [] : initial)).slice(0, shown);
   const count = filtered ? filtered.length : total;
 
   return (
@@ -77,7 +88,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           autoComplete="off"
           spellCheck={false}
           value={query}
-          disabled={!units}
+          disabled={!hydrated}
           onChange={(e) => {
             setQuery(e.target.value);
             setShown(pageSize);
@@ -89,7 +100,9 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
         {error
           ? ""
           : !units
-            ? "Henter enheder ..."
+            ? query
+              ? `Henter alle ${num(total)} enheder, så filteret kan søge i dem ...`
+              : "Henter enheder ..."
             : query && count === 0
               ? ""
               : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
@@ -110,7 +123,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           );
         })}
       </ul>
-      {count > shown && (filtered || initial.length > 0) && (
+      {count > shown && (filtered || (!query && initial.length > 0)) && (
         <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
           Vis {num(Math.min(pageSize, count - shown))} flere
         </button>
