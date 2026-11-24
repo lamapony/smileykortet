@@ -8,7 +8,8 @@ import { IndustryTable } from "@/components/IndustryTable";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
-import { chain, chainLabel, chains, manifest, unitsOfChain } from "@/lib/data";
+import { PostcodeLink } from "@/components/PostcodeLink";
+import { chain, chainLabel, chains, manifest, postcode, unitsOfChain } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
@@ -41,6 +42,10 @@ export default async function ChainPage({ params }: Params) {
   );
   const m = manifest();
   const recent = recentRemarks(units, m.fetchDate, RECENT_DAYS) as Unit[];
+  // 33 of 297 chains (18.11.2026 data) have every unit in one postcode: name it and link it instead of "i 1 postnumre",
+  // and list the units without a postcode header that would repeat the same line above every row.
+  const only = c.postcodes === 1 ? units[0] : null;
+  const onlyCity = only ? (postcode(only.postcode)?.city ?? only.city) : "";
   return (
     <Page>
       <header className="grid max-w-[44rem] gap-2">
@@ -49,7 +54,16 @@ export default async function ChainPage({ params }: Params) {
         </p>
         <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
         <p className="text-lead text-muted">
-          CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
+          CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder
+          {only ? (
+            <>
+              , alle i <PostcodeLink postcode={only.postcode} city={onlyCity} />.
+            </>
+          ) : (
+            <>
+              {" "}i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
+            </>
+          )}
         </p>
         <p className="text-small text-muted">
           Overskriften er det, enhedernes navne oftest begynder med ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
@@ -109,9 +123,16 @@ export default async function ChainPage({ params }: Params) {
 
           <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3">
             <h2 id="enheder-titel" className="text-title font-bold">
-              Alle enheder, efter postnummer
+              {only ? `Alle enheder i ${only.postcode}` : "Alle enheder, efter postnummer"}
             </h2>
-            <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
+            <UnitList
+              src={`/data/chain/${c.cvr}.json`}
+              kind="list"
+              initial={units.slice(0, PAGE_SIZE)}
+              total={c.units}
+              groupByPostcode={!only}
+              showPostcode={!only}
+            />
             <SourceLine extra={`CVR ${c.cvr}`} short />
           </section>
         </div>

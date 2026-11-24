@@ -3,7 +3,7 @@ import { readdirSync } from "node:fs";
 import path from "node:path";
 import { readData } from "./helpers";
 
-type Chain = { cvr: string; units: number; rated: number; share1: number | null };
+type Chain = { cvr: string; units: number; rated: number; share1: number | null; postcodes: number };
 const chains = readData<Chain[]>("chains.json");
 const manifest = readData<{ rows: { canteens: number } }>("manifest.json");
 
@@ -115,4 +115,41 @@ test("chain page: remarks of the last 30 days match the published data, and say 
   await page.goto(`/kaede/${quiet.cvr}`);
   await expect(page.getByTestId("chain-recent").getByTestId("no-recent")).toContainText(`Ingen af de ${quiet.units.toLocaleString("da-DK")} enheder under CVR ${quiet.cvr}`);
   await expect(page.getByTestId("chain-recent").getByTestId("unit")).toHaveCount(0);
+});
+
+test("chain in one postcode: names and links that postcode instead of \"i 1 postnumre\", list without postcode headers", async ({ page }) => {
+  const single = chains.filter((c) => c.postcodes === 1);
+  expect(single.length).toBeGreaterThan(0);
+  const c = single[0];
+  // The one postcode, straight from the committed shards (the CVR's units all sit in one data/units file).
+  const shard = readdirSync(path.join(__dirname, "../../data/units")).filter((f) => /^\d{4}\.json$/.test(f)).find((f) => {
+    const d = readData<{ fields: string[]; rows: (string | number | null)[][] }>(`units/${f}`);
+    return d.rows.some((r) => r[d.fields.indexOf("cvr")] === c.cvr);
+  })!;
+  const expected = shard.slice(0, 4);
+  await page.goto(`/kaede/${c.cvr}`);
+  const lead = page.locator("header p.text-lead");
+  await expect(lead).not.toContainText("postnumre");
+  const link = lead.getByTestId("postcode-link");
+  await expect(link).toHaveText(/^\d{4} \S/);
+  const pc = (await link.textContent())!.slice(0, 4);
+  expect(pc).toBe(expected);
+  await expect(link).toHaveAttribute("href", `/postnummer/${pc}`);
+  await expect(lead).toContainText(`${c.units.toLocaleString("da-DK")} enheder, alle i ${pc} `);
+  await expect(page.getByRole("heading", { level: 2, name: `Alle enheder i ${pc}` })).toBeVisible();
+  const list = page.getByTestId("unit-list");
+  await expect(list.getByTestId("unit").first()).toBeVisible();
+  await expect(list.locator("li.grp")).toHaveCount(0);
+  await expect(page.getByTestId("list-status")).toContainText("sorteret efter navn");
+
+  await page.goto("/kaeder");
+  await expect(page.locator(`[data-cvr="${c.cvr}"] .meta`)).toHaveText(`CVR ${c.cvr}: ${c.units.toLocaleString("da-DK")} enheder i 1 postnummer.`);
+  await expect(page.locator(".crow .meta", { hasText: /enheder i 1 postnumre/ })).toHaveCount(0);
+});
+
+test("chain in several postcodes keeps the count and the postcode groups", async ({ page }) => {
+  const c = chains.find((x) => x.postcodes > 1)!;
+  await page.goto(`/kaede/${c.cvr}`);
+  await expect(page.locator('header [data-figure="postcodes"]')).toHaveText(c.postcodes.toLocaleString("da-DK"));
+  await expect(page.getByTestId("unit-list").locator("li.grp").first()).toBeVisible();
 });
