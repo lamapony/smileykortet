@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
 import { Page } from "@/components/Site";
-import { openGraph } from "@/lib/seo";
+import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { ResultGlyph } from "@/components/ResultGlyph";
 import { manifest } from "@/lib/data";
 import { dateTime, num } from "@/lib/format";
 import { CONSTANTS, RESULT_TEXT, RESULT_TEXT_SOURCE, RETAIL_SMILEY_TEXT, SOURCE, type ResultCode } from "@/lib/constants";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Data og metode",
   description: "Hvor data kommer fra, hvad de fire kontrolresultater betyder, hvordan man klager, og hvad Smileykortet ikke viser.",
-  alternates: { canonical: "/metode" },
-  openGraph: openGraph("Data og metode", "/metode"),
-};
+  path: "/metode",
+});
 
 const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 
