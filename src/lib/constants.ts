@@ -33,8 +33,8 @@ export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
 export const PAGE_SIZE = 25;
 /**
- * A postcode with at most this many units lists them right under the heading, without the name filter: five rows fit
- * about one phone screen, and a filter or a distribution of one to five units only pushes the answer down.
+ * A postcode with at most this many units lists them right under the heading, without the name filter: there is nothing
+ * to filter in five rows, and the distribution above them pushed a one-unit answer 1.7 phone screens down.
  */
 export const SMALL_POSTCODE_UNITS = 5;
 
