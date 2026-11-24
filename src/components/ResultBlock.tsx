@@ -1,4 +1,4 @@
-import type { ResultCode } from "@/lib/constants";
+import { NO_RESULT_REASON, type ResultCode } from "@/lib/constants";
 import type { Inspection } from "@/lib/types";
 import { tone, unitResultText, wordingVerified } from "@/lib/labels";
 import { date } from "@/lib/format";
@@ -28,6 +28,16 @@ export function ResultBlock({ inspection, type }: { inspection: Inspection | und
           <>
             <br />
             Kontrol <span data-figure="date">{d}</span>
+          </>
+        ) : null}
+        {/* No result and no inspection date: say why, in findsmiley.dk's words, instead of leaving a bare "nothing".
+            With a date the sentence ("not yet inspected") could contradict the row, so it is left out. */}
+        {!code && !d ? (
+          <>
+            <br />
+            <span className="text-muted" data-testid="no-result-reason">
+              {NO_RESULT_REASON} (findsmiley.dk).
+            </span>
           </>
         ) : null}
       </span>
