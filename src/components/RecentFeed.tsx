@@ -13,7 +13,9 @@ import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Row = [
   id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string,
-  earlier: [result: ResultCode | null, date: string | null][],
+  // Optional: /data/* is cached for an hour under the same snapshot path, so a new page can still get a file built
+  // before this field existed. Such a row shows no "Tidligere" instead of breaking the feed.
+  earlier?: [result: ResultCode | null, date: string | null][],
 ];
 type Feed = { today: string; days: number; rows: Row[] };
 const STEP = 60;
@@ -75,7 +77,7 @@ export function RecentFeed() {
                 </div>
                 <div className="actions">
                   <ReportLink url={r[7] ?? reportUrl(r[0])} name={r[1]} />
-                  <EarlierResults earlier={r[9].map(([result, date]) => ({ result, date }))} type={r[8]} />
+                  <EarlierResults earlier={(r[9] ?? []).map(([result, date]) => ({ result, date }))} type={r[8]} />
                 </div>
               </li>
             ))}

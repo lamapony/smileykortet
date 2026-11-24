@@ -94,3 +94,19 @@ test("latest remarks feed: every row shows its earlier results as published, and
   }
   expect(withToggle).toBeGreaterThan(0);
 });
+
+test("latest remarks feed: a cached recent.json from before the earlier field still renders, without Tidligere", async ({ page }) => {
+  // /data/* is cached for an hour under the same snapshot path, so the new page can meet the old row shape.
+  await page.route(/\/data\/\d{14}\/recent\.json$/, async (route) => {
+    const res = await route.fetch();
+    const body = (await res.json()) as { rows: unknown[][] };
+    body.rows = body.rows.map((r) => r.slice(0, 9));
+    await route.fulfill({ response: res, json: body });
+  });
+  await page.goto("/seneste");
+  const rows = page.getByTestId("recent-unit");
+  await expect(rows.first()).toBeVisible();
+  await expect(rows.first().getByTestId("report-link")).toBeVisible();
+  await expect(page.locator("[data-testid=recent-unit] details.more")).toHaveCount(0);
+  await expect(page.getByTestId("load-error")).toHaveCount(0);
+});
