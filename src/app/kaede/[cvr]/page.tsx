@@ -48,7 +48,7 @@ export default async function ChainPage({ params }: Params) {
           CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
         </p>
         <p className="text-small text-muted">
-          Overskriften er de hyppigste første ord i enhedernes navne ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
+          Overskriften er det, enhedernes navne oftest begynder med ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
           Datasættet har ikke et kædenavn, kun CVR-nummeret.
         </p>
         <p>
