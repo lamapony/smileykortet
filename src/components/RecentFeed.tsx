@@ -6,6 +6,7 @@ import { longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
 import { ReportLink, ResultBlock } from "./ResultBlock";
+import { PostcodeLink } from "./PostcodeLink";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
@@ -59,7 +60,7 @@ export function RecentFeed() {
                 <div>
                   <h3>{r[1]}</h3>
                   <p className="meta">
-                    {r[2]}, {r[3]} {r[4]}
+                    {r[2]}, <PostcodeLink postcode={r[3]} city={r[4]} />
                   </p>
                 </div>
                 <div className="grid content-start gap-1">

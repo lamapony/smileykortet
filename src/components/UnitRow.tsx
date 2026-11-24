@@ -3,6 +3,7 @@ import { date } from "@/lib/format";
 import { tone, unitResultText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
+import { PostcodeLink } from "./PostcodeLink";
 
 /** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
 export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: Unit; showPostcode?: boolean; compact?: boolean }) {
@@ -13,7 +14,11 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
         <h3>{unit.name}</h3>
         <p className="meta">
           {unit.address}
-          {showPostcode ? `, ${unit.postcode} ${unit.city}` : ""}
+          {showPostcode ? (
+            <>
+              , <PostcodeLink postcode={unit.postcode} city={unit.city} />
+            </>
+          ) : null}
         </p>
         {compact ? null : <p className="meta">{unit.industry}</p>}
       </div>
