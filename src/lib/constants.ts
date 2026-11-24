@@ -39,6 +39,8 @@ export const NO_RESULT_REASON = "Virksomheden har enten endnu ikke fået kontrol
 export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
 export const PAGE_SIZE = 25;
+/** The refresh runs weekly (Mondays); older than this means a refresh was missed, so the source line says how old the data are. */
+export const STALE_AFTER_DAYS = 8;
 
 export const SOURCE = {
   publisher: "Fødevarestyrelsen",
@@ -73,6 +75,12 @@ export const CONSTANTS: Constant[] = [
     value: "Navnet indeholder “kantine” (fx Kantinen, Kantiner); hovedkontorer (branchekode EE.46.17) tælles ikke med",
     source: "Smileykortets eget valg: datasættet har ingen branchekode for kantiner",
     verifiedOn: "2026-11-18",
+  },
+  {
+    name: "Gamle data",
+    value: `Når data er mere end ${STALE_AFTER_DAYS} dage gamle (dage efter hentedatoen, dansk tid), står alderen ved kildelinjen`,
+    source: "Smileykortets eget valg: data hentes ugentligt, så ældre data betyder en manglende opdatering",
+    verifiedOn: "2026-11-23",
   },
   {
     name: "Postnummerområde",

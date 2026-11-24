@@ -1,11 +1,13 @@
 import { manifest } from "@/lib/data";
 import { dateTime } from "@/lib/format";
 import { SOURCE } from "@/lib/constants";
+import { DataAge } from "./DataAge";
 
 /**
  * Source line for every block that shows a figure or a result (server component; reads data/manifest.json).
  * The full variant (once per page) adds the file's Last-Modified and the "may have changed" note; the short variant
- * keeps publisher, dataset link and fetch date.
+ * keeps publisher, dataset link and fetch date. The full variant also says how many days old the data are once a weekly
+ * refresh has been missed (DataAge).
  */
 export function SourceLine({ extra, short = false }: { extra?: string; short?: boolean }) {
   const m = manifest();
@@ -21,7 +23,8 @@ export function SourceLine({ extra, short = false }: { extra?: string; short?: b
           "."
         ) : (
           <>
-            , filen sidst ændret {dateTime(m.source.lastModified)}. Resultater kan være ændret siden; den officielle kilde er{" "}
+            , filen sidst ændret {dateTime(m.source.lastModified)}.
+            <DataAge fetchDate={m.fetchDate} /> Resultater kan være ændret siden; den officielle kilde er{" "}
             <a href={SOURCE.official} target="_blank" rel="noopener noreferrer">
               findsmiley.dk
             </a>
