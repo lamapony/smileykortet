@@ -32,6 +32,11 @@ export const NO_RESULT_TEXT = "Intet kontrolresultat offentliggjort";
 export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
 export const PAGE_SIZE = 25;
+/**
+ * A postcode with at most this many units lists them right under the heading, without the name filter: there is nothing
+ * to filter in five rows, and the distribution above them pushed a one-unit answer 1.7 phone screens down.
+ */
+export const SMALL_POSTCODE_UNITS = 5;
 
 export const SOURCE = {
   publisher: "Fødevarestyrelsen",

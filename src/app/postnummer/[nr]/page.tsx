@@ -9,9 +9,9 @@ import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
 import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
-import { longDate, num } from "@/lib/format";
+import { longDate, num, plural } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
-import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
+import { PAGE_SIZE, RECENT_DAYS, SMALL_POSTCODE_UNITS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const title = `Smiley og fødevarekontrol i ${p.postcode} ${p.city}`;
   return {
     title,
-    description: `Seneste kontrolresultat for ${num(p.units)} fødevarevirksomheder i ${p.postcode} ${p.city}: fordeling, seneste anmærkninger og link til hver officielle kontrolrapport.`,
+    description: `Seneste kontrolresultat for ${plural(p.units, "fødevarevirksomhed", "fødevarevirksomheder")} i ${p.postcode} ${p.city}: fordeling, seneste anmærkninger og link til hver officielle kontrolrapport.`,
     alternates: { canonical: `/postnummer/${p.postcode}` },
     openGraph: openGraph(title, `/postnummer/${p.postcode}`),
   };
@@ -41,7 +41,9 @@ export default async function PostcodePage({ params }: Params) {
   const units = unitsIn(nr) as Unit[];
   const m = manifest();
   const recent = recentRemarks(units, m.fetchDate, RECENT_DAYS) as Unit[];
-  const first = [...units].sort(byName).slice(0, PAGE_SIZE);
+  const sorted = [...units].sort(byName);
+  // Small postcodes (236 of 958 pages in the 18.11.2026 data) list their units first and skip the filter.
+  const small = p.units <= SMALL_POSTCODE_UNITS;
   return (
     <Page>
       <header className="grid max-w-[44rem] gap-2">
@@ -52,14 +54,31 @@ export default async function PostcodePage({ params }: Params) {
           {p.postcode} {p.city}
         </h1>
         <p className="text-lead text-muted">
-          <span data-figure="units">{num(p.units)}</span> fødevarevirksomheder i Fødevarestyrelsens smileydata.
+          <span data-figure="units">{num(p.units)}</span> {p.units === 1 ? "fødevarevirksomhed" : "fødevarevirksomheder"} i Fødevarestyrelsens
+          smileydata.
         </p>
-        <p>
-          <a href="#alle" className="tap font-bold">
-            Find en enhed blandt de {num(p.units)}
-          </a>
-        </p>
+        {small ? null : (
+          <p>
+            <a href="#alle" className="tap font-bold">
+              Find en enhed blandt de {num(p.units)}
+            </a>
+          </p>
+        )}
       </header>
+
+      {small && (
+        <section aria-labelledby="alle-titel" id="alle" className="mt-8 grid max-w-[44rem] scroll-mt-4 gap-3" data-testid="small-list">
+          <h2 id="alle-titel" className="text-title font-bold">
+            {p.units === 1 ? `Enheden i ${p.postcode}` : `Alle ${plural(p.units, "enhed", "enheder")} i ${p.postcode}`}
+          </h2>
+          <ul className="border-t border-rule" data-testid="unit-list">
+            {sorted.map((u) => (
+              <UnitRow key={u.id} unit={u} showPostcode={false} />
+            ))}
+          </ul>
+          <SourceLine extra={`postnummer ${p.postcode}`} short />
+        </section>
+      )}
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-12">
         <section aria-labelledby="fordeling" className="grid content-start gap-3 lg:sticky lg:top-6 lg:self-start">
@@ -94,13 +113,15 @@ export default async function PostcodePage({ params }: Params) {
             <SourceLine extra={`postnummer ${p.postcode}`} short />
           </section>
 
-          <section aria-labelledby="alle-titel" id="alle" className="grid scroll-mt-4 gap-3">
-            <h2 id="alle-titel" className="text-title font-bold">
-              Alle enheder i {p.postcode}
-            </h2>
-            <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} />
-            <SourceLine extra={`postnummer ${p.postcode}`} short />
-          </section>
+          {small ? null : (
+            <section aria-labelledby="alle-titel" id="alle" className="grid scroll-mt-4 gap-3">
+              <h2 id="alle-titel" className="text-title font-bold">
+                Alle enheder i {p.postcode}
+              </h2>
+              <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={sorted.slice(0, PAGE_SIZE)} total={p.units} showPostcode={false} />
+              <SourceLine extra={`postnummer ${p.postcode}`} short />
+            </section>
+          )}
         </div>
       </div>
     </Page>

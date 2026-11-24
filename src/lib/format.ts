@@ -4,6 +4,9 @@ const pf = new Intl.NumberFormat("da-DK", { minimumFractionDigits: 1, maximumFra
 /** 1234 -> "1.234" */
 export const num = (n: number) => nf.format(n);
 
+/** Count with its noun in singular or plural: plural(1, "enhed", "enheder") -> "1 enhed", plural(2, ...) -> "2 enheder". */
+export const plural = (n: number, one: string, many: string) => `${nf.format(n)} ${n === 1 ? one : many}`;
+
 /** 97.9 -> "97,9 %"; null -> null (callers show "Ikke beregnet" instead of 0). */
 export const pct = (p: number | null) => (p == null ? null : `${pf.format(p)}\u00a0%`);
 

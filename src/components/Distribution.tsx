@@ -67,8 +67,9 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
         </tbody>
       </table>
       <p className="text-small text-pretty text-muted">
-        Andele er af de <span data-figure="rated">{num(dist.rated)}</span> enheder med et offentliggjort resultat (n). I&nbsp;alt{" "}
-        <span data-figure="total">{num(dist.total)}</span> enheder.
+        {dist.rated === 1 ? "Andelen er af den " : "Andele er af de "}
+        <span data-figure="rated">{num(dist.rated)}</span> {dist.rated === 1 ? "enhed" : "enheder"} med et offentliggjort resultat (n). I&nbsp;alt{" "}
+        <span data-figure="total">{num(dist.total)}</span> {dist.total === 1 ? "enhed" : "enheder"}.
       </p>
     </figure>
   );
