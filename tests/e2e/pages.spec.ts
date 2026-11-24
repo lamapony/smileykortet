@@ -1,4 +1,6 @@
 import { expect, test } from "@playwright/test";
+import { readdirSync } from "node:fs";
+import path from "node:path";
 import { readData } from "./helpers";
 
 type Chain = { cvr: string; units: number; rated: number; share1: number | null };
@@ -56,4 +58,47 @@ test("method page carries the appeal note, findsmiley.dk link and the manifest",
   await expect(page.locator('a[href="https://www.findsmiley.dk"]').first()).toBeVisible();
   await expect(page.getByTestId("manifest")).toContainText("Fødevarestyrelsen");
   await expect(page.getByTestId("constants")).toContainText("Mindste antal enheder for en kæde");
+});
+
+/** Units under one CVR whose latest result (r1) is 2, 3 or 4 and dated within 30 days up to the fetch date, from data/units. */
+function recentOfChain(cvr: string): string[] {
+  const fetchDate = readData<{ fetchDate: string }>("manifest.json").fetchDate;
+  const from = new Date(`${fetchDate}T00:00:00Z`);
+  from.setUTCDate(from.getUTCDate() - 30);
+  const fromIso = from.toISOString().slice(0, 10);
+  const ids: string[] = [];
+  for (const f of readdirSync(path.resolve(__dirname, "../../data/units")).filter((x) => /^\d{4}\.json$/.test(x))) {
+    const shard = readData<{ fields: string[]; rows: (string | number | null)[][] }>(`units/${f}`);
+    const at = (k: string) => shard.fields.indexOf(k);
+    for (const r of shard.rows) {
+      const r1 = r[at("r1")] as number | null;
+      const d1 = r[at("d1")] as string | null;
+      if (String(r[at("cvr")]) === cvr && r1 != null && r1 > 1 && d1 && d1 > fromIso && d1 <= fetchDate) ids.push(String(r[at("id")]));
+    }
+  }
+  return ids.sort();
+}
+
+test("chain page: remarks of the last 30 days match the published data, and say so when there are none", async ({ page }) => {
+  const withRecent = "35954716";
+  const expected = recentOfChain(withRecent);
+  expect(expected.length).toBeGreaterThan(0);
+  await page.goto(`/kaede/${withRecent}`);
+  const section = page.getByTestId("chain-recent");
+  await expect(section.getByRole("heading", { level: 2 })).toHaveText("Anmærkninger de seneste 30 dage");
+  await expect(section.locator('[data-figure="recent"]')).toHaveText(expected.length.toLocaleString("da-DK"));
+  const ids = await section.getByTestId("unit").evaluateAll((els) => els.map((e) => e.getAttribute("data-unit-id")!));
+  expect([...ids].sort()).toEqual(expected);
+  for (const code of await section.locator('[data-figure="result"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-code"))))
+    expect(["2", "3", "4"]).toContain(code);
+  const dates = await section.locator('[data-figure="date"]').allTextContents();
+  const iso = dates.map((d) => d.split(".").reverse().join("-"));
+  expect(iso).toEqual([...iso].sort().reverse());
+  await expect(section.getByTestId("unit").first().locator(".meta").first()).toContainText(/, \d{4} /);
+  await expect(section.getByTestId("source")).toContainText(`CVR ${withRecent}`);
+
+  const quiet = chains.find((c) => recentOfChain(c.cvr).length === 0)!;
+  await page.goto(`/kaede/${quiet.cvr}`);
+  await expect(page.getByTestId("chain-recent").getByTestId("no-recent")).toContainText(`Ingen af de ${quiet.units.toLocaleString("da-DK")} enheder under CVR ${quiet.cvr}`);
+  await expect(page.getByTestId("chain-recent").getByTestId("unit")).toHaveCount(0);
 });

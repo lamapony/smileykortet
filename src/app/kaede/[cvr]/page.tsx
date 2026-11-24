@@ -7,10 +7,12 @@ import { Distribution } from "@/components/Distribution";
 import { IndustryTable } from "@/components/IndustryTable";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
-import { chain, chainLabel, chains, unitsOfChain } from "@/lib/data";
-import { num } from "@/lib/format";
+import { UnitRow } from "@/components/UnitRow";
+import { chain, chainLabel, chains, manifest, unitsOfChain } from "@/lib/data";
+import { recentRemarks } from "@/lib/smiley-core.mjs";
+import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
-import { PAGE_SIZE } from "@/lib/constants";
+import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -37,6 +39,8 @@ export default async function ChainPage({ params }: Params) {
   const units = (unitsOfChain(cvr) as Unit[]).sort(
     (a, b) => a.postcode.localeCompare(b.postcode) || a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id),
   );
+  const m = manifest();
+  const recent = recentRemarks(units, m.fetchDate, RECENT_DAYS) as Unit[];
   return (
     <Page>
       <header className="grid max-w-[44rem] gap-2">
@@ -77,13 +81,40 @@ export default async function ChainPage({ params }: Params) {
             </section>
           )}
 
-        <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3 [grid-area:units]">
-          <h2 id="enheder-titel" className="text-title font-bold">
-            Alle enheder, efter postnummer
-          </h2>
-          <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
-          <SourceLine extra={`CVR ${c.cvr}`} short />
-        </section>
+        <div className="grid content-start gap-10 [grid-area:units]">
+          <section aria-labelledby="seneste" className="grid gap-3" data-testid="chain-recent">
+            <h2 id="seneste" className="text-title font-bold">
+              Anmærkninger de seneste {RECENT_DAYS} dage
+            </h2>
+            {recent.length ? (
+              <>
+                <p className="text-small text-muted">
+                  <span data-figure="recent">{num(recent.length)}</span> {recent.length === 1 ? "enhed" : "enheder"} under CVR {c.cvr} har som seneste resultat 2, 3 eller 4
+                  fra en kontrol i de {RECENT_DAYS} dage op til {longDate(m.fetchDate)}. Nyeste først.
+                </p>
+                <ul className="border-t border-rule">
+                  {recent.map((u) => (
+                    <UnitRow key={u.id} unit={u} compact />
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p className="text-body text-muted" data-testid="no-recent">
+                Ingen af de {num(c.units)} enheder under CVR {c.cvr} har som seneste resultat en anmærkning fra de seneste {RECENT_DAYS} dage
+                (til og med {longDate(m.fetchDate)}).
+              </p>
+            )}
+            <SourceLine extra={`CVR ${c.cvr}`} short />
+          </section>
+
+          <section aria-labelledby="enheder-titel" id="enheder" className="grid scroll-mt-4 content-start gap-3">
+            <h2 id="enheder-titel" className="text-title font-bold">
+              Alle enheder, efter postnummer
+            </h2>
+            <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
+            <SourceLine extra={`CVR ${c.cvr}`} short />
+          </section>
+        </div>
       </div>
     </Page>
   );
