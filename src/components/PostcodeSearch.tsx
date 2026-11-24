@@ -144,7 +144,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
             <h2 id="pc-title" className="scroll-mt-2 text-title font-bold">
               {chosen[0]} {chosen[1]}
             </h2>
-            <Link href={`/postnummer/${chosen[0]}`} className="tap text-small">
+            <Link href={`/postnummer/${chosen[0]}`} prefetch={false} className="tap text-small">
               Fordeling og seneste anmærkninger for {chosen[0]}
             </Link>
           </div>
