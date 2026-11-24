@@ -2,6 +2,7 @@ import type { Dist } from "@/lib/types";
 import { num, pct } from "@/lib/format";
 import { share } from "@/lib/smiley-core.mjs";
 import { distributionText } from "@/lib/labels";
+import { CODES_HELP } from "./ResultBlock";
 import { ResultGlyph } from "./ResultGlyph";
 import type { ResultCode } from "@/lib/constants";
 
@@ -9,7 +10,7 @@ import type { ResultCode } from "@/lib/constants";
  * Latest-result distribution: one stacked bar plus a table with counts and shares. Shares are of the units with a
  * published result (n shown); units without a result are counted separately, never as 0 or as result 1.
  * Codes 2 and 3 get the numbered (wholesale) wording only when `wholesaleOnly` is set; mixed or retail populations show
- * "Resultatkode 2" and "Resultatkode 3" (see distributionText).
+ * "Resultatkode 2" and "Resultatkode 3" (see distributionText), with a link to where the codes are explained.
  */
 export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
   const codes: ResultCode[] = [1, 2, 3, 4];
@@ -69,6 +70,14 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
       <p className="text-small text-pretty text-muted">
         Andele er af de <span data-figure="rated">{num(dist.rated)}</span> enheder med et offentliggjort resultat (n). I&nbsp;alt{" "}
         <span data-figure="total">{num(dist.total)}</span> enheder.
+        {wholesaleOnly ? null : (
+          <>
+            {" "}
+            <a href={CODES_HELP} data-testid="codes-link">
+              Hvad betyder resultatkoderne?
+            </a>
+          </>
+        )}
       </p>
     </figure>
   );
