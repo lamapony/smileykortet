@@ -11,6 +11,8 @@ import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
+import { citySiblings } from "@/lib/siblings";
+import { CitySiblings } from "@/components/CitySiblings";
 import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
@@ -42,6 +44,7 @@ export default async function PostcodePage({ params }: Params) {
   const m = manifest();
   const recent = recentRemarks(units, m.fetchDate, RECENT_DAYS) as Unit[];
   const first = [...units].sort(byName).slice(0, PAGE_SIZE);
+  const town = citySiblings(postcodes(), p.postcode);
   return (
     <Page>
       <header className="grid max-w-[44rem] gap-2">
@@ -59,6 +62,15 @@ export default async function PostcodePage({ params }: Params) {
             Find en enhed blandt de {num(p.units)}
           </a>
         </p>
+        {town && (
+          <p className="text-body text-muted" data-testid="town-note">
+            {town.city} er delt i <span data-figure="town-postcodes">{num(town.count)}</span> postnumre med{" "}
+            <span data-figure="town-units">{num(town.units)}</span> enheder i alt.{" "}
+            <a href="#by" className="tap">
+              Andre postnumre i {town.city}
+            </a>
+          </p>
+        )}
       </header>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-12">
@@ -101,6 +113,8 @@ export default async function PostcodePage({ params }: Params) {
             <UnitList src={`/data/pc/${p.postcode}.json`} kind="shard" initial={first} total={p.units} showPostcode={false} />
             <SourceLine extra={`postnummer ${p.postcode}`} short />
           </section>
+
+          {town && <CitySiblings town={town} />}
         </div>
       </div>
     </Page>

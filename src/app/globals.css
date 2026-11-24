@@ -133,6 +133,11 @@
 }
 @layer components {
   .crow { display: grid; gap: 4px; border-bottom: 1px solid var(--rule); padding: 12px 0; overflow-wrap: anywhere; }
+  /* Sibling postcode links (postcode page): short names, the full København K list has 188 of them. */
+  .sibs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 16px; }
+  @media (min-width: 640px) { .sibs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .sibs a { display: flex; flex-wrap: wrap; align-items: center; column-gap: 8px; min-height: 44px; }
+  .sibs span { font-size: var(--text-small); color: var(--muted); }
 }
 @layer components {
   /* The postcode is a 44px link to its page, so the header has no vertical padding of its own. */
