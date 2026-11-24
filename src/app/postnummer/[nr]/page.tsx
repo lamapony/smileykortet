@@ -7,6 +7,7 @@ import { Distribution } from "@/components/Distribution";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
+import { PostcodeJump } from "@/components/PostcodeJump";
 import { manifest, postcode, postcodeDist, postcodes, unitsIn } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
@@ -59,6 +60,9 @@ export default async function PostcodePage({ params }: Params) {
             Find en enhed blandt de {num(p.units)}
           </a>
         </p>
+        <div className="mt-2">
+          <PostcodeJump current={p.postcode} />
+        </div>
       </header>
 
       <div className="mt-8 grid gap-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-12">
