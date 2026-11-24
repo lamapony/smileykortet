@@ -1,0 +1,62 @@
+import { readdirSync } from "node:fs";
+import path from "node:path";
+import { expect, test } from "@playwright/test";
+import { expectedResultText, isoToDk, readData } from "./helpers";
+
+// The 30-day remarks on a postcode page used to hide every unit's earlier results, so a reader could not tell a first
+// remark from a repeat. Each row now carries the same "Tidligere (n)" toggle as the full list, checked against data/units.
+
+type Shard = { fields: string[]; rows: (string | number | null)[][] };
+type Earlier = { r: number | null; d: string | null };
+const industries = readData<Record<string, { type: string }>>("industries.json");
+
+function committed(postcode: string) {
+  const shard = readData<Shard>(`units/${postcode}.json`);
+  const at = (k: string) => shard.fields.indexOf(k);
+  const out = new Map<string, { earlier: Earlier[]; type: string }>();
+  for (const row of shard.rows) {
+    const earlier = [2, 3, 4]
+      .map((n) => ({ r: row[at(`r${n}`)] as number | null, d: row[at(`d${n}`)] as string | null }))
+      .filter((e) => e.r != null || e.d != null);
+    out.set(String(row[at("id")]), { earlier, type: industries[String(row[at("industryCode")])]?.type ?? "" });
+  }
+  return out;
+}
+
+const recent = readData<{ units: { id: string; postcode: string }[] }>("recent.json").units;
+const shardFiles = new Set(readdirSync(path.resolve(__dirname, "../../data/units")));
+// The postcode with the most 30-day remarks, so the test covers many rows (8000 in the 18.11.2026 snapshot).
+const counts = new Map<string, number>();
+for (const u of recent) counts.set(u.postcode, (counts.get(u.postcode) ?? 0) + 1);
+const busiest = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0][0];
+
+test("postcode page: every 30-day remark row shows its earlier results as published", async ({ page }) => {
+  expect(shardFiles.has(`${busiest}.json`)).toBe(true);
+  const records = committed(busiest);
+  await page.goto(`/postnummer/${busiest}`);
+  const rows = page.locator("section[aria-labelledby=seneste] [data-testid=unit]");
+  await expect(rows).toHaveCount(counts.get(busiest)!);
+
+  let withToggle = 0;
+  for (const row of await rows.all()) {
+    const rec = records.get((await row.getAttribute("data-unit-id"))!)!;
+    const toggle = row.locator("details.more > summary");
+    if (rec.earlier.length === 0) {
+      await expect(toggle).toHaveCount(0);
+      continue;
+    }
+    withToggle++;
+    await expect(toggle).toHaveText(`Tidligere kontroller (${rec.earlier.length})`);
+    // Position inside the row (the page may scroll on click): opening the list must never move the toggle.
+    const offset = () => toggle.evaluate((el) => {
+      const t = el.getBoundingClientRect(), r = el.closest("li.row")!.getBoundingClientRect();
+      return [t.left - r.left, t.top - r.top];
+    });
+    const before = await offset();
+    await toggle.click();
+    const items = row.getByRole("list", { name: "Tidligere kontroller" }).locator("li");
+    await expect(items).toHaveText(rec.earlier.map((e) => `${e.d ? isoToDk(e.d) : "Ingen dato"}: ${expectedResultText(e.r, rec.type)}`));
+    expect(await offset()).toEqual(before);
+  }
+  expect(withToggle).toBeGreaterThan(0);
+});

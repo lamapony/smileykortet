@@ -4,9 +4,13 @@ import { tone, unitResultText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
 import { ReportLink, ResultBlock } from "./ResultBlock";
 
-/** One unit: name, address, current result with date, then one line with the official report link and earlier results. */
+/**
+ * One unit: name, address, current result with date, then one line with the official report link and earlier results.
+ * `compact` (the 30-day remarks on a postcode page) drops the industry line but keeps "Tidligere (n)": next to a fresh
+ * remark, the earlier results are what tell a first remark from a repeat.
+ */
 export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: Unit; showPostcode?: boolean; compact?: boolean }) {
-  const earlier = compact ? [] : unit.inspections.slice(1).filter((i) => i.result != null || i.date != null);
+  const earlier = unit.inspections.slice(1).filter((i) => i.result != null || i.date != null);
   return (
     <li className="row" data-unit-id={unit.id} data-testid="unit">
       <div className="info">
