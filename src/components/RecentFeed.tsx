@@ -6,6 +6,7 @@ import { longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
 import { ReportLink, ResultBlock } from "./ResultBlock";
+import { UnitName } from "./UnitRow";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
@@ -57,7 +58,7 @@ export function RecentFeed() {
             {g.rows.map((r) => (
               <li key={r[0]} className="row" data-unit-id={r[0]} data-testid="recent-unit">
                 <div>
-                  <h3>{r[1]}</h3>
+                  <UnitName name={r[1]} postcode={r[3]} id={r[0]} />
                   <p className="meta">
                     {r[2]}, {r[3]} {r[4]}
                   </p>

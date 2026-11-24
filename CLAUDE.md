@@ -21,6 +21,8 @@ official logo or smiley artwork; no third-party requests; a missing value is sho
   its pale grey fill (same as the bar).
 - Unit row: name, address, industry, then one line with "Kontrolrapport på findsmiley.dk" and "Tidligere (n)"; the
   opened history sits under that line and never moves the toggle. Result block on the right at >= 640px.
+- The unit name is the unit's own link, `/postnummer/<nr>#enhed-<id>`: petrol, no underline until hover, 44px hit area by
+  padding with a negative margin (row height unchanged). The landed row gets a pale petrol tint, not a side rule.
 - Quick picks are an even grid (2 columns on phones, 3 at >= 640px, max 40rem), transparent, not ragged chips.
 - Header wordmark and nav are ink, body links petrol. Element defaults live in `@layer base`; never add unlayered
   element rules or `!important` to beat them.
