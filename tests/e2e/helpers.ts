@@ -1,4 +1,5 @@
 import { readFileSync, readdirSync } from "node:fs";
+import { expect, type Page } from "@playwright/test";
 import path from "node:path";
 
 const DATA = path.resolve(__dirname, "../../data");
@@ -39,3 +40,17 @@ export function expectedResultText(r: number | null, type: string): string {
   return RESULT_TEXT[r];
 }
 export const isoToDk = (iso: string) => iso.split("-").reverse().join(".");
+
+/**
+ * The row of a committed unit on its open postcode page. Postcodes with a name filter get the name and address typed in;
+ * small postcodes (at most 5 units, no filter) list every unit already.
+ */
+export async function unitRowOnPostcodePage(page: Page, u: Pick<RawUnit, "id" | "name" | "address" | "postcode">) {
+  const units = readData<{ postcode: string; units: number }[]>("postcodes.json").find((p) => p.postcode === u.postcode)?.units ?? 0;
+  if (units > 5) {
+    const filter = page.getByLabel("Filtrer på navn eller adresse");
+    await expect(filter).toBeEnabled();
+    await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
+  }
+  return page.locator(`[data-unit-id="${u.id}"]`).last();
+}
