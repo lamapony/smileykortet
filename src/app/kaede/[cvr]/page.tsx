@@ -47,7 +47,9 @@ export default async function ChainPage({ params }: Params) {
         <p className="text-small text-muted">
           <Link href="/kaeder" prefetch={false} className="tap">Kæder</Link> / CVR {c.cvr}
         </p>
-        <h1 className="text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
+        {/* min-w-0: as a grid item the heading was at least as wide as its longest word, so break-words never applied and
+            a word like "Universitetshospital" widened the page at 320px. Now it breaks only when one word is wider than the screen. */}
+        <h1 className="min-w-0 text-display font-bold break-words lg:text-[2.5rem] lg:leading-[2.875rem]">{chainLabel(c)}</h1>
         <p className="text-lead text-muted">
           CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i <span data-figure="postcodes">{num(c.postcodes)}</span> postnumre.
         </p>
