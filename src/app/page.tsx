@@ -31,7 +31,7 @@ export default function Home() {
               seneste kontrolresultat, dato og link til den officielle rapport.
             </p>
           </div>
-          <PostcodeSearch largest={largest} />
+          <PostcodeSearch largest={largest} chains={list} />
           <SourceLine />
         </div>
 

@@ -87,3 +87,31 @@ test("Enter in the name filter goes to the matches: focus leaves the field and t
   await field.press("Enter");
   await expect(field).toBeFocused();
 });
+
+test("text that starts no town says so and offers a matching chain instead of a silent dead end", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  const msg = page.getByTestId("pc-nomatch");
+  // A town prefix keeps the message empty.
+  await field.fill("Køb");
+  await expect(page.getByRole("list", { name: "Forslag" })).toBeVisible();
+  await expect(msg).toHaveText("");
+  // A brand: no town starts with it, so the field says what it searches and links the chain.
+  await field.fill("netto");
+  await expect(msg).toContainText("Ingen by i datasættet begynder med “netto”");
+  await expect(field).toHaveAttribute("aria-describedby", "pc-nomatch");
+  const hit = page.getByTestId("pc-chain-hits").getByRole("link", { name: /Netto, føtex, Bilka/ });
+  await expect(hit).toHaveAttribute("href", "/kaede/35954716");
+  // A street matches no chain: the message stands alone.
+  await field.fill("Nørrebrogade");
+  await expect(msg).toContainText("“Nørrebrogade”");
+  await expect(page.getByTestId("pc-chain-hits")).toHaveCount(0);
+  // Digits stay on the postcode path, with its own note.
+  await field.fill("0999");
+  await expect(msg).toHaveText("");
+  await expect(page.getByTestId("pc-notfound")).toBeVisible();
+  // The chain link opens the chain page.
+  await field.fill("netto");
+  await hit.click();
+  await expect(page).toHaveURL(/\/kaede\/35954716\/?$/);
+});
