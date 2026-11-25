@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { filterUnits, fold, matches, matchTowns } from "@/lib/search";
+import { filterUnits, fold, matches, matchTowns, townMatches } from "@/lib/search";
+import { postcodes as loadPostcodes } from "@/lib/data";
 import { loadFixture } from "./fixture";
 
 const u = (name: string, address = "Nørrebrogade 1") => ({ name, address });
@@ -63,4 +64,29 @@ describe("matchTowns", () => {
     expect(m("  ")).toEqual([]);
   });
   it("caps the list", () => expect(matchTowns(towns, (t) => t, "a", 2)).toHaveLength(2));
+});
+
+describe("townMatches: towns take turns", () => {
+  const pc = (n: string, town: string) => ({ n, town });
+  const rows = [
+    ...Array.from({ length: 10 }, (_, i) => pc(`10${i}0`, "København K")),
+    ...Array.from({ length: 3 }, (_, i) => pc(`15${i}0`, "København V")),
+    pc("2100", "København Ø"),
+    pc("2200", "København N"),
+    pc("4600", "Køge"),
+  ];
+  const ids = (r: { n: string }[]) => r.map((x) => x.n);
+  it("lists the first row of every matching town before a second row of any", () =>
+    expect(ids(matchTowns(rows, (r) => r.town, "København", 6))).toEqual(["1000", "1500", "2100", "2200", "1010", "1510"]));
+  it("returns every match, so the caller can count the ones that did not fit", () =>
+    expect(townMatches(rows, (r) => r.town, "København")).toHaveLength(15));
+  it("keeps the rows of one town in input order", () =>
+    expect(ids(matchTowns(rows, (r) => r.town, "København K", 3))).toEqual(["1000", "1010", "1020"]));
+  it("still puts exact spellings before plain-letter matches", () =>
+    expect(ids(matchTowns([...rows, pc("9999", "Kobberup")], (r) => r.town, "Kob", 3))).toEqual(["9999", "1000", "1500"]));
+  it("on real data, typing København reaches every København district (data/postcodes.json)", () => {
+    const shown = new Set(matchTowns(loadPostcodes(), (p) => p.city, "København").map((p) => p.city));
+    for (const d of ["København K", "København V", "København Ø", "København N", "København S", "København NV", "København SV"])
+      expect(shown).toContain(d);
+  });
 });
