@@ -3,12 +3,14 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId, useMemo, useState } from "react";
-import { cvrQuery, findChains, type ChainOption } from "@/lib/chain-search";
+import { cvrQuery, findChains, matchedName, type ChainOption } from "@/lib/chain-search";
+import { handFilter } from "@/lib/handoff";
 import { num } from "@/lib/format";
 
 /**
  * Type-ahead over all chains (CVR with >= 10 units): matches any of a chain's names (føtex finds "Netto, føtex, Bilka")
  * or the start of its CVR number. Enter opens the first match. The typed text stays in the browser.
+ * When the words point at one of several names (Bilka), the chain page opens its unit list filtered on that name.
  */
 export function ChainPicker({ chains }: { chains: ChainOption[] }) {
   const router = useRouter();
@@ -19,6 +21,8 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
   const hits = useMemo(() => findChains(chains, q), [chains, q]);
   const typed = q.trim();
   const digits = cvrQuery(typed);
+  // Hand the matched brand to the chain page's unit filter, in memory only (never the URL).
+  const open = (c: ChainOption) => handFilter(`/kaede/${c.cvr}`, matchedName(c, typed));
 
   return (
     <div className="grid gap-2">
@@ -29,7 +33,9 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
         onSubmit={(e) => {
           e.preventDefault();
           if (!typed) return setEmpty(true);
-          if (hits[0]) router.push(`/kaede/${hits[0].cvr}`);
+          if (!hits[0]) return;
+          open(hits[0]);
+          router.push(`/kaede/${hits[0].cvr}`);
         }}
       >
         <label htmlFor="chain" className="text-body font-bold">
@@ -73,6 +79,10 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
               <Link
                 href={`/kaede/${c.cvr}`}
                 prefetch={false}
+                onClick={(e) => {
+                  // A new tab or window would not see the hand-over, so it must not linger for a later visit here.
+                  if (e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey) open(c);
+                }}
                 className="flex min-h-[44px] w-full flex-wrap items-center justify-between gap-x-3 rounded-md border border-rule bg-surface px-3 py-2 text-body text-ink no-underline"
               >
                 <span className="font-bold">{c.label}</span>

@@ -37,3 +37,39 @@ test("an unmatched name says so instead of an empty list", async ({ page }) => {
   await expect(page.getByTestId("chain-msg")).toContainText("Ingen kæde med mindst 10 enheder har et navn, der begynder med “zzqqxx”");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 });
+
+// A brand that is one of several names of its chain opens the chain page with the unit list filtered on that brand
+// (Bilka: 105 of 1.072 rows). Handed over in memory only: the URL never carries it and a reload shows the full list.
+test("a brand picked in the chain finder filters the chain page's unit list on that brand", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Kæde eller CVR-nummer");
+  await field.fill("bilka");
+  await field.press("Enter");
+  await expect(page).toHaveURL(/\/kaede\/35954716$/);
+  const filter = page.getByLabel("Filtrer på navn eller adresse");
+  await expect(filter).toHaveValue("Bilka");
+  await expect(page.getByTestId("list-status")).toContainText("af 105 enheder der matcher");
+  for (const name of await page.getByTestId("unit-list").getByTestId("unit").locator("h3").allTextContents()) expect(name.toLowerCase()).toContain("bilka");
+  expect(page.url().toLowerCase()).not.toContain("bilka");
+
+  await page.reload();
+  await expect(filter).toHaveValue("");
+  await expect(page.getByTestId("list-status")).toContainText("af 1.072 enheder");
+});
+
+test("a tapped chain suggestion hands over its brand; a CVR number does not", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Kæde eller CVR-nummer");
+  await field.fill("føtex");
+  await page.getByTestId("chain-hits").getByRole("link").first().click();
+  await expect(page).toHaveURL(/\/kaede\/35954716$/);
+  await expect(page.getByLabel("Filtrer på navn eller adresse")).toHaveValue("føtex");
+  await expect(page.getByTestId("list-status")).toContainText("af 313 enheder der matcher");
+
+  await page.goto("/");
+  await page.getByLabel("Kæde eller CVR-nummer").fill("35954716");
+  await page.getByLabel("Kæde eller CVR-nummer").press("Enter");
+  await expect(page).toHaveURL(/\/kaede\/35954716$/);
+  await expect(page.getByTestId("list-status")).toContainText("af 1.072 enheder");
+  await expect(page.getByLabel("Filtrer på navn eller adresse")).toHaveValue("");
+});
