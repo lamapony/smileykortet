@@ -3,12 +3,13 @@ import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { Distribution } from "@/components/Distribution";
+import { CanteenRecent } from "@/components/CanteenRecent";
 import { UnitList } from "@/components/UnitList";
-import { allUnits, canteenSummary } from "@/lib/data";
-import { share } from "@/lib/smiley-core.mjs";
+import { allUnits, canteenSummary, manifest } from "@/lib/data";
+import { recentRemarks, share } from "@/lib/smiley-core.mjs";
 import { num, pct } from "@/lib/format";
 import { areaLabel } from "@/lib/areas";
-import { PAGE_SIZE } from "@/lib/constants";
+import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
 export const metadata: Metadata = pageMeta({
@@ -19,8 +20,10 @@ export const metadata: Metadata = pageMeta({
 
 export default function CanteensPage() {
   const s = canteenSummary();
-  const first = (allUnits() as Unit[])
-    .filter((u) => u.canteen)
+  const m = manifest();
+  const canteens = (allUnits() as Unit[]).filter((u) => u.canteen);
+  const recent = recentRemarks(canteens, m.fetchDate, RECENT_DAYS) as Unit[];
+  const first = [...canteens]
     .sort((a, b) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id))
     .slice(0, PAGE_SIZE);
   return (
@@ -74,6 +77,8 @@ export default function CanteensPage() {
           </ul>
           <SourceLine extra="enheder med kantine i navnet" />
         </section>
+
+        <CanteenRecent recent={recent} total={s.national.total} fetchDate={m.fetchDate} />
 
         <section aria-labelledby="soeg" id="find" className="grid scroll-mt-4 gap-3">
           <h2 id="soeg" className="text-title font-bold">
