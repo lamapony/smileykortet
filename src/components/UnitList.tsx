@@ -97,21 +97,20 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           aria-describedby={statusId}
         />
       </div>
-      <p id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
-        {error
-          ? ""
-          : !units
-            ? "Henter enheder ..."
-            : query && count === 0
-              ? ""
-              : `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`}
-      </p>
+      {/* The no-match box lives inside the live region: it used to sit beside an emptied status, so a screen reader heard
+          nothing when a filter matched nothing, and the field's description (aria-describedby) was blank. */}
+      <div id={statusId} className="text-small text-muted" role="status" aria-live="polite" data-testid="list-status">
+        {error ? null : !units ? (
+          "Henter enheder ..."
+        ) : query && count === 0 ? (
+          <p className="rounded-md border border-rule bg-surface p-4 text-body text-ink" data-testid="empty">
+            Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+          </p>
+        ) : (
+          `Viser ${num(Math.min(shown, count))} af ${num(count)} enheder${query ? " der matcher" : ""}, sorteret efter ${groupByPostcode ? "postnummer og navn" : "navn"}. Filteret virker kun i din browser.`
+        )}
+      </div>
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
-      {units && query && count === 0 && (
-        <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
-          Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
-        </p>
-      )}
       {/* tabIndex -1: the target of Enter in the field. No ring on the list itself; the next Tab lands on the first row's link. */}
       <ul ref={listRef} tabIndex={-1} aria-labelledby={statusId} className="border-t border-rule focus:outline-none" data-testid="unit-list">
         {visible.map((u, i) => {
