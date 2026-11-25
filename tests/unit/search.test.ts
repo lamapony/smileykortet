@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { filterUnits, fold, matches, matchTowns } from "@/lib/search";
+import { readFileSync } from "node:fs";
+import { filterUnits, fold, matches, matchTowns, typedPostcode } from "@/lib/search";
 import { loadFixture } from "./fixture";
 
 const u = (name: string, address = "Nørrebrogade 1") => ({ name, address });
@@ -63,4 +64,31 @@ describe("matchTowns", () => {
     expect(m("  ")).toEqual([]);
   });
   it("caps the list", () => expect(matchTowns(towns, (t) => t, "a", 2)).toHaveLength(2));
+});
+
+describe("typedPostcode", () => {
+  it("reads the postcode as the site prints it, with its town", () => {
+    expect(typedPostcode("2200 København N")).toBe("2200");
+    expect(typedPostcode(" 8000 Aarhus C ")).toBe("8000");
+    expect(typedPostcode("2200 kbh")).toBe("2200");
+  });
+  it("reads a bare postcode and a DK- prefix", () => {
+    expect(typedPostcode("0999")).toBe("0999");
+    expect(typedPostcode("DK-2200")).toBe("2200");
+    expect(typedPostcode("dk 5000 Odense C")).toBe("5000");
+  });
+  it("reads the postcode at the end of a pasted address", () =>
+    expect(typedPostcode("Nørrebrogade 1, 2200 København N")).toBe("2200"));
+  it("ignores a trailing house number, longer numbers and plain names", () => {
+    expect(typedPostcode("Algade 1234")).toBeNull();
+    expect(typedPostcode("Café 1900")).toBeNull();
+    expect(typedPostcode("22000")).toBeNull();
+    expect(typedPostcode("220")).toBeNull();
+    expect(typedPostcode("Aarhus")).toBeNull();
+  });
+  it("finds every published postcode typed with its town (all 958 were a dead end)", () => {
+    const pcs: { postcode: string; city: string }[] = JSON.parse(readFileSync("data/postcodes.json", "utf8"));
+    expect(pcs.length).toBeGreaterThan(900);
+    for (const p of pcs) expect(typedPostcode(`${p.postcode} ${p.city}`)).toBe(p.postcode);
+  });
 });

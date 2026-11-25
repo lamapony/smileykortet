@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
-import { matchTowns } from "@/lib/search";
+import { matchTowns, typedPostcode } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -50,7 +50,11 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     const s = q.trim();
     if (!index || !s || (chosen && s === chosen[0])) return [];
     if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, 8);
-    return matchTowns(index, (p) => p[1], s);
+    const towns = matchTowns(index, (p) => p[1], s);
+    // "2200 København N" (as the site prints it) or a pasted address: the town part alone matched nothing.
+    const pc = typedPostcode(s);
+    const hit = pc ? index.find((p) => p[0] === pc) : undefined;
+    return hit ? [hit, ...towns.filter((p) => p !== hit)].slice(0, 8) : towns;
   }, [index, q, chosen]);
 
   /**
@@ -79,7 +83,8 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     if (focus) title.focus({ preventScroll: true });
   }, [turn]);
 
-  const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
+  const typed = typedPostcode(q);
+  const notFound = index && typed && suggestions.length === 0 && !index.some((p) => p[0] === typed);
 
   return (
     <div className="grid gap-4">
@@ -120,7 +125,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
       {indexError && <LoadError kind={indexError} what="Postnumrene" />}
       {notFound && !chosen && (
         <p className="text-body" data-testid="pc-notfound">
-          Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.
+          Der er ingen fødevarevirksomheder med postnummer {typed} i datasættet.
         </p>
       )}
       {suggestions.length > 0 && (
