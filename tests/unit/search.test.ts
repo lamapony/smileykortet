@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterUnits, fold, matches, matchTowns } from "@/lib/search";
+import { filterUnits, fold, matches, matchTowns, nearestPostcodes } from "@/lib/search";
 import { loadFixture } from "./fixture";
 
 const u = (name: string, address = "Nørrebrogade 1") => ({ name, address });
@@ -63,4 +63,19 @@ describe("matchTowns", () => {
     expect(m("  ")).toEqual([]);
   });
   it("caps the list", () => expect(matchTowns(towns, (t) => t, "a", 2)).toHaveLength(2));
+});
+
+describe("nearestPostcodes", () => {
+  const index: [string, string][] = [
+    ["2200", "København N"], ["1304", "København K"], ["1306", "København K"], ["1307", "København K"],
+    ["1309", "København K"], ["1310", "København K"], ["1313", "København K"], ["1001", "København K"],
+  ];
+  const near = (nr: string, each?: number) => nearestPostcodes(index, nr, each).map((p) => p[0]);
+  it("lists up to three below and three above in number order", () =>
+    expect(near("1308")).toEqual(["1304", "1306", "1307", "1309", "1310", "1313"]));
+  it("takes what there is at the ends of the range", () => {
+    expect(near("0999")).toEqual(["1001", "1304", "1306"]);
+    expect(near("9999")).toEqual(["1310", "1313", "2200"]);
+  });
+  it("leaves out the postcode itself and honours `each`", () => expect(near("1307", 1)).toEqual(["1306", "1309"]));
 });
