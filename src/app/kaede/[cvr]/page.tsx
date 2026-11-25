@@ -8,6 +8,7 @@ import { IndustryTable } from "@/components/IndustryTable";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
+import { FindLink } from "@/components/FindLink";
 import { chain, chainLabel, chains, manifest, unitsOfChain } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
@@ -56,9 +57,7 @@ export default async function ChainPage({ params }: Params) {
           Datasættet har ikke et kædenavn, kun CVR-nummeret.
         </p>
         <p>
-          <a href="#enheder" className="tap font-bold">
-            Find en enhed blandt de {num(c.units)}
-          </a>
+          <FindLink target="enheder">Find en enhed blandt de {num(c.units)}</FindLink>
         </p>
       </header>
 
