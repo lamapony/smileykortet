@@ -40,13 +40,44 @@ export function matchTowns<T>(rows: T[], town: (row: T) => string, query: string
 
 export type Searchable = { name: string; address: string };
 
-/** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
+/**
+ * Street-name abbreviations in the published addresses (folded), with the words they stand for. The data spells the
+ * same street both ways, sometimes inside one postcode: "Skt. Clemens Torv" and "Sct. Clemens Torv" in 8000,
+ * "Søndre Ringvej" and "Sdr. Ringvej" in 2605. "Sdr." is Søndre or Sønder ("Sdr. Boulevard" is Sønder Boulevard).
+ * Left out on purpose: "st" (mostly "stuen", the ground floor), "dr" (doktor or dronning) and one-letter words.
+ */
+const ABBREVIATIONS: Record<string, string[]> = {
+  gl: ["gammel"],
+  skt: ["sankt"],
+  sct: ["sankt"],
+  ndr: ["nordre"],
+  sdr: ["soendre", "soender"],
+  ll: ["lille"],
+  nr: ["noerre"],
+  kgs: ["kongens"],
+  chr: ["christian"],
+};
+
+/** Folded text with the full words written after each abbreviation: "gl kongevej" -> "gl gammel kongevej". */
+function expand(folded: string): string {
+  return folded
+    .split(" ")
+    .map((w) => (Object.hasOwn(ABBREVIATIONS, w) ? `${w} ${ABBREVIATIONS[w].join(" ")}` : w))
+    .join(" ");
+}
+
+/**
+ * Every query word must appear in the name or the address (prefix of a word or anywhere inside it). An abbreviated street
+ * word and its full form find each other both ways: "gammel kongevej" finds "Gl. Kongevej", "skt clemens" finds
+ * "Sct. Clemens Torv".
+ */
 export function matches(u: Searchable, query: string): boolean {
   const q = fold(query);
   if (!q) return true;
-  const hay = fold(`${u.name} ${u.address}`);
+  const hay = expand(fold(`${u.name} ${u.address}`));
   const hayLoose = loose(hay);
-  return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)));
+  const has = (w: string) => hay.includes(w) || hayLoose.includes(loose(w));
+  return q.split(" ").every((w) => has(w) || (Object.hasOwn(ABBREVIATIONS, w) && ABBREVIATIONS[w].some(has)));
 }
 
 export function filterUnits<T extends Searchable>(units: T[], query: string): T[] {
