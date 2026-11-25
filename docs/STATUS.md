@@ -131,3 +131,12 @@ Open design defects (not fixed, 2-round limit):
 - Home town search: Danish letters typed as plain ones ("Kobenhavn", "Koge", "Arhus") found nothing, so 153 of the 219
   town names with æ, ø or å were out of reach from a keyboard without them. Town suggestions now use the same loose
   spelling as the name filter, exact spellings first (`matchTowns` in `src/lib/search.ts`). Unit tests 70, e2e 37.
+
+## Funnel fix (2026-11-25, unit filter)
+
+- Unit lists (home, postcode, chain and canteen pages): a name typed without its punctuation matched nothing, because the
+  filter turned "McDonald's" into "mcdonald s" and "7-Eleven" into "7 eleven". "7eleven" found 0 of 173 7-Eleven units,
+  "mcdonalds" 0 of 123 McDonald's units; 4,636 of 58,909 units had a name word with inner punctuation (legal forms such as
+  A/S left out) that was not found when typed without it. Now 0. `matches` also checks the name and address with
+  punctuation dropped, never joined across spaces ("Sticks N Sushi" still needs its spaces). The folded spellings are
+  cached per unit, so a keystroke on 2300 (1,289 units) takes about 0.5 ms instead of 1.7 ms. Unit tests 114, e2e 72.

@@ -27,6 +27,21 @@ test("search postcode 2200, see results with date and official report link, then
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 });
 
+test("the name filter finds a brand typed without its punctuation (7eleven, mcdonalds)", async ({ page }) => {
+  await page.goto("/#postnummer=2100");
+  const result = page.getByTestId("pc-result");
+  const field = page.getByLabel("Filtrer på navn eller adresse");
+  await expect(field).toBeEnabled();
+  const rows = result.getByTestId("unit");
+  await field.fill("7eleven");
+  await expect(result.getByTestId("list-status")).toContainText("der matcher");
+  await expect(rows.first()).toBeVisible();
+  for (const t of await rows.locator("h3").allTextContents()) expect(t).toContain("7-Eleven");
+  await field.fill("mcdonalds");
+  await expect(rows.locator("h3")).toHaveText(["McDonald's Østerbrogade"]);
+  await expect(result.getByTestId("empty")).toHaveCount(0);
+});
+
 test("town name suggests postcodes; unknown postcode says so", async ({ page }) => {
   await page.goto("/");
   await page.getByLabel("Postnummer eller by").fill("Aarhus");

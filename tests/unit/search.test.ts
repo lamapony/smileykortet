@@ -26,6 +26,20 @@ describe("matches", () => {
     expect(matches(u("Netto", "Jagtvej 12"), "netto jagtvej")).toBe(true);
     expect(matches(u("Netto", "Jagtvej 12"), "netto amager")).toBe(false);
   });
+  it("finds a name typed without its punctuation", () => {
+    expect(matches(u("McDonald's Østerbrogade"), "mcdonalds")).toBe(true);
+    expect(matches(u("7-Eleven Butik 83"), "7eleven")).toBe(true);
+    expect(matches(u("Sticks´n´Sushi"), "sticksnsushi")).toBe(true);
+    expect(matches(u("Bone's"), "bones noerrebrogade")).toBe(true);
+    expect(matches(u("McDonald's"), "mc donalds")).toBe(true);
+  });
+  it("still finds a name typed with its punctuation or in part", () => {
+    expect(matches(u("McDonald's"), "McDonald's")).toBe(true);
+    expect(matches(u("7-Eleven Butik 83"), "7-eleven")).toBe(true);
+    expect(matches(u("7-Eleven Butik 83"), "eleven")).toBe(true);
+    expect(matches(u("McDonald's"), "burger")).toBe(false);
+  });
+  it("joins only across punctuation, not across spaces", () => expect(matches(u("Sticks N Sushi"), "sticksnsushi")).toBe(false));
   it("an empty query matches everything", () => expect(filterUnits([u("a"), u("b")], "  ")).toHaveLength(2));
 });
 
