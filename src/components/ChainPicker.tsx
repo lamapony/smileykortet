@@ -5,12 +5,15 @@ import { useRouter } from "next/navigation";
 import { useId, useMemo, useState } from "react";
 import { cvrQuery, findChains, type ChainOption } from "@/lib/chain-search";
 import { num } from "@/lib/format";
+import { findNameGroup, type NameGroups } from "@/lib/name-groups";
+import { CHAIN_MIN_UNITS } from "@/lib/constants";
+import { NameGroupNote } from "./NameGroupNote";
 
 /**
  * Type-ahead over all chains (CVR with >= 10 units): matches any of a chain's names (føtex finds "Netto, føtex, Bilka")
  * or the start of its CVR number. Enter opens the first match. The typed text stays in the browser.
  */
-export function ChainPicker({ chains }: { chains: ChainOption[] }) {
+export function ChainPicker({ chains, nameGroups }: { chains: ChainOption[]; nameGroups: NameGroups }) {
   const router = useRouter();
   const [q, setQ] = useState("");
   const [empty, setEmpty] = useState(false);
@@ -19,6 +22,8 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
   const hits = useMemo(() => findChains(chains, q), [chains, q]);
   const typed = q.trim();
   const digits = cvrQuery(typed);
+  // Units outside the chains with the typed name (REMA 1000 is 443 CVR numbers), so "no chain" is not read as "not here".
+  const group = useMemo(() => findNameGroup(nameGroups, typed), [nameGroups, typed]);
 
   return (
     <div className="grid gap-2">
@@ -83,6 +88,24 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
             </li>
           ))}
         </ul>
+      )}
+      {group && (
+        <NameGroupNote group={group} typed={typed} min={CHAIN_MIN_UNITS} className="text-small">
+          <a
+            href="#pc"
+            onClick={(e) => {
+              // The postcode field is on this page: focus it (a phone opens its keyboard) instead of only scrolling.
+              const field = document.getElementById("pc");
+              if (!field) return;
+              e.preventDefault();
+              field.scrollIntoView({ block: "center" });
+              field.focus({ preventScroll: true });
+            }}
+          >
+            Find en af dem via postnummer eller by
+          </a>
+          .
+        </NameGroupNote>
       )}
     </div>
   );

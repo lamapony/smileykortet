@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct } from "@/lib/format";
 import { filterChains } from "@/lib/chain-filter";
+import { findNameGroup, type NameGroups } from "@/lib/name-groups";
+import { NameGroupNote } from "./NameGroupNote";
 import type { Counts } from "@/lib/types";
 
 export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
@@ -15,7 +17,7 @@ const SORTS: { key: Sort; label: string }[] = [
 ];
 
 /** Chains only (CVR with >= 10 units). n is printed next to every percentage. A name or CVR filter narrows the list. */
-export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: number }) {
+export function ChainTable({ rows, minUnits, nameGroups }: { rows: ChainRow[]; minUnits: number; nameGroups: NameGroups }) {
   const [sort, setSort] = useState<Sort>("units");
   const [desc, setDesc] = useState(true);
   const [q, setQ] = useState("");
@@ -31,6 +33,8 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
     return out;
   }, [shown, sort, desc]);
   const filtering = q.trim() !== "";
+  // Units outside the chains with the typed name (REMA 1000 is 443 CVR numbers): shown after the list, so it never moves it.
+  const group = useMemo(() => findNameGroup(nameGroups, q), [nameGroups, q]);
 
   return (
     <div className="grid gap-3">
@@ -88,7 +92,14 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
       {filtering && shown.length === 0 ? (
         <p className="border-t border-rule pt-3 text-body" data-testid="chain-none">
           Ingen af de {num(rows.length)} kæder har et navn eller CVR-nummer med &ldquo;{q.trim()}&rdquo;. Her er kun CVR-numre med mindst{" "}
-          {minUnits} enheder. En enkelt virksomhed finder du via <Link href="/">postnummer eller by på forsiden</Link>.
+          {minUnits} enheder.
+          {/* With a name group below, its own link says the same. */}
+          {group ? null : (
+            <>
+              {" "}
+              En enkelt virksomhed finder du via <Link href="/">postnummer eller by på forsiden</Link>.
+            </>
+          )}
         </p>
       ) : null}
       <ol className="border-t border-rule empty:hidden" data-testid="chain-list">
@@ -119,6 +130,11 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
           );
         })}
       </ol>
+      {group && (
+        <NameGroupNote group={group} typed={q.trim()} min={minUnits}>
+          <Link href="/">Find en af dem via postnummer eller by på forsiden</Link>.
+        </NameGroupNote>
+      )}
     </div>
   );
 }

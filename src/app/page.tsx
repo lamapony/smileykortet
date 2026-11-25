@@ -7,7 +7,7 @@ import { SourceLine } from "@/components/SourceLine";
 import { Distribution } from "@/components/Distribution";
 import { AreaRemarksChart } from "@/components/AreaRemarksChart";
 import { areasFromPostcodes, areaSpread, remarkCount } from "@/lib/areas";
-import { canteenSummary, chainLabel, chains, manifest, postcodes, recent } from "@/lib/data";
+import { canteenSummary, chainLabel, chains, manifest, nameGroups, postcodes, recent } from "@/lib/data";
 import { share } from "@/lib/smiley-core.mjs";
 import { date, dateTime, num, pct } from "@/lib/format";
 import { CHAIN_MIN_UNITS, SOURCE } from "@/lib/constants";
@@ -75,7 +75,7 @@ export default function Home() {
                 <h2 id="kaede-soeg" className="text-title font-bold">
                   Find en kæde
                 </h2>
-                <ChainPicker chains={list} />
+                <ChainPicker chains={list} nameGroups={nameGroups()} />
                 <p className="text-small text-muted">
                   Eller se <Link href="/kaeder" prefetch={false}>alle <span data-figure="chains">{num(list.length)}</span> kæder</Link> med mindst{" "}
                   {CHAIN_MIN_UNITS} enheder, sorteret som du vil.
