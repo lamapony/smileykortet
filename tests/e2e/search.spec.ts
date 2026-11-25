@@ -59,6 +59,45 @@ test("shows an error with retry when the postcode file cannot load", async ({ pa
   await expect(page.getByRole("button", { name: "Prøv igen" })).toBeVisible();
 });
 
+test("a house number lists that door and its published result, not every number that contains those digits", async ({ page }) => {
+  await page.goto("/postnummer/2200");
+  const field = page.getByLabel("Filtrer på navn eller adresse");
+  await expect(field).toBeEnabled();
+  await field.fill("norrebrogade 1");
+  const list = page.getByTestId("unit-list");
+  await expect(page.getByTestId("list-status")).toHaveText(/Viser 2 af 2 enheder der matcher/);
+  await expect(list.getByTestId("unit")).toHaveCount(2);
+  // Both published rows are door 1, result 1. The old matcher also returned 155B, 16, 10 and the rest of the street.
+  const shop = list.getByTestId("unit").filter({ hasText: "Nbro Shop" });
+  await expect(shop.locator(".meta").first()).toHaveText("Nørrebrogade 1");
+  await expect(shop.getByTestId("result")).toContainText("Ingen anmærkninger");
+  await expect(shop.getByTestId("result")).toContainText("Kontrol 19.02.2026");
+  const alefarm = list.getByTestId("unit").filter({ hasText: "ALEFARM NBRO ApS" });
+  await expect(alefarm.locator(".meta").first()).toHaveText("Nørrebrogade 1");
+  await expect(alefarm.getByTestId("result")).toContainText("Ingen anmærkninger");
+  await expect(alefarm.getByTestId("result")).toContainText("Kontrol 03.06.2026");
+  await expect(list).not.toContainText("155");
+  await expect(list).not.toContainText("Butik 16");
+
+  await field.fill("nørrebrogade 155");
+  await expect(page.getByTestId("list-status")).toHaveText(/Viser 2 af 2 enheder der matcher/);
+  const letter = list.getByTestId("unit").filter({ hasText: "Cismofytten" });
+  await expect(letter.locator(".meta").first()).toHaveText("Nørrebrogade 155B");
+  await expect(letter.getByTestId("result")).toContainText("Ingen anmærkninger");
+  await expect(letter.getByTestId("result")).toContainText("Kontrol 09.01.2026");
+  const seven = list.getByTestId("unit").filter({ hasText: "7-Eleven Butik 2" });
+  await expect(seven.locator(".meta").first()).toHaveText("Nørrebrogade 155");
+  await expect(seven.getByTestId("result")).toContainText("Kontrol 11.06.2025");
+
+  // Door 2 does not exist. The one row is a store whose name is "Butik 2"; floors such as "51 2" stay out.
+  await field.fill("nørrebrogade 2");
+  await expect(page.getByTestId("list-status")).toHaveText(/Viser 1 af 1 enheder der matcher/);
+  await expect(list.getByTestId("unit")).toHaveCount(1);
+  await expect(list.getByTestId("unit").locator(".meta").first()).toHaveText("Nørrebrogade 155");
+  await expect(list.getByTestId("unit")).toContainText("7-Eleven Butik 2");
+  await expect(list).not.toContainText("Nørrebrogade 51");
+});
+
 test("Enter in the name filter goes to the matches: focus leaves the field and the match is on screen", async ({ page }) => {
   // iPhone SE height: before, Enter did nothing, focus (and a phone's keyboard) stayed, and the match began at y 371 of 568.
   await page.setViewportSize({ width: 375, height: 568 });

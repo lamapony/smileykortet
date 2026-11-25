@@ -126,6 +126,10 @@ Open design defects (not fixed, 2-round limit):
 - Domain, Cloudflare Pages project, DNS, analytics decision (Dima).
 - Alerts, maps, history beyond four results, per-unit pages (all out of scope).
 
+## Funnel: house number in the unit filter (2026-11-25)
+
+- A door number in the name filter was a substring, so "Nørrebrogade 1" in 2200 also listed 155B, 16, 10 and the rest of the street (87 rows, 2 of them door 1). A digits-only word now has to be that house number: the same number, a single letter after it (155B), or either side of a range (8-16). A floor written after the number ("51 2") does not count. A number that is its own word in the name still does (365 finds 365discount, and "Butik 16" is still found at number 190). Same matcher on every unit list.
+
 ## Funnel fix (2026-11-21)
 
 - Home town search: Danish letters typed as plain ones ("Kobenhavn", "Koge", "Arhus") found nothing, so 153 of the 219
