@@ -10,8 +10,9 @@ export type Counts = { 1: number; 2: number; 3: number; 4: number };
 export type Dist = { total: number; rated: number; none: number; counts: Counts };
 /** data/postcodes.json row. The count field is `units` (no `total`): convert with `postcodeDist` before charting. */
 export type PostcodeEntry = Omit<Dist, "total"> & { postcode: string; city: string; units: number; canteens: number };
+export type ChainName = { name: string; count: number };
 export type Chain = {
-  cvr: string; names: { name: string; count: number }[]; units: number; rated: number; none: number; counts: Counts;
+  cvr: string; names: ChainName[]; units: number; rated: number; none: number; counts: Counts;
   share1: number | null; postcodes: number; industries: { industry: string; units: number; rated: number; none: number; counts: Counts }[];
 };
 export type RecentUnit = { id: string; name: string; address: string; postcode: string; city: string; result: 2 | 3 | 4; date: string; url: string };

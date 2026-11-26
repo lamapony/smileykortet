@@ -3,7 +3,7 @@ import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { ChainTable } from "@/components/ChainTable";
-import { chainLabel, chains } from "@/lib/data";
+import { chainExtraNames, chainLabel, chains } from "@/lib/data";
 import { num } from "@/lib/format";
 import { CHAIN_MIN_UNITS } from "@/lib/constants";
 
@@ -14,7 +14,20 @@ export const metadata: Metadata = pageMeta({
 });
 
 export default function ChainsPage() {
-  const rows = chains().map((c) => ({ cvr: c.cvr, label: chainLabel(c), units: c.units, rated: c.rated, none: c.none, counts: c.counts, share1: c.share1, postcodes: c.postcodes }));
+  const rows = chains().map((c) => {
+    const extraNames = chainExtraNames(c.cvr);
+    return {
+      cvr: c.cvr,
+      label: chainLabel(c),
+      ...(extraNames.length ? { extraNames } : {}),
+      units: c.units,
+      rated: c.rated,
+      none: c.none,
+      counts: c.counts,
+      share1: c.share1,
+      postcodes: c.postcodes,
+    };
+  });
   return (
     <Page>
       <div className="mx-auto grid max-w-[44rem] gap-6">

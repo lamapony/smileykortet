@@ -31,6 +31,23 @@ test("a CVR number opens the chain; an unknown one says why and where to look", 
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Netto");
 });
 
+test("typing a brand beyond a chain's top three names finds its chain, says why, and opens it", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Kæde eller CVR-nummer");
+  await field.fill("Starbucks");
+  const hits = page.getByTestId("chain-hits").getByRole("link");
+  await expect(hits).toHaveCount(1);
+  await expect(hits.first()).toContainText("Netto, føtex, Bilka");
+  await expect(hits.first().getByTestId("chain-extra")).toHaveText("Herunder: Starbucks (16)");
+  await expect(hits.first()).toHaveAttribute("href", "/kaede/35954716");
+  expect((await hits.first().boundingBox())!.height).toBeGreaterThanOrEqual(44);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+
+  await field.press("Enter");
+  await expect(page).toHaveURL(/\/kaede\/35954716$/);
+  await expect(page.getByTestId("chain-extra-names")).toContainText("Salling (25), Starbucks (16), Carl's Jr. (16)");
+});
+
 test("an unmatched name says so instead of an empty list", async ({ page }) => {
   await page.goto("/");
   await page.getByLabel("Kæde eller CVR-nummer").fill("zzqqxx");

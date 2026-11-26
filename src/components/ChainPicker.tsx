@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useId, useMemo, useState } from "react";
-import { cvrQuery, findChains, type ChainOption } from "@/lib/chain-search";
+import { cvrQuery, findChains, matchedExtraNames, type ChainOption } from "@/lib/chain-search";
 import { num } from "@/lib/format";
 
 /**
@@ -68,20 +68,28 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
       </p>
       {hits.length > 0 && (
         <ul id={listId} className="grid gap-1" aria-label="Kæder der matcher" data-testid="chain-hits">
-          {hits.map((c) => (
-            <li key={c.cvr}>
-              <Link
-                href={`/kaede/${c.cvr}`}
-                prefetch={false}
-                className="flex min-h-[44px] w-full flex-wrap items-center justify-between gap-x-3 rounded-md border border-rule bg-surface px-3 py-2 text-body text-ink no-underline"
-              >
-                <span className="font-bold">{c.label}</span>
-                <span className="text-small text-muted">
-                  CVR {c.cvr}, {num(c.units)} enheder
-                </span>
-              </Link>
-            </li>
-          ))}
+          {hits.map((c) => {
+            const extra = matchedExtraNames(c, typed);
+            return (
+              <li key={c.cvr}>
+                <Link
+                  href={`/kaede/${c.cvr}`}
+                  prefetch={false}
+                  className="flex min-h-[44px] w-full flex-wrap items-center justify-between gap-x-3 gap-y-0.5 rounded-md border border-rule bg-surface px-3 py-2 text-body text-ink no-underline"
+                >
+                  <span className="font-bold">{c.label}</span>
+                  <span className="text-small text-muted">
+                    CVR {c.cvr}, {num(c.units)} enheder
+                  </span>
+                  {extra.length > 0 && (
+                    <span className="basis-full text-small text-muted" data-testid="chain-extra">
+                      Herunder: {extra.map((n) => `${n.name} (${num(n.count)})`).join(", ")}
+                    </span>
+                  )}
+                </Link>
+              </li>
+            );
+          })}
         </ul>
       )}
     </div>

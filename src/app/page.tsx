@@ -4,7 +4,7 @@ import { Page } from "@/components/Site";
 import { PostcodeSearch } from "@/components/PostcodeSearch";
 import { ChainPicker } from "@/components/ChainPicker";
 import { SourceLine } from "@/components/SourceLine";
-import { chainLabel, chains, manifest, postcodes } from "@/lib/data";
+import { chainExtraNames, chainLabel, chains, manifest, postcodes } from "@/lib/data";
 import { Distribution } from "@/components/Distribution";
 import { num } from "@/lib/format";
 import { HOME_TITLE, pageMeta, SITE_DESCRIPTION } from "@/lib/seo";
@@ -14,7 +14,16 @@ export const metadata: Metadata = pageMeta({ title: HOME_TITLE, description: SIT
 export default function Home() {
   const m = manifest();
   const list = chains()
-    .map((c) => ({ cvr: c.cvr, label: chainLabel(c), names: c.names.map((n) => n.name), units: c.units }))
+    .map((c) => {
+      const extraNames = chainExtraNames(c.cvr);
+      return {
+        cvr: c.cvr,
+        label: chainLabel(c),
+        names: c.names.map((n) => n.name),
+        ...(extraNames.length ? { extraNames } : {}),
+        units: c.units,
+      };
+    })
     .sort((a, b) => a.label.localeCompare(b.label, "da"));
   const largest = [...postcodes()]
     .sort((a, b) => b.units - a.units)

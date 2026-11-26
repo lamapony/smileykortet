@@ -36,4 +36,20 @@ test("/kaeder: typing a brand or CVR narrows 297 rows to the match without movin
 
   await field.fill("");
   await expect(rows).toHaveCount(chains.length);
+
+  // Brands beyond the top three names still find their chain and explain the match.
+  await field.fill("Starbucks");
+  await expect(rows).toHaveCount(1);
+  await expect(rows.first()).toHaveAttribute("data-cvr", netto.cvr);
+  await expect(rows.first().getByTestId("chain-extra")).toHaveText("Herunder: Starbucks (16)");
+  expect(await field.boundingBox()).toEqual(before);
+
+  await field.fill("Herlev Hospital");
+  await expect(rows).toHaveCount(1);
+  await expect(rows.first()).toHaveAttribute("data-cvr", "29190623");
+  await expect(rows.first().getByTestId("chain-extra")).toHaveText("Herunder: Herlev Hospital (30)");
+
+  // Visible-heading matches do not show an extra-brand line.
+  await field.fill("Bilka");
+  await expect(rows.first().getByTestId("chain-extra")).toHaveCount(0);
 });
