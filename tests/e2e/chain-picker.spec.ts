@@ -20,7 +20,7 @@ test("a CVR number opens the chain; an unknown one says why and where to look", 
   await page.goto("/");
   const field = page.getByLabel("Kæde eller CVR-nummer");
   await field.fill("99999999");
-  await expect(page.getByTestId("chain-msg")).toContainText("CVR-nummer 99999999 er ikke en kæde i datasættet");
+  await expect(page.getByTestId("cvr-msg")).toContainText("CVR-nummer 99999999 har ingen enheder i Fødevarestyrelsens smileydata");
   await expect(page.getByTestId("chain-hits")).toHaveCount(0);
   await field.fill("");
   await page.getByRole("button", { name: "Åbn", exact: true }).click();
