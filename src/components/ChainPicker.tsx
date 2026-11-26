@@ -2,15 +2,17 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useId, useMemo, useState } from "react";
+import { useId, useMemo, useState, type ReactNode } from "react";
 import { cvrQuery, findChains, type ChainOption } from "@/lib/chain-search";
 import { num } from "@/lib/format";
+import { CvrUnits } from "./CvrUnits";
 
 /**
  * Type-ahead over all chains (CVR with >= 10 units): matches any of a chain's names (føtex finds "Netto, føtex, Bilka")
- * or the start of its CVR number. Enter opens the first match. The typed text stays in the browser.
+ * or the start of its CVR number. Enter opens the first match. A full CVR number that is not a chain lists that CVR's
+ * units instead (CvrUnits). The typed text itself never leaves the browser. `source` is the source line under those units.
  */
-export function ChainPicker({ chains }: { chains: ChainOption[] }) {
+export function ChainPicker({ chains, source }: { chains: ChainOption[]; source?: ReactNode }) {
   const router = useRouter();
   const [q, setQ] = useState("");
   const [empty, setEmpty] = useState(false);
@@ -19,6 +21,8 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
   const hits = useMemo(() => findChains(chains, q), [chains, q]);
   const typed = q.trim();
   const digits = cvrQuery(typed);
+  // A whole CVR number (8 digits) with no chain: its 1-9 units are looked up instead of a dead end.
+  const cvr = !empty && hits.length === 0 && digits?.length === 8 ? digits : null;
 
   return (
     <div className="grid gap-2">
@@ -60,12 +64,13 @@ export function ChainPicker({ chains }: { chains: ChainOption[] }) {
       <p id={msgId} className="text-small" role="status" data-testid="chain-msg">
         {empty
           ? "Skriv navnet på en kæde eller et CVR-nummer."
-          : typed && hits.length === 0
-            ? digits && digits.length >= 8
-              ? `CVR-nummer ${digits} er ikke en kæde i datasættet. Kæder er CVR-numre med mindst 10 enheder; find enheden under postnummer eller by.`
+          : typed && hits.length === 0 && !cvr
+            ? digits && digits.length > 8
+              ? `${digits} er ikke et CVR-nummer: et CVR-nummer har 8 cifre.`
               : `Ingen kæde med mindst 10 enheder ${digits ? "har et CVR-nummer, der begynder med" : "har et navn, der begynder med"} “${typed}”.`
             : ""}
       </p>
+      {cvr && <CvrUnits cvr={cvr} source={source} />}
       {hits.length > 0 && (
         <ul id={listId} className="grid gap-1" aria-label="Kæder der matcher" data-testid="chain-hits">
           {hits.map((c) => (

@@ -328,6 +328,12 @@ export const ROW_FIELDS = /** @type {const} */ ([
  */
 
 /**
+ * Which public/data/cvr/<NN>.json file lists a CVR number's units: its first two digits ("35954716" -> "35").
+ * @param {string} cvr
+ */
+export const cvrShard = (cvr) => cvr.slice(0, 2);
+
+/**
  * Snapshot id for client data URLs (`?v=`): the fetch instant as digits, e.g. "20261118131728". A new fetch gives new
  * URLs, so a browser can never mix cached rows from an older snapshot into a page built from a newer one.
  * @param {{ fetchedAt: string }} manifest

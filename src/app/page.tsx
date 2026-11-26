@@ -37,7 +37,7 @@ export default function Home() {
 
         <aside className="grid content-start gap-10 lg:border-l lg:border-rule lg:pl-8" aria-label="Kæder og hele landet">
           <div className="grid gap-2">
-            <ChainPicker chains={list} />
+            <ChainPicker chains={list} source={<SourceLine short />} />
             <p className="text-small text-muted">
               Eller se <Link href="/kaeder" prefetch={false}>alle {num(list.length)} kæder</Link> med mindst 10 enheder, sorteret som du vil.
             </p>

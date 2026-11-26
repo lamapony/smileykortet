@@ -7,6 +7,9 @@
 //   canteens.json        units flagged as canteens (for the canteen search)
 //   postcodes.json       [postcode, city, units] for the postcode picker
 //   chains.json          [cvr, label, units] for the chain picker
+//   cvr/<NN>.json        { cvr: [[postcode, id], ...] } for every CVR with 1-9 units, by its first two digits (cvrShard),
+//                        so a CVR typed in the chain picker that is not a chain still finds its units in the pc files
+//                        (a postcode that is not 4 digits has no pc file; the client counts those units as not shown)
 //   recent.json          latest remarks (result 2-4, last 30 days) for /seneste, with Virksomhedstype per row
 // Values are copied unchanged. A report URL equal to https://findsmiley.dk/<id> is stored as null and rebuilt by the
 // client with the same pattern (tests/unit/client-data.test.ts proves the round trip for every unit).
@@ -14,7 +17,7 @@
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
+import { cvrShard, fromRow, snapshotId, toRow } from "../src/lib/smiley-core.mjs";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = path.join(ROOT, "data");
@@ -67,6 +70,15 @@ export function buildFiles(units, industries, chains, postcodes, recent) {
       industries: industryTable(list, industries),
       rows: list.map((u) => [u.postcode, ...toRow(u, { compactUrl: true })]),
     };
+  }
+  // Every two-digit prefix gets a file, also an empty one, so a lookup never reads a 404 as "snapshot gone".
+  for (let n = 10; n <= 99; n++) files[`cvr/${n}.json`] = {};
+  for (const u of units) {
+    // A unit without a valid postcode (in no pc file) is still listed, so the lookup can say it exists but is not shown.
+    if (!u.cvr || chainCvrs.has(u.cvr)) continue;
+    const shard = files[`cvr/${cvrShard(u.cvr)}.json`];
+    if (!shard) throw new Error(`CVR ${u.cvr} (unit ${u.id}) is not 8 digits from 10000000`);
+    (shard[u.cvr] ??= []).push([u.postcode, u.id]);
   }
   const canteens = units.filter((u) => u.canteen);
   files["canteens.json"] = {

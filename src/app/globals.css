@@ -103,6 +103,8 @@
     .row > .block-area { align-self: start; }
     .row > .actions { column-gap: 24px; }
   }
+  /* Rows in a narrow column (the CVR lookup in the home sidebar, 400px at >= 1024px) keep the phone layout. */
+  .stack > .row { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "info" "block" "actions"; row-gap: 8px; }
   .row > .info { grid-area: info; min-width: 0; }
   .row > .block-area { grid-area: block; }
   /* -4px: the 44px tap targets centre their text, which would leave a visible gap above the links. */

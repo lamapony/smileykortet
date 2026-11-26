@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { dataUrl, decodeList, decodeShard, latestGate, loadJson, SnapshotGoneError } from "@/lib/client-data";
-import { snapshotId } from "@/lib/smiley-core.mjs";
+import { cvrShard, snapshotId } from "@/lib/smiley-core.mjs";
 import { allUnits, chains, manifest, postcode, postcodeDist, postcodes, recent, unitsOfChain } from "@/lib/data";
 import { sitemapEntries } from "@/lib/sitemap";
 import type { ClientList, ClientShard } from "@/lib/types";
@@ -37,6 +37,27 @@ describe("public/data (built by npm run data:build, which runs before tests)", (
       expect(ids, c.cvr).toEqual(expected);
       expect(ids, c.cvr).toHaveLength(c.units);
     }
+  });
+
+  it("cvr files list every unit of every CVR with 1-9 units, each in its postcode file, and no chain CVR", () => {
+    const chainCvrs = new Set(chains().map((c) => c.cvr));
+    const want = new Map<string, string[]>();
+    for (const u of allUnits()) if (u.cvr && !chainCvrs.has(u.cvr)) want.set(u.cvr, [...(want.get(u.cvr) ?? []), `${u.postcode}/${u.id}`]);
+    const got = new Map<string, string[]>();
+    const shardIds = new Map<string, Set<string>>();
+    const idsIn = (pc: string) => shardIds.get(pc) ?? shardIds.set(pc, new Set(read<ClientShard>(`pc/${pc}.json`).rows.map((r) => String(r[0])))).get(pc)!;
+    for (let n = 10; n <= 99; n++) {
+      const index = read<Record<string, [string, string][]>>(`cvr/${n}.json`);
+      for (const [cvr, refs] of Object.entries(index)) {
+        expect(cvrShard(cvr), cvr).toBe(String(n));
+        // A 4-digit postcode must point into its pc file; other postcodes have no file (the client counts them as not shown).
+        for (const [pc, id] of refs) if (/^\d{4}$/.test(pc)) expect(idsIn(pc).has(id), `${cvr} ${pc}/${id}`).toBe(true);
+        got.set(cvr, refs.map(([pc, id]) => `${pc}/${id}`));
+      }
+    }
+    expect(got.size).toBe(want.size);
+    for (const [cvr, refs] of want) expect([...(got.get(cvr) ?? [])].sort(), cvr).toEqual([...refs].sort());
+    for (const c of chainCvrs) expect(got.has(c), c).toBe(false);
   });
 
   it("client units carry the Virksomhedstype (it decides the result wording)", () => {
