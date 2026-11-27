@@ -5,6 +5,7 @@ import type { ClientList, ClientShard, Unit } from "@/lib/types";
 import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
 import { filterUnits } from "@/lib/search";
 import { num } from "@/lib/format";
+import { readListMemory, writeListMemory } from "@/lib/list-memory";
 import { UnitRow } from "./UnitRow";
 import { PostcodeLink } from "./PostcodeLink";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -58,13 +59,25 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     load();
   }, [load, pageSize]);
 
+  // Back to this list (or a reload) brings back the filter and the rows opened with "Vis flere". Declared after the
+  // effect above, so the restored depth wins over its reset.
+  useEffect(() => {
+    const saved = readListMemory(src);
+    if (!saved) return;
+    setQuery(saved.query);
+    setShown(saved.shown);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
     return m;
   }, [filtered]);
-  const visible = (filtered ?? initial).slice(0, shown);
+  // Rows rendered at build time are unfiltered, so a restored filter shows none of them until the file has loaded.
+  const first = query ? [] : initial;
+  const visible = (filtered ?? first).slice(0, shown);
   const count = filtered ? filtered.length : total;
 
   return (
@@ -85,6 +98,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           onChange={(e) => {
             setQuery(e.target.value);
             setShown(pageSize);
+            writeListMemory({ src, query: e.target.value, shown: pageSize });
           }}
           onKeyDown={(e) => {
             // Enter ("Søg" on a phone keyboard) goes to the results: focus leaves the field, so the keyboard closes and
@@ -123,8 +137,16 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
           );
         })}
       </ul>
-      {count > shown && (filtered || initial.length > 0) && (
-        <button type="button" className="btn justify-self-start" onClick={() => setShown((s) => s + pageSize)} disabled={!filtered}>
+      {count > shown && (filtered || first.length > 0) && (
+        <button
+          type="button"
+          className="btn justify-self-start"
+          onClick={() => {
+            setShown(shown + pageSize);
+            writeListMemory({ src, query, shown: shown + pageSize });
+          }}
+          disabled={!filtered}
+        >
           Vis {num(Math.min(pageSize, count - shown))} flere
         </button>
       )}
