@@ -38,15 +38,46 @@ export function matchTowns<T>(rows: T[], town: (row: T) => string, query: string
   return [...exact, ...near].slice(0, limit);
 }
 
+/**
+ * "og", "and" and "&" are one word to a reader: names are written "JOE & THE JUICE" and "Pizza & Grill" (2,441 units)
+ * or "Frugt og Grønt", and fold() drops "&". A typed "og" or "and" next to other words is found when the text joins
+ * two parts with any of the three. Alone it stays a plain word, so typing "and" on the way to "Andersen" still narrows.
+ */
+const AND_WORDS = new Set(["og", "and"]);
+
+/** The query words that may stand for "&": only when there is more than one word. */
+export function andWords(words: string[]): Set<string> {
+  return words.length > 1 ? new Set(words.filter((w) => AND_WORDS.has(w))) : new Set();
+}
+
+/** True when `text` contains "&" or a standalone "og"/"and". */
+export function hasAnd(text: string): boolean {
+  return /&|(^|[^\p{L}\p{N}])(og|and)(?![\p{L}\p{N}])/iu.test(text);
+}
+
+/** A folded string without standalone "og"/"and", to compare "joe and the juice" with "JOE & THE JUICE". */
+export function withoutAnd(folded: string): string {
+  return folded
+    .split(" ")
+    .filter((w) => !AND_WORDS.has(w))
+    .join(" ");
+}
+
 export type Searchable = { name: string; address: string };
 
-/** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
+/**
+ * Every query word must appear in the name or the address (prefix of a word or anywhere inside it). "og"/"and" between
+ * other words also matches "&" (see AND_WORDS).
+ */
 export function matches(u: Searchable, query: string): boolean {
   const q = fold(query);
   if (!q) return true;
-  const hay = fold(`${u.name} ${u.address}`);
+  const raw = `${u.name} ${u.address}`;
+  const hay = fold(raw);
   const hayLoose = loose(hay);
-  return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)));
+  const words = q.split(" ");
+  const ands = andWords(words);
+  return words.every((w) => hay.includes(w) || hayLoose.includes(loose(w)) || (ands.has(w) && hasAnd(raw)));
 }
 
 export function filterUnits<T extends Searchable>(units: T[], query: string): T[] {

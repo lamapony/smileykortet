@@ -27,6 +27,38 @@ describe("matches", () => {
     expect(matches(u("Netto", "Jagtvej 12"), "netto amager")).toBe(false);
   });
   it("an empty query matches everything", () => expect(filterUnits([u("a"), u("b")], "  ")).toHaveLength(2));
+  it("reads og and and as &, and & as og", () => {
+    expect(matches(u("JOE & THE JUICE"), "joe and the juice")).toBe(true);
+    expect(matches(u("Grejs Pizza & Grill"), "pizza og grill")).toBe(true);
+    expect(matches(u("KN2 Pizza&Grill"), "pizza og grill")).toBe(true);
+    expect(matches(u("Frugt og Grønt"), "frugt & grønt")).toBe(true);
+    expect(matches(u("Frugt og Grønt"), "frugt and grønt")).toBe(true);
+  });
+  it("og and and still need a joined name and the other words", () => {
+    expect(matches(u("Grejs Pizza Grill", "Vejlevej 1"), "pizza og grill")).toBe(false);
+    expect(matches(u("JOE & THE JUICE"), "joe and the coffee")).toBe(false);
+  });
+  it("a lone and is a plain word, so typing Andersen narrows", () => {
+    expect(matches(u("JEM & FIX", "Vejlevej 1"), "and")).toBe(false);
+    expect(matches(u("Bager Andersen", "Vejlevej 1"), "and")).toBe(true);
+  });
+});
+
+describe("og, and and & over the published data", () => {
+  it("every unit with & in its name is found with & typed as og or as and", async () => {
+    const { readdirSync, readFileSync } = await import("node:fs");
+    const amp: { name: string; address: string }[] = [];
+    for (const f of readdirSync("data/units")) {
+      const d = JSON.parse(readFileSync(`data/units/${f}`, "utf8")) as { rows: (string | null)[][] };
+      for (const r of d.rows) if (String(r[2]).includes("&")) amp.push({ name: String(r[2]), address: String(r[3]) });
+    }
+    expect(amp.length).toBeGreaterThan(2000);
+    for (const w of ["og", "and"]) {
+      const missed = amp.filter((x) => !matches(x, x.name.replace(/\s*&\s*/g, ` ${w} `)));
+      expect(missed.map((x) => x.name)).toEqual([]);
+    }
+    // Reads all 959 shards: about 0.4 s alone, slower on a busy machine (see #55).
+  }, 30_000);
 });
 
 describe("search over a loaded shard (fixture)", async () => {

@@ -1,7 +1,7 @@
 // Type-ahead over the chain list on the home page. A chain is one CVR with 10+ units; its label lists the most common
 // leading words of its unit names ("Netto, føtex, Bilka"), so a brand can be the second or third name. Runs in the
 // browser on data already in the page; the query never leaves the device.
-import { fold } from "./search";
+import { andWords, fold, hasAnd, withoutAnd } from "./search";
 
 export type ChainOption = { cvr: string; label: string; names: string[]; units: number };
 
@@ -16,7 +16,8 @@ export function cvrQuery(query: string): string | null {
 
 /**
  * Chains whose CVR starts with the typed digits, then chains where every typed word starts a word of one of their names.
- * Names rank: exact name, then the chain's main name, then any name; ties by units.
+ * Names rank: exact name, then the chain's main name, then any name; ties by units. "og"/"and" between other words
+ * also matches "&" ("joe and the juice" finds "JOE & THE JUICE") and is left out when ranking.
  */
 export function findChains<T extends ChainOption>(chains: T[], query: string, limit = 8): T[] {
   const digits = cvrQuery(query);
@@ -30,15 +31,18 @@ function byNames<T extends ChainOption>(chains: T[], query: string): T[] {
   const q = fold(query);
   if (!q) return [];
   const words = q.split(" ");
-  const ql = loose(q);
+  const ands = andWords(words);
+  const qa = ands.size ? withoutAnd(q) : q;
+  const ql = loose(qa);
   const scored: { c: T; score: number }[] = [];
   for (const c of chains) {
-    const names = c.names.map(fold);
-    const hay = names.join(" ").split(" ");
-    const hit = words.every((w) => hay.some((h) => h.startsWith(w) || loose(h).startsWith(loose(w))));
+    const folded = c.names.map(fold);
+    const hay = folded.join(" ").split(" ");
+    const hit = words.every((w) => hay.some((h) => h.startsWith(w) || loose(h).startsWith(loose(w))) || (ands.has(w) && c.names.some(hasAnd)));
     if (!hit) continue;
-    const starts = (n: string) => n.startsWith(q) || loose(n).startsWith(ql);
-    const score = names.some((n) => n === q || loose(n) === ql) ? 0 : starts(names[0]) ? 1 : names.some(starts) ? 2 : 3;
+    const names = ands.size ? folded.map(withoutAnd) : folded;
+    const starts = (n: string) => n.startsWith(qa) || loose(n).startsWith(ql);
+    const score = names.some((n) => n === qa || loose(n) === ql) ? 0 : starts(names[0]) ? 1 : names.some(starts) ? 2 : 3;
     scored.push({ c, score });
   }
   return scored
