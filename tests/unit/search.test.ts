@@ -64,3 +64,24 @@ describe("matchTowns", () => {
   });
   it("caps the list", () => expect(matchTowns(towns, (t) => t, "a", 2)).toHaveLength(2));
 });
+
+describe("matches with place (chain and canteen lists)", () => {
+  const n = { name: "Netto", address: "Jagtvej 12", postcode: "2200", city: "København N" };
+  it("finds the postcode only as a whole word", () => {
+    expect(matches(n, "2200", true)).toBe(true);
+    expect(matches(n, "netto 2200", true)).toBe(true);
+    expect(matches(n, "22", true)).toBe(false);
+    expect(matches(n, "2100", true)).toBe(false);
+  });
+  it("finds the town, also typed without Danish letters", () => {
+    expect(matches(n, "københavn", true)).toBe(true);
+    expect(matches(n, "kobenhavn netto", true)).toBe(true);
+    expect(matches(n, "aarhus", true)).toBe(false);
+  });
+  it("leaves postcode and town out by default (a single-postcode list)", () => {
+    expect(matches(n, "2200")).toBe(false);
+    expect(matches(n, "københavn")).toBe(false);
+    expect(filterUnits([n], "2200")).toHaveLength(0);
+    expect(filterUnits([n], "2200", true)).toEqual([n]);
+  });
+});
