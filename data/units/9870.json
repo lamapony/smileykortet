@@ -43,7 +43,6 @@
 ["9870","1290361","Jeans Vaffel Is","Tolnevej 114","Sindal","40469966","DD.47.20.99",0,1,"2023-06-02",null,null,null,null,null,null,"https://findsmiley.dk/1290361"],
 ["9870","1295154","Cirkular Serv ApS","Ole Rømers Vej 1A","Sindal","37993646","EE.46.40.99",0,1,"2024-11-20",1,"2024-10-25",1,"2023-06-21",null,null,"https://findsmiley.dk/1295154"],
 ["9870","1404914","Min Købmand Lendum","Søndergade 1","Sindal","44513269","DD.47.10.99",0,1,"2024-03-26",null,null,null,null,null,null,"https://findsmiley.dk/1404914"],
-["9870","1432794","jagtstuen","Nørregade 4B","Sindal","44558505","DD.56.10.99",0,1,"2026-07-14",2,"2026-05-06",1,"2024-07-03",null,null,"https://findsmiley.dk/1432794"],
 ["9870","1448431","Rosendals Højlandskvæg","Glimsholtvej 381","Sindal","35152431","DD.47.10.99",0,1,"2026-05-27",1,"2024-09-30",null,null,null,null,"https://findsmiley.dk/1448431"],
 ["9870","1450010","Den Bette Bod","Frederikshavnsvej 429","Sindal",null,"DD.47.10.99",0,1,"2025-04-29",1,"2024-10-09",2,"2024-09-04",null,null,"https://findsmiley.dk/1450010"],
 ["9870","1458314","Martinkok Aps","Tyrsigvej 24","Sindal","44092123","DD.56.10.99",0,1,"2026-03-10",1,"2025-09-08",1,"2024-11-27",2,"2024-10-28","https://findsmiley.dk/1458314"],
@@ -60,6 +59,6 @@
 ["9870","1579921","Bolleholt En smag af oplevelser.","Baggesvognsvej 195","Sindal","46465083","DD.56.10.99",0,1,"2026-07-14",null,null,null,null,null,null,"https://findsmiley.dk/1579921"],
 ["9870","1592601","Hvims Transport","Stokholmvej 80","Sindal","46403592","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592601"],
 ["9870","1600775","Katsig selskaber","Kammervej 14","Sindal","34129622","DD.56.10.99",0,1,"2026-10-16",null,null,null,null,null,null,"https://findsmiley.dk/1600775"],
-["9870","1601880","Jagtstuen Sindal","Nørregade 4B st","Sindal","46649931","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601880"],
-["9870","1601987","ManGrade MSOH Capital Group I/S C/O Oliver Hesselbæk","Nejstvej 137","Sindal","46400992","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601987"]
+["9870","1601880","Jagtstuen Sindal","Nørregade 4B st","Sindal","46649931","DD.56.10.99",0,2,"2026-11-23",null,null,null,null,null,null,"https://findsmiley.dk/1601880"],
+["9870","1601987","ManGrade MSOH Capital Group I/S C/O Oliver Hesselbæk","Nejstvej 137","Sindal","46400992","00.00.02.S",0,2,"2026-10-26",null,null,null,null,null,null,"https://findsmiley.dk/1601987"]
 ]}

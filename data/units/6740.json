@@ -33,7 +33,7 @@
 ["6740","717183","JEM & FIX A/S Bramming","Vardevej 4B","Bramming","10360641","DD.47.10.99",0,1,"2021-05-10",null,null,null,null,null,null,"https://findsmiley.dk/717183"],
 ["6740","720024","Matas 10545","Storegade 23","Bramming","27528430","DD.47.10.99",0,1,"2023-02-23",1,"2019-01-18",null,null,null,null,"https://findsmiley.dk/720024"],
 ["6740","741802","365discount Bramming","Storegade 59","Bramming","11517498","DD.47.10.99",0,1,"2025-01-10",1,"2022-05-11",1,"2021-10-19",1,"2018-05-24","https://findsmiley.dk/741802"],
-["6740","747041","KlubhusGrillen","Skolevænget 5","Bramming","17998145","DD.56.10.99",0,1,"2024-10-01",1,"2023-05-24",1,"2020-10-01",1,"2018-06-08","https://findsmiley.dk/747041"],
+["6740","747041","KlubhusGrillen","Skolevænget 5","Bramming","17998145","DD.56.10.99",0,1,"2026-11-25",1,"2024-10-01",1,"2023-05-24",1,"2020-10-01","https://findsmiley.dk/747041"],
 ["6740","758494","Imerco Bramming","Nørregade 15 C","Bramming","26572517","DD.47.10.99",0,1,"2020-06-04",null,null,null,null,null,null,"https://findsmiley.dk/758494"],
 ["6740","788448","Økotopen","Vesterbyvej 7A","Bramming","39069709","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/788448"],
 ["6740","789589","Danish Agro Bramming","Hedemarksvej 3","Bramming","59789317","EE.46.30.88",0,1,"2025-09-03",1,"2022-09-22",1,"2020-06-11",1,"2019-10-10","https://findsmiley.dk/789589"],
@@ -56,12 +56,13 @@
 ["6740","1484992","Délice Café","Jernbanegade 9","Bramming","45659631","DD.56.10.99",0,1,"2026-02-19",1,"2025-06-26",null,null,null,null,"https://findsmiley.dk/1484992"],
 ["6740","1492505","Smør & Vin hos Victor ApS","Storegade 24 st","Bramming","45778347","DD.56.10.99",0,1,"2026-04-23",1,"2025-10-02",null,null,null,null,"https://findsmiley.dk/1492505"],
 ["6740","1492653","DFDS Køletransport A/S","Industrivej 24","Bramming","33589263","EE.46.30.99",0,1,"2026-08-05",1,"2025-12-02",null,null,null,null,"https://findsmiley.dk/1492653"],
-["6740","1514970","Mila's Food ApS","Industrivej 38","Bramming","43593986","00.00.03.H",0,1,"2026-08-12",2,"2026-03-19",2,"2026-01-20",null,null,"https://findsmiley.dk/1514970"],
+["6740","1514970","Mila's Food ApS","Industrivej 38","Bramming","43593986","00.00.03.H",0,3,"2026-10-08",1,"2026-08-12",2,"2026-03-19",2,"2026-01-20","https://findsmiley.dk/1514970"],
 ["6740","1520968","ANSITO engros vin","Industrivej 62B","Bramming","27993001","DD.47.10.99",0,1,"2026-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1520968"],
 ["6740","1521687","Den lille Bager Bramming ApS","Storegade 36","Bramming","46341880","DD.10.71.20",0,1,"2026-04-23",null,null,null,null,null,null,"https://findsmiley.dk/1521687"],
 ["6740","1583631","Normal A/S - Bramming, Storegade","Storegade 21","Bramming","34883793","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1583631"],
 ["6740","1587202","Smart Shop 24-7, Hunderup/Sejstrup","Kjærgårdsvej 34","Bramming","44649667","DD.47.10.99",0,1,"2026-08-27",null,null,null,null,null,null,"https://findsmiley.dk/1587202"],
 ["6740","1589894","Min Købmand St. Darum","Gl Darumvej 7","Bramming","46623320","DD.47.10.99",0,1,"2026-08-24",null,null,null,null,null,null,"https://findsmiley.dk/1589894"],
 ["6740","1599886","Bodega Kontoret","Nørregade 26 st","Bramming","26597234","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599886"],
-["6740","1605349","Viet Kitchen","Storegade 24, 6740, Bramming 24 St.","Bramming","45792439","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605349"]
+["6740","1605349","Viet Kitchen","Storegade 24, 6740, Bramming 24 St.","Bramming","45792439","DD.56.10.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1605349"],
+["6740","1797751","Milas køle lager","Industrivej 38","Bramming","43593986","EE.46.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797751"]
 ]}

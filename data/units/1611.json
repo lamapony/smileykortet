@@ -1,4 +1,5 @@
 {"shard":"1611","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1611"],"rows":[
+["1611","95153","ESS-FOOD A/S","Hammerichsgade 14 1.","København V","73599318","EE.46.17.00",0,1,"2026-09-08",1,"2026-06-17",1,"2026-04-17",1,"2026-01-09","https://findsmiley.dk/95153"],
 ["1611","539444","Radisson Blu Royal Hotel Centralkøkken","Hammerichsgade 1","København V","35255095","DD.56.10.99",0,1,"2026-09-23",1,"2026-02-26",1,"2025-03-11",1,"2023-06-02","https://findsmiley.dk/539444"],
 ["1611","539449","Radisson Blu Royal Hotel Cafe Royal","Hammerichsgade 1","København V","35255095","DD.56.10.99",0,1,"2025-03-11",1,"2022-01-17",1,"2021-04-08",1,"2019-07-24","https://findsmiley.dk/539449"],
 ["1611","551203","SATS Danmark A/S Royal","Hammerichsgade 5","København V","20370599","DD.47.10.99",0,1,"2022-10-12",1,"2017-05-08",null,null,null,null,"https://findsmiley.dk/551203"],

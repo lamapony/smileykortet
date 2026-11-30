@@ -1,5 +1,5 @@
 {"shard":"2791","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["2791"],"rows":[
-["2791","109454","Omsorgscenter Enggården Centralkøkken","Engvej 20A","Dragør","12881517","DE.56.20.00",0,1,"2026-10-12",1,"2026-03-24",1,"2026-01-12",1,"2025-09-17","https://findsmiley.dk/109454"],
+["2791","109454","Omsorgscenter Enggården Centralkøkken","Engvej 20A","Dragør","12881517","DE.56.20.00",0,1,"2026-11-20",1,"2026-10-12",1,"2026-03-24",1,"2026-01-12","https://findsmiley.dk/109454"],
 ["2791","112046","Wiedergårdens Aktivitetscenter","Wiedergården 2","Dragør","12881517","DD.56.10.99",0,1,"2025-05-20",1,"2021-11-03",1,"2020-01-22",1,"2018-06-15","https://findsmiley.dk/112046"],
 ["2791","112294","Harevængets Børneinstitution","Harevænget 1","Dragør","12881517","DD.56.29.00",0,1,"2026-08-14",1,"2024-11-28",1,"2023-03-28",1,"2022-04-21","https://findsmiley.dk/112294"],
 ["2791","112432","Dragør Røgeri, detail Fiskeforretning","Gl. Havn 6-8","Dragør","20805935","DD.47.23.00",0,1,"2026-07-10",1,"2026-05-22",1,"2025-06-13",1,"2023-05-04","https://findsmiley.dk/112432"],
@@ -138,5 +138,6 @@
 ["2791","1578136","gabbys ApS","Kongevejen 4A","Dragør","46379683","DD.56.10.99",0,1,"2026-06-23",null,null,null,null,null,null,"https://findsmiley.dk/1578136"],
 ["2791","1584456","EVENTURE BOOKING ApS","A.P. Møllers Allé 39A","Dragør","32340369","EE.46.30.88",0,1,"2026-07-16",null,null,null,null,null,null,"https://findsmiley.dk/1584456"],
 ["2791","1592767","Verk","Kongevejen 4c","Dragør","38767178","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592767"],
-["2791","1599451","Eventyrhuset","Høgevænget 7","Dragør","33623046","DD.56.29.00",0,1,"2026-09-25",null,null,null,null,null,null,"https://findsmiley.dk/1599451"]
+["2791","1599451","Eventyrhuset","Høgevænget 7","Dragør","33623046","DD.56.29.00",0,1,"2026-09-25",null,null,null,null,null,null,"https://findsmiley.dk/1599451"],
+["2791","1798156","Blume Vinimport","Stærevænget 54","Dragør","45567907","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798156"]
 ]}

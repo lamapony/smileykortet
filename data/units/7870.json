@@ -1,5 +1,5 @@
 {"shard":"7870","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7870"],"rows":[
-["7870","25924","BREUM LANDEVEJSKRO","Klostervej 26","Roslev","12106246","DD.56.10.99",0,1,"2019-12-05",1,"2018-12-04",1,"2017-10-10",1,"2016-11-24","https://findsmiley.dk/25924"],
+["7870","25924","BREUM LANDEVEJSKRO","Klostervej 26","Roslev","12106246","DD.56.10.99",0,2,"2026-11-20",1,"2019-12-05",1,"2018-12-04",1,"2017-10-10","https://findsmiley.dk/25924"],
 ["7870","26006","Durup Ældrecenter Bøgely","Toustrupvej 14","Roslev","29189579","DD.56.29.00",0,1,"2025-01-10",1,"2024-05-28",1,"2019-01-10",1,"2018-07-10","https://findsmiley.dk/26006"],
 ["7870","26165","Durup Ældrecenter Margoritten","Toustrupvej 16","Roslev","29189579","DD.56.29.00",0,1,"2025-01-10",1,"2024-05-28",1,"2021-10-12",1,"2020-09-08","https://findsmiley.dk/26165"],
 ["7870","26327","Meny Roslev Dagligvarer/bake- off","Sallingsundvej 2","Roslev","61842411","DD.47.10.99",0,1,"2024-01-31",1,"2020-11-03",1,"2018-03-01",1,"2016-01-22","https://findsmiley.dk/26327"],
@@ -73,7 +73,7 @@
 ["7870","1462553","Margaryta Moskovets","Blommevænget 43","Roslev",null,"DD.10.71.20",0,1,"2025-02-14",null,null,null,null,null,null,"https://findsmiley.dk/1462553"],
 ["7870","1462618","Vognmand Morten Dahl ApS","Hegnetvej 11","Roslev","41161469","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1462618"],
 ["7870","1466553","PurePower Sport A/S Kosttilskud / Engros","Smedevej 1","Roslev","45121305","EE.46.30.88",0,1,"2026-03-04",1,"2025-05-05",1,"2025-02-05",null,null,"https://findsmiley.dk/1466553"],
-["7870","1472125","Yuaia Haircare ApS","Hedeparken 14","Roslev","42287520","DD.47.10.99",0,4,"2026-07-02",2,"2026-03-11",1,"2025-10-06",1,"2025-03-14","https://findsmiley.dk/1472125"],
+["7870","1472125","Yuaia Haircare ApS","Hedeparken 14","Roslev","42287520","DD.47.10.99",0,1,"2026-11-20",4,"2026-07-02",2,"2026-03-11",1,"2025-10-06","https://findsmiley.dk/1472125"],
 ["7870","1482009","INTERFJORD A/S","Sallingsundvej 150","Roslev","30273370","DD.56.10.99",0,1,"2025-06-19",null,null,null,null,null,null,"https://findsmiley.dk/1482009"],
 ["7870","1490012","Liv på landet ApS","Hvalpsundvej 11","Roslev","40657304","DD.47.10.99",0,1,"2025-09-26",null,null,null,null,null,null,"https://findsmiley.dk/1490012"],
 ["7870","1492870","Frirum Durup","Idrætsvej 15","Roslev","45742857","DD.56.10.99",0,1,"2026-03-03",1,"2025-09-11",null,null,null,null,"https://findsmiley.dk/1492870"],

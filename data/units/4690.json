@@ -118,7 +118,6 @@
 ["4690","1429956","Netto 7355","Karisevej 65","Haslev","35954716","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1429956"],
 ["4690","1440943","Viola","Jernbanegade 40","Haslev","36579676","DD.47.10.99",0,1,"2026-05-19",1,"2024-09-25",1,"2024-06-21",null,null,"https://findsmiley.dk/1440943"],
 ["4690","1446049","Balqis","Jernbanegade 21","Haslev","43506110","DD.47.10.99",0,1,"2024-08-14",null,null,null,null,null,null,"https://findsmiley.dk/1446049"],
-["4690","1460118","NAN'S PØLSEVOGN","Torvet 5A","Haslev","45079562","DD.56.10.99",0,1,"2024-12-10",null,null,null,null,null,null,"https://findsmiley.dk/1460118"],
 ["4690","1464559","NordlandS","Denderupvej 12","Haslev","44308932","DD.56.30.99",0,1,"2025-02-12",null,null,null,null,null,null,"https://findsmiley.dk/1464559"],
 ["4690","1465138","Fusion Food","Levetoftevej 4","Haslev","45303055","DD.56.10.99",0,1,"2025-02-11",null,null,null,null,null,null,"https://findsmiley.dk/1465138"],
 ["4690","1468701","fusion food lager","Levetoftevej 4","Haslev","45303055","DD.56.10.99",0,1,"2025-02-11",null,null,null,null,null,null,"https://findsmiley.dk/1468701"],
@@ -149,12 +148,13 @@
 ["4690","1580337","Liva Pack ApS","Finlandsgade 29B","Haslev","46262255","EE.46.30.88",0,1,"2026-11-04",2,"2026-09-11",null,null,null,null,"https://findsmiley.dk/1580337"],
 ["4690","1588249","Vognmand Tobias Weber ApS","Denderupvej 12","Haslev","45095207","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1588249"],
 ["4690","1589958","Karisefonden","Hasselvej 2A st","Haslev","39392089","00.00.02.T",0,1,"2026-10-26",null,null,null,null,null,null,"https://findsmiley.dk/1589958"],
-["4690","1600355","Haslev Vingård & Vinbutik ApS","Bråbyvej 56","Haslev","46727339","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600355"],
+["4690","1600355","Haslev Vingård & Vinbutik ApS","Bråbyvej 56","Haslev","46727339","DD.47.20.99",0,1,"2026-11-26",null,null,null,null,null,null,"https://findsmiley.dk/1600355"],
 ["4690","1600527","Ledestjernen STU og ungdomsboliger ApS","Gamle By 5 1","Haslev","45829154","DD.56.29.00",0,1,"2026-10-26",2,"2026-09-29",null,null,null,null,"https://findsmiley.dk/1600527"],
 ["4690","1600764","BeGin Destilleri ApS","Hesede Hovedgård 3","Haslev","40547886","00.00.04.A",0,1,"2026-09-17",null,null,null,null,null,null,"https://findsmiley.dk/1600764"],
 ["4690","1602656","Amber Cocktails ApS","Heeringvej 25","Haslev","46732308","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602656"],
 ["4690","1602845","Sankeriet Ragnatruck","Jernbanegade 50","Haslev","30317769","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602845"],
 ["4690","1603692","Winecellar.dk ApS","Hesede Hovedgård 3","Haslev","46883810","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603692"],
 ["4690","1605358","Sankeriet","Jernbanegade 50","Haslev","30317769","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605358"],
-["4690","1605359","Ragnatruck","Jernbanegade 50","Haslev","30317769","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605359"]
+["4690","1605359","Ragnatruck","Jernbanegade 50","Haslev","30317769","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605359"],
+["4690","1798132","Lundegård","Terslevvej 13","Haslev","25586247","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798132"]
 ]}

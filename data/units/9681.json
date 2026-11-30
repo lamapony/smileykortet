@@ -1,7 +1,7 @@
 {"shard":"9681","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9681"],"rows":[
 ["9681","19692","Ranum Efterskole Hoved køkken","Seminarievej 23","Ranum","27763227","DD.56.29.00",0,1,"2025-09-15",1,"2024-11-25",1,"2024-06-20",1,"2024-03-20","https://findsmiley.dk/19692"],
 ["9681","21224","Glenholm Vingård Aps Café og Butik","Fjordlystvej 21","Ranum","30718801","DD.56.10.99",0,1,"2024-08-06",1,"2019-09-05",1,"2017-07-14",1,"2015-09-18","https://findsmiley.dk/21224"],
-["9681","22918","Glenholm Vingård Vineri","Fjordlystvej 5","Ranum","30718801","EB.11.00.00",0,1,"2025-10-16",1,"2024-11-25",2,"2024-10-07",1,"2023-07-03","https://findsmiley.dk/22918"],
+["9681","22918","Glenholm Vingård Vineri","Fjordlystvej 5","Ranum","30718801","EB.11.00.00",0,1,"2026-11-23",1,"2025-10-16",1,"2024-11-25",2,"2024-10-07","https://findsmiley.dk/22918"],
 ["9681","23425","RØNBJERG FISKEHUS V/KENT T LARSEN","Livøvej 143","Ranum","16326089","DD.47.23.00",0,1,"2026-10-20",1,"2026-05-29",1,"2025-04-02",1,"2024-08-09","https://findsmiley.dk/23425"],
 ["9681","24530","Brugsen","Vestergade 35","Ranum","57907916","DD.47.10.99",0,1,"2026-06-24",1,"2024-06-20",1,"2024-03-20",2,"2024-02-08","https://findsmiley.dk/24530"],
 ["9681","24619","Tamu-center Vitskøl","Viborgvej 475","Ranum","19683281","DD.56.10.99",0,1,"2026-08-07",1,"2025-11-03",1,"2025-04-25",1,"2024-09-23","https://findsmiley.dk/24619"],
@@ -22,5 +22,5 @@
 ["9681","1516658","La Mancha Pizzaria","Vestergade 28","Ranum","46130758","DD.56.10.99",0,1,"2026-03-13",2,"2026-02-12",null,null,null,null,"https://findsmiley.dk/1516658"],
 ["9681","1579171","Løgstør Event","Mallevej 3","Ranum","26085551","00.00.02.T",0,1,"2026-07-28",4,"2026-05-22",null,null,null,null,"https://findsmiley.dk/1579171"],
 ["9681","1602402","Rønbjerg Attraktioner og Services A/S Købmand","Livøvej 80","Ranum","32443966","DD.47.10.99",0,1,"2026-11-18",null,null,null,null,null,null,"https://findsmiley.dk/1602402"],
-["9681","1603667","Rønbjerg Attraktioner og Services A/S Restaurant","Livøvej 80","Ranum","32443966","DD.56.10.99",0,1,"2026-10-29",null,null,null,null,null,null,"https://findsmiley.dk/1603667"]
+["9681","1603667","Rønbjerg Attraktioner og Services A/S Restaurant","Livøvej 80","Ranum","32443966","DD.56.10.99",0,1,"2026-11-18",1,"2026-10-29",null,null,null,null,"https://findsmiley.dk/1603667"]
 ]}

@@ -28,7 +28,7 @@
 ["7200","76045","Grindsted Zone og Helseklinik","Mandøvej 12","Grindsted","27483143","DD.47.10.99",0,1,"2021-12-20",null,null,null,null,null,null,"https://findsmiley.dk/76045"],
 ["7200","76214","Lucullus Mad & Vin ApS","Nymarksvej 9","Grindsted","30696077","DD.56.10.99",0,1,"2025-02-05",1,"2024-04-17",1,"2023-07-03",1,"2022-03-23","https://findsmiley.dk/76214"],
 ["7200","76233","Grindsted Sygehus, Café Engparken","Engparken 1","Grindsted","29190909","DD.47.10.99",0,1,"2024-05-14",1,"2023-03-01",1,"2020-05-26",1,"2019-11-07","https://findsmiley.dk/76233"],
-["7200","76423","Faldhøje Plantage Slagteri","Skovsendevej 2","Grindsted","30433106","EB.10.10.99",0,1,"2026-08-31",1,"2026-02-28",1,"2026-01-31",1,"2025-12-31","https://findsmiley.dk/76423"],
+["7200","76423","Faldhøje Plantage Slagteri","Skovsendevej 2","Grindsted","30433106","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-02-28",1,"2026-01-31","https://findsmiley.dk/76423"],
 ["7200","76550","Filskov Friplejehjem","Solhaven 1","Grindsted","31822084","DD.56.29.00",0,1,"2024-06-04",1,"2023-07-26",1,"2021-05-07",1,"2020-02-05","https://findsmiley.dk/76550"],
 ["7200","76673","Min Købmand","Stationsvej 2","Grindsted","17667971","DD.47.10.99",0,1,"2022-09-30",1,"2019-07-22",1,"2017-08-11",1,"2015-12-08","https://findsmiley.dk/76673"],
 ["7200","76709","Vognmandsforretningen Dan Søgaard ApS","Vejle Landevej 59","Grindsted","13136092","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/76709"],
@@ -61,7 +61,6 @@
 ["7200","668425","BO-Lindegården","Tingvejen 385","Grindsted","29189765","DD.56.29.00",0,1,"2024-07-25",1,"2024-03-27",2,"2024-01-30",1,"2021-11-08","https://findsmiley.dk/668425"],
 ["7200","669699","Brugsen","Gl Grindstedvej 1","Grindsted","12673213","DD.47.10.99",0,1,"2025-01-09",1,"2024-05-15",1,"2024-02-13",1,"2019-07-18","https://findsmiley.dk/669699"],
 ["7200","700171","MALMBERG TRANSPORT ApS","Toften 5","Grindsted","32339638","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/700171"],
-["7200","707337","Keld Hein","Vesterhedevej 27","Grindsted","15220708","EE.49.41.00",0,1,"2019-01-09",1,"2017-06-21",1,"2017-05-05",null,null,"https://findsmiley.dk/707337"],
 ["7200","713845","E. CHRISTENSEN OG SØN ApS","Åtoftevej 2","Grindsted","14373993","EE.49.41.00",0,1,"2023-05-24",1,"2023-05-24",1,"2022-01-18",1,"2021-11-09","https://findsmiley.dk/713845"],
 ["7200","713847","LARSEN & CHRISTENSEN A/S","Åtoftevej 2","Grindsted","21411302","EE.49.41.00",0,1,"2019-05-10",1,"2019-01-09",null,null,null,null,"https://findsmiley.dk/713847"],
 ["7200","716404","JEM & FIX A/S Grindsted","Trehøjevej 21","Grindsted","10360641","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/716404"],
@@ -128,5 +127,7 @@
 ["7200","1588281","Damaske Foodtruck","Ahornvej 8","Grindsted","44887908","DD.56.10.99",0,1,"2026-08-28",null,null,null,null,null,null,"https://findsmiley.dk/1588281"],
 ["7200","1600299","Sealing System","Hedemarken 1","Grindsted","12047894","EE.46.40.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600299"],
 ["7200","1600515","Billund Bazar","Jernbanegade 5 st","Grindsted","46579003","DD.47.10.99",0,1,"2026-09-28",null,null,null,null,null,null,"https://findsmiley.dk/1600515"],
-["7200","1600528","Den kunstneriske butik","Morsbøl skolevej 1","Grindsted","39090856","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600528"]
+["7200","1600528","Den kunstneriske butik","Morsbøl skolevej 1","Grindsted","39090856","DD.56.10.99",0,1,"2026-11-26",null,null,null,null,null,null,"https://findsmiley.dk/1600528"],
+["7200","1797603","Vognmand Keld Hein ApS","Vesterhedevej 27","Grindsted","46835832","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797603"],
+["7200","1797910","VN IMPORT CO ApS","Engsøparken 203","Grindsted","30564812","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797910"]
 ]}

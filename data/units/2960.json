@@ -1,5 +1,4 @@
 {"shard":"2960","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["2960"],"rows":[
-["2960","90353","Rungsted Apoteksudsalg","Rungsted Bytorv","Rungsted Kyst","13478007","DD.47.10.99",0,1,"2017-07-21",null,null,null,null,null,null,"https://findsmiley.dk/90353"],
 ["2960","93333","Circle K Danmark A/S Butik","Rungsted Strandvej 125","Rungsted Kyst","28142412","DD.56.10.99",0,1,"2026-09-15",1,"2025-10-20",1,"2025-01-16",2,"2024-12-09","https://findsmiley.dk/93333"],
 ["2960","96861","Zunino - Mad & Vino","Pennehave 10","Rungsted Kyst","27809421","DD.56.10.99",0,1,"2023-02-08",1,"2022-02-11",1,"2020-11-06",1,"2020-01-10","https://findsmiley.dk/96861"],
 ["2960","98096","Rungstedgård","Rungsted Strandvej 107","Rungsted Kyst","20733616","DD.56.10.99",0,1,"2026-09-15",1,"2025-05-13",1,"2024-09-27",1,"2024-03-11","https://findsmiley.dk/98096"],
@@ -18,7 +17,7 @@
 ["2960","714032","VIP LOUNGEN V/ RUNGSTED ISHOCKEY A/S","Stadionalle 11","Rungsted Kyst","33510284","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/714032"],
 ["2960","714034","E - LOUNGE V/ RUNGSTED ISHOCKEY A/S","Stadionalle 11","Rungsted Kyst","33510284","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/714034"],
 ["2960","718671","Rungsted Ishockey Klub - Cafe Skøjten","Stadionalle 11","Rungsted Kyst","35816518","DD.56.30.99",0,1,"2024-10-03",1,"2024-08-06",1,"2024-03-27",2,"2023-12-21","https://findsmiley.dk/718671"],
-["2960","757768","Æblegården","Stadionalle 4","Rungsted Kyst","70960516","DD.56.29.00",0,2,"2026-09-24",2,"2026-07-31",1,"2024-02-26",1,"2023-06-14","https://findsmiley.dk/757768"],
+["2960","757768","Æblegården","Stadionalle 4","Rungsted Kyst","70960516","DD.56.29.00",0,4,"2026-11-16",2,"2026-09-24",2,"2026-07-31",1,"2024-02-26","https://findsmiley.dk/757768"],
 ["2960","764137","Cafe Amokka IVS","Stadionalle 9","Rungsted Kyst","39860155","DD.56.10.99",0,1,"2023-06-29",1,"2022-08-25",1,"2021-09-20",1,"2019-05-23","https://findsmiley.dk/764137"],
 ["2960","786729","Ulvemosehuset","Ulvemosen 5","Rungsted Kyst","70960516","DD.56.29.00",0,1,"2024-02-05",1,"2023-03-13",1,"2021-03-16",1,"2019-01-18","https://findsmiley.dk/786729"],
 ["2960","793785","Pinocchio","Bolbrovej 64F","Rungsted Kyst","40172416","DD.47.10.99",0,1,"2024-02-26",1,"2024-02-08",1,"2022-03-31",1,"2020-10-15","https://findsmiley.dk/793785"],
@@ -43,11 +42,13 @@
 ["2960","1477689","LIVINGOODIES ApS","Bukkeballevej 2C","Rungsted Kyst","29637652","EE.46.30.88",0,1,"2026-10-13",1,"2025-08-19",2,"2025-04-09",null,null,"https://findsmiley.dk/1477689"],
 ["2960","1483354","2960 ADDRESS","Rungsted Havn 38 st.","Rungsted Kyst","44971453","DD.56.10.99",0,1,"2026-10-22",1,"2026-02-19",1,"2025-11-25",4,"2025-09-11","https://findsmiley.dk/1483354"],
 ["2960","1492967","U´casa","Stadionalle 5","Rungsted Kyst","39860155","00.00.02.T",0,1,"2025-09-09",null,null,null,null,null,null,"https://findsmiley.dk/1492967"],
-["2960","1494835","Kysten Rungstedhavn","Rungsted Havn 48","Rungsted Kyst","45876098","DD.47.23.00",0,1,"2026-08-11",2,"2026-06-11",2,"2026-05-04",1,"2025-10-13","https://findsmiley.dk/1494835"],
+["2960","1494835","Kysten Rungstedhavn","Rungsted Havn 48","Rungsted Kyst","45876098","DD.47.23.00",0,1,"2026-11-25",1,"2026-08-11",2,"2026-06-11",2,"2026-05-04","https://findsmiley.dk/1494835"],
 ["2960","1512522","Karen Blixen Museum - butikken","Rungsted Strandvej 111","Rungsted Kyst","14915508","DD.56.30.99",0,1,"2026-02-17",2,"2025-12-18",null,null,null,null,"https://findsmiley.dk/1512522"],
 ["2960","1514413","Cafe Valentin","Rungsted Havn 16A","Rungsted Kyst","44754614","DD.56.10.99",0,1,"2026-02-17",null,null,null,null,null,null,"https://findsmiley.dk/1514413"],
 ["2960","1515538","Ristorante Il Sapore Vero ApS","Rungsted Havn 16","Rungsted Kyst","46103750","DD.56.10.99",0,1,"2026-03-02",null,null,null,null,null,null,"https://findsmiley.dk/1515538"],
 ["2960","1521279","Chiva Roasters - Kaffebar","Vestre Stationsvej 7","Rungsted Kyst","40815597","DD.56.10.99",0,1,"2026-06-30",2,"2026-05-08",null,null,null,null,"https://findsmiley.dk/1521279"],
 ["2960","1580257","Piohní ApS","Hulsøvang 24","Rungsted Kyst","43940929","EE.46.17.00",0,1,"2026-10-05",1,"2026-07-02",null,null,null,null,"https://findsmiley.dk/1580257"],
-["2960","1588454","Alma Madmarked, Rungsted Bytorv 3","Rungsted Bytorv 3","Rungsted Kyst","44892723","DD.47.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1588454"]
+["2960","1588454","Alma Madmarked, Rungsted Bytorv 3","Rungsted Bytorv 3","Rungsted Kyst","44892723","DD.47.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1588454"],
+["2960","1603376","REMA 1000","Bolbrovej 60","Rungsted Kyst","46609042","DD.56.30.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1603376"],
+["2960","1797770","Staywyred","Vallerød Banevej 19D","Rungsted Kyst","46909747","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797770"]
 ]}

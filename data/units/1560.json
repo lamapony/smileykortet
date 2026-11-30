@@ -24,7 +24,7 @@
 ["1560","905365","Elgiganten Fisketorvet","Kalvebod Brygge 59","København V","17237977","DD.47.10.99",0,1,"2021-06-22",null,null,null,null,null,null,"https://findsmiley.dk/905365"],
 ["1560","936077","Lemonade-cyklen","Kalvebod Brygge 9","København V","31219434","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/936077"],
 ["1560","936516","Svajerbar","Kalvebod Brygge 7","København V","26718899","DD.56.10.99",0,1,"2020-07-23",null,null,null,null,null,null,"https://findsmiley.dk/936516"],
-["1560","958888","BASF AS","Kalvebod Brygge 45 2","København V","32194591","EE.46.17.00",0,1,"2024-08-28",1,"2022-11-29",1,"2021-11-11",1,"2020-10-14","https://findsmiley.dk/958888"],
+["1560","958888","BASF AS","Kalvebod Brygge 45 2","København V","32194591","EE.46.17.00",0,1,"2026-11-19",1,"2024-08-28",1,"2022-11-29",1,"2021-11-11","https://findsmiley.dk/958888"],
 ["1560","976772","IBSA Nordic ApS","Kalvebod Brygge 45 2","København V","36405449","EE.46.17.00",0,1,"2024-02-09",1,"2023-09-14",2,"2023-06-22",1,"2021-07-07","https://findsmiley.dk/976772"],
 ["1560","988824","BASF A/S","Kalvebod Brygge 45 2","København V","17412612","EE.46.17.00",0,1,"2025-11-20",1,"2024-12-03",1,"2023-11-24",1,"2022-12-06","https://findsmiley.dk/988824"],
 ["1560","989020","Poul Schmith Kammeradvokaten Kantine","Kalvebod Brygge 32","København V","64952811","DD.56.10.99",1,1,"2026-02-26",1,"2024-08-30",1,"2023-11-03",1,"2021-06-02","https://findsmiley.dk/989020"],
@@ -60,7 +60,6 @@
 ["1560","1492654","Gyros Heroes","Kalvebod Brygge 59 st","København V","45621790","DD.56.10.99",0,1,"2025-09-04",null,null,null,null,null,null,"https://findsmiley.dk/1492654"],
 ["1560","1493129","Suntower v/ISS Facility Services A/S","Kalvebod Brygge 24","København V","14406042","DD.56.10.99",0,1,"2026-11-02",1,"2025-10-24",null,null,null,null,"https://findsmiley.dk/1493129"],
 ["1560","1493687","Flying Tiger Copenhagen","Kalvebod Brygge 59","København V","15690488","DD.47.10.99",0,1,"2025-10-24",null,null,null,null,null,null,"https://findsmiley.dk/1493687"],
-["1560","1493693","Me and Me aps","Kalvebod Brygge 59","København V","43445499","DD.56.10.99",0,1,"2026-09-16",2,"2026-06-23",1,"2026-03-11",1,"2026-01-14","https://findsmiley.dk/1493693"],
 ["1560","1502986","Kantine 428","Kalvebod Brygge 47","København V","10683548","DD.56.10.99",1,1,"2026-08-20",1,"2025-11-05",null,null,null,null,"https://findsmiley.dk/1502986"],
 ["1560","1507498","DEJ Kajen","Kalvebod Brygge 59 st","København V","37277142","DD.56.10.99",0,1,"2026-04-20",2,"2026-03-03",1,"2025-12-11",null,null,"https://findsmiley.dk/1507498"],
 ["1560","1507501","Lindt, Fisketorvet","Kalvebod Brygge 59 1","København V","40401210","DD.47.10.99",0,1,"2025-12-15",null,null,null,null,null,null,"https://findsmiley.dk/1507501"],
@@ -73,6 +72,6 @@
 ["1560","1580584","Five Guys Fields","Kalvebod Brygge 39 5","København V","45488713","DD.56.10.99",0,1,"2026-09-17",null,null,null,null,null,null,"https://findsmiley.dk/1580584"],
 ["1560","1588245","Five Guys Fisketorvet","Kalvebod Brygge 59","København V","45805492","DD.56.10.99",0,1,"2026-09-02",null,null,null,null,null,null,"https://findsmiley.dk/1588245"],
 ["1560","1598996","Banzo Kajen","Kalvebod Brygge 59","København V","40433546","DD.56.10.99",0,1,"2026-10-07",null,null,null,null,null,null,"https://findsmiley.dk/1598996"],
-["1560","1603203","Smag","Kalvebod Brygge 59","København V","45120740","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603203"],
-["1560","1604007","cafe Me&Mê Fisketorvet","Kalvebod Brygge 59","København V","46393554","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1604007"]
+["1560","1603203","Smag","Kalvebod Brygge 59","København V","45120740","00.00.02.T",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1603203"],
+["1560","1604007","cafe Me&Mê Fisketorvet","Kalvebod Brygge 59","København V","46393554","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1604007"]
 ]}

@@ -19,7 +19,7 @@
 ["8990","660323","Hvidsten minitrans","Asfergvej 30","Fårup","31149258","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/660323"],
 ["8990","695774","OT Transport ApS","Skovagervej 28","Fårup","26193796","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/695774"],
 ["8990","709442","Ressourcecentret","Skolebakken 41","Fårup","29189455","DD.56.29.00",0,1,"2026-11-17",1,"2022-06-09",1,"2021-09-09",1,"2020-02-13","https://findsmiley.dk/709442"],
-["8990","772503","Spar Fårup","Butikstorvet 3","Fårup","40034617","DD.47.10.99",0,2,"2026-11-17",1,"2025-03-03",1,"2024-10-02",1,"2023-07-17","https://findsmiley.dk/772503"],
+["8990","772503","Spar Fårup","Butikstorvet 3","Fårup","40034617","DD.47.10.99",0,1,"2026-11-17",1,"2025-03-03",1,"2024-10-02",1,"2023-07-17","https://findsmiley.dk/772503"],
 ["8990","774275","Spar Fårup Delikatesse","Butikstorvet 3","Fårup","40034617","DD.47.20.99",0,1,"2026-11-17",1,"2023-07-17",1,"2022-06-02",1,"2022-03-28","https://findsmiley.dk/774275"],
 ["8990","934259","Ressourcecentret SV","Skolebakken 41","Fårup","29189455","DD.56.29.00",0,1,"2021-09-09",1,"2020-08-17",null,null,null,null,"https://findsmiley.dk/934259"],
 ["8990","961993","Middag på Ukrainsk","Pilevænget 35","Fårup","41818123","DD.56.10.99",0,1,"2023-02-09",1,"2020-12-17",1,"2020-06-25",null,null,"https://findsmiley.dk/961993"],
@@ -30,5 +30,6 @@
 ["8990","1294587","McDonald's Purhus","Vestergade 70","Fårup","43954776","DD.56.10.99",0,1,"2025-11-05",1,"2025-03-12",null,null,null,null,"https://findsmiley.dk/1294587"],
 ["8990","1444318","RPDP ApS","Europavej 10","Fårup","44705575","EE.46.17.00",0,1,"2025-06-23",1,"2024-09-12",null,null,null,null,"https://findsmiley.dk/1444318"],
 ["8990","1457848","Asferg pizza 2023","Vestergade 4","Fårup","44436248","DD.56.10.99",0,1,"2026-03-05",1,"2025-08-20",1,"2024-11-06",2,"2024-10-16","https://findsmiley.dk/1457848"],
-["8990","1589917","Vendel-SMAG","Hobrovej 1","Fårup","46682629","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1589917"]
+["8990","1589917","Vendel-SMAG","Hobrovej 1","Fårup","46682629","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1589917"],
+["8990","1797672","Asferg pizza & grill","Vestergade 4","Fårup",null,"00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797672"]
 ]}

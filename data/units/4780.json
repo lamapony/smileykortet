@@ -45,7 +45,7 @@
 ["4780","671650","Filmhøjskolen Møn","Skolegade 6","Stege","37407623","DD.56.10.99",0,1,"2026-04-22",1,"2025-02-25",1,"2024-05-14",1,"2022-04-04","https://findsmiley.dk/671650"],
 ["4780","672448","Øristeriet","Hovgårdsvej 5","Stege","15442697","DD.47.20.99",0,1,"2026-09-24",1,"2025-11-17",1,"2025-10-20",1,"2024-08-09","https://findsmiley.dk/672448"],
 ["4780","696638","KK Transport&Rengøring","Rødstensvej 10","Stege","29236534","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/696638"],
-["4780","700603","Distrikt Ulvsund","Kornvej 40","Stege","29189676","DE.56.20.00",0,1,"2026-08-06",1,"2026-04-23",2,"2026-03-12",1,"2025-10-06","https://findsmiley.dk/700603"],
+["4780","700603","Distrikt Ulvsund","Kornvej 40","Stege","29189676","DE.56.20.00",0,1,"2026-11-24",1,"2026-08-06",1,"2026-04-23",2,"2026-03-12","https://findsmiley.dk/700603"],
 ["4780","706954","Restaurant Delfino","Storegade 10","Stege","38427806","DD.56.10.99",0,1,"2026-03-18",1,"2024-05-29",1,"2024-05-02",1,"2021-07-02","https://findsmiley.dk/706954"],
 ["4780","712259","Steen Nielsen, æggesalg","Kobbelvej 22","Stege","38464833","DD.47.10.99",0,1,"2024-05-15",null,null,null,null,null,null,"https://findsmiley.dk/712259"],
 ["4780","721126","Matas 18767","Storegade 41","Stege","27528430","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/721126"],
@@ -67,7 +67,7 @@
 ["4780","985605","Butikken i Stege","Storegade 44A","Stege","29189676","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/985605"],
 ["4780","988306","Egn bed and breakfast","Bundgarnet 18","Stege","42231398","DD.56.10.99",0,1,"2022-09-01",1,"2022-04-22",1,"2021-10-13",2,"2021-06-29","https://findsmiley.dk/988306"],
 ["4780","989496","JemoPharm A/S Lager","Elmevej 1A","Stege","10216109","EE.46.30.88",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/989496"],
-["4780","1116822","Øbageren","Kostervej 2","Stege","27675700","DD.10.71.20",0,1,"2026-08-28",4,"2026-06-30",4,"2026-04-23",4,"2026-02-26","https://findsmiley.dk/1116822"],
+["4780","1116822","Øbageren","Kostervej 2","Stege","27675700","DD.10.71.20",0,1,"2026-11-19",1,"2026-08-28",4,"2026-06-30",4,"2026-04-23","https://findsmiley.dk/1116822"],
 ["4780","1144823","www.helseshoppen.dk","Grønsundvej 59","Stege","31121418","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1144823"],
 ["4780","1205943","Nyord Ø Handel","Nyord bygade 5","Stege","42650927","DD.56.10.99",0,1,"2022-05-23",null,null,null,null,null,null,"https://findsmiley.dk/1205943"],
 ["4780","1213656","Noorbohandelen","Nyord Bygade 1","Stege","28225377","DD.56.10.99",0,1,"2026-04-10",1,"2025-07-04",1,"2023-07-26",1,"2023-07-05","https://findsmiley.dk/1213656"],
@@ -103,7 +103,7 @@
 ["4780","1484552","Café Nyord","Nyord Havnevej 10","Stege","45556883","DD.56.10.99",0,1,"2025-07-04",null,null,null,null,null,null,"https://findsmiley.dk/1484552"],
 ["4780","1488862","La Latina","Storegade 72","Stege","33328540","DD.56.10.99",0,1,"2025-07-16",null,null,null,null,null,null,"https://findsmiley.dk/1488862"],
 ["4780","1490308","Café By-Bjerg","Storegade 19A","Stege","29250790","DD.56.10.99",0,1,"2026-06-15",1,"2025-07-31",null,null,null,null,"https://findsmiley.dk/1490308"],
-["4780","1506163","TeaTime Møn","Storegade 7","Stege","42548626","DD.56.10.99",0,2,"2026-10-01",2,"2026-06-15",1,"2025-10-28",null,null,"https://findsmiley.dk/1506163"],
+["4780","1506163","TeaTime Møn","Storegade 7","Stege","42548626","DD.56.10.99",0,1,"2026-11-24",2,"2026-10-01",2,"2026-06-15",1,"2025-10-28","https://findsmiley.dk/1506163"],
 ["4780","1509559","Møn Bakkeby - Boliger og Neurorehabilitering A/S","Storegade 103","Stege","43581821","DD.56.29.00",0,1,"2025-12-12",null,null,null,null,null,null,"https://findsmiley.dk/1509559"],
 ["4780","1512253","Hornsyld Købmandsgaard (Kostervig)","Egholmvej 3","Stege","45520811","00.00.03.A",0,1,"2026-03-10",2,"2025-12-15",null,null,null,null,"https://findsmiley.dk/1512253"],
 ["4780","1515072","Gaströ Stege ApS","Storegade 70A","Stege","46095456","DD.56.10.99",0,1,"2026-03-16",null,null,null,null,null,null,"https://findsmiley.dk/1515072"],
@@ -111,5 +111,6 @@
 ["4780","1579658","Møn Skole Afdeling Stege","Birkevænget 2","Stege","29189676","DD.56.29.00",0,1,"2026-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1579658"],
 ["4780","1580438","FUNGA HABITAT","Provstegårdsvej 3","Stege","46453301","DD.47.10.99",0,1,"2026-10-01",null,null,null,null,null,null,"https://findsmiley.dk/1580438"],
 ["4780","1581721","Fabrikken Kaffe & vinyl","Kostervej 2 E","Stege","25987748","DD.47.20.99",0,1,"2026-08-18",2,"2026-07-16",null,null,null,null,"https://findsmiley.dk/1581721"],
-["4780","1586421","Keldbylille Gaardbutik","Søndersognsvej 169","Stege","46586026","DD.47.10.99",0,1,"2026-09-01",null,null,null,null,null,null,"https://findsmiley.dk/1586421"]
+["4780","1586421","Keldbylille Gaardbutik","Søndersognsvej 169","Stege","46586026","DD.47.10.99",0,1,"2026-09-01",null,null,null,null,null,null,"https://findsmiley.dk/1586421"],
+["4780","1798099","MadFabrikken","Kostervej 2","Stege","46254155","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798099"]
 ]}

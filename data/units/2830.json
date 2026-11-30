@@ -84,7 +84,7 @@
 ["2830","1270693","Foodfanatics ApS","Fuglsangvej 66","Virum","43254685","DD.56.29.00",0,1,"2026-03-10",1,"2025-08-27",1,"2025-01-15",1,"2024-10-07","https://findsmiley.dk/1270693"],
 ["2830","1341395","Kantinen Teknikerbyen 5","Teknikerbyen 5 1","Virum","38710664","DD.56.10.99",1,1,"2026-03-16",1,"2025-01-14",1,"2024-07-02",1,"2024-03-14","https://findsmiley.dk/1341395"],
 ["2830","1344347","Naluyai Fresh Water ApS","Hummeltoftevej 82A","Virum","43886479","EE.46.17.00",0,1,"2026-11-17",1,"2023-08-21",null,null,null,null,"https://findsmiley.dk/1344347"],
-["2830","1346736","Thai Me Food","Geels Plads 28","Virum","41409843","DD.56.10.99",0,1,"2026-09-09",1,"2024-11-06",1,"2023-08-16",null,null,"https://findsmiley.dk/1346736"],
+["2830","1346736","Thai Me Food","Geels Plads 28","Virum","41409843","DD.56.10.99",0,3,"2026-10-29",1,"2026-09-09",1,"2024-11-06",1,"2023-08-16","https://findsmiley.dk/1346736"],
 ["2830","1356597","Virum Kiosk","Virum Torv 9","Virum","39527138","DD.47.10.99",0,1,"2023-10-23",1,"2023-10-19",null,null,null,null,"https://findsmiley.dk/1356597"],
 ["2830","1357042","7-Eleven Butik 493","Kongevejen 242","Virum","44123479","DD.56.10.99",0,1,"2025-01-07",1,"2024-02-27",1,"2023-10-03",null,null,"https://findsmiley.dk/1357042"],
 ["2830","1357330","Njordvik ApS","Tværvej 78","Virum","44188759","EE.46.17.00",0,1,"2026-10-09",1,"2026-04-27",2,"2026-03-10",1,"2025-01-24","https://findsmiley.dk/1357330"],
@@ -94,7 +94,7 @@
 ["2830","1418031","Virum Steak & Pizza Center","Frederiksdalsvej 192","Virum","44620820","DD.56.10.99",0,1,"2026-02-04",1,"2025-02-06",1,"2024-03-25",null,null,"https://findsmiley.dk/1418031"],
 ["2830","1421494","Butik Square","Virum Torv 2","Virum","42512370","DD.47.20.99",0,1,"2026-05-21",1,"2026-02-19",4,"2026-01-09",4,"2025-11-13","https://findsmiley.dk/1421494"],
 ["2830","1422115","Gunga Ceramic Studio","Sorgenfri Torv 24","Virum","35698213","DD.23.00.99",0,1,"2024-04-23",1,"2024-04-04",2,"2024-03-26",null,null,"https://findsmiley.dk/1422115"],
-["2830","1441364","Dehkadeh","Sorgenfri Torv 5","Virum","44840677","DD.56.10.99",0,1,"2026-09-18",3,"2026-09-17",4,"2026-08-12",4,"2026-06-12","https://findsmiley.dk/1441364"],
+["2830","1441364","Dehkadeh","Sorgenfri Torv 5","Virum","44840677","DD.56.10.99",0,1,"2026-11-26",1,"2026-09-18",3,"2026-09-17",4,"2026-08-12","https://findsmiley.dk/1441364"],
 ["2830","1442988","Toms Gruppen A/S Pelican Self Storage, Virum","Skodsborgvej 48A","Virum","56759328","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1442988"],
 ["2830","1451598","GRAPEVINE ApS","Skodsborgvej 48","Virum","28657633","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1451598"],
 ["2830","1453649","Tito Transport","Grønnevej 278","Virum","45025837","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1453649"],
@@ -111,6 +111,6 @@
 ["2830","1580860","PIZZERIA ALLA FATTORIA DI VIRUM ApS","Frederiksdalsvej 21","Virum","46246721","DD.56.10.99",0,1,"2026-06-04",null,null,null,null,null,null,"https://findsmiley.dk/1580860"],
 ["2830","1601724","Dejlige Dej","Virum Torv 4","Virum","38747975","DD.47.10.99",0,1,"2026-10-13",null,null,null,null,null,null,"https://findsmiley.dk/1601724"],
 ["2830","1601993","Den Søde Tand Virum","Frederiksdalsvej 70","Virum","46791649","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601993"],
-["2830","1602989","Kina Grill","Hasselvej 2 st.","Virum","46662970","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602989"],
+["2830","1602989","Kina Grill","Hasselvej 2 st.","Virum","46662970","DD.56.10.99",0,1,"2026-11-19",null,null,null,null,null,null,"https://findsmiley.dk/1602989"],
 ["2830","1605225","Geels Sandwich & Kaffee","Geels Plads 12 st","Virum","46802241","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605225"]
 ]}

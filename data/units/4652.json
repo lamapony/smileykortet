@@ -7,7 +7,7 @@
 ["4652","87953","Ferdinands Catering","Køgevej 21","Hårlev","21893137","DD.56.10.99",0,2,"2026-11-11",1,"2022-11-03",1,"2021-12-10",1,"2020-11-05","https://findsmiley.dk/87953"],
 ["4652","88932","SuperBrugsen Kolonial","Bredgade 5","Hårlev","59827715","DD.47.10.99",0,1,"2023-06-16",1,"2023-03-03",4,"2023-01-19",1,"2021-01-25","https://findsmiley.dk/88932"],
 ["4652","89408","Torvebod v/ Germund Hansen Bod Køge","Lundevej 3","Hårlev","14765794","DD.47.10.99",0,1,"2024-06-19",1,"2023-10-20",1,"2023-09-08",1,"2020-12-02","https://findsmiley.dk/89408"],
-["4652","89704","Madservice Stevns","Præstemarken 76","Hårlev","29208654","DE.56.20.00",0,1,"2026-09-28",1,"2026-06-24",1,"2026-04-23",2,"2026-03-17","https://findsmiley.dk/89704"],
+["4652","89704","Madservice Stevns","Præstemarken 76","Hårlev","29208654","DE.56.20.00",0,1,"2026-11-26",1,"2026-09-28",1,"2026-06-24",1,"2026-04-23","https://findsmiley.dk/89704"],
 ["4652","89705","Hotherskolen, Kantine","Faxevej 4","Hårlev","29208654","DD.56.29.00",1,1,"2025-04-08",1,"2023-11-24",1,"2020-06-19",1,"2019-10-23","https://findsmiley.dk/89705"],
 ["4652","520195","Børnehaven Bulderbo","Baunebovej 1","Hårlev","29208654","DD.56.29.00",0,1,"2025-01-24",2,"2024-11-29",1,"2022-12-20",1,"2022-06-15","https://findsmiley.dk/520195"],
 ["4652","567274","Sundhedscenter - Kantine","Hovedgaden 46","Hårlev","29208654","DD.56.29.00",1,1,"2024-02-08",1,"2021-10-13",1,"2018-03-26",1,"2017-03-15","https://findsmiley.dk/567274"],
@@ -34,5 +34,6 @@
 ["4652","1483870","Dambækgaard","Hårlevvejen 12","Hårlev","30375343","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1483870"],
 ["4652","1492638","Min Købmand Hellested","Bygaden 18","Hårlev","45534197","DD.47.10.99",0,1,"2025-10-30",null,null,null,null,null,null,"https://findsmiley.dk/1492638"],
 ["4652","1509794","Den gule butik","Hovedgaden 10A","Hårlev","21126403","DD.47.20.99",0,1,"2026-01-07",null,null,null,null,null,null,"https://findsmiley.dk/1509794"],
-["4652","1513575","Kirks Foodtrailer","Hovedgaden 59","Hårlev","45462501","DD.56.10.99",0,1,"2026-06-03",null,null,null,null,null,null,"https://findsmiley.dk/1513575"]
+["4652","1513575","Kirks Foodtrailer","Hovedgaden 59","Hårlev","45462501","DD.56.10.99",0,1,"2026-06-03",null,null,null,null,null,null,"https://findsmiley.dk/1513575"],
+["4652","1797666","Højgård","Maglehøjvej 24","Hårlev","13168830","00.00.04.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797666"]
 ]}

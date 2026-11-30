@@ -35,7 +35,6 @@
 ["9560","128970","Kattegat Strand Camping - butik og Grill","Dokkedalvej 100","Hadsund","25303784","DD.56.10.99",0,1,"2024-07-02",1,"2023-07-06",1,"2021-07-07",1,"2019-07-09","https://findsmiley.dk/128970"],
 ["9560","129184","Bod","Kystvejen 73","Hadsund",null,"DD.47.10.99",0,1,"2017-06-20",null,null,null,null,null,null,"https://findsmiley.dk/129184"],
 ["9560","500699","Visborg IF","Kjellerupsgade 18","Hadsund","47454859","DD.56.10.99",0,1,"2019-11-06",1,"2017-10-19",1,"2015-09-29",1,"2013-10-09","https://findsmiley.dk/500699"],
-["9560","503654","Lagerhotel","Plastvænget 3","Hadsund","29626731","EE.46.30.88",0,1,"2019-09-10",1,"2017-11-20",1,"2015-09-10",1,"2014-11-14","https://findsmiley.dk/503654"],
 ["9560","520921","Hedevejs Røgeri","Hedevej 8","Hadsund","39716038","DD.47.22.00",0,1,"2026-09-21",1,"2022-02-14",1,"2020-06-22",1,"2019-07-18","https://findsmiley.dk/520921"],
 ["9560","534591","Specialenheden Engros","Sverigesvej 3","Hadsund","29189455","EE.46.30.88",0,1,"2024-01-18",1,"2019-04-29",1,"2018-06-15",1,"2017-10-31","https://findsmiley.dk/534591"],
 ["9560","540188","Beauté Pacifique Detailsalg","Smedevænget 10-12","Hadsund","48311210","DD.47.10.99",0,1,"2024-05-23",1,"2021-12-09",null,null,null,null,"https://findsmiley.dk/540188"],
@@ -135,5 +134,6 @@
 ["9560","1580380","Let-Køb Veddum ApS","Veddum Hovedgade 26","Hadsund","46446437","DD.47.10.99",0,1,"2026-07-07",null,null,null,null,null,null,"https://findsmiley.dk/1580380"],
 ["9560","1581336","Havblik","Havnepladsen 1","Hadsund","46511298","DD.56.10.99",0,1,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1581336"],
 ["9560","1584573","Ishuset Øster Hurup","Kystvejen 38","Hadsund","41971681","DD.47.20.99",0,1,"2026-07-14",null,null,null,null,null,null,"https://findsmiley.dk/1584573"],
-["9560","1601956","Café Mellemlanding","Jernbanegade 2","Hadsund","46681290","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601956"]
+["9560","1601956","Café Mellemlanding","Jernbanegade 2","Hadsund","46681290","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601956"],
+["9560","1797631","Zonefuel","Strandvej 15","Hadsund","45123804","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797631"]
 ]}

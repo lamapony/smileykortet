@@ -1,6 +1,6 @@
 {"shard":"5700","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5700"],"rows":[
 ["5700","79065","Svendborg Søfartsskole","Overgade 6","Svendborg","64305018","DD.56.10.99",0,1,"2026-10-20",1,"2024-08-30",1,"2023-09-28",1,"2019-10-24","https://findsmiley.dk/79065"],
-["5700","79435","Svendborg Slagtehus A/S Slagteri","Porthusvej 75","Svendborg","16523844","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-07-31",1,"2026-06-30","https://findsmiley.dk/79435"],
+["5700","79435","Svendborg Slagtehus A/S Slagteri","Porthusvej 75","Svendborg","16523844","EB.10.10.99",0,1,"2026-10-31",1,"2026-09-30",1,"2026-08-31",1,"2026-07-31","https://findsmiley.dk/79435"],
 ["5700","79563","J.P. KLAUSEN & CO A/S","Østre Havnevej 16 B","Svendborg","16649201","EE.46.17.00",0,1,"2025-06-27",1,"2024-07-22",1,"2023-11-24",1,"2022-12-01","https://findsmiley.dk/79563"],
 ["5700","79579","Svendborg Sund Camping","Vindebyørevej 52","Svendborg","21541605","DD.47.10.99",0,1,"2024-06-25",1,"2023-08-04",1,"2023-06-13",2,"2023-04-21","https://findsmiley.dk/79579"],
 ["5700","79719","RESTAURANT BELLA ITALIA","Brogade 2","Svendborg","24219186","DD.56.10.99",0,1,"2026-06-24",1,"2025-06-19",1,"2023-03-30",1,"2021-12-03","https://findsmiley.dk/79719"],
@@ -262,7 +262,7 @@
 ["5700","993564","Caspersen","Rødeledsvej 23","Svendborg",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/993564"],
 ["5700","994230","OUH Svendborg Sygehus Forberedelse og Opvågning 3, Indgang 85 - 3. sal","Baagøes Alle 15","Svendborg","29190909","DD.56.10.99",0,1,"2023-11-10",1,"2021-08-10",null,null,null,null,"https://findsmiley.dk/994230"],
 ["5700","994232","OUH Svendborg Sygehus Forberedelse og Opvågning 2, Indgang 65 - 2. sal","Baagøes Alle 15","Svendborg","29190909","DD.56.10.99",0,1,"2026-02-03",1,"2021-08-10",null,null,null,null,"https://findsmiley.dk/994232"],
-["5700","995948","Hotel Christiansminde","Christiansmindevej 16","Svendborg","24202593","DD.56.10.99",0,2,"2026-09-30",1,"2025-07-04",1,"2024-11-14",1,"2024-01-25","https://findsmiley.dk/995948"],
+["5700","995948","Hotel Christiansminde","Christiansmindevej 16","Svendborg","24202593","DD.56.10.99",0,1,"2026-11-25",2,"2026-09-30",1,"2025-07-04",1,"2024-11-14","https://findsmiley.dk/995948"],
 ["5700","1110560","Kings sushi i svendborg","Vestergade 10A","Svendborg","35807470","DD.56.10.99",0,1,"2025-03-11",2,"2025-01-30",1,"2024-06-26",1,"2024-04-22","https://findsmiley.dk/1110560"],
 ["5700","1120517","Wavy Wonders ApS","Jessens Mole 7E 2","Svendborg","41774681","EE.46.17.00",0,1,"2025-11-13",1,"2023-06-19",1,"2022-04-20",null,null,"https://findsmiley.dk/1120517"],
 ["5700","1202256","Taasinge Mælk","Lundbyvej 62A","Svendborg","35921206","EE.46.30.99",0,1,"2026-03-03",1,"2025-05-08",1,"2024-01-22",1,"2023-04-21","https://findsmiley.dk/1202256"],
@@ -307,7 +307,7 @@
 ["5700","1346066","Molens Måltider","Nordre Havnevej 4","Svendborg","39798956","DE.56.20.00",0,1,"2026-10-07",1,"2026-03-18",1,"2026-01-27",1,"2024-11-18","https://findsmiley.dk/1346066"],
 ["5700","1346936","Spisetid","Jessens Mole 17A","Svendborg","39798956","DD.56.10.99",0,1,"2025-06-13",1,"2023-08-07",null,null,null,null,"https://findsmiley.dk/1346936"],
 ["5700","1347431","Det gode madhus I/S","Ryttervej 39","Svendborg","37728926","DE.56.20.00",0,1,"2026-07-03",1,"2026-03-16",1,"2026-02-13",1,"2025-12-08","https://findsmiley.dk/1347431"],
-["5700","1356432","Sundt&sulten","Frederiksgade 13 kld","Svendborg","44075571","DD.56.10.99",0,2,"2026-10-02",1,"2026-07-21",4,"2026-05-29",2,"2025-09-04","https://findsmiley.dk/1356432"],
+["5700","1356432","Sundt&sulten","Frederiksgade 13 kld","Svendborg","44075571","DD.56.10.99",0,1,"2026-11-25",2,"2026-10-02",1,"2026-07-21",4,"2026-05-29","https://findsmiley.dk/1356432"],
 ["5700","1357152","Skipperkroen Thurø","Søndervej 1","Svendborg","44164442","DD.56.10.99",0,1,"2026-09-24",1,"2025-12-02",1,"2023-10-16",null,null,"https://findsmiley.dk/1357152"],
 ["5700","1357610","Kaplan Pizza","Frederiksgade 11C","Svendborg","44075571","DD.56.10.99",0,1,"2026-09-16",2,"2026-07-21",2,"2026-06-09",4,"2026-04-08","https://findsmiley.dk/1357610"],
 ["5700","1387004","Zara`s pizza & baguette","Marievej 26","Svendborg","40191925","DD.56.10.99",0,1,"2026-05-28",1,"2025-08-14",1,"2025-04-15",1,"2024-10-17","https://findsmiley.dk/1387004"],
@@ -422,5 +422,6 @@
 ["5700","1592810","Sebastians Køkken","Lundevej 2F","Svendborg","18880830","DD.56.10.99",0,1,"2026-10-22",2,"2026-09-25",null,null,null,null,"https://findsmiley.dk/1592810"],
 ["5700","1593070","Minouche Vinbar","Møllergade 19A st","Svendborg","46465059","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1593070"],
 ["5700","1599746","DekoDesign Fyn","Grønnemosevej 10","Svendborg","39146843","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599746"],
-["5700","1601323","Vin&Vin Svendborg","Tinghusgade 1 st","Svendborg","26607906","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601323"]
+["5700","1601323","Vin&Vin Svendborg","Tinghusgade 1 st","Svendborg","26607906","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601323"],
+["5700","1797855","Turist Mikrobageri","Neergaardsmindevej 20","Svendborg",null,"00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797855"]
 ]}

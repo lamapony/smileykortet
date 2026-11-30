@@ -1,5 +1,5 @@
 {"shard":"7140","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7140"],"rows":[
-["7140","69263","Hotel Vejlefjord A/S","Sanatorievej 26","Stouby","32769853","DD.56.10.99",0,2,"2026-10-29",2,"2026-09-17",1,"2026-03-10",1,"2024-06-25","https://findsmiley.dk/69263"],
+["7140","69263","Hotel Vejlefjord A/S","Sanatorievej 26","Stouby","32769853","DD.56.10.99",0,1,"2026-11-27",2,"2026-10-29",2,"2026-09-17",1,"2026-03-10","https://findsmiley.dk/69263"],
 ["7140","69975","3 X C","Idrætsvej 2","Stouby","17822691","DD.47.10.99",0,1,"2019-12-04",1,"2017-11-10",null,null,null,null,"https://findsmiley.dk/69975"],
 ["7140","70115","Vrigsted Efterskole","Overvej 12","Stouby","19845249","DD.56.10.99",0,1,"2025-01-23",1,"2024-08-15",1,"2023-04-14",1,"2021-09-08","https://findsmiley.dk/70115"],
 ["7140","71799","Vejlefjord rehabiliteringscenter A/S Kantinen","Sanatorievej 27 B","Stouby","32761682","DD.56.29.00",1,1,"2026-10-29",2,"2026-09-17",1,"2024-06-25",1,"2023-06-01","https://findsmiley.dk/71799"],

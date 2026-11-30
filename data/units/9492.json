@@ -52,9 +52,9 @@
 ["9492","937135","Hawet","Strandvejen 9","Blokhus","40060340","DD.56.10.99",0,1,"2026-05-06",1,"2025-11-19",1,"2025-04-11",1,"2023-10-16","https://findsmiley.dk/937135"],
 ["9492","945803","Blokhus Feriecenter","Høkervej 5","Blokhus","39443988","DD.56.10.99",0,1,"2026-07-07",1,"2023-02-15",1,"2022-10-04",2,"2022-08-11","https://findsmiley.dk/945803"],
 ["9492","947882","Føltved","Vesterhavsvej 61","Blokhus","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/947882"],
-["9492","957762","Restaurant Nordstjernen Blokhus ApS","Høkervej 1","Blokhus","41591625","DD.56.10.99",0,2,"2026-10-12",1,"2025-10-13",1,"2024-07-10",1,"2023-12-20","https://findsmiley.dk/957762"],
+["9492","957762","Restaurant Nordstjernen Blokhus ApS","Høkervej 1","Blokhus","41591625","DD.56.10.99",0,1,"2026-11-19",2,"2026-10-12",1,"2025-10-13",1,"2024-07-10","https://findsmiley.dk/957762"],
 ["9492","983063","Art of Jewel ApS","Springvandstorvet 4-6","Blokhus","10145619","DD.56.10.99",0,1,"2024-12-11",1,"2023-08-04",1,"2022-10-04",1,"2022-06-15","https://findsmiley.dk/983063"],
-["9492","990556","Strandingskroen","Høkervej 2","Blokhus","29424144","DD.56.10.99",0,1,"2025-04-15",1,"2024-08-23",2,"2024-07-17",1,"2022-03-10","https://findsmiley.dk/990556"],
+["9492","990556","Strandingskroen","Høkervej 2","Blokhus","29424144","DD.56.10.99",0,1,"2026-11-19",1,"2025-04-15",1,"2024-08-23",2,"2024-07-17","https://findsmiley.dk/990556"],
 ["9492","1145143","Blokhus Skøjtebane","Torvet 1","Blokhus","40926666","DD.56.10.99",0,1,"2024-02-21",1,"2023-02-15",1,"2021-12-21",null,null,"https://findsmiley.dk/1145143"],
 ["9492","1220035","Spar Hune Delikatesse","Vesterhavsparken 3","Blokhus","27228062","DD.47.20.99",0,1,"2025-02-06",1,"2024-03-20",1,"2023-03-09",1,"2022-04-28","https://findsmiley.dk/1220035"],
 ["9492","1245458","Fårup Sommerland kaffe trailer","Pirupvejen 147","Blokhus","37984515","DD.56.30.99",0,1,"2024-07-09",1,"2023-07-05",null,null,null,null,"https://findsmiley.dk/1245458"],
@@ -64,9 +64,9 @@
 ["9492","1340824","Torvets Isbutik","Torvet 1","Blokhus","40926666","DD.47.20.99",0,1,"2023-10-16",null,null,null,null,null,null,"https://findsmiley.dk/1340824"],
 ["9492","1344128","Laden Blokhus","Ilsigvej 7","Blokhus","34738335","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1344128"],
 ["9492","1354810","Kunstcafeen Blokhus ApS","Strandvejen 12","Blokhus","43725548","DD.56.10.99",0,1,"2026-05-06",1,"2024-01-24",1,"2023-08-21",2,"2023-08-04","https://findsmiley.dk/1354810"],
-["9492","1358763","Restaurant Poisedon","Vesterhavsvej 24","Blokhus","43194119","DD.56.10.99",0,1,"2025-09-19",1,"2025-02-24",1,"2024-09-13",1,"2023-09-26","https://findsmiley.dk/1358763"],
+["9492","1358763","Restaurant Poisedon","Vesterhavsvej 24","Blokhus","43194119","DD.56.10.99",0,1,"2026-11-19",1,"2025-09-19",1,"2025-02-24",1,"2024-09-13","https://findsmiley.dk/1358763"],
 ["9492","1413178","REMA 1000","Vesterhavsparken 1","Blokhus","44508206","DD.47.10.99",0,1,"2024-03-25",null,null,null,null,null,null,"https://findsmiley.dk/1413178"],
-["9492","1418924","Hune Cafe & Pizzeria ApS","Vesterhavsvej 19","Blokhus","44496097","DD.56.10.99",0,2,"2026-10-12",1,"2025-09-19",2,"2025-07-17",1,"2024-06-24","https://findsmiley.dk/1418924"],
+["9492","1418924","Hune Cafe & Pizzeria ApS","Vesterhavsvej 19","Blokhus","44496097","DD.56.10.99",0,2,"2026-11-19",2,"2026-10-12",1,"2025-09-19",2,"2025-07-17","https://findsmiley.dk/1418924"],
 ["9492","1448263","Vaflen","Torvet 5 A","Blokhus","44842319","DD.47.20.99",0,1,"2025-09-01",2,"2025-08-12",1,"2025-04-11",2,"2024-10-11","https://findsmiley.dk/1448263"],
 ["9492","1454818","Taste Of Chianni","Klitheden Nord 38","Blokhus","27766528","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1454818"],
 ["9492","1457627","Thai Roi-Et","Aalborgvej 2","Blokhus","44685213","DD.47.20.99",0,1,"2024-11-15",null,null,null,null,null,null,"https://findsmiley.dk/1457627"],
@@ -84,6 +84,5 @@
 ["9492","1583312","Kancelliet","Strandvejen 5","Blokhus","46007298","00.00.02.H",0,1,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1583312"],
 ["9492","1584782","Iskompagniet","Torvet 15A","Blokhus","45097420","00.00.02.T",0,1,"2026-06-30",null,null,null,null,null,null,"https://findsmiley.dk/1584782"],
 ["9492","1586763","sotto vento","Støvesvej 3","Blokhus","46061772","DD.56.10.99",0,1,"2026-08-18",2,"2026-07-07",null,null,null,null,"https://findsmiley.dk/1586763"],
-["9492","1601205","Skotlander ApS (Butik Blokhus)","Aalborgvej 11D","Blokhus","30527305","DD.47.10.99",0,1,"2026-10-27",null,null,null,null,null,null,"https://findsmiley.dk/1601205"],
-["9492","1603495","Skotlander ApS (kontorvirksomhed)","Aalborgvej 11D","Blokhus","30527305","00.00.03.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603495"]
+["9492","1601205","Skotlander ApS (Butik Blokhus)","Aalborgvej 11D","Blokhus","30527305","DD.47.10.99",0,1,"2026-10-27",null,null,null,null,null,null,"https://findsmiley.dk/1601205"]
 ]}

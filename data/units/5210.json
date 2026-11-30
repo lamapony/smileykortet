@@ -56,7 +56,7 @@
 ["5210","916040","Børnehuset Haustruphave","Beravænget 22","Odense NV","35209115","DD.56.29.00",0,1,"2024-01-22",1,"2022-03-09",1,"2021-04-15",1,"2019-11-05","https://findsmiley.dk/916040"],
 ["5210","924631","Tarup Gamle Mejeri ApS Butik","Thulevej 6","Odense NV","40761764","DD.47.20.99",0,1,"2023-08-21",1,"2020-02-07",null,null,null,null,"https://findsmiley.dk/924631"],
 ["5210","941925","Grøntboden","Rugårdsvej 451","Odense NV",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/941925"],
-["5210","955502","FYNT","Kornmodvænget 12","Odense NV","42322652","DD.47.10.99",0,1,"2026-06-17",3,"2026-03-24",3,"2026-01-05",1,"2024-03-13","https://findsmiley.dk/955502"],
+["5210","955502","FYNT","Kornmodvænget 12","Odense NV","42322652","EE.46.30.88",0,1,"2026-11-25",1,"2026-06-17",3,"2026-03-24",3,"2026-01-05","https://findsmiley.dk/955502"],
 ["5210","962619","Frederik VI's Hotel ApS","Rugårdsvej 590","Odense NV","29427763","DD.56.10.99",0,1,"2026-10-06",1,"2026-07-29",1,"2025-06-24",1,"2025-03-05","https://findsmiley.dk/962619"],
 ["5210","965079","ausfahrt.com ApS","Hjejlebakken 152","Odense NV","36399139","DD.47.10.99",0,1,"2021-05-04",null,null,null,null,null,null,"https://findsmiley.dk/965079"],
 ["5210","966482","Botilbuddet Rydsåvej","Rydsåvej 66","Odense NV","35209115","DD.56.29.00",0,1,"2025-04-01",1,"2024-10-01",1,"2021-04-19",null,null,"https://findsmiley.dk/966482"],
@@ -93,6 +93,6 @@
 ["5210","1579661","Tuy Hoa Market","Rugvang 36","Odense NV","42451622","DD.47.10.99",0,1,"2026-05-26",null,null,null,null,null,null,"https://findsmiley.dk/1579661"],
 ["5210","1587388","Tarup Kiosk","Rugårdsvej 193","Odense NV","43211323","DD.56.10.99",0,1,"2026-10-12",null,null,null,null,null,null,"https://findsmiley.dk/1587388"],
 ["5210","1588578","Private Selection - vin & specialiteter","Rugvang 36","Odense NV","46531973","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1588578"],
-["5210","1602562","7-Eleven Butik 461","Rugårdsvej 280","Odense NV","37869880","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602562"],
-["5210","1602824","Pizza Pizza Tarupcentret","Rugvang 40C","Odense NV","41960205","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602824"]
+["5210","1602562","7-Eleven Butik 461","Rugårdsvej 280","Odense NV","37869880","DD.56.10.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1602562"],
+["5210","1602824","Pizza Pizza Tarupcentret","Rugvang 40C","Odense NV","41960205","DD.56.10.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1602824"]
 ]}

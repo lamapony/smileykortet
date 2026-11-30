@@ -44,7 +44,7 @@
 ["5260","538486","365discount Odense, Enebærvej","Enebærvej 6","Odense S","11517498","DD.47.10.99",0,1,"2025-02-10",1,"2024-05-13",1,"2024-02-21",1,"2020-03-06","https://findsmiley.dk/538486"],
 ["5260","539345","Øko-One ApS","Grønvej 105","Odense S","26636434","EE.46.30.99",0,4,"2026-11-06",1,"2026-02-02",2,"2025-11-25",1,"2025-03-14","https://findsmiley.dk/539345"],
 ["5260","556428","Børnehuset Mælkebøtten","Landbrugsvej 45","Odense S","35209115","DD.56.29.00",0,1,"2026-03-06",1,"2024-12-16",1,"2018-07-03",1,"2017-09-28","https://findsmiley.dk/556428"],
-["5260","558820","Lindeblomst Tyttebærstuen","Lindvedvej 62","Odense S","18209748","DD.56.29.00",0,1,"2024-09-16",1,"2023-01-11",1,"2020-11-04",1,"2019-08-28","https://findsmiley.dk/558820"],
+["5260","558820","Lindeblomst Tyttebærstuen","Lindvedvej 62","Odense S","18209748","DD.56.29.00",0,1,"2026-11-19",1,"2024-09-16",1,"2023-01-11",1,"2020-11-04","https://findsmiley.dk/558820"],
 ["5260","565290","Niels Engtoft Mikkelsen","Odensevej 47-49","Odense S","35498869","DD.47.10.99",0,1,"2017-06-28",null,null,null,null,null,null,"https://findsmiley.dk/565290"],
 ["5260","569129","Circle K Danmark A/S","Svendborgvej 1","Odense S","28142412","DD.56.10.99",0,1,"2026-01-29",1,"2024-04-16",1,"2022-03-15",1,"2020-05-18","https://findsmiley.dk/569129"],
 ["5260","636958","Arne Christensen","Fangelvej 60","Odense S","14114173","DD.47.10.99",0,1,"2023-09-14",1,"2021-06-07",null,null,null,null,"https://findsmiley.dk/636958"],
@@ -123,7 +123,7 @@
 ["5260","1515824","Gift & Go ApS","Møllevej 1D","Odense S","45945480","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1515824"],
 ["5260","1517145","DYMAK A/S","Glisholmvej 41","Odense S","19757803","EE.46.17.00",0,1,"2026-03-19",null,null,null,null,null,null,"https://findsmiley.dk/1517145"],
 ["5260","1519090","Nux Vin","Drejebænken 22","Odense S","45815188","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1519090"],
-["5260","1579152","Roll N Eat Odense","Drejebænken 8","Odense S","37975621","DD.56.10.99",0,1,"2026-05-19",null,null,null,null,null,null,"https://findsmiley.dk/1579152"],
+["5260","1579152","Roll N Eat Odense","Drejebænken 8","Odense S","37975621","DD.56.10.99",0,2,"2026-11-25",1,"2026-05-19",null,null,null,null,"https://findsmiley.dk/1579152"],
 ["5260","1580193","Kortdato Højby","Svendborgvej 319A","Odense S","42608270","DD.47.10.99",0,1,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1580193"],
 ["5260","1580837","OC Operations Odense","Drejebænken 4","Odense S","46496647","DD.56.10.99",0,1,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1580837"],
 ["5260","1582872","Fangel Forsamlingshus","Fangel Bygade 1","Odense S","33026684","DD.56.10.99",0,1,"2026-08-19",null,null,null,null,null,null,"https://findsmiley.dk/1582872"],
@@ -134,6 +134,6 @@
 ["5260","1588703","DIN PIZZA APS","Møllevej 1B","Odense S","46355024","DD.56.10.99",0,1,"2026-08-12",null,null,null,null,null,null,"https://findsmiley.dk/1588703"],
 ["5260","1599698","House of Mammashop ApS","Sivlandvænget 3","Odense S","37919632","DD.47.50.99",0,1,"2026-11-09",null,null,null,null,null,null,"https://findsmiley.dk/1599698"],
 ["5260","1599811","Det Lille Vinsalg ApS","Hestehøjvej 121","Odense S","42538221","DD.47.10.99",0,1,"2026-10-27",2,"2026-09-11",null,null,null,null,"https://findsmiley.dk/1599811"],
-["5260","1603949","Bagely","Jacob Hansens Vej 121 1","Odense S","46888073","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603949"],
+["5260","1603949","Bagely","Jacob Hansens Vej 121 1","Odense S","46888073","DD.10.71.20",0,1,"2026-11-20",null,null,null,null,null,null,"https://findsmiley.dk/1603949"],
 ["5260","1605269","Soul Collective ApS","Vestermarksvej 40","Odense S","46442946","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605269"]
 ]}

@@ -1,7 +1,7 @@
 {"shard":"6933","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6933"],"rows":[
 ["6933","29166","Aktivitets Centret Alhuset","Kastanie Alle 27","Kibæk","29189919","DD.56.10.99",0,1,"2026-02-20",1,"2025-04-29",1,"2024-03-13",1,"2023-03-21","https://findsmiley.dk/29166"],
 ["6933","29408","Kibæk Bageri","Jernbanegade 8","Kibæk","25156013","DD.10.71.20",0,1,"2026-02-20",1,"2025-02-19",1,"2024-06-28",1,"2024-03-12","https://findsmiley.dk/29408"],
-["6933","40016","Sinatur Hotel Skarrildhus","Sdr Ommevej 4","Kibæk","55602816","DD.56.10.99",0,2,"2026-10-15",1,"2025-02-19",1,"2024-05-15",1,"2023-03-21","https://findsmiley.dk/40016"],
+["6933","40016","Sinatur Hotel Skarrildhus","Sdr Ommevej 4","Kibæk","55602816","DD.56.10.99",0,1,"2026-11-25",2,"2026-10-15",1,"2025-02-19",1,"2024-05-15","https://findsmiley.dk/40016"],
 ["6933","41051","Hveddegaard Bondegårds Is","Hvedde Mosevej 2","Kibæk","14971874","DD.47.20.99",0,1,"2025-03-27",1,"2024-05-14",1,"2023-03-16",1,"2022-09-26","https://findsmiley.dk/41051"],
 ["6933","41070","Sandfeldgården","Sandfeld Alle 25","Kibæk","38660918","DD.56.29.00",0,1,"2026-10-12",1,"2026-02-12",1,"2025-05-07",1,"2023-05-04","https://findsmiley.dk/41070"],
 ["6933","41353","Værestedet Den Blå Mølle","Møllevænget 19","Kibæk","60786615","DD.56.10.99",0,1,"2026-03-25",2,"2026-02-13",1,"2024-01-26",1,"2023-05-31","https://findsmiley.dk/41353"],
@@ -36,5 +36,5 @@
 ["6933","1583735","Milano","Nr. Bredgade 1 st","Kibæk","40646507","DD.56.10.99",0,1,"2026-08-10",null,null,null,null,null,null,"https://findsmiley.dk/1583735"],
 ["6933","1587869","Kibæk Pizza Steak House ApS","Brogade 2 st","Kibæk","46602501","DD.56.10.99",0,1,"2026-08-10",null,null,null,null,null,null,"https://findsmiley.dk/1587869"],
 ["6933","1588045","Aljawad Slagtehus, detail","Velhustedvej 39","Kibæk","46552008","DD.47.22.00",0,1,"2026-08-07",null,null,null,null,null,null,"https://findsmiley.dk/1588045"],
-["6933","1590051","Al Jawad slagtehus Slagteri","Velhustedvej 39","Kibæk","46552008","EB.10.10.99",0,1,"2026-08-31",1,"2026-06-30",1,"2026-05-31",null,null,"https://findsmiley.dk/1590051"]
+["6933","1590051","Al Jawad slagtehus Slagteri","Velhustedvej 39","Kibæk","46552008","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-06-30",1,"2026-05-31","https://findsmiley.dk/1590051"]
 ]}

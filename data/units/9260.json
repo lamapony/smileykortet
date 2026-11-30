@@ -37,7 +37,7 @@
 ["9260","1451766","Steno Diabetescenter Nordjylland","Hospitalsbyen 4","Gistrup","29190941","DD.56.30.99",0,1,"2025-04-15",1,"2024-09-30",null,null,null,null,"https://findsmiley.dk/1451766"],
 ["9260","1455115","Slagteren og Kokken i Gistrup ApS","Nøvlingvej 21","Gistrup","44966239","DD.47.22.00",0,1,"2026-02-10",1,"2025-04-08",1,"2024-10-14",1,"2023-12-22","https://findsmiley.dk/1455115"],
 ["9260","1460024","Hul 19 Ørnehøj","Gammel Lundegårde 70","Gistrup","45186709","DD.56.10.99",0,1,"2026-06-10",1,"2024-12-05",null,null,null,null,"https://findsmiley.dk/1460024"],
-["9260","1460160","Mælkekøkken, K1","Hospitalsbyen 5","Gistrup","29190941","EB.10.86.99",0,1,"2026-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1460160"],
+["9260","1460160","Mælkekøkken, K1","Hospitalsbyen 5","Gistrup","29190941","EB.10.86.99",0,1,"2026-11-26",1,"2026-07-03",null,null,null,null,"https://findsmiley.dk/1460160"],
 ["9260","1463535","Hospitalsbyen, servicehuset, Produktionskøkken","Hospitalsbyen 22","Gistrup","29190941","DE.56.20.00",0,1,"2026-09-14",1,"2026-08-11",2,"2026-07-02",1,"2026-05-05","https://findsmiley.dk/1463535"],
 ["9260","1472470","Centrallageret","Hospitalsbyen 22","Gistrup","29190941","EE.46.30.88",0,1,"2025-04-03",null,null,null,null,null,null,"https://findsmiley.dk/1472470"],
 ["9260","1485354","Netto 7167","Nøvlingvej 27","Gistrup","35954716","DD.47.10.99",0,1,"2025-09-23",null,null,null,null,null,null,"https://findsmiley.dk/1485354"],
@@ -74,5 +74,6 @@
 ["9260","1578837","Afdelingskøkken – Sengeafsnit for BU–PNAU2–(Etage 0)","Hospitalsbyen 1","Gistrup","29190941","DD.56.29.00",0,1,"2026-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1578837"],
 ["9260","1580010","Flytte Transport Danmark ApS","Gunderupvej 16","Gistrup","45761517","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1580010"],
 ["9260","1581426","FØLTVED ApS","Nøvlingvej 23","Gistrup","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581426"],
-["9260","1584708","Novi 19 V/ Cheval Blanc","Postgårdsvej 11","Gistrup","26107911","DD.56.10.99",0,1,"2026-10-29",null,null,null,null,null,null,"https://findsmiley.dk/1584708"]
+["9260","1584708","Novi 19 V/ Cheval Blanc","Postgårdsvej 11","Gistrup","26107911","DD.56.10.99",0,1,"2026-10-29",null,null,null,null,null,null,"https://findsmiley.dk/1584708"],
+["9260","1798089","Mogens Madglad ApS - Ørnehøj","Gammel Lundegårde 70","Gistrup","45177394","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798089"]
 ]}

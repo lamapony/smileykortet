@@ -12,7 +12,7 @@
 ["3250","95490","Munkerupgård","Jørgenshvilevej 10","Gilleleje","15028882","DD.56.10.99",0,1,"2026-11-05",1,"2025-09-03",1,"2025-01-16",1,"2024-10-28","https://findsmiley.dk/95490"],
 ["3250","95775","Fredbogård-butikken ApS","Vesterbrogade 26","Gilleleje","70979128","DD.47.10.99",0,1,"2025-10-01",1,"2024-10-30",1,"2023-03-16",1,"2022-06-28","https://findsmiley.dk/95775"],
 ["3250","97471","Refugium Smidstrup Strand","Sognevej 15","Gilleleje","12125828","DD.56.10.99",0,1,"2023-07-14",1,"2018-05-08",1,"2016-09-30",1,"2014-08-27","https://findsmiley.dk/97471"],
-["3250","97565","mad med mere","Vesterbrogade 7","Gilleleje","29337985","DD.47.22.00",0,1,"2025-11-13",1,"2024-10-08",1,"2024-01-23",1,"2023-08-10","https://findsmiley.dk/97565"],
+["3250","97565","mad med mere","Vesterbrogade 7","Gilleleje","29337985","DD.47.22.00",0,1,"2026-11-20",1,"2025-11-13",1,"2024-10-08",1,"2024-01-23","https://findsmiley.dk/97565"],
 ["3250","108121","Chokoladeværkstedet Jota A/S","Stæremosen 49","Gilleleje","31161304","EB.10.30.99",0,2,"2026-09-16",1,"2025-10-28",1,"2025-06-25",1,"2024-10-17","https://findsmiley.dk/108121"],
 ["3250","109900","Chokoladeværkstedet Jota A/S Butik","Stæremosen 49","Gilleleje","31161304","DD.47.10.99",0,1,"2024-12-11",1,"2022-05-10",1,"2021-04-13",1,"2015-06-02","https://findsmiley.dk/109900"],
 ["3250","535086","KWIK SPAR Gilleleje Købmand","Gilleleje Hovedgade 14","Gilleleje","74759815","DD.47.10.99",0,1,"2023-10-03",1,"2021-02-25",1,"2020-09-14",1,"2019-08-22","https://findsmiley.dk/535086"],
@@ -114,7 +114,6 @@
 ["3250","1519187","Bryggeriet","Alfavej 21","Gilleleje","45973573","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1519187"],
 ["3250","1523256","Cafe Sofa.1 Aps","Vesterbrogade 4B","Gilleleje","46267990","DD.56.10.99",0,1,"2026-05-21",null,null,null,null,null,null,"https://findsmiley.dk/1523256"],
 ["3250","1579300","Åbageren ApS","Gilleleje Hovedgade 1C","Gilleleje","46424174","DD.10.71.20",0,1,"2026-05-21",null,null,null,null,null,null,"https://findsmiley.dk/1579300"],
-["3250","1579712","Lydolph Café & Dessert","Møllegade 3C","Gilleleje","45028844","DD.56.10.99",0,1,"2026-05-27",null,null,null,null,null,null,"https://findsmiley.dk/1579712"],
 ["3250","1580002","TERRASSE BAR","Alfavej 21","Gilleleje","45973573","DD.56.10.99",0,1,"2026-06-18",null,null,null,null,null,null,"https://findsmiley.dk/1580002"],
 ["3250","1580003","BRYGGERI BAR","Alfavej 21","Gilleleje","45973573","DD.56.10.99",0,1,"2026-06-18",null,null,null,null,null,null,"https://findsmiley.dk/1580003"],
 ["3250","1580018","BETTY FISH & CHIPS","Alfavej 21","Gilleleje","46445740","DD.56.10.99",0,1,"2026-06-18",null,null,null,null,null,null,"https://findsmiley.dk/1580018"],
@@ -125,6 +124,6 @@
 ["3250","1583924","Fuego Street grill Gilleleje","Alfavej 21","Gilleleje","41292199","DD.56.10.99",0,2,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1583924"],
 ["3250","1584186","The Real Greek","Alfavej 21","Gilleleje","44972735","DD.56.10.99",0,2,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1584186"],
 ["3250","1599074","Proviant Gilleleje Havn","Clausensvej 1","Gilleleje","38517066","DD.47.10.99",0,1,"2026-09-30",null,null,null,null,null,null,"https://findsmiley.dk/1599074"],
-["3250","1600603","Gadegaard Gilleleje","Græstedvejen 85","Gilleleje","43159747","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600603"],
-["3250","1602406","Lydolph isCafé","Møllegade 3C","Gilleleje","46747623","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602406"]
+["3250","1600603","Gadegaard Gilleleje","Græstedvejen 85","Gilleleje","43159747","DD.47.10.99",0,1,"2026-11-18",null,null,null,null,null,null,"https://findsmiley.dk/1600603"],
+["3250","1602406","Lydolph isCafé","Møllegade 3C","Gilleleje","46747623","DD.56.10.99",0,1,"2026-11-20",null,null,null,null,null,null,"https://findsmiley.dk/1602406"]
 ]}

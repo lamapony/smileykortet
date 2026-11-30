@@ -1,6 +1,6 @@
 {"shard":"1715","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1715"],"rows":[
 ["1715","708354","Chrconsult IVS","Slagtehusgade 44 1.","København V","38646133","EE.46.17.00",0,1,"2025-05-19",1,"2024-06-13",1,"2023-08-30",1,"2022-12-08","https://findsmiley.dk/708354"],
-["1715","943430","Åben SHG ApS","Slagtehusgade 15","København V","41277025","EB.11.00.00",0,1,"2026-06-08",1,"2025-12-09",1,"2025-05-01",2,"2025-03-03","https://findsmiley.dk/943430"],
+["1715","943430","Åben SHG ApS","Slagtehusgade 15","København V","41277025","EB.11.00.00",0,1,"2026-11-25",1,"2026-06-08",1,"2025-12-09",1,"2025-05-01","https://findsmiley.dk/943430"],
 ["1715","985788","Foodspace ApS","Slagtehusgade 11","København V","32895492","DD.56.30.99",0,1,"2022-11-30",1,"2021-11-24",1,"2021-08-19",2,"2021-07-21","https://findsmiley.dk/985788"],
 ["1715","993993","Prep-køkken til H15 | Halmtorvet","Slagtehusgade 5B st","København V","39438933","DD.56.10.99",0,1,"2022-11-08",1,"2021-07-22",null,null,null,null,"https://findsmiley.dk/993993"],
 ["1715","1216352","Kitchen Collective","Slagtehusgade 11A","København V","40969527","EE.46.30.99",0,1,"2026-01-28",1,"2025-10-24",1,"2025-04-09",1,"2024-03-13","https://findsmiley.dk/1216352"],
@@ -23,6 +23,6 @@
 ["1715","1592583","Amical","Slagtehusgade 11A","København V","40571817","DD.56.10.99",0,1,"2026-10-07",null,null,null,null,null,null,"https://findsmiley.dk/1592583"],
 ["1715","1599046","Jovita&Sons ApS","Slagtehusgade 11A","København V","46635507","00.00.02.T",0,1,"2026-11-04",null,null,null,null,null,null,"https://findsmiley.dk/1599046"],
 ["1715","1599579","Cykelkokken","Slagtehusgade 5C","København V","46369084","DD.56.10.99",0,1,"2026-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1599579"],
-["1715","1603211","Louche by Madkastellet ApS","Slagtehusgade 22","København V","38545388","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603211"],
-["1715","1605275","Jørgsholm.dk ApS","Slagtehusgade 11","København V","45289788","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605275"]
+["1715","1601109","Jørgsholm.dk ApS","Slagtehusgade 11","København V","45289788","00.00.02.S",0,1,"2026-11-09",null,null,null,null,null,null,"https://findsmiley.dk/1601109"],
+["1715","1603211","Louche by Madkastellet ApS","Slagtehusgade 22","København V","38545388","DD.56.10.99",0,1,"2026-11-20",null,null,null,null,null,null,"https://findsmiley.dk/1603211"]
 ]}

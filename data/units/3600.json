@@ -1,6 +1,6 @@
 {"shard":"3600","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3600"],"rows":[
 ["3600","90076","365discount Frederikssund, Østergade","Østergade 12","Frederikssund","11517498","DD.47.10.99",0,1,"2025-01-31",1,"2024-06-13",1,"2023-03-06",1,"2022-07-12","https://findsmiley.dk/90076"],
-["3600","90668","Rådhuset, Kantine","Torvet 2","Frederikssund","29189129","DD.56.29.00",1,1,"2024-12-12",1,"2024-08-16",2,"2024-07-04",1,"2024-03-12","https://findsmiley.dk/90668"],
+["3600","90668","Rådhuset, Kantine","Torvet 2","Frederikssund","29189129","DD.56.29.00",1,1,"2026-11-24",1,"2024-12-12",1,"2024-08-16",2,"2024-07-04","https://findsmiley.dk/90668"],
 ["3600","91086","Kulturcafeen, Klintegården","Lundebjergvej 80","Frederikssund","29189129","DD.56.29.00",0,1,"2026-09-22",1,"2026-02-05",1,"2024-01-10",1,"2021-10-28","https://findsmiley.dk/91086"],
 ["3600","91145","Restauration Regnbuen","Ny Østergade 5C","Frederikssund","25293185","DD.56.10.99",0,1,"2026-02-05",1,"2023-08-25",1,"2021-04-16",1,"2021-03-25","https://findsmiley.dk/91145"],
 ["3600","91494","Ådalen skole Kantine","Kornvænget 4","Frederikssund","29189129","DD.56.29.00",1,1,"2023-09-11",1,"2019-11-26",1,"2018-09-03",1,"2018-02-22","https://findsmiley.dk/91494"],
@@ -41,7 +41,7 @@
 ["3600","125600","Opholdsstedet Den Gamle Brugs","Strøbjergvej 26","Frederikssund","15307595","DD.56.29.00",0,1,"2026-10-19",1,"2021-04-08",1,"2019-08-26",1,"2018-10-09","https://findsmiley.dk/125600"],
 ["3600","125603","Ya Ya Sushi","Østergade 10","Frederikssund","33389655","DD.56.10.99",0,1,"2023-09-26",1,"2022-11-09",1,"2022-07-14",2,"2022-06-16","https://findsmiley.dk/125603"],
 ["3600","500155","AHB International","Mosevej 4","Frederikssund","26206502","EE.46.17.00",0,1,"2023-06-14",1,"2022-06-23",1,"2021-09-29",1,"2019-03-28","https://findsmiley.dk/500155"],
-["3600","500861","Restaurant Kalvøen A/S","Kalvøvej 20","Frederikssund","34224226","DD.56.10.99",0,1,"2025-05-01",1,"2023-11-15",1,"2023-07-14",1,"2022-07-21","https://findsmiley.dk/500861"],
+["3600","500861","Restaurant Kalvøen A/S","Kalvøvej 20","Frederikssund","34224226","DD.56.10.99",0,2,"2026-11-24",1,"2025-05-01",1,"2023-11-15",1,"2023-07-14","https://findsmiley.dk/500861"],
 ["3600","501601","Rosenfeldthusene Hus 3","Rosenfeldt 2","Frederikssund","29189129","DD.56.29.00",0,1,"2024-06-13",1,"2023-04-11",1,"2022-03-31",1,"2021-05-07","https://findsmiley.dk/501601"],
 ["3600","501602","Rosenfeldthusene Hus 1","Rosenfeldt 2","Frederikssund","29189129","DD.56.29.00",0,1,"2024-06-13",1,"2023-11-29",1,"2023-08-22",2,"2023-06-19","https://findsmiley.dk/501602"],
 ["3600","501603","Rosenfeldthusene Hus 2","Rosenfeldt 2","Frederikssund","29189129","DD.56.29.00",0,1,"2024-06-13",1,"2023-11-29",1,"2021-05-07",1,"2019-09-06","https://findsmiley.dk/501603"],
@@ -105,7 +105,7 @@
 ["3600","786590","Pilegaard I/S","Langelinievej 12","Frederikssund","35751025","DD.47.20.99",0,1,"2020-11-30",1,"2019-07-19",null,null,null,null,"https://findsmiley.dk/786590"],
 ["3600","786672","DAGINSTITUTIONEN SKULDSHØJ","Skuldsvej 12","Frederikssund","29189129","DD.56.29.00",0,1,"2023-11-15",1,"2021-03-25",1,"2020-09-07",1,"2020-05-18","https://findsmiley.dk/786672"],
 ["3600","793662","COLUMBUS TRADING A/S","Elsenbakken 19","Frederikssund","75162014","EE.46.40.99",0,1,"2022-05-09",null,null,null,null,null,null,"https://findsmiley.dk/793662"],
-["3600","903675","CO-RO A/S v/Coor","Holmensvej 11","Frederikssund","10683548","DD.56.29.00",0,1,"2023-08-31",1,"2022-11-28",1,"2022-02-21",1,"2021-06-21","https://findsmiley.dk/903675"],
+["3600","903675","CO-RO A/S v/Coor","Holmensvej 11","Frederikssund","10683548","DD.56.29.00",0,1,"2026-11-24",1,"2023-08-31",1,"2022-11-28",1,"2022-02-21","https://findsmiley.dk/903675"],
 ["3600","913269","Rosenfeldthusene Detaillager","Rosenfeldt 2","Frederikssund","29189129","DD.47.10.99",0,1,"2023-11-29",1,"2022-03-31",1,"2021-11-29",2,"2021-11-02","https://findsmiley.dk/913269"],
 ["3600","914158","Fjordbowling","Kocksvej 23A","Frederikssund","40489584","DD.56.10.99",0,1,"2025-05-28",1,"2025-03-04",1,"2022-02-17",1,"2021-05-19","https://findsmiley.dk/914158"],
 ["3600","915559","The Legends Bar","Østergade 12","Frederikssund","39910462","DD.56.30.99",0,1,"2021-06-25",1,"2019-11-08",2,"2019-09-24",null,null,"https://findsmiley.dk/915559"],
@@ -149,7 +149,7 @@
 ["3600","1342849","Garnisonen ApS","Jernbanegade 15A","Frederikssund","43961748","DD.56.30.99",0,1,"2025-03-04",1,"2024-02-13",1,"2023-07-12",null,null,"https://findsmiley.dk/1342849"],
 ["3600","1351373","Ærligt Frederikssund ApS","Jenriksvej 4","Frederikssund","42624373","DD.56.10.99",0,1,"2026-09-24",1,"2023-09-06",null,null,null,null,"https://findsmiley.dk/1351373"],
 ["3600","1387845","Campus UNord Frederikssund","Heimdalsvej 1","Frederikssund","29189129","DD.56.29.00",0,1,"2025-09-30",1,"2023-11-15",null,null,null,null,"https://findsmiley.dk/1387845"],
-["3600","1387847","Frederikssund Gymnasium","Odinsvej 6","Frederikssund","29189129","DD.56.29.00",0,1,"2024-12-06",1,"2023-11-15",null,null,null,null,"https://findsmiley.dk/1387847"],
+["3600","1387847","Frederikssund Gymnasium","Odinsvej 6","Frederikssund","29189129","DD.56.29.00",0,1,"2026-11-24",1,"2024-12-06",1,"2023-11-15",null,null,"https://findsmiley.dk/1387847"],
 ["3600","1398984","Burhansenx","Vinkelvej 35 1","Frederikssund",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1398984"],
 ["3600","1399289","Kiosk & Slikland","Østergade 1L","Frederikssund","41524839","DD.47.10.99",0,1,"2025-03-25",1,"2024-04-26",1,"2023-12-21",2,"2023-11-23","https://findsmiley.dk/1399289"],
 ["3600","1399898","Panda Thai Takeaway","Roskildevej 40C st","Frederikssund","44364301","DD.56.10.99",0,1,"2025-10-15",1,"2025-07-03",1,"2025-03-28",4,"2025-01-29","https://findsmiley.dk/1399898"],
@@ -189,8 +189,9 @@
 ["3600","1523139","Kiosk & Slikland ApS","Østergade 1L","Frederikssund","45967913","DD.47.10.99",0,1,"2026-09-17",3,"2026-05-29",null,null,null,null,"https://findsmiley.dk/1523139"],
 ["3600","1578839","Katinka's LARP Snacks","Skoleparken 5","Frederikssund","46384237","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1578839"],
 ["3600","1583327","Cafe NOAH","Nygade 1","Frederikssund","45527905","DD.56.10.99",0,1,"2026-08-13",2,"2026-06-10",null,null,null,null,"https://findsmiley.dk/1583327"],
-["3600","1590052","Falkensten Vin","Jernbanegade 14B","Frederikssund","33789521","00.00.02.G",0,2,"2026-10-16",2,"2026-08-12",null,null,null,null,"https://findsmiley.dk/1590052"],
+["3600","1590052","Falkensten Vin","Jernbanegade 14B","Frederikssund","33789521","00.00.02.G",0,1,"2026-11-27",2,"2026-10-16",2,"2026-08-12",null,null,"https://findsmiley.dk/1590052"],
 ["3600","1593027","Restaurant Toldboden I ApS","Færgevej 1A","Frederikssund","46508904","DD.56.10.99",0,1,"2026-09-22",null,null,null,null,null,null,"https://findsmiley.dk/1593027"],
 ["3600","1602210","Lagkagehuset Meny Frederikssund","Havnegade 9","Frederikssund","20213094","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602210"],
-["3600","1602736","STOELLessence","Byvej 51A","Frederikssund","42571733","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602736"]
+["3600","1602736","STOELLessence","Byvej 51A","Frederikssund","42571733","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602736"],
+["3600","1798026","Kyllinge Kytten","Ågade 2","Frederikssund","31674484","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798026"]
 ]}

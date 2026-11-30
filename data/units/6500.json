@@ -1,5 +1,5 @@
 {"shard":"6500","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6500"],"rows":[
-["6500","77277","PHARMA NORD APS Kosttilskud","Tinglykke 4","Vojens","67303016","EB.20.00.99",0,1,"2026-09-07",1,"2026-04-28",1,"2026-03-04",4,"2026-01-28","https://findsmiley.dk/77277"],
+["6500","77277","PHARMA NORD APS Kosttilskud","Tinglykke 4","Vojens","67303016","EB.20.00.99",0,1,"2026-11-23",1,"2026-09-07",1,"2026-04-28",1,"2026-03-04","https://findsmiley.dk/77277"],
 ["6500","77301","SUPERLAND V/BENT JØRGENSEN","Syrenvej 39 A","Vojens","14145974","DD.47.10.99",0,1,"2022-03-14",1,"2017-01-25",1,"2015-06-10",1,"2014-02-07","https://findsmiley.dk/77301"],
 ["6500","77378","MAUGSTRUP KRO APS","Ringgade 16","Vojens","10742145","DD.56.10.99",0,1,"2026-06-03",1,"2025-04-29",1,"2024-10-18",1,"2024-02-09","https://findsmiley.dk/77378"],
 ["6500","77400","Arla Foods Amba Høgelund Mejeri","Bregnehøjvej 16","Vojens","25313763","EB.10.50.00",0,1,"2026-09-25",1,"2026-05-05",1,"2025-11-06",1,"2025-10-21","https://findsmiley.dk/77400"],
@@ -66,7 +66,7 @@
 ["6500","1239410","ABKÆR TRANSPORT ApS","Abkær Skolevej 2","Vojens","27137105","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1239410"],
 ["6500","1256014","Nustruphallen","Møllevej 24","Vojens","87892212","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1256014"],
 ["6500","1256764","SukkerOgMagi","Egevej 11","Vojens","43217984","DD.10.71.20",0,1,"2023-09-06",1,"2022-11-07",null,null,null,null,"https://findsmiley.dk/1256764"],
-["6500","1274418","Gram Scientific ApS","Aage Grams Vej 1","Vojens","43122193","EB.20.16.99",0,1,"2023-02-08",null,null,null,null,null,null,"https://findsmiley.dk/1274418"],
+["6500","1274418","Gram Scientific ApS","Aage Grams Vej 1","Vojens","43122193","EB.20.16.99",0,1,"2026-11-18",1,"2023-02-08",null,null,null,null,"https://findsmiley.dk/1274418"],
 ["6500","1288596","Congo bar","Søndergade 25","Vojens","30038142","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1288596"],
 ["6500","1290404","Fonden for Vojens Idræts- og Sportshaller","Stadionparken 6+7","Vojens","12329512","DD.56.10.99",0,1,"2025-10-02",1,"2023-09-07",1,"2023-05-08",2,"2023-04-03","https://findsmiley.dk/1290404"],
 ["6500","1296432","P1 Bistro","Tingvejen 27 1","Vojens","43774093","DD.56.10.99",0,1,"2024-10-03",1,"2023-06-27",null,null,null,null,"https://findsmiley.dk/1296432"],

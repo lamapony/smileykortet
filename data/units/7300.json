@@ -21,7 +21,6 @@
 ["7300","73228","Højagercentret - (Udsigten)","Ringvejen 1","Jelling","29189900","DD.56.29.00",0,1,"2025-11-13",2,"2025-09-30",1,"2024-11-18",1,"2023-01-19","https://findsmiley.dk/73228"],
 ["7300","73472","Jelling Kro V/Dorthe Kristine Madsen","Gormsgade 16","Jelling","33269668","DD.56.10.99",0,1,"2026-03-19",1,"2025-04-25",1,"2022-08-10",1,"2020-06-11","https://findsmiley.dk/73472"],
 ["7300","73589","Vognmand Lennart Larsen, Jelling ApS","Mølvangvej 61","Jelling","26710596","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/73589"],
-["7300","73608","HOPBALLE MØLLE Gårdbutik","Hopballevej 56","Jelling","75656513","DD.47.10.99",0,1,"2025-11-07",1,"2024-08-30",1,"2023-09-29",1,"2022-03-03","https://findsmiley.dk/73608"],
 ["7300","73916","Jelling Bryggeri A/S","Møllegade 10 C","Jelling","31086736","DD.47.20.99",0,1,"2023-09-28",1,"2022-06-08",1,"2021-09-27",1,"2020-10-05","https://findsmiley.dk/73916"],
 ["7300","73973","Gormshallen","Kathrinelund 1","Jelling","13343411","DD.56.10.99",0,1,"2024-11-05",1,"2018-06-28",1,"2017-06-19",1,"2016-09-01","https://findsmiley.dk/73973"],
 ["7300","521375","Jelling Bryghus","Nordkrogen 19","Jelling","30485173","DD.47.20.99",0,1,"2024-11-18",1,"2023-10-25",1,"2022-09-19",1,"2021-10-05","https://findsmiley.dk/521375"],
@@ -57,5 +56,7 @@
 ["7300","1521094","GodKarmaShop.dk","Ballevej 118","Jelling","35718273","DD.47.10.99",0,1,"2026-07-08",2,"2026-05-21",2,"2026-04-29",null,null,"https://findsmiley.dk/1521094"],
 ["7300","1599484","The Cozy Corner","Mølvangvej 55","Jelling","33416482","DD.56.10.99",0,1,"2026-10-26",2,"2026-09-08",null,null,null,null,"https://findsmiley.dk/1599484"],
 ["7300","1603837","Hopballe A/S Slagteri","Hopballevej 55","Jelling","46879546","EB.10.10.99",0,1,"2026-10-31",1,"2026-09-30",null,null,null,null,"https://findsmiley.dk/1603837"],
-["7300","1605592","Hopballe A/S","Hopballevej 55","Jelling","46879546","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605592"]
+["7300","1605592","Hopballe A/S Gårdbutik","Hopballevej 55","Jelling","46879546","00.00.02.G",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605592"],
+["7300","1797882","Plejecenter Højager","Ringvejen 1A","Jelling","29189900","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797882"],
+["7300","1797949","Christiansens Kaffe","Stationsvej 4","Jelling","26994594","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797949"]
 ]}

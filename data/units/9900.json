@@ -151,7 +151,7 @@
 ["9900","663681","Kop og Kande","Rådhus Allé 56","Frederikshavn","41499176","DD.47.10.99",0,1,"2021-06-28",1,"2016-11-30",null,null,null,null,"https://findsmiley.dk/663681"],
 ["9900","666715","Søstrene Grene","Danmarksgade 73A","Frederikshavn","37309982","DD.47.10.99",0,1,"2021-11-23",1,"2016-11-21",null,null,null,null,"https://findsmiley.dk/666715"],
 ["9900","668249","Ejendomsselskabet Jutlandia ApS","Havnepladsen 1","Frederikshavn","36937599","DD.56.30.99",0,1,"2019-04-10",null,null,null,null,null,null,"https://findsmiley.dk/668249"],
-["9900","669142","Samgor","Søndergade 35A","Frederikshavn","38115111","DD.56.10.99",0,1,"2026-04-28",1,"2025-12-09",4,"2025-08-19",2,"2025-05-07","https://findsmiley.dk/669142"],
+["9900","669142","Samgor","Søndergade 35A","Frederikshavn","38115111","DD.56.10.99",0,2,"2026-11-26",1,"2026-04-28",1,"2025-12-09",4,"2025-08-19","https://findsmiley.dk/669142"],
 ["9900","698052","Meny Dagligvarer","H.C. Ørsteds Vej 5","Frederikshavn","38358219","DD.47.10.99",0,1,"2023-12-05",1,"2021-06-16",1,"2019-11-28",1,"2017-03-15","https://findsmiley.dk/698052"],
 ["9900","698053","Meny Slagter","H.C. Ørsteds Vej 5","Frederikshavn","38358219","DD.47.22.00",0,1,"2025-05-07",1,"2023-04-20",1,"2022-09-30",1,"2021-06-17","https://findsmiley.dk/698053"],
 ["9900","698054","Meny Delikatesse","H.C. Ørsteds Vej 5","Frederikshavn","38358219","DD.47.20.99",0,1,"2025-11-26",1,"2025-05-07",1,"2025-01-28",1,"2024-12-10","https://findsmiley.dk/698054"],
@@ -277,7 +277,7 @@
 ["9900","1493720","Café Vert ApS","Havnegade 16","Frederikshavn","45533182","DD.56.10.99",0,1,"2026-06-16",1,"2025-09-24",null,null,null,null,"https://findsmiley.dk/1493720"],
 ["9900","1503242","Asian Delight Takeaway & Catering","Søndergade 31","Frederikshavn","43672479","DD.56.10.99",0,1,"2025-10-30",null,null,null,null,null,null,"https://findsmiley.dk/1503242"],
 ["9900","1505821","Sicily ApS","Lodsgade 3D","Frederikshavn","45929558","DD.56.10.99",0,1,"2026-04-28",2,"2026-03-03",1,"2025-11-12",null,null,"https://findsmiley.dk/1505821"],
-["9900","1505948","PIZZARATI","Gærumvej 62 st","Frederikshavn","45934993","DD.56.10.99",0,1,"2025-11-26",null,null,null,null,null,null,"https://findsmiley.dk/1505948"],
+["9900","1505948","PIZZARATI","Gærumvej 62 st","Frederikshavn","45934993","DD.56.10.99",0,2,"2026-11-23",1,"2025-11-26",null,null,null,null,"https://findsmiley.dk/1505948"],
 ["9900","1507892","Park hotel & Vinbar","Jernbanegade 7A","Frederikshavn","31951577","DD.56.10.99",0,1,"2025-11-17",2,"2025-11-05",null,null,null,null,"https://findsmiley.dk/1507892"],
 ["9900","1507985","Emilievejs Fisk","Emilievej 13","Frederikshavn","42194603","DD.47.23.00",0,1,"2026-09-23",2,"2026-06-16",1,"2026-01-12",null,null,"https://findsmiley.dk/1507985"],
 ["9900","1512395","Villasnak.dk","Danmarksgade 5C","Frederikshavn","45971422","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1512395"],
@@ -304,7 +304,7 @@
 ["9900","1592672","Buns On The Run","Mosevej 19","Frederikshavn","37077240","00.00.02.T",0,1,"2026-09-23",null,null,null,null,null,null,"https://findsmiley.dk/1592672"],
 ["9900","1599280","Tordenskjoldskroen v/Yvonne R. Lund","Lodsgade 12A","Frederikshavn","36654236","00.00.02.S",0,1,"2026-09-30",2,"2026-09-08",null,null,null,null,"https://findsmiley.dk/1599280"],
 ["9900","1600291","Mister Kage","Barfredsvej 66 st","Frederikshavn","39126559","DD.47.10.99",0,1,"2026-09-22",null,null,null,null,null,null,"https://findsmiley.dk/1600291"],
-["9900","1602673","Trav Cafeen Aalborg ApS","Tordenskjoldsgade 5C","Frederikshavn","45798062","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602673"],
-["9900","1603560","Holmbergs Køkken","Fiskerihavnsgade 5","Frederikshavn","37410586","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603560"],
+["9900","1602673","Trav Cafeen Aalborg ApS","Tordenskjoldsgade 5C","Frederikshavn","45798062","DD.56.10.99",0,2,"2026-11-23",null,null,null,null,null,null,"https://findsmiley.dk/1602673"],
+["9900","1603560","Holmbergs Køkken","Fiskerihavnsgade 5","Frederikshavn","37410586","DD.56.10.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1603560"],
 ["9900","1603777","Fiskebaren café & spisehus","Danmarksgade 86A","Frederikshavn","46820568","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603777"]
 ]}

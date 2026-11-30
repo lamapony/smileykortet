@@ -44,7 +44,6 @@
 ["4320","1228409","Hegnsholt ægpakkeri","Lejrevej 52A","Lejre","31426707","EE.46.30.99",0,1,"2026-05-08",2,"2026-03-04",1,"2023-11-24",1,"2022-10-25","https://findsmiley.dk/1228409"],
 ["4320","1273775","OSTED BØRNEHUS","Langetoften 29","Lejre","29188548","DD.56.29.00",0,1,"2026-01-19",2,"2026-01-07",1,"2024-04-08",1,"2023-01-31","https://findsmiley.dk/1273775"],
 ["4320","1355274","Sagnlandet Lejre Potteriet","Slangealleen 2","Lejre","33247257","DD.23.00.99",0,1,"2023-08-03",null,null,null,null,null,null,"https://findsmiley.dk/1355274"],
-["4320","1410747","HEGNSHOLT Allerslev","Lejrevej 52","Lejre","35593039","DD.10.71.20",0,1,"2026-03-04",1,"2025-06-18",1,"2024-05-01",null,null,"https://findsmiley.dk/1410747"],
 ["4320","1413162","Godis Grønt Blæsenborgvej","Blæsenborgvej 9","Lejre","41076968","DD.56.10.99",0,1,"2024-05-14",null,null,null,null,null,null,"https://findsmiley.dk/1413162"],
 ["4320","1450043","Ishuset","Byvejen 2","Lejre","44359138","DD.47.10.99",0,1,"2024-09-03",1,"2024-08-20",null,null,null,null,"https://findsmiley.dk/1450043"],
 ["4320","1472589","Osted Delikatessen ApS","Hovedvejen 178","Lejre","45413179","DD.47.20.99",0,1,"2026-01-19",1,"2025-03-18",null,null,null,null,"https://findsmiley.dk/1472589"],
@@ -55,6 +54,6 @@
 ["4320","1584951","Konditor Bager Lejre","Bygaden 16","Lejre","34337039","DD.10.71.20",0,1,"2026-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1584951"],
 ["4320","1588714","Spinning Turtle","Blæsenborgvej 9","Lejre","46370384","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1588714"],
 ["4320","1599135","Brugsen Lejre Delikatesse","Bygaden 21","Lejre","26259495","DD.47.20.99",0,1,"2026-09-18",null,null,null,null,null,null,"https://findsmiley.dk/1599135"],
-["4320","1603943","Hegnsholt bageri","Lejrevej 52A","Lejre","31426707","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603943"],
+["4320","1603943","Hegnsholt bageri","Lejrevej 52A","Lejre","31426707","DD.10.71.20",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603943"],
 ["4320","1605172","Sødt og sundere","Hovedvejen 120","Lejre","46908007","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605172"]
 ]}
