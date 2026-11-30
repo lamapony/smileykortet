@@ -31,10 +31,12 @@ export const NO_RESULT_TEXT = "Intet kontrolresultat offentliggjort";
 
 /**
  * Why a registered unit has no published result, in findsmiley.dk's own words (RESULT_TEXT_SOURCE, the "registered"
- * icon). Checked live 23.11.2026: "Virksomheden har enten endnu ikke fået kontrol, eller også er virksomheden
- * indplaceret i risikogruppe ultralav".
+ * icon). Checked live 30.11.2026:
+ * - Detailvirksomheder: "Virksomheden har enten endnu ikke fået kontrol, eller også er virksomheden indplaceret i risikogruppe ultralav"
+ * - Engrosvirksomheder: "Virksomheden har endnu ikke fået kontrol" (risk group "ultralav" applies to retail only).
  */
 export const NO_RESULT_REASON = "Virksomheden har enten endnu ikke fået kontrol, eller også er virksomheden indplaceret i risikogruppe ultralav";
+export const NO_RESULT_REASON_WHOLESALE = "Virksomheden har endnu ikke fået kontrol";
 
 export const CHAIN_MIN_UNITS = 10;
 export const RECENT_DAYS = 30;
@@ -57,6 +59,13 @@ export const CONSTANTS: Constant[] = [
     source: "findsmiley.dk, Det betyder ikonerne",
     sourceUrl: RESULT_TEXT_SOURCE,
     verifiedOn: "2026-11-18",
+  },
+  {
+    name: "Tekst for enheder uden kontrolresultat",
+    value: `Detailvirksomheder: ${NO_RESULT_REASON}. Engrosvirksomheder: ${NO_RESULT_REASON_WHOLESALE}`,
+    source: "findsmiley.dk, Det betyder ikonerne",
+    sourceUrl: RESULT_TEXT_SOURCE,
+    verifiedOn: "2026-11-30",
   },
   {
     name: "Mindste antal enheder for en kæde",
