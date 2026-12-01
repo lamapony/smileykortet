@@ -23,7 +23,7 @@ export default function RecentPage() {
           <h1 className="text-display font-bold">Seneste anmærkninger</h1>
           <p className="text-lead text-muted">
             <span data-figure="recent">{num(r.units.length)}</span> enheder, hvis seneste kontrol mellem {longDate(from.toISOString())} og{" "}
-            {longDate(r.today)} gav resultat 2, 3 eller 4. Nyeste først.
+            {longDate(r.today)} gav en anmærkning. Nyeste først.
           </p>
           <p className="text-small text-muted">
             Listen er efter dato, ikke en rangering. Afgørelser kan påklages, og resultatet kan ændre sig. Se altid kontrolrapporten på

@@ -17,7 +17,7 @@ export function IndustryTable({ rows, caption }: { rows: Row[]; caption: string 
             <abbr title="Ingen anmærkninger" className="no-underline">Uden anm.</abbr>
           </th>
           <th scope="col" className="w-[5rem] py-2 pl-1.5 text-right font-normal">
-            <abbr title="Med anmærkning (resultat 2, 3 eller 4)" className="no-underline">Med anm.</abbr>
+            <abbr title="Med anmærkning (indskærpelse, påbud, forbud, tvangsbøder eller bødeforlæg m.m.)" className="no-underline">Med anm.</abbr>
           </th>
         </tr>
       </thead>

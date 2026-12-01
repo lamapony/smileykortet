@@ -1,20 +1,41 @@
 import type { Dist } from "@/lib/types";
 import { num, pct } from "@/lib/format";
 import { share } from "@/lib/smiley-core.mjs";
-import { distributionText } from "@/lib/labels";
+import { distributionText, RETAIL_MIDDLE_TEXT } from "@/lib/labels";
 import { CODES_HELP } from "./ResultBlock";
 import { ResultGlyph } from "./ResultGlyph";
-import type { ResultCode } from "@/lib/constants";
+import { RESULT_TEXT, type ResultCode } from "@/lib/constants";
+
+type DistRow = {
+  key: string;
+  glyph: ResultCode;
+  tone: `r${ResultCode}`;
+  label: string;
+  count: number;
+};
 
 /**
  * Latest-result distribution: one stacked bar plus a table with counts and shares. Shares are of the units with a
  * published result (n shown); units without a result are counted separately, never as 0 or as result 1.
- * Codes 2 and 3 get the numbered (wholesale) wording only when `wholesaleOnly` is set; mixed or retail populations show
- * "Resultatkode 2" and "Resultatkode 3" (see distributionText), with a link to where the codes are explained.
+ * Wholesale-only populations show the four numbered wholesale results; mixed or retail populations use the three
+ * official plain-language smiley categories (combining dataset codes 2 and 3, with the code split in the footnote).
  */
 export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: Dist; caption: string; wholesaleOnly?: boolean }) {
-  const codes: ResultCode[] = [1, 2, 3, 4];
-  const segments = [...codes.map((c) => ({ key: `r${c}`, n: dist.counts[c] })), { key: "none", n: dist.none }];
+  const mid = dist.counts[2] + dist.counts[3];
+  const rows: DistRow[] = wholesaleOnly
+    ? ([1, 2, 3, 4] as ResultCode[]).map((c) => ({
+        key: String(c),
+        glyph: c,
+        tone: `r${c}` as const,
+        label: distributionText(c, true),
+        count: dist.counts[c],
+      }))
+    : [
+        { key: "1", glyph: 1, tone: "r1", label: RESULT_TEXT[1], count: dist.counts[1] },
+        { key: "23", glyph: 2, tone: "r2", label: RETAIL_MIDDLE_TEXT, count: mid },
+        { key: "4", glyph: 4, tone: "r4", label: RESULT_TEXT[4], count: dist.counts[4] },
+      ];
+  const segments = [...rows.map((r) => ({ key: r.tone, n: r.count })), { key: "none", n: dist.none }];
   return (
     <figure className="grid gap-3">
       <div className="flex h-3 w-full gap-px overflow-hidden rounded-sm bg-paper" aria-hidden="true">
@@ -30,21 +51,21 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
           </tr>
         </thead>
         <tbody>
-          {codes.map((c) => (
-            <tr key={c} className="border-t border-rule">
+          {rows.map((r) => (
+            <tr key={r.key} className="border-t border-rule">
               <th scope="row" className="py-2 pr-2 text-left font-normal">
                 <span className="flex items-start gap-2">
-                  <span className={`t-${"r" + c} bg-transparent`}>
-                    <ResultGlyph code={c} size={18} />
+                  <span className={`t-${r.tone} bg-transparent`}>
+                    <ResultGlyph code={r.glyph} size={18} />
                   </span>
-                  <span data-figure={`label-${c}`}>{distributionText(c, wholesaleOnly)}</span>
+                  <span data-figure={`label-${r.key}`}>{r.label}</span>
                 </span>
               </th>
-              <td className="py-2 pl-2 text-right font-bold whitespace-nowrap tabular-nums" data-figure={`count-${c}`}>
-                {num(dist.counts[c])}
+              <td className="py-2 pl-2 text-right font-bold whitespace-nowrap tabular-nums" data-figure={`count-${r.key}`}>
+                {num(r.count)}
               </td>
-              <td className="py-2 pl-2 text-right whitespace-nowrap tabular-nums text-muted" data-figure={`share-${c}`}>
-                {pct(share(dist.counts[c], dist.rated)) ?? "Ikke beregnet"}
+              <td className="py-2 pl-2 text-right whitespace-nowrap tabular-nums text-muted" data-figure={`share-${r.key}`}>
+                {pct(share(r.count, dist.rated)) ?? "Ikke beregnet"}
               </td>
             </tr>
           ))}
@@ -73,8 +94,11 @@ export function Distribution({ dist, caption, wholesaleOnly = false }: { dist: D
         {wholesaleOnly ? null : (
           <>
             {" "}
+            <span data-testid="codes-footnote">
+              Mellemtrinnet samler datasættets kode 2{mid ? ` (${num(dist.counts[2])})` : ""} og 3{mid ? ` (${num(dist.counts[3])})` : ""}.
+            </span>{" "}
             <a href={CODES_HELP} data-testid="codes-link">
-              Hvad betyder resultatkoderne?
+              Hvad betyder resultaterne?
             </a>
           </>
         )}

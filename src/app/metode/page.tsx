@@ -90,12 +90,11 @@ export default function MethodPage() {
           </ul>
           <p>
             For detailvirksomheder (butikker, restauranter, kantiner) viser findsmiley.dk tre smileys: &ldquo;{RETAIL_SMILEY_TEXT[0]}&rdquo;,
-            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4, og
-            Fødevarestyrelsen oplyser ikke, hvordan kode 2 og 3 svarer til de tre smileys. Har en detailvirksomhed kode 2 eller 3, viser Smileykortet
-            derfor kun koden (&ldquo;Resultatkode 2&rdquo;); ordlyden står i kontrolrapporten. Kode 1 og 4 har samme tekst på begge skalaer. Vi viser
-            aldrig selve smileyen; den aktuelle smiley står i kontrolrapporten. Fordelinger for mange enheder tæller efter kode. Er der
-            detailvirksomheder blandt dem, står kode 2 og 3 som &ldquo;Resultatkode 2&rdquo; og &ldquo;Resultatkode 3&rdquo;; teksten fra listen
-            ovenfor bruges kun, når alle enhederne er engrosvirksomheder. Kilde:{" "}
+            &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; og &ldquo;{RETAIL_SMILEY_TEXT[2]}&rdquo;. Datasættet bruger stadig kode 1 til 4. Kode 1 og 4 har
+            samme tekst på begge skalaer, mens kode 2 og 3 samles i mellemtrinnet &ldquo;{RETAIL_SMILEY_TEXT[1]}&rdquo; for detailvirksomheder og
+            for blandede fordelinger (med kodefordelingen i fodnoten). Den nøjagtige afgørelse står altid i kontrolrapporten. Når alle enheder i en
+            fordeling er engrosvirksomheder, bruger vi den nummererede 1-4-skala ovenfor. Vi viser aldrig selve smileyen; den aktuelle smiley står i
+            kontrolrapporten. Kilde:{" "}
             <a href={RESULT_TEXT_SOURCE} {...ext}>Det betyder ikonerne</a>.
           </p>
           <p>
