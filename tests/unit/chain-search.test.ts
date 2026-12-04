@@ -89,8 +89,10 @@ describe("real chain list", () => {
     for (const ch of chains) {
       expect(findChains(chains, ch.cvr).map((x) => x.cvr)).toContain(ch.cvr);
       for (const n of ch.names) expect(findChains(chains, n, chains.length).map((x) => x.cvr), n).toContain(ch.cvr);
+      const shown = new Set(ch.names.map((n) => n.toLocaleLowerCase("da")));
       for (const e of ch.extraNames ?? []) {
         extraCount++;
+        expect(shown.has(e.name.toLocaleLowerCase("da")), `${ch.cvr} duplicate extra ${e.name}`).toBe(false);
         expect(findChains(chains, e.name, chains.length).map((x) => x.cvr), e.name).toContain(ch.cvr);
       }
     }

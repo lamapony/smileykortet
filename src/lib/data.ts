@@ -76,7 +76,10 @@ export function chainExtraNames(cvr: string): ChainName[] {
     for (const c of chains()) {
       const names = byCvr.get(c.cvr);
       if (!names) continue;
-      const extra = leadingNames(names, Infinity).slice(c.names.length).filter((n) => n.count >= CHAIN_MIN_UNITS);
+      const shown = new Set(c.names.map((n) => n.name.toLocaleLowerCase("da")));
+      const extra = leadingNames(names, Infinity).filter(
+        (n) => n.count >= CHAIN_MIN_UNITS && !shown.has(n.name.toLocaleLowerCase("da")),
+      );
       if (extra.length) extraByCvr.set(c.cvr, extra);
     }
   }
