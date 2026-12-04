@@ -86,7 +86,10 @@ test("canteen page: 30-day remarks match data/units (order, wording, postcode li
   }
 
   // Opening earlier results on the first row with history never moves its toggle.
-  const firstToggle = rows.first().locator("details.more > summary");
+  const withHistory = expected.findIndex((u) => u.earlier.length > 0);
+  expect(withHistory).toBeGreaterThanOrEqual(0);
+  const historyRow = rows.nth(withHistory);
+  const firstToggle = historyRow.locator("details.more > summary");
   const offset = () =>
     firstToggle.evaluate((el) => {
       const t = el.getBoundingClientRect();
@@ -95,8 +98,8 @@ test("canteen page: 30-day remarks match data/units (order, wording, postcode li
     });
   const before = await offset();
   await firstToggle.click();
-  await expect(rows.first().getByRole("list", { name: "Tidligere kontroller" }).locator("li")).toHaveText(
-    expected[0].earlier.map((e) => `${e.d ? isoToDk(e.d) : "Ingen dato"}: ${expectedResultText(e.r, expected[0].type)}`),
+  await expect(historyRow.getByRole("list", { name: "Tidligere kontroller" }).locator("li")).toHaveText(
+    expected[withHistory].earlier.map((e) => `${e.d ? isoToDk(e.d) : "Ingen dato"}: ${expectedResultText(e.r, expected[withHistory].type)}`),
   );
   expect(await offset()).toEqual(before);
 });
