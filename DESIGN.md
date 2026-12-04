@@ -9,9 +9,10 @@ list is long (up to ~1,300 units in a postcode) and rows scan faster than a grid
 **result block**, the one memorable element: an outlined form field (1px border and tint in the result tone, own
 geometric glyph, the publisher's wording, "Kontrol dd.mm.åååå") modelled on a box in an inspection report. A thick
 left rule was tried first and dropped (impeccable flagged it as the generic "side-tab" pattern). Everything else stays quiet.
-At >= 1024px the page becomes two columns: main content plus a 400px side column with the other views and the data
-stamp, so the list line length stays under 80 characters. On the postcode page the summary column is sticky beside the
-long list.
+At >= 1024px the page becomes two columns: main content plus a 400px side column with the chain finder and overview
+links, so the list line length stays under 80 characters. Below the lookup band, `/` continues into the national data
+story (static HTML distribution and postcode-area remark chart) followed by short method, privacy and about closes. On
+the postcode page the summary column is sticky beside the long list.
 
 Unit row (polish pass 19.11.2026): name, address, industry, then one action line with "Kontrolrapport på findsmiley.dk"
 and "Tidligere (n)" (both 44px targets; the shorter link text lets both fit on one line at 375px). The opened history
