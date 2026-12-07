@@ -3,8 +3,10 @@ import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { RecentFeed } from "@/components/RecentFeed";
+import { CODES_HELP } from "@/components/ResultBlock";
 import { recent } from "@/lib/data";
 import { longDate, num } from "@/lib/format";
+import { countRemarkCodes } from "@/lib/recent-filter";
 
 export const metadata: Metadata = pageMeta({
   title: "Seneste anmærkninger fra fødevarekontrollen",
@@ -14,6 +16,7 @@ export const metadata: Metadata = pageMeta({
 
 export default function RecentPage() {
   const r = recent();
+  const initialCounts = countRemarkCodes(r.units.map((u) => u.result));
   const from = new Date(`${r.today}T00:00:00Z`);
   from.setUTCDate(from.getUTCDate() - (r.days - 1));
   return (
@@ -27,10 +30,13 @@ export default function RecentPage() {
           </p>
           <p className="text-small text-muted">
             Listen er efter dato, ikke en rangering. Afgørelser kan påklages, og resultatet kan ændre sig. Se altid kontrolrapporten på
-            findsmiley.dk.
+            findsmiley.dk.{" "}
+            <a href={CODES_HELP} data-testid="codes-link">
+              Hvad betyder resultatkoderne?
+            </a>
           </p>
         </header>
-        <RecentFeed />
+        <RecentFeed initialCounts={initialCounts} />
         <SourceLine extra={`kontroller ${longDate(from.toISOString())} til ${longDate(r.today)}`} />
       </div>
     </Page>
