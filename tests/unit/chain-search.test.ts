@@ -10,10 +10,18 @@ const list = [
   c("10000002", ["Café", "Aarhus"], 12),
   c("20000003", ["7-Eleven"], 150),
   c("10000004", ["Brugsen"], 20),
+  c("26589355", ["JOE & THE JUICE", "Food", "Pink"], 87),
+  c("30000005", ["Andersen Bageri"], 15),
 ];
 const cvrs = (q: string) => findChains(list, q).map((x) => x.cvr);
 
 describe("findChains", () => {
+  it("reads og and and as &", () => {
+    expect(cvrs("joe and the juice")).toEqual(["26589355"]);
+    expect(cvrs("joe og the")).toEqual(["26589355"]);
+    expect(cvrs("joe & the juice")).toEqual(["26589355"]);
+  });
+  it("a lone and is the start of a name, not &", () => expect(cvrs("and")).toEqual(["30000005"]));
   it("finds a brand that is not the first name of its chain", () => {
     expect(cvrs("føtex")).toEqual(["35954716"]);
     expect(cvrs("Bilka")).toEqual(["35954716"]);
