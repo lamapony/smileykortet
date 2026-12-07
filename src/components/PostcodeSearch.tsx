@@ -3,12 +3,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
-import { matchTowns } from "@/lib/search";
+import { townMatches } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Pc = [postcode: string, city: string, units: number];
+
+const SUGGESTIONS = 8;
 
 /** Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash. */
 export function PostcodeSearch({ largest }: { largest: Pc[] }) {
@@ -46,12 +48,14 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const suggestions = useMemo(() => {
+  // All matches, so the list can say how many did not fit ("Viser 8 af 305").
+  const matched = useMemo(() => {
     const s = q.trim();
     if (!index || !s || (chosen && s === chosen[0])) return [];
-    if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, 8);
-    return matchTowns(index, (p) => p[1], s);
+    if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s));
+    return townMatches(index, (p) => p[1], s);
   }, [index, q, chosen]);
+  const suggestions = matched.slice(0, SUGGESTIONS);
 
   /**
    * `focus` is for a reader's own choice: the pressed quick pick or suggestion disappears once a postcode is chosen, so
@@ -140,6 +144,12 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
             </li>
           ))}
         </ul>
+      )}
+      {matched.length > suggestions.length && (
+        <p className="text-small text-muted" data-testid="pc-more">
+          Viser {num(suggestions.length)} af {num(matched.length)} postnumre. Skriv mere af bynavnet eller hele postnummeret for
+          at finde de andre.
+        </p>
       )}
 
       {!chosen && suggestions.length === 0 && (

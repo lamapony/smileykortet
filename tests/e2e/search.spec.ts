@@ -46,6 +46,26 @@ test("a town typed without Danish letters still suggests its postcodes", async (
   await expect(page.getByRole("list", { name: "Forslag" }).getByRole("button", { name: /København/ }).first()).toBeVisible();
 });
 
+test("a town with many postcodes suggests each of its districts and says how many did not fit", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  await field.fill("København");
+  const list = page.getByRole("list", { name: "Forslag" });
+  await expect(list.getByRole("button")).toHaveCount(8);
+  for (const d of ["København K", "København V", "København Ø", "København N", "København S", "København NV", "København SV"])
+    await expect(list.getByRole("button", { name: new RegExp(`\\d{4} ${d}(?![A-ZÆØÅ])`) }).first()).toBeVisible();
+  await expect(page.getByTestId("pc-more")).toContainText(/Viser 8 af [\d.]+ postnumre/);
+  await list.getByRole("button", { name: /2100 København Ø/ }).click();
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "2100 København Ø" })).toBeVisible();
+  await expect(page.getByTestId("pc-more")).toHaveCount(0);
+
+  await field.fill("Frederiksberg");
+  await expect(list.getByRole("button", { name: /2000 Frederiksberg/ })).toBeVisible();
+  await field.fill("Aarhus");
+  await expect(list.getByRole("button")).toHaveCount(3);
+  await expect(page.getByTestId("pc-more")).toHaveCount(0);
+});
+
 test("a postcode in the URL hash is restored on load", async ({ page }) => {
   await page.goto("/#postnummer=5000");
   await expect(page.getByTestId("pc-result").getByRole("heading", { name: "5000 Odense C" })).toBeVisible();
