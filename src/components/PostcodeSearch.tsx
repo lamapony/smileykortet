@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
-import { matchTowns } from "@/lib/search";
+import { matchTowns, nearestPostcodes } from "@/lib/search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -80,6 +80,9 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   }, [turn]);
 
   const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
+  // A real postcode can have no units (138 of DAR's 1,089, mostly street postcodes in København K, København V and
+  // Frederiksberg C). Its neighbours in number order are offered instead of the six largest postcodes elsewhere.
+  const near = index && notFound && !chosen ? nearestPostcodes(index, q.trim()) : [];
 
   return (
     <div className="grid gap-4">
@@ -123,26 +126,31 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
           Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.
         </p>
       )}
+      {near.length > 0 && (
+        <div className="grid gap-2">
+          <p className="text-small text-muted" id="near-label">
+            Nærmeste postnumre i nummerrækken med enheder:
+          </p>
+          <ul className="grid gap-1" aria-labelledby="near-label" data-testid="pc-near">
+            {near.map((p) => (
+              <li key={p[0]}>
+                <Suggestion p={p} onPick={() => choose(p, { focus: true })} />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       {suggestions.length > 0 && (
         <ul className="grid gap-1" aria-label="Forslag">
           {suggestions.map((p) => (
             <li key={p[0]}>
-              <button
-                type="button"
-                className="flex min-h-[44px] w-full items-center justify-between gap-3 rounded-md border border-rule bg-surface px-3 text-left text-body"
-                onClick={() => choose(p, { focus: true })}
-              >
-                <span>
-                  <span className="font-bold">{p[0]}</span> {p[1]}
-                </span>
-                <span className="text-small text-muted">{num(p[2])} enheder</span>
-              </button>
+              <Suggestion p={p} onPick={() => choose(p, { focus: true })} />
             </li>
           ))}
         </ul>
       )}
 
-      {!chosen && suggestions.length === 0 && (
+      {!chosen && suggestions.length === 0 && near.length === 0 && (
         <div className="grid gap-2">
           <p className="text-small text-muted" id="largest-label">
             Postnumre med flest enheder:
@@ -173,5 +181,21 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         </section>
       )}
     </div>
+  );
+}
+
+/** One postcode to pick: number, town and how many units it has. */
+function Suggestion({ p, onPick }: { p: Pc; onPick: () => void }) {
+  return (
+    <button
+      type="button"
+      className="flex min-h-[44px] w-full items-center justify-between gap-3 rounded-md border border-rule bg-surface px-3 text-left text-body"
+      onClick={onPick}
+    >
+      <span>
+        <span className="font-bold">{p[0]}</span> {p[1]}
+      </span>
+      <span className="text-small text-muted">{p[2] === 1 ? "1 enhed" : `${num(p[2])} enheder`}</span>
+    </button>
   );
 }

@@ -36,6 +36,21 @@ test("town name suggests postcodes; unknown postcode says so", async ({ page }) 
   await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999");
 });
 
+test("a real postcode without units offers its neighbours in number order instead of the largest postcodes", async ({ page }) => {
+  // 1308 København K is in DAR's postcode register but has no units in the data.
+  await page.goto("/");
+  await page.getByLabel("Postnummer eller by").fill("1308");
+  await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 1308");
+  const near = page.getByTestId("pc-near");
+  await expect(near.getByRole("button")).toHaveText([/^1304 København K/, /^1306 København K/, /^1307 København K/, /^1309 København K/, /^1310 København K/, /^1313 København K\s*1 enhed$/]);
+  await expect(page.getByText("Postnumre med flest enheder:")).toBeHidden();
+  await near.getByRole("button", { name: /1307 København K/ }).click();
+  const title = page.getByTestId("pc-result").getByRole("heading", { name: "1307 København K" });
+  await expect(title).toBeFocused();
+  await expect(page).toHaveURL(/#postnummer=1307$/);
+  await expect(near).toBeHidden();
+});
+
 test("a town typed without Danish letters still suggests its postcodes", async ({ page }) => {
   await page.goto("/");
   const field = page.getByLabel("Postnummer eller by");

@@ -53,3 +53,16 @@ export function filterUnits<T extends Searchable>(units: T[], query: string): T[
   if (!fold(query)) return units;
   return units.filter((u) => matches(u, query));
 }
+
+/**
+ * Postcodes next to `nr` in number order that have units: up to `each` below and `each` above, ascending. Danish
+ * postcodes are numbered by area, so these are usually the neighbouring streets or towns (1308 København K gets 1304,
+ * 1306, 1307, 1309, 1310 and 1313, all København K), but the label only claims number order.
+ */
+export function nearestPostcodes<T extends [string, ...unknown[]]>(index: T[], nr: string, each = 3): T[] {
+  const n = Number(nr);
+  const sorted = index.filter((p) => /^\d{4}$/.test(p[0])).sort((a, b) => Number(a[0]) - Number(b[0]));
+  const below = sorted.filter((p) => Number(p[0]) < n).slice(-each);
+  const above = sorted.filter((p) => Number(p[0]) > n).slice(0, each);
+  return [...below, ...above];
+}
