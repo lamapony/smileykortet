@@ -4,6 +4,7 @@ import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { Distribution } from "@/components/Distribution";
 import { UnitList } from "@/components/UnitList";
+import { FindLink } from "@/components/FindLink";
 import { allUnits, canteenSummary } from "@/lib/data";
 import { share } from "@/lib/smiley-core.mjs";
 import { num, pct } from "@/lib/format";
@@ -37,9 +38,9 @@ export default function CanteensPage() {
             ...&rdquo;) er ikke med, og hovedkontorer tælles ikke.
           </p>
           <p>
-            <a href="#find" className="tap font-bold" data-testid="jump-find">
+            <FindLink target="find" testId="jump-find">
               Find en kantine blandt de {num(s.national.total)}
-            </a>
+            </FindLink>
           </p>
         </header>
 

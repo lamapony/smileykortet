@@ -13,6 +13,7 @@ import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
 import { citySiblings } from "@/lib/siblings";
 import { CitySiblings } from "@/components/CitySiblings";
+import { FindLink } from "@/components/FindLink";
 import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
@@ -57,9 +58,7 @@ export default async function PostcodePage({ params }: Params) {
           <span data-figure="units">{num(p.units)}</span> fødevarevirksomheder i Fødevarestyrelsens smileydata.
         </p>
         <p>
-          <a href="#alle" className="tap font-bold">
-            Find en enhed blandt de {num(p.units)}
-          </a>
+          <FindLink target="alle">Find en enhed blandt de {num(p.units)}</FindLink>
         </p>
         {town && (
           <p className="text-body text-muted" data-testid="town-note">
