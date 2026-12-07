@@ -101,7 +101,7 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
                 {c.label}
               </Link>
               <p className="meta">
-                CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i {num(c.postcodes)} postnumre.
+                CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i {c.postcodes === 1 ? "1 postnummer" : `${num(c.postcodes)} postnumre`}.
               </p>
               <p className="text-small">
                 Ingen anmærkninger:{" "}
