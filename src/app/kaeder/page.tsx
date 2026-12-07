@@ -3,7 +3,7 @@ import { Page } from "@/components/Site";
 import { pageMeta } from "@/lib/seo";
 import { SourceLine } from "@/components/SourceLine";
 import { ChainTable } from "@/components/ChainTable";
-import { chainLabel, chains } from "@/lib/data";
+import { chainLabel, chains, nameGroups } from "@/lib/data";
 import { num } from "@/lib/format";
 import { CHAIN_MIN_UNITS } from "@/lib/constants";
 
@@ -30,7 +30,7 @@ export default function ChainsPage() {
             virksomheder rangeres ikke.
           </p>
         </header>
-        <ChainTable rows={rows} minUnits={CHAIN_MIN_UNITS} />
+        <ChainTable rows={rows} minUnits={CHAIN_MIN_UNITS} nameGroups={nameGroups()} />
         <SourceLine extra={`CVR-numre med mindst ${CHAIN_MIN_UNITS} enheder`} />
       </div>
     </Page>

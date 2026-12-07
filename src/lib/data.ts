@@ -2,6 +2,8 @@
 import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { fromRow } from "./smiley-core.mjs";
+import { buildNameGroups, type NameGroups } from "./name-groups";
+import { CHAIN_MIN_UNITS } from "./constants";
 import type { Chain, Manifest, PostcodeEntry, RecentUnit, Unit, Dist } from "./types";
 
 const DATA = path.join(process.cwd(), "data");
@@ -54,4 +56,11 @@ export function unitsOfChain(cvr: string): Unit[] {
 /** Display label for a chain: what its unit names most often start with, e.g. "Burger King" (the dump has no company name). */
 export function chainLabel(c: Pick<Chain, "names">): string {
   return c.names.map((n) => n.name).join(", ");
+}
+
+let groups: NameGroups | null = null;
+/** Leading names of units outside the chains, for the chain finders (see name-groups.ts). About 3 KB gzipped. */
+export function nameGroups(): NameGroups {
+  if (!groups) groups = buildNameGroups(allUnits(), new Set(chains().map((c) => c.cvr)), CHAIN_MIN_UNITS);
+  return groups;
 }
