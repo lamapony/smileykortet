@@ -23,7 +23,6 @@
 ["6830","566417","BLAABJERG PLEJE OG AKTIVITSCENTER","Byagervej 19","Nørre Nebel","38660918","DD.56.29.00",0,1,"2025-06-18",1,"2024-05-29",1,"2020-07-07",1,"2019-01-09","https://findsmiley.dk/566417"],
 ["6830","567804","Cafe Lindvig","Vesterhavsvej 150","Nørre Nebel","31770955","DD.56.10.99",0,1,"2024-06-13",1,"2023-08-04",1,"2022-05-04",1,"2020-06-16","https://findsmiley.dk/567804"],
 ["6830","741879","Frahm´s Bageri ApS","Bredgade 40","Nørre Nebel","39451301","DD.10.71.20",0,1,"2026-01-29",1,"2025-09-15",1,"2025-05-07",1,"2023-09-15","https://findsmiley.dk/741879"],
-["6830","774261","Seawest Brasserie","Vesterhavsvej 81","Nørre Nebel","28842430","DD.56.10.99",0,1,"2025-01-15",1,"2024-11-18",1,"2024-10-14",1,"2024-08-13","https://findsmiley.dk/774261"],
 ["6830","790764","Danish Agro Lunde","Halagervej 1","Nørre Nebel","59789317","EE.46.30.88",0,1,"2025-09-04",1,"2022-08-24",1,"2020-10-05",1,"2019-05-06","https://findsmiley.dk/790764"],
 ["6830","792919","DLG/Land & Fritid Nr. Nebel","Borkvej 63","Nørre Nebel","24246930","EE.46.30.88",0,1,"2022-08-24",1,"2019-09-16",null,null,null,null,"https://findsmiley.dk/792919"],
 ["6830","945636","Teago ApS","Vesterhavsvej 327","Nørre Nebel","41394226","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/945636"],
@@ -47,7 +46,6 @@
 ["6830","1463168","Kebab House no.2 ApS","Bredgade 59 st","Nørre Nebel","45064433","DD.56.10.99",0,1,"2026-01-29",1,"2025-01-27",null,null,null,null,"https://findsmiley.dk/1463168"],
 ["6830","1480145","IS. NYMINDEGAB","Vesterhavsvej 326 st","Nørre Nebel","27192998","DD.56.10.99",0,1,"2025-05-07",null,null,null,null,null,null,"https://findsmiley.dk/1480145"],
 ["6830","1483583","strandpavillon","Vesterhavsvej 329","Nørre Nebel","45444546","DD.56.10.99",0,1,"2025-05-23",null,null,null,null,null,null,"https://findsmiley.dk/1483583"],
-["6830","1484389","Seawest Snackbar","Vesterhavsvej 81","Nørre Nebel","28842430","DD.56.10.99",0,1,"2025-08-13",null,null,null,null,null,null,"https://findsmiley.dk/1484389"],
 ["6830","1484827","Olsens Fisk","Blåbjergvej 21","Nørre Nebel","28014503","DD.47.23.00",0,1,"2026-06-18",1,"2025-07-01",null,null,null,null,"https://findsmiley.dk/1484827"],
 ["6830","1491881","Local Food ApS","Vesterhavsvej 316","Nørre Nebel","42402842","DD.47.10.99",0,1,"2025-08-21",null,null,null,null,null,null,"https://findsmiley.dk/1491881"],
 ["6830","1491882","Danish West Coast Gin ApS","Vesterhavsvej 316","Nørre Nebel","43235087","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1491882"],
@@ -58,6 +56,6 @@
 ["6830","1579671","Den Gyldne Pande Familierestaurant","Gammelgabvej 2","Nørre Nebel","46103211","DD.56.10.99",0,1,"2026-06-25",null,null,null,null,null,null,"https://findsmiley.dk/1579671"],
 ["6830","1584277","fireogfirs","Lydumvej 84","Nørre Nebel","46334035","DD.56.10.99",0,1,"2026-08-13",null,null,null,null,null,null,"https://findsmiley.dk/1584277"],
 ["6830","1602403","Landal Seawest","Vesterhavsvej 81","Nørre Nebel","32443966","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602403"],
-["6830","1797487","Seawest Brasseri","Vesterhavsvej 81","Nørre Nebel","32443966","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797487"],
-["6830","1797489","Seawest Snackbar","Vesterhavsvej 81","Nørre Nebel","32443966","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797489"]
+["6830","1797487","Seawest Brasseri","Vesterhavsvej 81","Nørre Nebel","32443966","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797487"],
+["6830","1797489","Seawest Snackbar","Vesterhavsvej 81","Nørre Nebel","32443966","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797489"]
 ]}

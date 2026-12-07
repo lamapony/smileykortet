@@ -19,13 +19,13 @@
 ["8410","504512","Syddjurs Gymnasium","Kr. Herskindsvej 6","Rønde","32799868","DD.56.10.99",0,1,"2025-02-27",1,"2024-04-22",1,"2023-08-17",1,"2022-11-09","https://findsmiley.dk/504512"],
 ["8410","539642","MENY Bager","Hovedgaden 49","Rønde","34404844","DD.10.71.20",0,1,"2024-09-12",1,"2024-06-27",2,"2024-05-06",2,"2024-04-25","https://findsmiley.dk/539642"],
 ["8410","544170","Dansk Maltwhisky Akademi","GL. Hovedvej 3","Rønde","18724804","DD.47.10.99",0,1,"2019-02-08",1,"2014-06-18",null,null,null,null,"https://findsmiley.dk/544170"],
-["8410","545881","Mols Røgeri Engros","Havhusevej 23","Rønde","27001300","EB.20.00.99",0,1,"2026-01-23",2,"2025-11-05",1,"2023-05-09",1,"2021-11-04","https://findsmiley.dk/545881"],
+["8410","545881","Mols Røgeri Engros","Havhusevej 23","Rønde","27001300","EB.20.00.99",0,1,"2026-11-23",1,"2026-01-23",2,"2025-11-05",1,"2023-05-09","https://findsmiley.dk/545881"],
 ["8410","556448","Viden Djurs - Kalø Økologisk Landbrugsskole Køkken","Skovridervej 3","Rønde","10520509","DD.56.29.00",0,1,"2026-06-22",1,"2025-09-02",1,"2025-01-30",1,"2024-10-21","https://findsmiley.dk/556448"],
 ["8410","569666","DAN CHRISTENSEN","Skrejrupvej 35","Rønde","19979083","DD.47.10.99",0,1,"2024-09-19",1,"2021-02-18",1,"2020-02-17",1,"2019-10-24","https://findsmiley.dk/569666"],
 ["8410","620982","Restaurant Moment ApS","Ravnen 1","Rønde","37378321","DD.56.10.99",0,1,"2025-08-12",1,"2021-10-13",1,"2020-06-25",1,"2019-11-27","https://findsmiley.dk/620982"],
 ["8410","715816","CIRCLE K RØNDE","Hovedgaden 74","Rønde","28142412","DD.47.10.99",0,1,"2025-04-10",1,"2024-11-07",1,"2022-03-29",1,"2021-06-30","https://findsmiley.dk/715816"],
 ["8410","717186","Cafeen Rønde Vandrehjem","Grenåvej 10A b","Rønde","26419719","DD.56.10.99",0,1,"2026-07-29",1,"2025-07-01",1,"2024-08-14",1,"2024-06-28","https://findsmiley.dk/717186"],
-["8410","718744","ESCONCEPT ApS","Vorregårdsparken 107","Rønde","32285821","EE.46.17.00",0,1,"2025-12-02",2,"2025-11-03",1,"2023-11-02",null,null,"https://findsmiley.dk/718744"],
+["8410","718744","ESCONCEPT ApS","Vorregårdsparken 107","Rønde","32285821","EE.46.17.00",0,1,"2026-12-02",1,"2026-11-19",1,"2025-12-02",2,"2025-11-03","https://findsmiley.dk/718744"],
 ["8410","720320","Restaurant Bag Søjlen v Dintcher Mehmed","Hovedgaden 5","Rønde","35582339","DD.56.10.99",0,1,"2026-07-15",1,"2026-05-21",1,"2024-08-21",1,"2024-04-30","https://findsmiley.dk/720320"],
 ["8410","733194","Brugsen Thorsager","Ryomvej 44","Rønde","39184710","DD.47.10.99",0,1,"2025-10-31",1,"2025-09-15",4,"2025-08-07",1,"2024-08-14","https://findsmiley.dk/733194"],
 ["8410","733376","Brugsen Thorsager, Slagter/Delikatesse","Ryomvej 44","Rønde","39184710","DD.47.20.99",0,1,"2023-09-07",1,"2021-08-27",1,"2020-10-15",1,"2019-08-28","https://findsmiley.dk/733376"],
@@ -73,5 +73,6 @@
 ["8410","1579472","Rønde pizza og grill","Hovedgaden 59","Rønde","40766359","DD.56.10.99",0,1,"2026-05-21",null,null,null,null,null,null,"https://findsmiley.dk/1579472"],
 ["8410","1582998","Beldring Chokolade","Vorregårdsparken 87","Rønde","40392858","00.00.02.T",0,1,"2026-07-09",null,null,null,null,null,null,"https://findsmiley.dk/1582998"],
 ["8410","1586499","MOLS IS","Fremtidsparken 5","Rønde","37142883","DD.56.10.99",0,1,"2026-07-29",null,null,null,null,null,null,"https://findsmiley.dk/1586499"],
-["8410","1587182","Småkageriets fabriksudsalg","Århusvej 25","Rønde","45755282","DD.47.10.99",0,1,"2026-07-29",null,null,null,null,null,null,"https://findsmiley.dk/1587182"]
+["8410","1587182","Småkageriets fabriksudsalg","Århusvej 25","Rønde","45755282","DD.47.10.99",0,1,"2026-07-29",null,null,null,null,null,null,"https://findsmiley.dk/1587182"],
+["8410","1798001","Fresh Bakery","Hovedgaden 30","Rønde","41569395","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798001"]
 ]}

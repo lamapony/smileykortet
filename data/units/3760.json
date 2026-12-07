@@ -22,7 +22,7 @@
 ["3760","120358","Kirkebogaard V/ Anne Birk Pedersen","Vietsvej 12","Gudhjem","30870964","DD.56.10.99",0,1,"2026-07-06",1,"2023-07-25",1,"2019-06-04",1,"2017-06-22","https://findsmiley.dk/120358"],
 ["3760","120384","Christiansø Gæstgiveri","Christiansø 10","Gudhjem","30873831","DD.56.10.99",0,1,"2023-09-11",1,"2020-09-30",1,"2019-07-11",1,"2018-06-06","https://findsmiley.dk/120384"],
 ["3760","120385","Røbo, Gruppe 1","Rø Skolevej 6","Gudhjem","26696348","DD.56.29.00",0,1,"2024-03-12",1,"2023-03-30",1,"2022-12-12",2,"2022-11-01","https://findsmiley.dk/120385"],
-["3760","122935","Ruth's Kryddersild","Christiansø 93","Gudhjem","33276605","EB.10.20.20",0,1,"2025-10-22",1,"2024-09-13",1,"2023-09-11",1,"2022-09-21","https://findsmiley.dk/122935"],
+["3760","122935","Ruth's Kryddersild","Christiansø 93","Gudhjem","33276605","EB.10.20.20",0,1,"2026-11-25",1,"2025-10-22",1,"2024-09-13",1,"2023-09-11","https://findsmiley.dk/122935"],
 ["3760","527588","Pandekagehuset","Brøddegade 15","Gudhjem","18183080","DD.56.10.99",0,1,"2026-08-19",2,"2026-07-02",1,"2025-09-01",2,"2025-07-22","https://findsmiley.dk/527588"],
 ["3760","561921","Restaurant 3760, v/Jon Andersen","Brøddegade 24","Gudhjem","33329768","DD.56.10.99",0,1,"2024-10-16",1,"2024-07-24",1,"2023-12-15",1,"2023-08-24","https://findsmiley.dk/561921"],
 ["3760","562066","Hos Truberg","Solstien 1","Gudhjem","17695789","DE.56.20.00",0,1,"2026-09-23",1,"2026-04-14",1,"2025-10-17",1,"2025-06-16","https://findsmiley.dk/562066"],
@@ -70,5 +70,6 @@
 ["3760","1580740","Piblanas Kaffe","Brøddegade 34","Gudhjem","42969281","DD.56.10.99",0,1,"2026-07-06",null,null,null,null,null,null,"https://findsmiley.dk/1580740"],
 ["3760","1580775","Spektakel Gudhjem ApS","Åbogade 2","Gudhjem","46411803","DD.56.10.99",0,1,"2026-07-15",null,null,null,null,null,null,"https://findsmiley.dk/1580775"],
 ["3760","1584013","Jylkat","Ejnar Mikkelsensvej 14","Gudhjem","42575836","DD.56.10.99",0,1,"2026-07-15",null,null,null,null,null,null,"https://findsmiley.dk/1584013"],
-["3760","1586841","Gudhjem Keramik v/Pernille Lind","Bryggerstræde 5A","Gudhjem","45738191","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1586841"]
+["3760","1586841","Gudhjem Keramik v/Pernille Lind","Bryggerstræde 5A","Gudhjem","45738191","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1586841"],
+["3760","1797493","WagyuBornholm","Studebyvej 3","Gudhjem","39311321","EE.46.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797493"]
 ]}

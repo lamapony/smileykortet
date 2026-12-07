@@ -12,7 +12,7 @@
 ["6470","78547","Hørup Plejecenter, Afd. Vest","Hørup Bygade 44 A","Sydals","29189773","DD.56.29.00",0,1,"2023-12-07",1,"2022-01-13",1,"2019-07-17",1,"2019-01-30","https://findsmiley.dk/78547"],
 ["6470","78642","REMA 1000","Søndre Landevej 217","Sydals","27039464","DD.47.10.99",0,1,"2024-09-12",1,"2024-06-21",1,"2023-07-13",1,"2022-11-21","https://findsmiley.dk/78642"],
 ["6470","78924","SuperBrugsen Delikatesse","Søndre Landevej 225","Sydals","20031611","DD.47.20.99",0,1,"2025-04-07",1,"2022-02-16",1,"2020-09-22",1,"2018-11-30","https://findsmiley.dk/78924"],
-["6470","79301","Frontmatec Tandslet A/S","Mommarkvej 293","Sydals","14307184","EB.20.16.99",0,1,"2025-09-22",1,"2023-04-26",1,"2021-04-28",1,"2019-03-25","https://findsmiley.dk/79301"],
+["6470","79301","Frontmatec Tandslet A/S","Mommarkvej 293","Sydals","14307184","EB.20.16.99",0,1,"2026-11-18",1,"2025-09-22",1,"2023-04-26",1,"2021-04-28","https://findsmiley.dk/79301"],
 ["6470","79336","Hørup Plejecenter, Smøgen/Drejet","Hørup Bygade 44 A","Sydals","29189773","DD.56.29.00",0,1,"2025-05-26",2,"2025-04-10",1,"2024-04-10",1,"2023-12-07","https://findsmiley.dk/79336"],
 ["6470","79337","Hørup Plejecenter, Nordhuset","Hørup Bygade 44 C","Sydals","29189773","DD.56.29.00",0,1,"2025-01-16",1,"2019-01-30",1,"2017-04-11",1,"2015-03-13","https://findsmiley.dk/79337"],
 ["6470","123634","Børnegalaksen i Hørup","Bonderosevej 1","Sydals","29189773","DD.56.29.00",0,1,"2025-04-28",1,"2024-04-22",1,"2023-09-15",1,"2019-01-16","https://findsmiley.dk/123634"],
@@ -34,7 +34,7 @@
 ["6470","1270150","cafeteria-Sydalshallen","Mommarkvej 352","Sydals","43636480","DD.56.10.99",0,1,"2023-01-11",null,null,null,null,null,null,"https://findsmiley.dk/1270150"],
 ["6470","1274447","Tandslet Naturbørnehave","Tandsbusk 2","Sydals","29189773","DD.56.29.00",0,1,"2025-03-04",2,"2025-01-23",1,"2023-03-17",null,null,"https://findsmiley.dk/1274447"],
 ["6470","1274454","Lysabild Børneunivers","Lysabildgade 2","Sydals","29189773","DD.56.29.00",0,1,"2023-04-10",null,null,null,null,null,null,"https://findsmiley.dk/1274454"],
-["6470","1277474","CK-Mt ApS","Holtvej 2","Sydals","37578606","EE.46.40.99",0,1,"2024-07-31",1,"2023-03-15",null,null,null,null,"https://findsmiley.dk/1277474"],
+["6470","1277474","CK-Mt ApS","Holtvej 2","Sydals","37578606","EE.46.40.99",0,1,"2026-11-18",1,"2024-07-31",1,"2023-03-15",null,null,"https://findsmiley.dk/1277474"],
 ["6470","1352358","Tiny SeaSide - Kegnæs","Østerbyvej 51","Sydals","42481106","DD.47.10.99",0,1,"2023-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1352358"],
 ["6470","1390956","Egeskovgaard Gårdbod","Lebølvej 35","Sydals","35774947","DD.47.10.99",0,1,"2026-11-16",1,"2024-11-25",1,"2023-11-07",null,null,"https://findsmiley.dk/1390956"],
 ["6470","1441743","Skovby Is og Grill","Kegnæsvej 56","Sydals","20783389","DD.56.10.99",0,1,"2025-08-06",1,"2024-07-03",null,null,null,null,"https://findsmiley.dk/1441743"],
@@ -48,5 +48,7 @@
 ["6470","1512661","Spisestedet","Egemose 2","Sydals","22010492","DD.56.10.99",0,1,"2026-05-13",1,"2026-01-22",null,null,null,null,"https://findsmiley.dk/1512661"],
 ["6470","1518519","Amigo Pizzeria","Mommarkvej 264","Sydals","46248058","DD.56.10.99",0,1,"2026-03-20",null,null,null,null,null,null,"https://findsmiley.dk/1518519"],
 ["6470","1587857","Nymarkgaard","Østerbyvej 12","Sydals","46425731","DD.56.10.99",0,1,"2026-08-06",null,null,null,null,null,null,"https://findsmiley.dk/1587857"],
-["6470","1592758","Sydals Pizza","Søndre Landevej 218","Sydals","46607821","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592758"]
+["6470","1592758","Sydals Pizza","Søndre Landevej 218","Sydals","46607821","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592758"],
+["6470","1603999","HANSENS GÅRDBUTIK","Mintebjergvej 29","Sydals",null,"00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603999"],
+["6470","1797711","Markbrug og salg v/Mads Brøgger","Nørre Landevej 66","Sydals","45847268","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797711"]
 ]}

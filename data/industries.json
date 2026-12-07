@@ -124,11 +124,6 @@
   "text": "Virksomhed, foreløbig: Fremstill. af fødevarekontaktmaterialer, industrigasser og lign. Isværker",
   "type": "Engros"
  },
- "00.00.04.J": {
-  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
-  "text": "Virksomhed, foreløbig: Fremstill. af bagværk, brød, pasta o.lign.",
-  "type": "Engros"
- },
  "99.99.99.H": {
   "industry": "Virksomheder, detailbranche endnu ikke tildelt",
   "text": "Midlertidig ejerskifte-branche",

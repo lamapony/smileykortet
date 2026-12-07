@@ -1,9 +1,9 @@
 {"shard":"6240","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6240"],"rows":[
 ["6240","76918","KLOSTERBAGERIET A/S","Markedsgade 3","Løgumkloster","21796298","DD.10.71.20",0,1,"2026-04-14",1,"2025-12-03",2,"2025-11-11",1,"2024-11-15","https://findsmiley.dk/76918"],
-["6240","77008","Kisbæk Slagteri Slagteri","Ginegaardsvej 3","Løgumkloster","24620255","EB.10.10.99",0,1,"2026-08-31",1,"2026-07-31",1,"2026-06-30",1,"2026-05-31","https://findsmiley.dk/77008"],
+["6240","77008","Kisbæk Slagteri Slagteri","Ginegaardsvej 3","Løgumkloster","24620255","EB.10.10.99",0,1,"2026-10-31",1,"2026-09-30",1,"2026-08-31",1,"2026-07-31","https://findsmiley.dk/77008"],
 ["6240","77025","Løgumkloster Efterskole","Tønder Landevej 6","Løgumkloster","52793211","DD.56.29.00",0,1,"2026-10-23",1,"2025-03-14",1,"2024-09-30",1,"2023-06-01","https://findsmiley.dk/77025"],
 ["6240","77033","Sportsefterskolen SINE","Idrætsvej 23","Løgumkloster","20267143","DD.56.29.00",0,1,"2026-03-25",1,"2024-11-07",1,"2023-10-31",1,"2022-04-28","https://findsmiley.dk/77033"],
-["6240","77147","HAWAII PIZZA EXPRESS V/FARAMARZ FALLAH","Markedsgade 28","Løgumkloster","16788996","DD.56.10.99",0,1,"2025-10-01",1,"2024-12-10",1,"2024-04-09",1,"2023-12-13","https://findsmiley.dk/77147"],
+["6240","77147","HAWAII PIZZA EXPRESS V/FARAMARZ FALLAH","Markedsgade 28","Løgumkloster","16788996","DD.56.10.99",0,1,"2026-11-25",1,"2025-10-01",1,"2024-12-10",1,"2024-04-09","https://findsmiley.dk/77147"],
 ["6240","77419","DØGNEREN V/LILLY M LUND","Markedspladsen 1","Løgumkloster","12469977","DD.47.10.99",0,1,"2024-02-05",1,"2022-02-28",1,"2020-06-10",1,"2019-10-01","https://findsmiley.dk/77419"],
 ["6240","77601","Kloster Røgeri v. Bent Poulsen","Markledgade 4","Løgumkloster","62691018","DD.47.22.00",0,1,"2022-12-02",1,"2019-10-16",1,"2018-10-23",1,"2017-11-13","https://findsmiley.dk/77601"],
 ["6240","77624","Kisbæk Slagteri, Butik","Ginegaardsvej 3","Løgumkloster","24620255","DD.47.22.00",0,1,"2026-05-07",1,"2025-07-08",1,"2024-08-30",1,"2024-03-14","https://findsmiley.dk/77624"],
@@ -13,7 +13,7 @@
 ["6240","77917","Ældrecentret Solgården Fælleskøkken","Lundbyesvej 36","Løgumkloster","29189781","DD.56.29.00",0,1,"2025-02-03",1,"2024-02-19",1,"2023-01-06",1,"2022-02-10","https://findsmiley.dk/77917"],
 ["6240","78126","LØGUMKLOSTER REFUGIUM","Refugievej 1","Løgumkloster","18010011","DD.56.29.00",0,1,"2026-02-05",1,"2024-11-15",1,"2024-07-04",1,"2024-04-04","https://findsmiley.dk/78126"],
 ["6240","78175","Ældrecentret Solgården, Afd. Birkely","Lundbyesvej 36","Løgumkloster","29189781","DD.56.29.00",0,1,"2024-02-19",1,"2023-01-06",1,"2021-05-03",1,"2020-09-21","https://findsmiley.dk/78175"],
-["6240","78516","SuperBrugsen Slagter","Østergade 25","Løgumkloster","40675116","DD.47.22.00",0,1,"2026-02-05",1,"2025-10-24",1,"2025-06-19",1,"2025-04-01","https://findsmiley.dk/78516"],
+["6240","78516","SuperBrugsen Slagter","Østergade 25","Løgumkloster","40675116","DD.47.22.00",0,1,"2026-11-25",1,"2026-02-05",1,"2025-10-24",1,"2025-06-19","https://findsmiley.dk/78516"],
 ["6240","78517","SuperBrugsen Delikatesse","Østergade 25","Løgumkloster","40675116","DD.47.20.99",0,1,"2025-10-24",1,"2024-11-07",1,"2024-02-05",1,"2023-11-13","https://findsmiley.dk/78517"],
 ["6240","78544","Kloster-Hallens Cafeteria","Idrætsvej 3","Løgumkloster","66177718","DD.56.10.99",0,1,"2025-11-11",1,"2022-04-21",1,"2021-11-17",1,"2019-11-18","https://findsmiley.dk/78544"],
 ["6240","78685","Løgumkloster Central Hotel v/Susan Norgard Pedersen","Markedsgade 15","Løgumkloster","31227003","DD.56.10.99",0,1,"2026-10-23",1,"2025-11-11",1,"2023-08-31",1,"2022-01-06","https://findsmiley.dk/78685"],
@@ -28,7 +28,7 @@
 ["6240","123145","Plejecenter Lindevang, Orkideen","Dravedvej 2 B","Løgumkloster","29189781","DD.56.29.00",0,1,"2024-10-15",1,"2023-10-31",1,"2020-02-11",1,"2019-02-20","https://findsmiley.dk/123145"],
 ["6240","541430","365discount Løgumkloster","Omfartsvej 2","Løgumkloster","11517498","DD.47.10.99",0,1,"2025-03-03",1,"2024-11-08",1,"2024-04-04",1,"2023-02-10","https://findsmiley.dk/541430"],
 ["6240","554218","Ældrecentret Solgården, Afd. Solen 1","Lundbyesvej 36","Løgumkloster","29189781","DD.56.29.00",0,1,"2024-04-10",1,"2021-10-29",1,"2018-01-09",1,"2016-01-08","https://findsmiley.dk/554218"],
-["6240","561875","Up-town","Markedsgade 11D","Løgumkloster","35488863","DD.56.10.99",0,1,"2025-02-13",1,"2022-09-29",1,"2021-12-13",1,"2021-11-23","https://findsmiley.dk/561875"],
+["6240","561875","Up-town","Markedsgade 11D","Løgumkloster","35488863","DD.56.10.99",0,1,"2026-11-25",1,"2025-02-13",1,"2022-09-29",1,"2021-12-13","https://findsmiley.dk/561875"],
 ["6240","566773","Jyske Dagligvarer","Branderupvej 28","Løgumkloster","32817319","EE.49.41.00",0,1,"2016-06-09",1,"2015-12-07",1,"2015-09-23",1,"2015-07-20","https://findsmiley.dk/566773"],
 ["6240","566962","Plejecenter Lindevang Dagcenter","Dravedvej 2 B","Løgumkloster","29189781","DD.56.29.00",0,1,"2025-02-03",1,"2024-10-15",1,"2020-02-11",1,"2019-01-21","https://findsmiley.dk/566962"],
 ["6240","634967","Pizza Express Bedsted","Valmuevej 2A","Løgumkloster","37388157","DD.56.10.99",0,1,"2025-02-13",1,"2020-08-26",1,"2019-01-24",1,"2017-06-15","https://findsmiley.dk/634967"],
@@ -48,7 +48,7 @@
 ["6240","1276500","S/I Deutscher Kindergarten Lügumkloster","Ringgade 1B","Løgumkloster","24193578","DD.56.29.00",0,1,"2026-02-05",1,"2024-02-19",1,"2023-02-13",null,null,"https://findsmiley.dk/1276500"],
 ["6240","1292652","Danish Bakers ApS","Ginegaardsvej 7","Løgumkloster","43771930","EB.10.30.99",0,1,"2026-03-25",1,"2025-09-11",1,"2025-04-07",1,"2025-01-15","https://findsmiley.dk/1292652"],
 ["6240","1387396","Nørbygaard økologi I/S Ægpakkeri","Roostvej 4","Løgumkloster","37637335","EE.46.30.99",0,1,"2025-08-19",2,"2025-01-29",1,"2024-01-18",null,null,"https://findsmiley.dk/1387396"],
-["6240","1440542","Madskabsvognen","Lærkevej 41","Løgumkloster","34090580","DD.56.10.99",0,1,"2024-06-26",null,null,null,null,null,null,"https://findsmiley.dk/1440542"],
+["6240","1440542","Madskabsvognen","Lærkevej 41","Løgumkloster","34090580","DD.56.10.99",0,1,"2026-12-02",1,"2024-06-26",null,null,null,null,"https://findsmiley.dk/1440542"],
 ["6240","1448552","Munkegrillen","Østergade 4","Løgumkloster","44930684","DD.56.10.99",0,1,"2026-04-29",1,"2025-05-13",2,"2025-04-01",1,"2024-10-29","https://findsmiley.dk/1448552"],
 ["6240","1451758","Folkets have","Nørrehede 1","Løgumkloster","43216872","DD.47.10.99",0,1,"2024-09-27",null,null,null,null,null,null,"https://findsmiley.dk/1451758"],
 ["6240","1461546","CL Partyservice Løgumkloster ApS","Storegade 6","Løgumkloster","45248186","DD.56.10.99",0,1,"2026-05-01",1,"2025-01-06",null,null,null,null,"https://findsmiley.dk/1461546"],
@@ -64,5 +64,5 @@
 ["6240","1580955","Æblevej 1","Æblevej 1","Løgumkloster","29189781","DD.56.29.00",0,1,"2026-08-05",null,null,null,null,null,null,"https://findsmiley.dk/1580955"],
 ["6240","1583907","CSM Logistik ApS","Lundbyesvej 13","Løgumkloster","38626469","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1583907"],
 ["6240","1587355","Janosch's Diner","Vinkelvej 7","Løgumkloster","45683087","DD.56.10.99",0,1,"2026-10-27",null,null,null,null,null,null,"https://findsmiley.dk/1587355"],
-["6240","1605231","pIZZA - Express","valmuevej 2 /Bedsted 2","Løgumkloster","43684434","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605231"]
+["6240","1605231","pIZZA - Express","valmuevej 2 /Bedsted 2","Løgumkloster","43684434","00.00.02.H",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1605231"]
 ]}

@@ -1,6 +1,6 @@
 {"shard":"1169","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1169"],"rows":[
 ["1169","115027","Trinitatis Menigheds Børnehave & Vuggestue","Store Kannikestræde 8A","København K","15104015","DD.56.29.00",0,1,"2026-09-04",1,"2024-02-14",1,"2023-09-25",1,"2022-12-13","https://findsmiley.dk/115027"],
-["1169","930173","Restaurant Det Lille Apotek","Store Kannikestræde 15","København K","41037369","DD.56.10.99",0,1,"2024-03-20",1,"2023-09-25",1,"2022-08-31",1,"2020-06-10","https://findsmiley.dk/930173"],
+["1169","930173","Restaurant Det Lille Apotek","Store Kannikestræde 15","København K","41037369","DD.56.10.99",0,1,"2026-11-27",1,"2024-03-20",1,"2023-09-25",1,"2022-08-31","https://findsmiley.dk/930173"],
 ["1169","1456427","RizRaz","Store Kannikestræde 19","København K","44506572","DD.56.10.99",0,1,"2025-08-28",1,"2024-10-31",null,null,null,null,"https://findsmiley.dk/1456427"],
 ["1169","1481253","PancakeBalls","Store Kannikestræde 2","København K","45266702","DD.56.30.99",0,1,"2026-08-14",2,"2026-04-24",null,null,null,null,"https://findsmiley.dk/1481253"]
 ]}

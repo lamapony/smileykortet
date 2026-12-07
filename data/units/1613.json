@@ -1,5 +1,6 @@
 {"shard":"1613","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1613"],"rows":[
-["1613","119757","Merkle Denmark A/S","Meldahlsgade 5 5","København V","25533267","DD.56.10.99",0,1,"2024-12-02",1,"2023-09-28",1,"2022-11-21",1,"2022-06-27","https://findsmiley.dk/119757"],
-["1613","947481","Valcon kantine v/ Kokkenes køkken","Meldahlsgade 5 2","København V","11394914","DD.56.10.99",1,1,"2025-11-17",1,"2024-12-02",1,"2023-09-28",1,"2022-11-16","https://findsmiley.dk/947481"],
-["1613","1584571","Time Copenhagen","Meldahlsgade 6","København V","39766558","DD.56.30.99",0,1,"2026-07-21",null,null,null,null,null,null,"https://findsmiley.dk/1584571"]
+["1613","119757","Merkle Denmark A/S","Meldahlsgade 5 5","København V","25533267","DD.56.10.99",0,1,"2026-11-30",1,"2024-12-02",1,"2023-09-28",1,"2022-11-21","https://findsmiley.dk/119757"],
+["1613","947481","Valcon kantine v/ Kokkenes køkken","Meldahlsgade 5 2","København V","11394914","DD.56.10.99",1,1,"2026-11-30",1,"2025-11-17",1,"2024-12-02",1,"2023-09-28","https://findsmiley.dk/947481"],
+["1613","1584571","Time Copenhagen","Meldahlsgade 6","København V","39766558","DD.56.30.99",0,1,"2026-07-21",null,null,null,null,null,null,"https://findsmiley.dk/1584571"],
+["1613","1797686","Folkekirkens Nødhjælp","Meldahlsgade 3 3","København V","36980214","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797686"]
 ]}

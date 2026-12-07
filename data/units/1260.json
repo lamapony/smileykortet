@@ -1,5 +1,5 @@
 {"shard":"1260","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1260"],"rows":[
-["1260","110452","MAJA Foods International A/S","Bredgade 36C 4","København K","19409678","EE.46.17.00",0,1,"2026-06-18",1,"2025-09-08",1,"2024-04-30",1,"2023-12-15","https://findsmiley.dk/110452"],
+["1260","110452","MAJA Foods International A/S","Bredgade 36C 4","København K","19409678","EE.46.17.00",0,1,"2026-11-27",1,"2026-06-18",1,"2025-09-08",1,"2024-04-30","https://findsmiley.dk/110452"],
 ["1260","110466","Cafe Oscar","Bredgade 58","København K","33591748","DD.56.10.99",0,1,"2025-09-18",2,"2025-08-22",1,"2024-07-12",1,"2024-03-27","https://findsmiley.dk/110466"],
 ["1260","112142","PHOENIX COPENHAGEN","Bredgade 37","København K","54399219","DD.56.10.99",0,1,"2026-08-17",1,"2025-11-06",1,"2025-08-04",1,"2023-08-28","https://findsmiley.dk/112142"],
 ["1260","115529","Odd Fellow Palæ v/ Restauration Palæet ApS","Bredgade 28","København K","29692297","DD.56.10.99",0,1,"2025-05-21",1,"2023-06-23",1,"2022-10-19",1,"2021-06-24","https://findsmiley.dk/115529"],
@@ -15,7 +15,7 @@
 ["1260","664898","Diamond Rice","Bredgade 29","København K","38041878","DD.56.10.99",0,1,"2026-09-09",2,"2026-07-28",1,"2025-08-06",1,"2025-04-29","https://findsmiley.dk/664898"],
 ["1260","664923","Alida Marstrand IVS","Bredgade 14-16","København K","38036467","DD.47.20.99",0,1,"2025-12-01",2,"2025-11-17",1,"2023-04-27",1,"2021-11-11","https://findsmiley.dk/664923"],
 ["1260","732454","Salon","Bredgade 63","København K","39128934","DD.56.10.99",0,1,"2026-09-15",1,"2025-08-29",1,"2024-05-13",1,"2023-10-24","https://findsmiley.dk/732454"],
-["1260","992829","Skagen Fiskerestaurant, Esplanaden","Bredgade 78","København K","42403091","DD.56.10.99",0,1,"2025-08-25",1,"2024-06-06",1,"2023-11-27",1,"2021-07-06","https://findsmiley.dk/992829"],
+["1260","992829","Skagen Fiskerestaurant, Esplanaden","Bredgade 78","København K","42403091","DD.56.10.99",0,2,"2026-11-24",1,"2025-08-25",1,"2024-06-06",1,"2023-11-27","https://findsmiley.dk/992829"],
 ["1260","993134","Nordic Toy ApS","Bredgade 22 kl","København K","38919393","DD.47.10.99",0,1,"2024-03-07",1,"2023-10-09",1,"2023-07-26",1,"2023-04-18","https://findsmiley.dk/993134"],
 ["1260","1010926","Bombwine Aps","Bredgade 33A 1","København K","42461113","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1010926"],
 ["1260","1143984","TasteBuddies","Bredgade 34E","København K","42308242","DD.47.22.00",0,1,"2021-12-08",null,null,null,null,null,null,"https://findsmiley.dk/1143984"],
@@ -30,8 +30,7 @@
 ["1260","1523128","Komuna x Arturel","Bredgade 73","København K","46356624","DD.56.10.99",0,1,"2026-06-24",2,"2026-04-30",null,null,null,null,"https://findsmiley.dk/1523128"],
 ["1260","1580333","Vicolo","Bredgade 56","København K","43820060","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1580333"],
 ["1260","1583014","Compass Group DK A/S 669710 hos Medicinsk Museion - Cafe","Bredgade 62","København K","81093628","DD.56.10.99",0,2,"2026-08-12",2,"2026-07-01",null,null,null,null,"https://findsmiley.dk/1583014"],
-["1260","1583479","Health Nordic A/S","Bredgade 72","København K","41314168","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1583479"],
-["1260","1587349","CAMETTE ApS","Bredgade 6 4","København K","80614810","EE.46.17.00",0,1,"2026-08-28",null,null,null,null,null,null,"https://findsmiley.dk/1587349"],
+["1260","1587349","CAMETTE ApS","Bredgade 6 4","København K","80614810","EE.46.17.00",0,1,"2026-11-27",1,"2026-08-28",null,null,null,null,"https://findsmiley.dk/1587349"],
 ["1260","1603074","Amager Fiskehus ApS Julebod","Bredgade 6","København K","89439515","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603074"],
 ["1260","1605264","Tilda Spisested + Catering","Bredgade 6","København K","39433184","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605264"]
 ]}

@@ -1,6 +1,6 @@
 {"shard":"3390","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3390"],"rows":[
 ["3390","91656","Behandlingshjemmet Sølager","Sølagervejen 40","Hundested","29190623","DD.56.29.00",0,1,"2023-10-23",1,"2022-11-09",1,"2021-05-18",1,"2020-03-06","https://findsmiley.dk/91656"],
-["3390","91670","ADM Denmark A/S","Bogbinderivej 6","Hundested","11169732","EB.20.00.99",0,2,"2026-06-30",1,"2026-02-03",2,"2025-12-03",1,"2025-07-07","https://findsmiley.dk/91670"],
+["3390","91670","ADM Denmark A/S","Bogbinderivej 6","Hundested","11169732","EB.20.00.99",0,2,"2026-09-25",2,"2026-06-30",1,"2026-02-03",2,"2025-12-03","https://findsmiley.dk/91670"],
 ["3390","91692","Netto 7811","Nørregade 48","Hundested","35954716","DD.47.10.99",0,1,"2025-11-26",1,"2023-07-19",1,"2021-01-26",1,"2020-07-14","https://findsmiley.dk/91692"],
 ["3390","91706","Dagli'Brugsen","Torupvejen 156","Hundested","70168316","DD.47.10.99",0,1,"2025-09-11",1,"2024-11-25",2,"2024-10-22",2,"2024-09-09","https://findsmiley.dk/91706"],
 ["3390","91959","A Henriksen Shipping A/S","Færgevejen 6","Hundested","28316658","EE.46.30.88",0,1,"2024-02-14",1,"2019-03-20",1,"2018-04-24",2,"2018-02-22","https://findsmiley.dk/91959"],
@@ -27,7 +27,6 @@
 ["3390","548031","Yo Yo Restaurantionsselskabet ApS","Nørregade 29A","Hundested","35859853","DD.56.10.99",0,1,"2026-02-20",1,"2023-09-06",1,"2022-12-09",1,"2022-09-27","https://findsmiley.dk/548031"],
 ["3390","554243","Hundested Børnehus","Højmarksvej 1","Hundested","29188416","DD.56.29.00",0,1,"2026-03-12",2,"2026-02-05",1,"2020-01-28",1,"2019-06-24","https://findsmiley.dk/554243"],
 ["3390","557353","Hundested Sandskulpturfestival","Kajgaden 7","Hundested","34229198","DD.47.10.99",0,1,"2021-06-30",1,"2017-07-17",null,null,null,null,"https://findsmiley.dk/557353"],
-["3390","568777","Bellona Restaurant","Nørregade 19","Hundested","36318708","DD.56.10.99",0,1,"2025-08-22",1,"2025-02-21",1,"2021-01-26",1,"2020-08-31","https://findsmiley.dk/568777"],
 ["3390","570368","Annslækkerier","Frederiksværkvej 13","Hundested","33904576","DD.10.71.20",0,1,"2021-07-05",1,"2020-06-09",1,"2018-05-14",1,"2017-07-28","https://findsmiley.dk/570368"],
 ["3390","575159","Mad og Mennesker ApS","Amtsvejen 280A","Hundested","36986840","DD.47.10.99",0,1,"2021-11-18",1,"2020-07-02",1,"2019-07-11",1,"2018-08-02","https://findsmiley.dk/575159"],
 ["3390","644743","Bennys ostebil","Stationsvej 4","Hundested","37454176","DD.47.20.99",0,1,"2023-06-07",1,"2022-06-13",1,"2018-06-28",1,"2017-09-20","https://findsmiley.dk/644743"],
@@ -64,7 +63,7 @@
 ["3390","1255342","Dok No. 35","Nørregade 35B","Hundested","43372858","DD.56.10.99",0,1,"2025-11-14",1,"2025-02-21",1,"2024-11-07",4,"2024-09-19","https://findsmiley.dk/1255342"],
 ["3390","1257893","BioVignes","Umanakvej 5","Hundested","43026208","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1257893"],
 ["3390","1269000","DanD I/S","Gl Kikhavnvej 18","Hundested","26263972","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1269000"],
-["3390","1282676","Pio Pharm Denmark ApS","Unovej 1","Hundested","43917951","EB.10.50.00",0,1,"2026-09-25",1,"2025-11-14",1,"2024-12-10",1,"2024-07-08","https://findsmiley.dk/1282676"],
+["3390","1282676","Pio Pharm Denmark ApS","Unovej 1","Hundested","43917951","EB.10.50.00",0,1,"2026-12-01",1,"2026-09-25",1,"2025-11-14",1,"2024-12-10","https://findsmiley.dk/1282676"],
 ["3390","1290400","TARAXACUM","Solen 1A","Hundested","43810995","DD.47.10.99",0,1,"2025-11-14",1,"2024-02-29",1,"2023-10-02",2,"2023-05-26","https://findsmiley.dk/1290400"],
 ["3390","1294798","Cafe Krogen v/Søren Kinnerup","Nørregade 13","Hundested","21123706","DD.56.30.99",0,1,"2026-03-26",2,"2026-02-20",1,"2023-10-03",1,"2023-06-27","https://findsmiley.dk/1294798"],
 ["3390","1340353","Molens Minigolf","Havnegade 16","Hundested","42064912","DD.47.10.99",0,1,"2023-05-30",null,null,null,null,null,null,"https://findsmiley.dk/1340353"],
@@ -93,7 +92,7 @@
 ["3390","1513043","Michele Lucarelli ApS","Ullerup Skovvej 9C","Hundested","45908623","DD.56.10.99",0,1,"2026-02-16",null,null,null,null,null,null,"https://findsmiley.dk/1513043"],
 ["3390","1514062","FJORDENS CAFE OG ISHUS APS","Havnegade 12","Hundested","38847260","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1514062"],
 ["3390","1514541","HUNDESTED IDRÆTSKLUB","Stadionvej 42","Hundested","50540758","DD.56.10.99",0,1,"2026-02-20",null,null,null,null,null,null,"https://findsmiley.dk/1514541"],
-["3390","1514814","DENPS ApS","Unovej 1","Hundested","37923206","EE.46.17.00",0,1,"2026-02-17",1,"2025-10-02",1,"2025-01-14",null,null,"https://findsmiley.dk/1514814"],
+["3390","1514814","DENPS ApS","Unovej 1","Hundested","37923206","EE.46.17.00",0,1,"2026-12-01",1,"2026-02-17",1,"2025-10-02",1,"2025-01-14","https://findsmiley.dk/1514814"],
 ["3390","1519211","Lynæs Burger og Is","Lynæs Havnevej 15B","Hundested","31808790","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1519211"],
 ["3390","1521116","Hundens Beer Garden","Nordre Beddingsvej 19","Hundested","35678492","DD.56.10.99",0,1,"2026-04-23",null,null,null,null,null,null,"https://findsmiley.dk/1521116"],
 ["3390","1523588","Restaurant Havfruen Hundested ApS","Nordre Beddingsvej 21","Hundested","41571160","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1523588"],
@@ -107,5 +106,5 @@
 ["3390","1602536","Solhav","Gyvelvej 4A","Hundested",null,"DD.10.71.20",0,1,"2026-11-03",2,"2026-10-23",null,null,null,null,"https://findsmiley.dk/1602536"],
 ["3390","1603568","Hundested Apotek","Nørregade 11","Hundested","37773239","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603568"],
 ["3390","1603797","HUNDESTED PIZZA BAR","Nørregade 45C","Hundested","46843088","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603797"],
-["3390","1797480","Bellona Restaurant ApS","Nørregade 19","Hundested","45095509","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797480"]
+["3390","1797480","Bellona Restaurant ApS","Nørregade 19","Hundested","45095509","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797480"]
 ]}

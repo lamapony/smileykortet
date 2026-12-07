@@ -65,7 +65,7 @@
 ["4400","504079","Lillebo","Frederik Andersensvej 9","Kalundborg","29189595","DD.56.29.00",0,1,"2025-05-07",1,"2024-04-24",1,"2023-06-15",1,"2023-03-06","https://findsmiley.dk/504079"],
 ["4400","504580","Cafe Fyret","Røsnæsvej 477","Kalundborg","33090099","DD.56.30.99",0,1,"2023-09-15",1,"2019-06-08",1,"2017-04-27",1,"2015-06-10","https://findsmiley.dk/504580"],
 ["4400","506018","Grillen i Vænget","Vænget 18","Kalundborg","34373000","DD.56.10.99",0,1,"2026-02-12",1,"2023-02-13",1,"2021-06-24",1,"2020-06-25","https://findsmiley.dk/506018"],
-["4400","529618","Air Liquide Danmark A/S","Rendsborgparken 3","Kalundborg","15036117","EB.20.00.99",0,1,"2024-12-09",1,"2022-10-19",1,"2018-03-14",1,"2016-02-11","https://findsmiley.dk/529618"],
+["4400","529618","Air Liquide Danmark A/S","Rendsborgparken 3","Kalundborg","15036117","EB.20.00.99",0,1,"2026-11-25",1,"2024-12-09",1,"2022-10-19",1,"2018-03-14","https://findsmiley.dk/529618"],
 ["4400","541114","Bahne Kalundborg","Kordilgade 18","Kalundborg","10166896","DD.47.10.99",0,1,"2019-02-14",1,"2017-04-06",null,null,null,null,"https://findsmiley.dk/541114"],
 ["4400","547728","Novozymes","Østre Havnevej 12","Kalundborg","10007127","EE.46.30.88",0,1,"2025-06-26",1,"2019-03-27",1,"2017-09-20",1,"2016-11-15","https://findsmiley.dk/547728"],
 ["4400","551617","Aktivitetscenter Munkesøen","Esbern Snaresvej 55","Kalundborg","33186223","DD.56.10.99",0,1,"2026-02-04",1,"2025-10-24",1,"2025-04-02",1,"2023-12-01","https://findsmiley.dk/551617"],
@@ -147,7 +147,6 @@
 ["4400","1221843","Din Fisk Kalundborg ApS","Nørre Alle 133","Kalundborg","42267384","DD.47.23.00",0,2,"2026-10-26",1,"2026-05-21",1,"2025-05-14",1,"2024-08-16","https://findsmiley.dk/1221843"],
 ["4400","1222841","LabCut Denmark I/S","Elmegade 36","Kalundborg","40185941","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1222841"],
 ["4400","1222849","Havkatten","Skibbrogade 3","Kalundborg","43100564","DD.56.30.99",0,1,"2022-05-17",null,null,null,null,null,null,"https://findsmiley.dk/1222849"],
-["4400","1227944","Meliora Bio","Asnæsvej 16B","Kalundborg","41266589","EB.20.00.99",0,1,"2025-10-02",1,"2024-10-10",1,"2023-11-30",1,"2023-08-23","https://findsmiley.dk/1227944"],
 ["4400","1236558","SKØL Brygkompagni ApS Beværtning","Skibbrogade 55 st","Kalundborg","43208136","DD.47.20.99",0,1,"2025-08-15",1,"2022-10-27",null,null,null,null,"https://findsmiley.dk/1236558"],
 ["4400","1240388","Biltema Kalundborg","Stejlhøj 33","Kalundborg","25289846","DD.56.10.99",0,1,"2025-10-30",1,"2025-04-02",1,"2024-03-12",1,"2023-06-01","https://findsmiley.dk/1240388"],
 ["4400","1250992","Butik Dyrehøj Vingaard 2021 A/S","Røsnæsvej 254","Kalundborg","42735116","DD.47.10.99",0,1,"2023-12-06",null,null,null,null,null,null,"https://findsmiley.dk/1250992"],
@@ -199,7 +198,6 @@
 ["4400","1504628","Netto 7348","Gl Sorøvej 6","Kalundborg","35954716","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1504628"],
 ["4400","1505111","Meyers, Kalundborg Novonesis","Hallas Alle 1 1","Kalundborg","26631521","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1505111"],
 ["4400","1506595","Esbern Snare ApS Selskabslokaler","Kordilgade 18 2","Kalundborg","39715384","DD.56.10.99",0,1,"2025-11-05",null,null,null,null,null,null,"https://findsmiley.dk/1506595"],
-["4400","1507392","A Carioca Pizzaria og grill","Skibbrogade 7","Kalundborg","45971236","DD.56.10.99",0,4,"2026-05-01",2,"2026-01-20",null,null,null,null,"https://findsmiley.dk/1507392"],
 ["4400","1508217","McDonald's Kalundborg","Stejlhøjvej 7","Kalundborg","44286289","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1508217"],
 ["4400","1509705","Byens Kebab ApS","Bredgade 48","Kalundborg","45969460","DD.56.10.99",0,1,"2025-12-08",2,"2025-12-05",null,null,null,null,"https://findsmiley.dk/1509705"],
 ["4400","1510112","La Smil","Kordilgade 21 st","Kalundborg","44828146","DD.56.10.99",0,1,"2026-01-07",null,null,null,null,null,null,"https://findsmiley.dk/1510112"],
@@ -212,6 +210,7 @@
 ["4400","1519649","Orbis Trading Partners ApS","Ingeborgs Alle 15","Kalundborg","44995956","EE.46.17.00",0,1,"2026-10-23",null,null,null,null,null,null,"https://findsmiley.dk/1519649"],
 ["4400","1520508","Louise Lund Dansk Mad - Nye tider","Kordilgade 30 st","Kalundborg","34418489","DD.47.20.99",0,1,"2026-04-09",null,null,null,null,null,null,"https://findsmiley.dk/1520508"],
 ["4400","1521438","Compass Group DK 514511 Kalundborg Lev.kantine","Hareskovvej 12","Kalundborg","81093628","DD.56.10.99",1,1,"2026-04-23",null,null,null,null,null,null,"https://findsmiley.dk/1521438"],
+["4400","1521547","Faroe Water ApS","Elledevej 15","Kalundborg","46261836","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1521547"],
 ["4400","1523312","Compass Group DK A/S 653812 hos Novo Nordisk LA","Hallas Alle 246","Kalundborg","81093628","DD.56.10.99",0,1,"2026-05-19",null,null,null,null,null,null,"https://findsmiley.dk/1523312"],
 ["4400","1523610","Penselstrøg","Kordilgade 5","Kalundborg","46379438","DD.23.00.99",0,1,"2026-05-19",null,null,null,null,null,null,"https://findsmiley.dk/1523610"],
 ["4400","1582972","Golden Wave","Kordilgade 22 st","Kalundborg","46301803","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1582972"],
@@ -224,5 +223,7 @@
 ["4400","1589847","havnegrillen","Vestre Havneplads 5","Kalundborg","46639537","DD.56.10.99",0,1,"2026-09-17",null,null,null,null,null,null,"https://findsmiley.dk/1589847"],
 ["4400","1601799","Byens Pizza","Skibbrogade 49","Kalundborg","19386384","DD.56.10.99",0,1,"2026-11-05",null,null,null,null,null,null,"https://findsmiley.dk/1601799"],
 ["4400","1602431","BASF AS","Juelsmindevej 24","Kalundborg","32194591","00.00.03.C",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602431"],
-["4400","1605565","Brazil BBQ","Skibbrogade 7V","Kalundborg","40728872","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605565"]
+["4400","1798248","D-E Rensvane ApS","Hallas Alle 1","Kalundborg","42942928","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798248"],
+["4400","1798249","D-E Rensvane ApS","Hallas Alle 1","Kalundborg","42942928","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798249"],
+["4400","1798250","D-E Rensvane ApS","Hallas Alle 1","Kalundborg","42942928","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798250"]
 ]}

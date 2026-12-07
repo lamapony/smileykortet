@@ -1,6 +1,6 @@
 {"shard":"1074","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1074"],"rows":[
 ["1074","530860","museo","Lille Kongensgade 16","København K","35242139","DD.56.30.99",0,1,"2025-06-20",1,"2024-11-11",1,"2024-08-07",1,"2017-12-05","https://findsmiley.dk/530860"],
-["1074","543000","Llama","Lille Kongensgade 14","København K","35399550","DD.56.10.99",0,1,"2024-04-25",1,"2024-03-15",1,"2021-09-10",1,"2020-12-03","https://findsmiley.dk/543000"],
+["1074","543000","Llama","Lille Kongensgade 14","København K","35399550","DD.56.10.99",0,2,"2026-11-27",1,"2024-04-25",1,"2024-03-15",1,"2021-09-10","https://findsmiley.dk/543000"],
 ["1074","771998","Restaurant Skindbuksen","Lille Kongensgade 4 kl","København K","34602794","DD.56.10.99",0,1,"2026-05-06",1,"2025-09-26",1,"2024-10-04",1,"2024-06-13","https://findsmiley.dk/771998"],
 ["1074","1397290","Bar Poldo","Lille Kongensgade 6 st","København K","42935298","DD.56.10.99",0,1,"2025-04-10",1,"2024-11-14",1,"2023-12-20",null,null,"https://findsmiley.dk/1397290"],
 ["1074","1520854","Sprød & Co. LKG ApS","Lille Kongensgade 14 st","København K","46213505","DD.56.10.99",0,1,"2026-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1520854"]

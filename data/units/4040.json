@@ -7,7 +7,7 @@
 ["4040","93769","Kvickly Bager","Jyllingecentret 2","Jyllinge","69458416","DD.10.71.20",0,1,"2025-03-05",1,"2023-05-22",1,"2022-06-16",1,"2022-03-18","https://findsmiley.dk/93769"],
 ["4040","94391","G.C.L. ApS","Dalvej 6","Jyllinge","17473948","EE.49.41.00",0,1,"2012-09-19",null,null,null,null,null,null,"https://findsmiley.dk/94391"],
 ["4040","94743","Børnehuset Nordstjernen","Tranevej 7","Jyllinge","29189404","DD.56.29.00",0,1,"2025-03-05",1,"2023-06-09",1,"2022-10-11",1,"2021-12-16","https://findsmiley.dk/94743"],
-["4040","94942","Børnehuset Arken","Skovbrynet 6","Jyllinge","29189404","DD.56.29.00",0,2,"2026-09-01",1,"2025-08-22",1,"2023-03-07",1,"2021-07-08","https://findsmiley.dk/94942"],
+["4040","94942","Børnehuset Arken","Skovbrynet 6","Jyllinge","29189404","DD.56.29.00",0,1,"2026-11-12",2,"2026-09-01",1,"2025-08-22",1,"2023-03-07","https://findsmiley.dk/94942"],
 ["4040","94943","Koglerne Team 1","Skovbrynet 1","Jyllinge","29189404","DD.56.29.00",0,1,"2024-05-15",1,"2024-02-28",2,"2024-01-17",2,"2023-12-14","https://findsmiley.dk/94943"],
 ["4040","94976","Børnehuset Skovly","Skovbrynet 2","Jyllinge","29189404","DD.56.29.00",0,1,"2026-05-11",1,"2025-05-12",1,"2024-05-15",1,"2024-04-23","https://findsmiley.dk/94976"],
 ["4040","95112","Nordmarksgrillen","Osvej Vest 89","Jyllinge","18134403","DD.56.10.99",0,1,"2026-02-19",1,"2025-08-21",2,"2025-05-27",1,"2022-09-29","https://findsmiley.dk/95112"],
@@ -56,10 +56,10 @@
 ["4040","1464073","PaTrio Vin","Olesvej 35","Jyllinge","37159980","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1464073"],
 ["4040","1486738","MustEat","Jyllingecentret 27","Jyllinge","45523888","DD.56.10.99",0,1,"2026-02-19",1,"2025-08-22",null,null,null,null,"https://findsmiley.dk/1486738"],
 ["4040","1490772","Jyllinge apotek","Jyllingecentret 31","Jyllinge","18989840","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1490772"],
-["4040","1511699","Cafe Lilly ApS","Jyllingecentret 17","Jyllinge","45786404","DD.56.10.99",0,1,"2026-01-16",null,null,null,null,null,null,"https://findsmiley.dk/1511699"],
 ["4040","1519460","Hotel Søfryd","Søfrydvej 8","Jyllinge","40522352","DD.56.10.99",0,1,"2026-04-13",null,null,null,null,null,null,"https://findsmiley.dk/1519460"],
 ["4040","1578023","HS Tech v/ Frank Hackmann","Møllehaven 12B","Jyllinge","46087925","EE.46.40.99",0,1,"2026-07-16",null,null,null,null,null,null,"https://findsmiley.dk/1578023"],
 ["4040","1580123","Børnehuset Akeleje","Lises Markvej 2","Jyllinge","29189404","DD.56.29.00",0,1,"2026-06-11",null,null,null,null,null,null,"https://findsmiley.dk/1580123"],
 ["4040","1599895","Organic Market Jyllinge","Møllehaven 13","Jyllinge","42343498","DD.47.10.99",0,1,"2026-10-15",null,null,null,null,null,null,"https://findsmiley.dk/1599895"],
-["4040","1605502","Cafe Lilly i Jyllinge","Jyllingecentret 17","Jyllinge","46296087","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605502"]
+["4040","1605502","Cafe Lilly i Jyllinge","Jyllingecentret 17","Jyllinge","46296087","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605502"],
+["4040","1797679","Vineaux","Rådalsvej 46","Jyllinge","46933370","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797679"]
 ]}

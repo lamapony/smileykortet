@@ -60,7 +60,6 @@
 ["7900","129939","Foldager Transport ApS","Primulavej 2","Nykøbing M","32451306","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/129939"],
 ["7900","505388","Morsø Jernstøberi A/S","Furvej 6","Nykøbing M","16314285","EB.20.16.99",0,1,"2025-03-24",1,"2024-04-25",1,"2023-12-08",1,"2022-06-10","https://findsmiley.dk/505388"],
 ["7900","510229","Kurt Mehl","Ternevej 32","Nykøbing M","21661872","EE.49.41.00",0,1,"2020-06-23",null,null,null,null,null,null,"https://findsmiley.dk/510229"],
-["7900","520265","Danhostel Nykøbing Mors","Øroddevej 15","Nykøbing M","21355143","DD.56.10.99",0,1,"2022-06-07",1,"2018-05-30",1,"2016-08-16",1,"2015-09-01","https://findsmiley.dk/520265"],
 ["7900","523241","Holmens Slagter","Holmen 7 st.","Nykøbing M","35024352","DD.47.22.00",0,1,"2026-07-29",1,"2026-06-02",1,"2026-01-19",1,"2025-02-07","https://findsmiley.dk/523241"],
 ["7900","530610","Kop & Kande Nykøbing Mors ApS","Algade 14","Nykøbing M","31872324","DD.47.10.99",0,1,"2021-05-05",null,null,null,null,null,null,"https://findsmiley.dk/530610"],
 ["7900","544086","Morsø Camping & Hytter v/Allan Haustrup","Pavillonvej 1-7","Nykøbing M","35117768","DD.47.10.99",0,1,"2025-04-16",1,"2022-04-26",1,"2020-06-11",1,"2018-05-30","https://findsmiley.dk/544086"],
@@ -154,7 +153,7 @@
 ["7900","1493943","AKTIVITETSCENTRET Klub Paraplyen","Fyrvejen 65","Nykøbing M","44610116","DD.56.10.99",0,1,"2025-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1493943"],
 ["7900","1503274","Holmen Cafe og Restaurant ApS","Holmen 3","Nykøbing M","45896714","DD.56.10.99",0,1,"2026-10-02",1,"2025-10-28",null,null,null,null,"https://findsmiley.dk/1503274"],
 ["7900","1508491","Morshandel","Holgersgade 1","Nykøbing M","18614871","DD.47.10.99",0,1,"2026-09-24",2,"2025-12-12",null,null,null,null,"https://findsmiley.dk/1508491"],
-["7900","1509726","Nissedal Mikrobageri","Nissedalsvej 16","Nykøbing M",null,"EB.10.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1509726"],
+["7900","1509726","Nissedal Mikrobageri","Nissedalsvej 16","Nykøbing M",null,"DD.10.71.20",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1509726"],
 ["7900","1511349","FGU Nordvest Morsø","Limfjordsvej 95","Nykøbing M","39815435","DD.56.29.00",0,1,"2026-01-19",null,null,null,null,null,null,"https://findsmiley.dk/1511349"],
 ["7900","1511902","Fjordens Snaps og Destilleri","Strandgaden 59","Nykøbing M","41816120","DD.47.20.99",0,1,"2026-10-12",null,null,null,null,null,null,"https://findsmiley.dk/1511902"],
 ["7900","1521274","LARSEN Nykøbing Mors","Algade 7","Nykøbing M","58448311","DD.47.20.99",0,1,"2026-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1521274"],
@@ -163,7 +162,8 @@
 ["7900","1579985","TYPOGRAPHIC A/S","Grønlandsvej 1","Nykøbing M","27210236","EE.46.30.88",0,1,"2026-06-08",null,null,null,null,null,null,"https://findsmiley.dk/1579985"],
 ["7900","1581531","Mors Pizzeria v/Nader Peyman","Grønnegade 9","Nykøbing M","27485626","DD.56.10.99",0,1,"2026-07-02",null,null,null,null,null,null,"https://findsmiley.dk/1581531"],
 ["7900","1582971","Nexus bar & natklub","Havnegade 14","Nykøbing M","46285573","DD.56.30.99",0,1,"2026-07-29",null,null,null,null,null,null,"https://findsmiley.dk/1582971"],
-["7900","1591122","Kulturmanegen","Gammel Landevej 31","Nykøbing M","46484576","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1591122"],
+["7900","1591122","Kulturmanegen","Gammel Landevej 31","Nykøbing M","46484576","DD.56.10.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1591122"],
 ["7900","1591125","VOGNMAND TORBEN LADEFOGED ApS","Råghøj 61","Nykøbing M","35659943","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1591125"],
-["7900","1605081","Mors Madbiks ApS","Nygade 9 st","Nykøbing M","45777561","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605081"]
+["7900","1603952","Mors sushi ApS","Algade 26","Nykøbing M","46850629","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603952"],
+["7900","1605081","Mors Madbiks ApS","Nygade 9 st","Nykøbing M","45777561","DD.56.10.99",0,1,"2026-11-19",null,null,null,null,null,null,"https://findsmiley.dk/1605081"]
 ]}

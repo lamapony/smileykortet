@@ -1,5 +1,5 @@
 {"shard":"4171","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4171"],"rows":[
-["4171","84073","GLUMSØ SLAGTEHUS APS","Søvej 5","Glumsø","13201846","EB.10.10.99",0,1,"2026-09-01",1,"2026-08-03",1,"2026-07-02",1,"2026-06-02","https://findsmiley.dk/84073"],
+["4171","84073","GLUMSØ SLAGTEHUS APS","Søvej 5","Glumsø","13201846","EB.10.10.99",0,1,"2026-12-02",1,"2026-12-02",1,"2026-12-02",1,"2026-09-01","https://findsmiley.dk/84073"],
 ["4171","84079","EDDIES KØD I/S","Storegade 12","Glumsø","29064245","DD.47.22.00",0,1,"2026-02-27",1,"2025-09-04",1,"2024-08-23",1,"2024-03-15","https://findsmiley.dk/84079"],
 ["4171","84696","SuperBrugsen Glumsø Dagligvarer","Østergade 8","Glumsø","10708915","DD.47.10.99",0,1,"2021-08-02",1,"2019-02-20",1,"2017-06-28",1,"2015-06-29","https://findsmiley.dk/84696"],
 ["4171","85277","Søvang Plejecenter","Søvænget 43","Glumsø","29189625","DD.56.29.00",0,1,"2026-01-20",1,"2024-02-22",1,"2021-04-23",1,"2018-01-17","https://findsmiley.dk/85277"],
@@ -24,5 +24,6 @@
 ["4171","1506061","Åsø moskusopdræt","Åsøvej 42","Glumsø",null,"DD.47.10.99",0,1,"2026-05-05",null,null,null,null,null,null,"https://findsmiley.dk/1506061"],
 ["4171","1523468","Den Lille Pandekage og Isvogn ApS","Tyvelsevej 43","Glumsø","46139690","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1523468"],
 ["4171","1578298","Møllers is ApS","Østergade 4","Glumsø","45915050","DD.47.20.99",0,1,"2026-06-11",null,null,null,null,null,null,"https://findsmiley.dk/1578298"],
-["4171","1601503","Tartino","Erantisvej 19","Glumsø","44222272","EE.46.30.88",0,1,"2026-11-03",null,null,null,null,null,null,"https://findsmiley.dk/1601503"]
+["4171","1601503","Tartino","Erantisvej 19","Glumsø","44222272","EE.46.30.88",0,1,"2026-11-03",null,null,null,null,null,null,"https://findsmiley.dk/1601503"],
+["4171","1797553","Møllers is udekørende","Østergade 4","Glumsø","45915050","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797553"]
 ]}

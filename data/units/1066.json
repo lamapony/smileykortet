@@ -1,5 +1,4 @@
 {"shard":"1066","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1066"],"rows":[
 ["1066","565772","Restaurant KöD København","Admiralgade 25","København K","36725222","DD.56.10.99",0,1,"2026-05-08",1,"2025-05-01",1,"2024-08-01",1,"2023-12-19","https://findsmiley.dk/565772"],
-["1066","652607","Admiralgade 26 Stuen ApS","Admiralgade 26","København K","36918470","DD.56.10.99",0,2,"2026-11-12",1,"2023-11-07",1,"2023-02-20",1,"2022-11-24","https://findsmiley.dk/652607"],
-["1066","1603764","Banana Cph A/S","Admiralgade 21","København K","39028085","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603764"]
+["1066","652607","Admiralgade 26 Stuen ApS","Admiralgade 26","København K","36918470","DD.56.10.99",0,2,"2026-11-12",1,"2023-11-07",1,"2023-02-20",1,"2022-11-24","https://findsmiley.dk/652607"]
 ]}

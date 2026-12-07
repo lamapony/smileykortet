@@ -1,6 +1,6 @@
 {"shard":"1819","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1819"],"rows":[
 ["1819","114477","Granola ApS","Værnedamsvej 5","Frederiksberg C","31328020","DD.56.10.99",0,1,"2025-01-21",1,"2024-10-03",1,"2023-09-13",1,"2022-06-22","https://findsmiley.dk/114477"],
-["1819","114790","Le Gourmand","Værnedamsvej 3A","Frederiksberg C","29012881","DD.47.20.99",0,1,"2026-05-18",4,"2026-03-19",2,"2026-01-21",2,"2025-11-12","https://findsmiley.dk/114790"],
+["1819","114790","Le Gourmand","Værnedamsvej 3A","Frederiksberg C","29012881","DD.47.20.99",0,4,"2026-11-26",1,"2026-05-18",4,"2026-03-19",2,"2026-01-21","https://findsmiley.dk/114790"],
 ["1819","115041","Lagkagehuset","Værnedamsvej 1","Frederiksberg C","20213094","DD.10.71.20",0,1,"2025-02-06",1,"2024-03-27",1,"2019-11-29",1,"2017-01-25","https://findsmiley.dk/115041"],
 ["1819","115360","Cafe Viggo","Værnedamsvej 15","Frederiksberg C","27541836","DD.56.10.99",0,1,"2026-01-21",2,"2025-11-12",1,"2023-05-02",1,"2023-01-19","https://findsmiley.dk/115360"],
 ["1819","116150","Juul's Vin og Spiritus A/S","Værnedamsvej 15","Frederiksberg C","34581959","DD.47.10.99",0,1,"2019-01-28",1,"2017-06-14",1,"2015-10-06",null,null,"https://findsmiley.dk/116150"],

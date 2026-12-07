@@ -1,10 +1,9 @@
 {"shard":"9981","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9981"],"rows":[
 ["9981","24461","Kragskovhede Syge/isol. Køkken","Sindalvej 81","Jerup","15739576","DD.56.10.99",0,1,"2025-03-31",1,"2023-03-02",1,"2019-11-08",1,"2017-10-25","https://findsmiley.dk/24461"],
 ["9981","517659","Lasses Pølsevogn","Milrimvej 105","Jerup","33311672","DD.56.10.99",0,1,"2025-12-09",1,"2019-10-25",1,"2017-11-07",1,"2015-09-16","https://findsmiley.dk/517659"],
-["9981","539995","Statsfængslet Kragskovhede","Sindalvej 81","Jerup","53383211","EE.46.40.99",0,1,"2020-05-19",1,"2019-10-15",1,"2016-08-23",1,"2014-03-17","https://findsmiley.dk/539995"],
 ["9981","910415","Bixen Kragskovhede","Sindalvej 81","Jerup","28394535","DD.47.10.99",0,1,"2025-11-06",1,"2025-03-31",1,"2025-01-29",1,"2024-02-21","https://findsmiley.dk/910415"],
 ["9981","1009867","Jerup Bed & Breakfast","Skagensvej 433","Jerup","42344001","DD.56.10.99",0,1,"2024-11-25",1,"2023-08-22",1,"2022-07-13",1,"2021-08-26","https://findsmiley.dk/1009867"],
-["9981","1213637","Gripwiq ApS","Søndergårdsvej 11","Jerup","36499206","EB.20.16.99",0,1,"2024-11-13",1,"2023-01-11",1,"2022-04-19",1,"2022-03-02","https://findsmiley.dk/1213637"],
+["9981","1213637","Gripwiq ApS","Søndergårdsvej 11","Jerup","36499206","EB.20.16.99",0,1,"2026-11-25",1,"2024-11-13",1,"2023-01-11",1,"2022-04-19","https://findsmiley.dk/1213637"],
 ["9981","1340175","Skagen OX ApS","Skagensvej 360","Jerup","43487639","DD.47.22.00",0,1,"2024-03-08",1,"2023-07-21",null,null,null,null,"https://findsmiley.dk/1340175"],
 ["9981","1586993","Bratten Købmand & Café ApS","Brattenvej 36A","Jerup","46161777","DD.56.10.99",0,2,"2026-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1586993"],
 ["9981","1587127","NORDSTEN - café & Ophold ApS","Bådhusvej 4","Jerup","46363671","DD.56.10.99",0,1,"2026-10-29",null,null,null,null,null,null,"https://findsmiley.dk/1587127"]
