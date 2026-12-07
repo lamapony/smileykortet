@@ -10,6 +10,13 @@ import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Pc = [postcode: string, city: string, units: number];
 
+function suggestPostcodes(rows: Pc[], query: string): Pc[] {
+  const s = query.trim();
+  if (!s) return [];
+  if (/^\d+$/.test(s)) return rows.filter((p) => p[0].startsWith(s)).slice(0, 8);
+  return matchTowns(rows, (p) => p[1], s);
+}
+
 /** Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash. */
 export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const [index, setIndex] = useState<Pc[] | null>(null);
@@ -49,8 +56,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   const suggestions = useMemo(() => {
     const s = q.trim();
     if (!index || !s || (chosen && s === chosen[0])) return [];
-    if (/^\d+$/.test(s)) return index.filter((p) => p[0].startsWith(s)).slice(0, 8);
-    return matchTowns(index, (p) => p[1], s);
+    return suggestPostcodes(index, s);
   }, [index, q, chosen]);
 
   /**
@@ -89,7 +95,8 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         onSubmit={(e) => {
           e.preventDefault();
           loadIndex().then((d) => {
-            const hit = d?.find((p) => p[0] === q.trim()) ?? suggestions[0];
+            if (!d) return;
+            const hit = d.find((p) => p[0] === q.trim()) ?? suggestPostcodes(d, q)[0];
             if (hit) choose(hit, { focus: true });
           });
         }}

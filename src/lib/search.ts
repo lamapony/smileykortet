@@ -19,23 +19,101 @@ function loose(s: string): string {
   return s.replace(/aa/g, "a").replace(/ae/g, "a").replace(/oe/g, "o");
 }
 
+/** Standard Danish postal abbreviations that never clash with another Danish town name. */
+const STANDALONE_TOWN_PREFIX: Record<string, string> = {
+  kbh: "koebenhavn",
+  frb: "frederiksberg",
+  kgs: "kongens",
+  nr: "noerre",
+  sdr: "soender",
+};
+
+/** Short prefix abbreviations expanded only when followed by another word ("St. Heddinge", "Kr. Hyllinge"). */
+const LEADING_TOWN_PREFIX: Record<string, string> = {
+  ...STANDALONE_TOWN_PREFIX,
+  st: "store",
+  kr: "kirke",
+  v: "vester",
+  oe: "oester",
+  o: "oester",
+};
+
 /**
- * Town suggestions: rows whose town starts with the query. Exact spellings come first, then towns that only match
- * when Danish letters are typed as plain ones ("Kobenhavn", "Koge", "Arhus"), so a phone without a Danish keyboard
- * still reaches København, Køge and Aarhus. Order within each group is the input order.
+ * DAR/PostNord trailing region and type abbreviations used in Danish postcode city names.
+ * Every key is a prefix of its full word, so expanding the town's suffix matches both "Nykøbing F" and "Nykøbing Falster".
+ */
+const TOWN_SUFFIX: Record<string, string> = {
+  f: "falster",
+  m: "mors",
+  sj: "sjaelland",
+  midtsj: "midtsjaelland",
+  l: "lolland",
+  j: "jylland",
+  jyll: "jylland",
+  vestj: "vestjylland",
+  st: "stationsby",
+  djurs: "djursland",
+};
+
+function expandTownQuery(folded: string): string {
+  const words = folded.split(" ");
+  const expanded = (words.length > 1 ? LEADING_TOWN_PREFIX : STANDALONE_TOWN_PREFIX)[words[0]];
+  return expanded ? [expanded, ...words.slice(1)].join(" ") : folded;
+}
+
+function expandTownName(folded: string): string {
+  const words = folded.split(" ");
+  if (words.length < 2) return folded;
+  const last = words[words.length - 1];
+  // 5230 Odense M is a city district, not Mors.
+  if (last === "m" && words[0] === "odense") return folded;
+  const full = TOWN_SUFFIX[last];
+  return full ? [...words.slice(0, -1), full].join(" ") : folded;
+}
+
+/**
+ * Town suggestions: matches from the start of the town name (including standard Danish abbreviations such as
+ * "Kbh N", "Frb C", "Kgs. Lyngby", "Nr. Alslev", "Sdr. Omme", "St. Heddinge" and full region names such as
+ * "Nykøbing Falster" or "Viby Jylland"), or from the start of a later word ("Lyngby" -> "Kongens Lyngby",
+ * "Heddinge" -> "Store Heddinge"). Exact spellings come before plain-letter matches ("Kobenhavn", "Koge", "Arhus"),
+ * and full-name starts come before later-word matches. Order within each group is the input order.
  */
 export function matchTowns<T>(rows: T[], town: (row: T) => string, query: string, limit = 8): T[] {
   const f = fold(query);
   if (!f) return [];
+  const q = expandTownQuery(f);
   const fl = loose(f);
+  const ql = loose(q);
+  const allowLaterWord = f.length >= 2 && !f.includes(" ");
+
   const exact: T[] = [];
+  const exactWord: T[] = [];
   const near: T[] = [];
+  const nearWord: T[] = [];
+
   for (const r of rows) {
     const t = fold(town(r));
-    if (t.startsWith(f)) exact.push(r);
-    else if (loose(t).startsWith(fl)) near.push(r);
+    const te = expandTownName(t);
+    if (t.startsWith(f) || te.startsWith(f) || (q !== f && (t.startsWith(q) || te.startsWith(q)))) {
+      exact.push(r);
+      continue;
+    }
+    const later = allowLaterWord ? t.split(" ").slice(1).filter((w) => w.length >= 3) : [];
+    if (later.some((w) => w.startsWith(f))) {
+      exactWord.push(r);
+      continue;
+    }
+    const tl = loose(t);
+    const tel = loose(te);
+    if (tl.startsWith(fl) || tel.startsWith(fl) || (ql !== fl && (tl.startsWith(ql) || tel.startsWith(ql)))) {
+      near.push(r);
+      continue;
+    }
+    if (later.some((w) => loose(w).startsWith(fl))) {
+      nearWord.push(r);
+    }
   }
-  return [...exact, ...near].slice(0, limit);
+  return [...exact, ...exactWord, ...near, ...nearWord].slice(0, limit);
 }
 
 export type Searchable = { name: string; address: string };

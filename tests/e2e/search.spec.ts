@@ -46,6 +46,24 @@ test("a town typed without Danish letters still suggests its postcodes", async (
   await expect(page.getByRole("list", { name: "Forslag" }).getByRole("button", { name: /København/ }).first()).toBeVisible();
 });
 
+test("multi-word towns, Danish abbreviations and full region names suggest their postcodes", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  const suggestions = page.getByRole("list", { name: "Forslag" });
+
+  await field.fill("Lyngby");
+  await suggestions.getByRole("button", { name: /2800 Kongens Lyngby/ }).click();
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "2800 Kongens Lyngby" })).toBeVisible();
+
+  await field.fill("Kbh N");
+  await expect(suggestions.getByRole("button", { name: /2200 København N/ })).toBeVisible();
+
+  await field.fill("Nykøbing Falster");
+  await suggestions.getByRole("button", { name: /4800 Nykøbing F/ }).click();
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "4800 Nykøbing F" })).toBeVisible();
+  await expect(page.getByTestId("unit").first()).toBeVisible();
+});
+
 test("a postcode in the URL hash is restored on load", async ({ page }) => {
   await page.goto("/#postnummer=5000");
   await expect(page.getByTestId("pc-result").getByRole("heading", { name: "5000 Odense C" })).toBeVisible();
