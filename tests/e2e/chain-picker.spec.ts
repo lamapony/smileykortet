@@ -37,3 +37,14 @@ test("an unmatched name says so instead of an empty list", async ({ page }) => {
   await expect(page.getByTestId("chain-msg")).toContainText("Ingen kæde med mindst 10 enheder har et navn, der begynder med “zzqqxx”");
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 });
+
+test("a brand typed without its punctuation finds the chain, as on /kaeder", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Kæde eller CVR-nummer");
+  await field.fill("mcdonalds");
+  const hits = page.getByTestId("chain-hits").getByRole("link");
+  await expect(hits.first()).toContainText("McDonald's");
+  await expect(page.getByTestId("chain-msg")).toHaveText("");
+  await field.fill("7eleven");
+  await expect(hits.first()).toContainText("7-Eleven");
+});

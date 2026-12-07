@@ -131,3 +131,10 @@ Open design defects (not fixed, 2-round limit):
 - Home town search: Danish letters typed as plain ones ("Kobenhavn", "Koge", "Arhus") found nothing, so 153 of the 219
   town names with æ, ø or å were out of reach from a keyboard without them. Town suggestions now use the same loose
   spelling as the name filter, exact spellings first (`matchTowns` in `src/lib/search.ts`). Unit tests 70, e2e 37.
+
+## Funnel fix (2026-11-25)
+
+- Home chain finder: a brand typed without its punctuation ("mcdonalds", "7eleven", "sticksnsushi") answered "Ingen kæde
+  ... begynder med", while the /kaeder filter found it. 9 of the 10 chains with such a name (12 names) were out of reach;
+  now all 12 names find their chain. `findChains` matches a typed word against a name's words joined without spaces,
+  still from the start of a word, and caches the folded names (0.06 ms per keystroke, was 1.3 ms).
