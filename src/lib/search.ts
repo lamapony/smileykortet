@@ -38,6 +38,20 @@ export function matchTowns<T>(rows: T[], town: (row: T) => string, query: string
   return [...exact, ...near].slice(0, limit);
 }
 
+/**
+ * The postcode in a query that holds more than a postcode: "2200 København N" as this site prints it, "DK-2200", or an
+ * address ending in "2200 København N". A 4-digit number counts when it starts the query (after an optional "DK-") or
+ * is followed by a word, as a Danish postcode is followed by its town; a trailing house number ("Algade 1234") is not.
+ */
+export function typedPostcode(query: string): string | null {
+  const s = query.trim();
+  for (const m of s.matchAll(/(?<!\d)\d{4}(?!\d)/g)) {
+    const before = s.slice(0, m.index);
+    if (/^(?:dk[- ]?)?$/i.test(before) || /^[\s,]+\p{L}/u.test(s.slice(m.index + 4))) return m[0];
+  }
+  return null;
+}
+
 export type Searchable = { name: string; address: string };
 
 /** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */

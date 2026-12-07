@@ -36,6 +36,23 @@ test("town name suggests postcodes; unknown postcode says so", async ({ page }) 
   await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999");
 });
 
+test("a postcode typed with its town, as the site prints it, opens that postcode", async ({ page }) => {
+  await page.goto("/");
+  const field = page.getByLabel("Postnummer eller by");
+  await field.fill("2200 København N");
+  await expect(page.getByRole("list", { name: "Forslag" }).getByRole("button", { name: /2200 København N/ })).toBeVisible();
+  await page.getByRole("button", { name: "Vis", exact: true }).click();
+  await expect(page).toHaveURL(/#postnummer=2200$/);
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "2200 København N" })).toBeVisible();
+
+  await field.fill("Nørrebrogade 1, 8000 Aarhus C");
+  await page.getByRole("list", { name: "Forslag" }).getByRole("button", { name: /8000 Aarhus C/ }).click();
+  await expect(page.getByTestId("pc-result").getByRole("heading", { name: "8000 Aarhus C" })).toBeVisible();
+
+  await field.fill("0999 Ingenby");
+  await expect(page.getByTestId("pc-notfound")).toContainText("ingen fødevarevirksomheder med postnummer 0999 ");
+});
+
 test("a town typed without Danish letters still suggests its postcodes", async ({ page }) => {
   await page.goto("/");
   const field = page.getByLabel("Postnummer eller by");
