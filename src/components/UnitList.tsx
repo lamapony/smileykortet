@@ -22,10 +22,17 @@ type Props = {
   filterLabel?: string;
 };
 
+/** Lists whose rows show their postcode (a chain, the canteens) also filter on postcode and town. */
+const PLACE_LABEL = "Filtrer på navn eller adresse, postnummer eller by";
+
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
-/** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+/** Alphabetical list (never sorted by result) with a local name/address (and, in many-postcode lists, postcode/town) filter and "show more" paging. */
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel }: Props) {
+  // The filter searches what a row shows: the postcode and town are on the row (or its group header) only in lists that
+  // span many postcodes. On a postcode page every unit has the same town, so matching it would hide the name matches.
+  const place = showPostcode || groupByPostcode;
+  const label = filterLabel ?? (place ? PLACE_LABEL : "Filtrer på navn eller adresse");
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -58,7 +65,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     load();
   }, [load, pageSize]);
 
-  const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
+  const filtered = useMemo(() => (units ? filterUnits(units, query, place) : null), [units, query, place]);
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
@@ -71,7 +78,7 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     <div className="grid gap-3">
       <div ref={fieldRef} className="grid scroll-mt-2 gap-1">
         <label htmlFor={inputId} className="text-body font-bold">
-          {filterLabel}
+          {label}
         </label>
         <input
           id={inputId}
@@ -109,7 +116,15 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
       {error && <LoadError kind={error} what="Listen" onRetry={load} />}
       {units && query && count === 0 && (
         <p className="rounded-md border border-rule bg-surface p-4 text-body" data-testid="empty">
-          Ingen enheder matcher &ldquo;{query}&rdquo;. Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+          Ingen enheder matcher &ldquo;{query}&rdquo;. {place ? (
+            <>
+              Prøv en del af navnet eller vejnavnet, et postnummer eller en by, fx &ldquo;nørrebrogade&rdquo;, &ldquo;2200&rdquo; eller &ldquo;aarhus&rdquo;.
+            </>
+          ) : (
+            <>
+              Prøv en del af navnet eller vejnavnet, fx &ldquo;pizza&rdquo; eller &ldquo;nørrebrogade&rdquo;.
+            </>
+          )}
         </p>
       )}
       {/* tabIndex -1: the target of Enter in the field. No ring on the list itself; the next Tab lands on the first row's link. */}

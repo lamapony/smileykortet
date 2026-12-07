@@ -38,18 +38,23 @@ export function matchTowns<T>(rows: T[], town: (row: T) => string, query: string
   return [...exact, ...near].slice(0, limit);
 }
 
-export type Searchable = { name: string; address: string };
+export type Searchable = { name: string; address: string; postcode?: string; city?: string };
 
-/** Every query word must appear in the name or the address (prefix of a word or anywhere inside it). */
-export function matches(u: Searchable, query: string): boolean {
+/**
+ * Every query word must appear in the name or the address (prefix of a word or anywhere inside it). With `place`, a word
+ * may also sit in the town or be the unit's postcode: lists that span many postcodes (a chain, the canteens) show the
+ * postcode on every row, so "2200" or "Aarhus" must find those rows. A single-postcode list leaves `place` off, so
+ * "Aarhus" on the 8000 page still finds the units named Aarhus instead of all 1.283 in Aarhus C.
+ */
+export function matches(u: Searchable, query: string, place = false): boolean {
   const q = fold(query);
   if (!q) return true;
-  const hay = fold(`${u.name} ${u.address}`);
+  const hay = fold(`${u.name} ${u.address}${place ? ` ${u.city ?? ""}` : ""}`);
   const hayLoose = loose(hay);
-  return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)));
+  return q.split(" ").every((w) => hay.includes(w) || hayLoose.includes(loose(w)) || (place && w === u.postcode));
 }
 
-export function filterUnits<T extends Searchable>(units: T[], query: string): T[] {
+export function filterUnits<T extends Searchable>(units: T[], query: string, place = false): T[] {
   if (!fold(query)) return units;
-  return units.filter((u) => matches(u, query));
+  return units.filter((u) => matches(u, query, place));
 }

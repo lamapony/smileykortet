@@ -79,7 +79,7 @@ export default function CanteensPage() {
           <h2 id="soeg" className="text-title font-bold">
             Find en kantine
           </h2>
-          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse" />
+          <UnitList src="/data/canteens.json" kind="list" initial={first} total={s.national.total} filterLabel="Søg på navn, firma eller adresse, postnummer eller by" />
           <SourceLine extra="enheder med kantine i navnet" />
         </section>
       </div>
