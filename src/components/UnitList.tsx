@@ -4,6 +4,7 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState } from "react"
 import type { ClientList, ClientShard, Unit } from "@/lib/types";
 import { decodeList, decodeShard, latestGate, loadJson } from "@/lib/client-data";
 import { filterUnits } from "@/lib/search";
+import { takeFilter } from "@/lib/handoff";
 import { num } from "@/lib/format";
 import { UnitRow } from "./UnitRow";
 import { PostcodeLink } from "./PostcodeLink";
@@ -20,12 +21,14 @@ type Props = {
   showPostcode?: boolean;
   groupByPostcode?: boolean;
   filterLabel?: string;
+  /** Page path that may receive a filter text from the previous page (see lib/handoff), e.g. /kaede/35954716. */
+  handoff?: string;
 };
 
 const byName = (a: Unit, b: Unit) => a.name.localeCompare(b.name, "da") || a.id.localeCompare(b.id);
 
 /** Alphabetical list (never sorted by result) with a local name/address filter and "show more" paging. */
-export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse" }: Props) {
+export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPostcode = true, groupByPostcode = false, filterLabel = "Filtrer på navn eller adresse", handoff }: Props) {
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [error, setError] = useState<LoadFailure | null>(null);
   const [query, setQuery] = useState("");
@@ -58,13 +61,21 @@ export function UnitList({ src, kind, initial = [], total, pageSize = 25, showPo
     load();
   }, [load, pageSize]);
 
+  // Read after mount, not during render: the static HTML has an empty field, so hydration stays consistent.
+  useEffect(() => {
+    if (!handoff) return;
+    const q = takeFilter(handoff);
+    if (q) setQuery(q);
+  }, [handoff]);
+
   const filtered = useMemo(() => (units ? filterUnits(units, query) : null), [units, query]);
   const groupCounts = useMemo(() => {
     const m = new Map<string, number>();
     for (const u of filtered ?? []) m.set(u.postcode, (m.get(u.postcode) ?? 0) + 1);
     return m;
   }, [filtered]);
-  const visible = (filtered ?? initial).slice(0, shown);
+  // Before the file arrives, a handed-over filter already narrows the static first page instead of showing other rows.
+  const visible = (filtered ?? (query ? filterUnits(initial, query) : initial)).slice(0, shown);
   const count = filtered ? filtered.length : total;
 
   return (

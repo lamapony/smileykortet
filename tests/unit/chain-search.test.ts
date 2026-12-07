@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { cvrQuery, findChains, type ChainOption } from "@/lib/chain-search";
+import { cvrQuery, findChains, matchedName, type ChainOption } from "@/lib/chain-search";
+import { handFilter, takeFilter } from "@/lib/handoff";
 import type { Chain } from "@/lib/types";
 
 const c = (cvr: string, names: string[], units: number): ChainOption => ({ cvr, label: names.join(", "), names, units });
@@ -62,5 +63,48 @@ describe("real chain list", () => {
       expect(findChains(chains, ch.cvr).map((x) => x.cvr)).toContain(ch.cvr);
       for (const n of ch.names) expect(findChains(chains, n, chains.length).map((x) => x.cvr), n).toContain(ch.cvr);
     }
+  });
+});
+
+describe("matchedName", () => {
+  const [salling, coop, cafe, seven] = list;
+  it("names the brand the typed words point at, also typed partly or without æ, ø, å", () => {
+    expect(matchedName(salling, "Bilka")).toBe("Bilka");
+    expect(matchedName(salling, "fotex")).toBe("føtex");
+    expect(matchedName(coop, "kvi")).toBe("Kvickly");
+    expect(matchedName(cafe, "cafe")).toBe("Café");
+  });
+  it("gives no name when the full list is the answer", () => {
+    expect(matchedName(seven, "7-eleven")).toBeNull(); // one name: the filter would hide nothing useful
+    expect(matchedName(salling, "35954716")).toBeNull(); // CVR match
+    expect(matchedName(salling, "DK 3595")).toBeNull();
+    expect(matchedName(salling, "netto bilka")).toBeNull(); // words spread over two names
+    expect(matchedName(salling, "  ")).toBeNull();
+  });
+  it("every name that opens its own multi-name chain in the finder is handed over", () => {
+    const all = (JSON.parse(readFileSync("data/chains.json", "utf8")) as Chain[]).map((x) => c(x.cvr, x.names.map((n) => n.name), x.units));
+    let n = 0;
+    for (const ch of all) {
+      if (ch.names.length < 2) continue;
+      for (const name of ch.names) {
+        if (findChains(all, name)[0]?.cvr !== ch.cvr) continue;
+        n++;
+        expect(matchedName(ch, name), `${ch.cvr} ${name}`).not.toBeNull();
+      }
+    }
+    expect(n).toBeGreaterThan(400);
+  });
+});
+
+describe("handFilter / takeFilter", () => {
+  it("hands a text to one path once and forgets it on any other path", () => {
+    handFilter("/kaede/1", "Bilka");
+    expect(takeFilter("/kaede/1")).toBe("Bilka");
+    expect(takeFilter("/kaede/1")).toBeNull();
+    handFilter("/kaede/1", "Bilka");
+    expect(takeFilter("/kaede/2")).toBeNull();
+    expect(takeFilter("/kaede/1")).toBeNull();
+    handFilter("/kaede/1", null);
+    expect(takeFilter("/kaede/1")).toBeNull();
   });
 });

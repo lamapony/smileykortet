@@ -111,7 +111,7 @@ export default async function ChainPage({ params }: Params) {
             <h2 id="enheder-titel" className="text-title font-bold">
               Alle enheder, efter postnummer
             </h2>
-            <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode />
+            <UnitList src={`/data/chain/${c.cvr}.json`} kind="list" initial={units.slice(0, PAGE_SIZE)} total={c.units} groupByPostcode handoff={`/kaede/${c.cvr}`} />
             <SourceLine extra={`CVR ${c.cvr}`} short />
           </section>
         </div>

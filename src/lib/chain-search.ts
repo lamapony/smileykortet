@@ -45,3 +45,21 @@ function byNames<T extends ChainOption>(chains: T[], query: string): T[] {
     .sort((a, b) => a.score - b.score || b.c.units - a.c.units)
     .map((s) => s.c);
 }
+
+/**
+ * The one name of a chain that the typed words point at ("kvi" -> "Kvickly" under "SuperBrugsen, Kvickly, Brugsen"), so
+ * the chain page can open its unit list on that brand. Null for a one-name chain, a CVR match, or words spread over
+ * several names ("netto bilka"): then the full list is the honest answer.
+ */
+export function matchedName(chain: ChainOption, query: string): string | null {
+  if (chain.names.length < 2) return null;
+  const digits = cvrQuery(query);
+  if (digits && chain.cvr.startsWith(digits)) return null;
+  const words = fold(query).split(" ").filter(Boolean);
+  if (!words.length) return null;
+  const hit = chain.names.find((n) => {
+    const hay = fold(n).split(" ");
+    return words.every((w) => hay.some((h) => h.startsWith(w) || loose(h).startsWith(loose(w))));
+  });
+  return hit ?? null;
+}
