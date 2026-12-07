@@ -1,7 +1,7 @@
 {"shard":"1760","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1760"],"rows":[
 ["1760","508228","Dilis","Ny Carlsberg Vej 38 st.","København V","29882738","DD.56.10.99",0,1,"2023-05-24",1,"2019-04-16",1,"2018-06-08",1,"2017-03-09","https://findsmiley.dk/508228"],
 ["1760","923187","Bulko Aps","Ny Carlsberg Vej 38 st","København V","36929375","DD.56.10.99",0,1,"2026-04-16",1,"2025-05-27",2,"2025-04-23",1,"2024-07-09","https://findsmiley.dk/923187"],
-["1760","980891","Enghave minimarked","Ny Carlsberg Vej 23","København V","37936871","DD.47.10.99",0,4,"2026-10-07",4,"2026-09-09",2,"2026-07-08",2,"2026-05-20","https://findsmiley.dk/980891"],
+["1760","980891","Enghave minimarked","Ny Carlsberg Vej 23","København V","37936871","DD.47.10.99",0,1,"2026-12-02",4,"2026-10-07",4,"2026-09-09",2,"2026-07-08","https://findsmiley.dk/980891"],
 ["1760","1242694","Settlementet Børn og Unge","Ny Carlsberg Vej 33","København V","29082944","DD.56.29.00",0,1,"2026-01-28",1,"2025-10-21",4,"2025-09-02",2,"2025-06-10","https://findsmiley.dk/1242694"],
 ["1760","1426179","Epidamnos v. Rizjan","Ny Carlsberg Vej 14 st","København V","44578158","DD.47.10.99",0,1,"2025-10-27",1,"2024-05-22",null,null,null,null,"https://findsmiley.dk/1426179"],
 ["1760","1484409","BORÐ 11","Ny Carlsberg Vej 11","København V","45329666","DD.56.10.99",0,1,"2025-07-11",null,null,null,null,null,null,"https://findsmiley.dk/1484409"],

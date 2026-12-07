@@ -13,7 +13,7 @@
 ["4140","110480","Borup Kemi I/S","Bækgårdsvej 53","Borup","10619246","EE.46.30.88",0,1,"2024-10-31",1,"2021-06-17",1,"2018-02-27",1,"2016-10-05","https://findsmiley.dk/110480"],
 ["4140","110501","Børnehuset Møllehøj","Parkvej 13-15","Borup","29189374","DD.56.29.00",0,1,"2026-08-18",1,"2025-09-26",1,"2024-05-31",1,"2023-07-05","https://findsmiley.dk/110501"],
 ["4140","123135","Matas 10591","Hovedgaden 62","Borup","27528430","DD.47.10.99",0,1,"2017-07-04",1,"2016-12-01",null,null,null,null,"https://findsmiley.dk/123135"],
-["4140","506552","365discount Borup","Hovedgaden 58A","Borup","11517498","DD.47.10.99",0,2,"2026-10-30",1,"2023-12-20",1,"2023-01-25",1,"2022-10-20","https://findsmiley.dk/506552"],
+["4140","506552","365discount Borup","Hovedgaden 58A","Borup","11517498","DD.47.10.99",0,1,"2026-12-01",2,"2026-10-30",1,"2023-12-20",1,"2023-01-25","https://findsmiley.dk/506552"],
 ["4140","520698","Corona Camping","Coronavej 1","Borup","33229623","DD.56.10.99",0,1,"2018-03-14",1,"2016-08-12",1,"2015-06-03",1,"2014-10-09","https://findsmiley.dk/520698"],
 ["4140","522861","Plejecenter Jernhøj Køkken 1","Jernhøj 1","Borup","29189374","DD.56.10.99",0,1,"2024-03-15",1,"2022-09-13",1,"2018-10-03",1,"2018-08-16","https://findsmiley.dk/522861"],
 ["4140","522862","Plejecenter Jernhøj Køkken 2","Jernhøj 1","Borup","29189374","DD.56.10.99",0,1,"2025-12-04",1,"2024-03-15",1,"2023-07-05",1,"2023-02-23","https://findsmiley.dk/522862"],
@@ -37,5 +37,5 @@
 ["4140","1407809","Børnekompasset, Solhuset","Møllevej 8","Borup","64942212","DD.56.29.00",0,1,"2026-10-06",1,"2025-10-10",1,"2024-08-23",1,"2024-02-06","https://findsmiley.dk/1407809"],
 ["4140","1449489","Skovbo Caféen","Dalbyvej 50","Borup","44961970","DD.56.10.99",0,1,"2026-04-20",1,"2025-03-28",1,"2024-10-03",null,null,"https://findsmiley.dk/1449489"],
 ["4140","1491379","FEAST Ingredient ApS","Korsmosevej 1","Borup","45758184","EE.46.17.00",0,1,"2026-10-27",1,"2025-12-01",1,"2025-09-29",null,null,"https://findsmiley.dk/1491379"],
-["4140","1514315","Kantinen","Hovedgaden 60L","Borup","28936443","00.00.02.A",1,1,"2026-02-27",null,null,null,null,null,null,"https://findsmiley.dk/1514315"]
+["4140","1514315","Kantinen","Hovedgaden 60L","Borup","28936443","DD.56.10.99",1,1,"2026-02-27",null,null,null,null,null,null,"https://findsmiley.dk/1514315"]
 ]}

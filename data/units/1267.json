@@ -1,7 +1,7 @@
 {"shard":"1267","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1267"],"rows":[
 ["1267","80606","FOREVER LIVING PRODUCTS SCANDINAVIA FILIAL AF FOREVER LIVING PRODUCTS SCANDINAVIA AB","Hammerensgade 1 2.","København K","21397687","EE.46.17.00",0,1,"2026-03-11",1,"2025-10-28",1,"2025-09-22",1,"2025-09-04","https://findsmiley.dk/80606"],
 ["1267","108139","THE JUICE PLUS+ COMPANY ApS Kosttilskud","Hammerensgade 1 2","København K","20656646","EE.46.17.00",0,1,"2024-06-07",1,"2023-03-28",1,"2019-11-04",1,"2017-10-11","https://findsmiley.dk/108139"],
-["1267","762409","Food Scan ApS","Hammerensgade 1 2","København K","36024690","EE.46.17.00",0,4,"2026-08-18",3,"2026-05-20",1,"2021-09-27",1,"2020-12-14","https://findsmiley.dk/762409"],
+["1267","762409","Food Scan ApS","Hammerensgade 1 2","København K","36024690","EE.46.17.00",0,1,"2026-12-03",4,"2026-08-18",3,"2026-05-20",1,"2021-09-27","https://findsmiley.dk/762409"],
 ["1267","1478979","COOLSTUFF DANMARK, FILIAL AF COOLSTUFF AB, SVERIGE","Hammerensgade 1 2","København K","32449859","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1478979"],
 ["1267","1578985","ZINZINO ApS","Hammerensgade 1 2.","København K","27266940","00.00.02.T",0,2,"2026-04-24",null,null,null,null,null,null,"https://findsmiley.dk/1578985"],
 ["1267","1589961","Orlique ApS","Hammerensgade 1 1","København K","44422522","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1589961"]

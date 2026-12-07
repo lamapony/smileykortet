@@ -44,7 +44,7 @@
 ["6230","733695","RNB TRANSPORT ApS","Bodumvej 12","Rødekro","32936237","EE.49.41.00",0,1,"2021-05-17",null,null,null,null,null,null,"https://findsmiley.dk/733695"],
 ["6230","748868","Sti-giB","Genner Bygade 57","Rødekro","14771697","DD.23.00.99",0,1,"2018-05-28",null,null,null,null,null,null,"https://findsmiley.dk/748868"],
 ["6230","749393","RØDEKRO KURÉR A/S","Skånevej 6","Rødekro","28690282","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/749393"],
-["6230","750971","RV-UNIQUE ApS","Kometvej 5","Rødekro","32094058","EE.46.40.99",0,1,"2022-10-04",1,"2021-10-07",1,"2020-10-28",1,"2019-07-12","https://findsmiley.dk/750971"],
+["6230","750971","RV-UNIQUE ApS","Kometvej 5","Rødekro","32094058","EE.46.40.99",0,1,"2026-11-18",1,"2022-10-04",1,"2021-10-07",1,"2020-10-28","https://findsmiley.dk/750971"],
 ["6230","791055","DLG/Land & Fritid Rødekro","Mjølsvej 60","Rødekro","24246930","EE.46.30.88",0,1,"2023-09-05",1,"2019-09-18",null,null,null,null,"https://findsmiley.dk/791055"],
 ["6230","798735","Jump-A-Lot","Øbeningvej 2","Rødekro","40375503","DD.56.10.99",0,1,"2024-08-06",1,"2023-07-14",1,"2022-06-27",1,"2019-05-02","https://findsmiley.dk/798735"],
 ["6230","805420","McDonald's Rødekro","Kometvej 2","Rødekro","36975466","DD.56.10.99",0,1,"2025-01-10",1,"2024-01-17",1,"2022-02-04",1,"2021-01-27","https://findsmiley.dk/805420"],
@@ -90,10 +90,11 @@
 ["6230","1519655","NØRREGÅRDSVEJS KARTOFLER I/S V/P ANDERSEN & B ESKILDSEN","Vestergade 45","Rødekro","16835498","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1519655"],
 ["6230","1579309","HAMAG A/S","Jyllandsgade 4","Rødekro","25128664","DD.56.10.99",0,1,"2026-06-08",null,null,null,null,null,null,"https://findsmiley.dk/1579309"],
 ["6230","1579550","Hærvejsskolen - Skovbrynet","Skovbrynet 2","Rødekro","29189854","DD.56.10.99",0,1,"2026-08-24",2,"2026-06-11",null,null,null,null,"https://findsmiley.dk/1579550"],
-["6230","1581502","Roll 'n Eat - Rødekro","Kometvej 4","Rødekro","43725467","DD.56.10.99",0,1,"2026-07-08",null,null,null,null,null,null,"https://findsmiley.dk/1581502"],
+["6230","1581502","Roll 'n Eat - Rødekro","Kometvej 4","Rødekro","43725467","DD.56.10.99",0,2,"2026-11-23",1,"2026-07-08",null,null,null,null,"https://findsmiley.dk/1581502"],
 ["6230","1584478","ET Europe Aps","Hærvejen 8","Rødekro","43190806","EE.46.17.00",0,1,"2026-11-10",2,"2026-10-28",2,"2026-08-13",null,null,"https://findsmiley.dk/1584478"],
 ["6230","1599413","Rødekro Kina Grill","Vestergade 21","Rødekro","18218194","DD.56.10.99",0,1,"2026-10-25",2,"2026-09-06",null,null,null,null,"https://findsmiley.dk/1599413"],
 ["6230","1601888","REMA 1000","Østergade 49","Rødekro","30985745","DD.47.10.99",0,1,"2026-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1601888"],
 ["6230","1602384","Lunds Bageri ApS","Østergade 10","Rødekro","46820274","DD.10.71.20",0,1,"2026-10-23",null,null,null,null,null,null,"https://findsmiley.dk/1602384"],
-["6230","1603767","Hellevad Vandmølle","Vandmøllevej 13","Rødekro","46811453","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603767"]
+["6230","1603767","Hellevad Vandmølle","Vandmøllevej 13","Rødekro","46811453","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603767"],
+["6230","1797939","Hjortkær Pizza & Kebebhouse I/S","Tøndervej 7A","Rødekro","38558978","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797939"]
 ]}

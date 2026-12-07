@@ -1,5 +1,5 @@
 {"shard":"4520","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4520"],"rows":[
-["4520","83678","SVINNINGE PIZZARIA & STEAKHOUSE","Hovedgaden 47","Svinninge","26676541","DD.56.10.99",0,1,"2025-11-27",1,"2024-08-09",1,"2024-04-04",2,"2024-02-21","https://findsmiley.dk/83678"],
+["4520","83678","SVINNINGE PIZZARIA & STEAKHOUSE","Hovedgaden 47","Svinninge","26676541","DD.56.10.99",0,1,"2026-11-19",1,"2025-11-27",1,"2024-08-09",1,"2024-04-04","https://findsmiley.dk/83678"],
 ["4520","83694","Svinninge Bageri Svinninge","Hovedgaden 27","Svinninge","18543095","DD.10.71.20",0,1,"2025-10-30",2,"2025-09-10",1,"2025-01-21",1,"2024-07-10","https://findsmiley.dk/83694"],
 ["4520","84495","Health og Freedom","Ledegårdsvej 11","Svinninge","20381337","DD.47.10.99",0,1,"2021-11-18",1,"2013-08-16",null,null,null,null,"https://findsmiley.dk/84495"],
 ["4520","84947","Brugsen","Bygaden 32 A","Svinninge","69841414","DD.47.10.99",0,1,"2025-10-30",1,"2025-05-28",1,"2025-03-05",4,"2025-02-06","https://findsmiley.dk/84947"],
@@ -9,7 +9,7 @@
 ["4520","122780","Kildehaven A/S Køkken 1","Hovedgaden 95","Svinninge","31467918","DD.56.10.99",0,1,"2024-10-30",1,"2022-05-02",1,"2022-02-22",2,"2022-01-24","https://findsmiley.dk/122780"],
 ["4520","124561","Kildehaven A/S Køkken 3 (1. sal)","Hovedgaden 95","Svinninge","31467918","DD.56.10.99",0,1,"2024-02-19",1,"2023-02-07",1,"2020-07-07",1,"2020-06-11","https://findsmiley.dk/124561"],
 ["4520","124564","Kildehaven A/S Køkken 2 (stueetage)","Hovedgaden 95","Svinninge","31467918","DD.56.10.99",0,1,"2024-02-19",1,"2023-02-07",1,"2022-01-24",1,"2020-02-14","https://findsmiley.dk/124564"],
-["4520","126949","Latini Pizza Grill","Hovedgaden 67","Svinninge","33523394","DD.56.10.99",0,1,"2025-10-30",2,"2025-09-05",1,"2024-02-19",1,"2023-01-13","https://findsmiley.dk/126949"],
+["4520","126949","Latini Pizza Grill","Hovedgaden 67","Svinninge","33523394","DD.56.10.99",0,1,"2026-11-19",1,"2025-10-30",2,"2025-09-05",1,"2024-02-19","https://findsmiley.dk/126949"],
 ["4520","128679","Kiddo & Ko v/Winnie Drasbech Poulsen","Solholmsvej 17","Svinninge","27853099","DD.47.10.99",0,1,"2022-03-29",1,"2021-11-13",1,"2015-11-04",null,null,"https://findsmiley.dk/128679"],
 ["4520","523115","Lejnemt.dk","Mørkøvvej 8","Svinninge","34029377","DD.47.10.99",0,1,"2019-08-13",1,"2018-12-07",1,"2015-06-22",1,"2013-05-02","https://findsmiley.dk/523115"],
 ["4520","540580","Kildehaven Gården","Svinningevej 3","Svinninge","31467918","DD.56.10.99",0,1,"2025-01-07",2,"2024-11-28",1,"2019-02-08",1,"2018-01-12","https://findsmiley.dk/540580"],
@@ -28,8 +28,8 @@
 ["4520","1271448","Børnehuset Elverbo","Ledegårdsvej 15","Svinninge","29189447","DD.56.29.00",0,1,"2026-05-08",1,"2024-08-16",1,"2023-01-13",null,null,"https://findsmiley.dk/1271448"],
 ["4520","1451387","SVG Event ApS","Svinningegården 5","Svinninge","26430984","DD.56.10.99",0,1,"2026-04-30",2,"2025-11-21",1,"2024-10-15",1,"2024-09-30","https://findsmiley.dk/1451387"],
 ["4520","1460002","To Øl City","Ringstedvej 13","Svinninge","33882254","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1460002"],
-["4520","1494009","Misses mormorkøkken","Svinningehallen 1","Svinninge","26985781","DD.56.10.99",0,2,"2026-09-16",1,"2025-10-01",null,null,null,null,"https://findsmiley.dk/1494009"],
+["4520","1494009","Misses mormorkøkken","Svinningehallen 1","Svinninge","26985781","DD.56.10.99",0,1,"2026-11-19",2,"2026-09-16",1,"2025-10-01",null,null,"https://findsmiley.dk/1494009"],
 ["4520","1494764","Netto 7411","Hovedgaden 46","Svinninge","35954716","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1494764"],
-["4520","1512307","True Taste ApS","Ringstedvej 13","Svinninge","43806386","EE.46.30.88",0,1,"2026-03-06",null,null,null,null,null,null,"https://findsmiley.dk/1512307"],
+["4520","1512307","True Taste ApS","Ringstedvej 13","Svinninge","43806386","EE.46.30.88",0,1,"2026-12-02",1,"2026-03-06",null,null,null,null,"https://findsmiley.dk/1512307"],
 ["4520","1520315","Sirius Hagesholm","Hagesholmvej 17","Svinninge","40217312","DD.56.29.00",0,1,"2026-04-15",2,"2026-03-18",null,null,null,null,"https://findsmiley.dk/1520315"]
 ]}

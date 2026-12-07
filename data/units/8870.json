@@ -35,7 +35,7 @@
 ["8870","1454765","Pizza Pinocchio v/Burak Deveci","Bredgade 31A","Langå","40954880","DD.56.10.99",0,1,"2026-10-08",1,"2025-10-15",1,"2024-10-31",null,null,"https://findsmiley.dk/1454765"],
 ["8870","1460284","UNIMEC A/S","Industribakken 6","Langå","30179161","EB.20.16.99",0,1,"2026-10-27",1,"2025-07-08",1,"2024-12-13",null,null,"https://findsmiley.dk/1460284"],
 ["8870","1476943","Winner Burger ApS","Bredgade 8A","Langå","45344398","DD.56.10.99",0,1,"2026-10-08",1,"2025-09-16",null,null,null,null,"https://findsmiley.dk/1476943"],
-["8870","1493039","Langå Bodega ApS","Bredgade 49","Langå","45826805","DD.56.10.99",0,1,"2026-02-19",1,"2025-11-27",4,"2025-10-01",2,"2025-08-26","https://findsmiley.dk/1493039"],
+["8870","1493039","Langå Bodega ApS","Bredgade 49","Langå","45826805","DD.56.10.99",0,4,"2026-11-16",1,"2026-02-19",1,"2025-11-27",4,"2025-10-01","https://findsmiley.dk/1493039"],
 ["8870","1514214","Stevnstrup pizza and gril","Stationsvej 10","Langå","46119088","DD.56.10.99",0,1,"2026-05-13",2,"2026-02-19",null,null,null,null,"https://findsmiley.dk/1514214"],
 ["8870","1516591","Min Købmand Laurbjerg","Kirkevej 1 1","Langå","46116461","DD.47.10.99",0,1,"2026-09-15",1,"2026-07-22",4,"2026-05-13",2,"2026-03-25","https://findsmiley.dk/1516591"],
 ["8870","1520038","Laurbjerg Pizza og Gril ApS","Østergade 16","Langå","46191196","DD.56.10.99",0,1,"2026-05-13",null,null,null,null,null,null,"https://findsmiley.dk/1520038"],
@@ -43,5 +43,6 @@
 ["8870","1580832","LadenLangaa ApS","Højvangsvej 2","Langå","46484193","DD.56.10.99",0,1,"2026-07-15",null,null,null,null,null,null,"https://findsmiley.dk/1580832"],
 ["8870","1592510","Munkholmhallens cafeteria","Bymarksvej 14B","Langå","46531671","DD.56.10.99",0,1,"2026-09-07",null,null,null,null,null,null,"https://findsmiley.dk/1592510"],
 ["8870","1599592","Berta I/S","Granslevbyvej 13","Langå","46556593","DD.56.10.99",0,1,"2026-10-05",null,null,null,null,null,null,"https://findsmiley.dk/1599592"],
-["8870","1601329","Café Den Gamle Slagter ApS","Bredgade 25A","Langå","45178145","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601329"]
+["8870","1601329","Café Den Gamle Slagter ApS","Bredgade 25A","Langå","45178145","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601329"],
+["8870","1797944","OceanMatter","Lindevej 18A","Langå","46356012","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797944"]
 ]}

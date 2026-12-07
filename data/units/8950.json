@@ -1,9 +1,9 @@
 {"shard":"8950","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["8950"],"rows":[
 ["8950","42076","Ørsted Bageri","Rougsøvej 124","Ørsted","13398399","DD.10.71.20",0,1,"2025-05-08",1,"2024-02-12",1,"2023-06-01",1,"2020-10-30","https://findsmiley.dk/42076"],
 ["8950","43720","Fjordcentret","Voer Færgevej 123","Ørsted","19376990","DD.56.10.99",0,1,"2023-04-13",1,"2019-10-09",2,"2019-08-27",1,"2017-08-14","https://findsmiley.dk/43720"],
-["8950","45508","Tangkær Afd. HS","Sygehusvej 31","Ørsted","29190925","DD.56.10.99",0,1,"2025-02-24",1,"2024-01-26",1,"2023-04-13",1,"2023-01-06","https://findsmiley.dk/45508"],
+["8950","45508","Tangkær Afd. HS","Sygehusvej 31","Ørsted","29190925","DD.56.10.99",0,1,"2026-11-20",1,"2025-02-24",1,"2024-01-26",1,"2023-04-13","https://findsmiley.dk/45508"],
 ["8950","46039","Hevring Beboerforening Ishus","Voer Færgevej 26","Ørsted",null,"DD.47.20.99",0,1,"2023-04-13",1,"2022-08-26",1,"2019-08-27",1,"2017-08-14","https://findsmiley.dk/46039"],
-["8950","46308","Tangkær Afd. SP","Sygehusvej 31","Ørsted","29190925","DD.56.10.99",0,1,"2025-02-24",1,"2024-01-26",1,"2023-01-06",1,"2022-03-09","https://findsmiley.dk/46308"],
+["8950","46308","Tangkær Afd. SP","Sygehusvej 31","Ørsted","29190925","DD.56.10.99",0,1,"2026-11-20",1,"2025-02-24",1,"2024-01-26",1,"2023-01-06","https://findsmiley.dk/46308"],
 ["8950","46823","Trines Grønt","Toldbodgyde 1","Ørsted","27037232","DD.47.10.99",0,1,"2017-12-11",1,"2017-08-14",1,"2015-07-29",1,"2013-08-05","https://findsmiley.dk/46823"],
 ["8950","47324","SPAR","Storegade 1","Ørsted","17928295","DD.47.10.99",0,1,"2025-03-03",2,"2025-01-02",1,"2024-01-26",1,"2023-03-24","https://findsmiley.dk/47324"],
 ["8950","531259","Kærvang Gruppe 1.","Sygehusvej 27","Ørsted","29189986","DD.56.10.99",0,1,"2024-11-04",1,"2022-01-07",1,"2019-04-25",1,"2018-01-24","https://findsmiley.dk/531259"],
@@ -19,9 +19,9 @@
 ["8950","1013268","Rydalsgaard Angus I/S","Damvej 6","Ørsted","20810548","DD.47.10.99",0,1,"2026-05-29",1,"2022-12-05",1,"2021-10-19",null,null,"https://findsmiley.dk/1013268"],
 ["8950","1112739","KEM electronic and candy","Vestervænge 4","Ørsted","34538026","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1112739"],
 ["8950","1201292","Ørsted Pizza","Rougsøvej 130","Ørsted","34974500","DD.56.10.99",0,1,"2026-04-14",1,"2024-11-21",1,"2024-08-14",2,"2024-06-18","https://findsmiley.dk/1201292"],
-["8950","1221348","Forsvaret","Voer Færgevej 4","Ørsted","16287180","DD.56.10.99",0,1,"2025-05-08",1,"2024-08-23",1,"2024-05-16",1,"2024-03-13","https://findsmiley.dk/1221348"],
+["8950","1221348","Forsvaret","Voer Færgevej 4","Ørsted","16287180","DD.56.10.99",0,1,"2026-11-20",1,"2025-05-08",1,"2024-08-23",1,"2024-05-16","https://findsmiley.dk/1221348"],
 ["8950","1285672","Rougsøhallens cafeteria I/S","Rougsøvej 166A","Ørsted","43860666","DD.56.10.99",0,1,"2024-11-04",1,"2023-06-13",null,null,null,null,"https://findsmiley.dk/1285672"],
 ["8950","1402863","Ørstedkro","Rougsøvej 118","Ørsted","44377101","DD.56.10.99",0,1,"2026-10-12",1,"2025-05-08",1,"2024-02-07",null,null,"https://findsmiley.dk/1402863"],
 ["8950","1481189","Færgehytten","Rougsøvej 281","Ørsted","45507378","DD.56.10.99",0,1,"2025-05-08",null,null,null,null,null,null,"https://findsmiley.dk/1481189"],
-["8950","1505139","Bodegaen Ørsted ApS","Rougsøvej 128","Ørsted","45865673","DD.56.30.99",0,1,"2025-10-24",null,null,null,null,null,null,"https://findsmiley.dk/1505139"]
+["8950","1505139","Bodegaen Ørsted ApS","Rougsøvej 128","Ørsted","45865673","DD.56.30.99",0,2,"2026-11-24",1,"2025-10-24",null,null,null,null,"https://findsmiley.dk/1505139"]
 ]}

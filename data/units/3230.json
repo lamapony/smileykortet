@@ -1,7 +1,6 @@
 {"shard":"3230","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["3230"],"rows":[
 ["3230","91689","Netto 7883","Centervejen 1","Græsted","35954716","DD.47.10.99",0,1,"2025-08-26",1,"2025-07-29",1,"2024-03-19",1,"2022-11-30","https://findsmiley.dk/91689"],
 ["3230","91824","La Cantina","Græsted Hovedgade 7C","Græsted","20658983","DD.56.10.99",0,1,"2024-03-08",1,"2022-01-28",1,"2020-01-13",1,"2019-05-15","https://findsmiley.dk/91824"],
-["3230","94865","Nordsjællands Fuglepark v/Frank Nielsen","Sodemarksvej 22","Græsted","26419174","DD.47.10.99",0,1,"2023-08-14",1,"2016-08-09",1,"2012-06-26",null,null,"https://findsmiley.dk/94865"],
 ["3230","94900","MENY Slagter","Græsted Hovedgade 25","Græsted","73250315","DD.47.22.00",0,1,"2026-10-27",1,"2026-02-26",1,"2025-11-13",2,"2025-10-15","https://findsmiley.dk/94900"],
 ["3230","95012","Esrum Kost & Friskole","Esrum Hovedgade 18","Græsted","11986943","DD.56.29.00",0,1,"2026-11-05",1,"2025-02-18",1,"2024-05-13",1,"2024-04-09","https://findsmiley.dk/95012"],
 ["3230","95398","Gribskovhallens Restaurant","Larsensvej 15B","Græsted","28328516","DD.56.10.99",0,1,"2026-02-09",1,"2024-08-20",1,"2022-02-07",1,"2021-12-01","https://findsmiley.dk/95398"],
@@ -14,7 +13,7 @@
 ["3230","510404","Græsted Kro","Græsted Hovedgade 5B","Græsted","34378673","DD.56.10.99",0,1,"2026-10-28",1,"2025-05-27",1,"2024-08-20",1,"2022-04-26","https://findsmiley.dk/510404"],
 ["3230","519656","Hansen Stål","Mestervangen 22","Græsted","22016792","EB.20.16.99",0,1,"2026-02-19",1,"2024-06-19",1,"2022-03-24",1,"2020-01-22","https://findsmiley.dk/519656"],
 ["3230","543101","Esromgaard Mobil bod","Frederiksværkvej 11C","Græsted","16499277","DD.47.10.99",0,1,"2021-07-12",null,null,null,null,null,null,"https://findsmiley.dk/543101"],
-["3230","570176","Dagtilbuddet Kilden Møllecaféen","Klostergade 12","Græsted","31195772","DD.56.10.99",0,1,"2026-04-15",1,"2025-11-29",1,"2025-05-08",1,"2025-03-26","https://findsmiley.dk/570176"],
+["3230","570176","Dagtilbuddet Kilden Møllecaféen","Klostergade 12","Græsted","31195772","DD.56.10.99",0,1,"2026-12-03",1,"2026-11-28",1,"2026-04-15",1,"2025-11-29","https://findsmiley.dk/570176"],
 ["3230","577537","Dagmarsminde ApS","Aggebovej 42","Græsted","31937272","DD.56.29.00",0,1,"2024-12-02",1,"2020-08-24",1,"2019-09-12",1,"2019-03-15","https://findsmiley.dk/577537"],
 ["3230","719157","Esromgaard","Frederiksværkvej 11C","Græsted","16499277","EB.10.30.99",0,1,"2026-05-20",1,"2025-10-09",1,"2025-06-12",1,"2024-05-14","https://findsmiley.dk/719157"],
 ["3230","722231","SILVAN Græsted","Græsted Stationsvej 78","Græsted","38841297","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/722231"],
@@ -49,13 +48,12 @@
 ["3230","1408466","Spar Blistrup Slagter","Peter Hildes Vej 2","Græsted","44427338","DD.47.22.00",0,1,"2026-09-07",1,"2025-02-26",1,"2024-02-13",null,null,"https://findsmiley.dk/1408466"],
 ["3230","1422316","REMA 1000","Vestvej 35","Græsted","44678594","DD.47.10.99",0,1,"2024-05-21",null,null,null,null,null,null,"https://findsmiley.dk/1422316"],
 ["3230","1425127","Waters DK ApS","Udsholt Byvej 20","Græsted","38484273","EE.46.17.00",0,1,"2025-02-28",1,"2024-07-11",1,"2024-06-21",4,"2024-04-09","https://findsmiley.dk/1425127"],
-["3230","1428629","MaarumKilden ApS","Præstevejen 162","Græsted","43030051","00.00.04.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1428629"],
 ["3230","1476817","Karlsminde","Græsted Hovedgade 29","Græsted","29188440","DD.56.29.00",0,1,"2025-09-01",null,null,null,null,null,null,"https://findsmiley.dk/1476817"],
 ["3230","1488111","Kriseforsyning ApS","Bakkesvinget 10","Græsted","45621731","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1488111"],
 ["3230","1511681","Rhodos Pizzaria","Centervejen 3A","Græsted","44814129","DD.56.10.99",0,1,"2025-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1511681"],
 ["3230","1512031","Gydehøj Kirkeleddet 8","Kirkeleddet 8","Græsted","29188440","DD.56.29.00",0,1,"2026-01-22",null,null,null,null,null,null,"https://findsmiley.dk/1512031"],
 ["3230","1512039","Kirkeleddet 6","Kirkeleddet 6","Græsted","29188440","DD.56.29.00",0,1,"2026-03-03",2,"2026-01-22",null,null,null,null,"https://findsmiley.dk/1512039"],
 ["3230","1513531","N.A.G. UDLEVERINGSAFDELING","Dønnevældevej 91","Græsted","42737615","EE.46.30.88",0,1,"2026-02-13",null,null,null,null,null,null,"https://findsmiley.dk/1513531"],
-["3230","1588300","Bitten Elling","Dønnevældevej 61","Græsted","28184956","EE.46.17.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1588300"],
+["3230","1588300","Bitten Elling","Dønnevældevej 61","Græsted","28184956","DD.47.10.99",0,1,"2026-12-03",1,"2026-10-30",null,null,null,null,"https://findsmiley.dk/1588300"],
 ["3230","1601962","Habitushuset Holbo","Ny Mårumvej 200","Græsted","32082831","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601962"]
 ]}

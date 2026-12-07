@@ -6,7 +6,7 @@
 ["5270","81483","Holistia","Søhusvej 161","Odense N","19978443","DD.47.10.99",0,1,"2026-09-21",1,"2025-11-07",1,"2025-10-27",3,"2025-09-12","https://findsmiley.dk/81483"],
 ["5270","81666","Plejecenter Ærtebjerghaven, Køkken c","Ærtebjerghaven 41","Odense N","35209115","DD.56.29.00",0,1,"2025-04-24",1,"2023-09-06",1,"2022-12-02",1,"2022-08-08","https://findsmiley.dk/81666"],
 ["5270","81775","Næsby Boldklub, CVR 12538316","Stærehusvej 31","Odense N","12538316","DD.56.10.99",0,1,"2026-08-27",1,"2024-07-02",1,"2022-09-12",1,"2022-08-08","https://findsmiley.dk/81775"],
-["5270","82146","Winther Medico A/S","Højager 3-5","Odense N","89553415","EB.20.00.99",0,2,"2026-10-09",1,"2026-04-29",1,"2025-12-02",2,"2025-09-10","https://findsmiley.dk/82146"],
+["5270","82146","Winther Medico A/S","Højager 3-5","Odense N","89553415","EB.20.00.99",0,1,"2026-11-25",2,"2026-10-09",1,"2026-04-29",1,"2025-12-02","https://findsmiley.dk/82146"],
 ["5270","82935","Plejecenter Ærtebjerghaven, Køkken e","Ærtebjerghaven 41","Odense N","35209115","DD.56.29.00",0,1,"2024-08-06",1,"2024-05-02",1,"2024-01-18",2,"2023-11-28","https://findsmiley.dk/82935"],
 ["5270","83430","Plejecenter Ærtebjerghaven, Køkken d","Ærtebjerghaven 41","Odense N","35209115","DD.56.29.00",0,1,"2024-08-06",1,"2024-05-02",1,"2024-01-18",2,"2023-11-28","https://findsmiley.dk/83430"],
 ["5270","83431","Plejecenter Ærtebjerghaven, Køkken f","Ærtebjerghaven 41","Odense N","35209115","DD.56.29.00",0,1,"2023-11-28",1,"2020-08-28",1,"2019-03-07",1,"2018-08-07","https://findsmiley.dk/83431"],
@@ -63,7 +63,8 @@
 ["5270","1591158","Krystalcafeén","Maylandsvænget 9","Odense N","27018130","DD.56.10.99",0,1,"2026-08-27",null,null,null,null,null,null,"https://findsmiley.dk/1591158"],
 ["5270","1598992","Habesha Market","Nordmarksvej 33","Odense N","46180666","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1598992"],
 ["5270","1600384","Cake it till you make it","Søgårdsvej 59","Odense N","46785029","00.00.02.T",0,1,"2026-10-30",null,null,null,null,null,null,"https://findsmiley.dk/1600384"],
-["5270","1600607","VÆRNA","Bogensevej 377","Odense N","46638271","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600607"],
+["5270","1600607","VÆRNA","Bogensevej 377","Odense N","46638271","DD.47.50.99",0,1,"2026-12-02",null,null,null,null,null,null,"https://findsmiley.dk/1600607"],
 ["5270","1603078","Asian Food Denmark ApS","Langkærgårdvænget 41","Odense N","46853814","00.00.03.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603078"],
-["5270","1603126","Sidesporet ApS","Engdraget 11","Odense N","38288903","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603126"]
+["5270","1603126","Sidesporet ApS","Engdraget 11","Odense N","38288903","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603126"],
+["5270","1797923","MaaltidOdense","Stigevej 252","Odense N","45697282","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797923"]
 ]}

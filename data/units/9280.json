@@ -26,7 +26,6 @@
 ["9280","757647","Bad Seed Brewing ApS","Landkærsvej 4","Storvorde","39318857","EB.11.00.00",0,1,"2025-10-06",1,"2025-08-19",1,"2024-10-24",1,"2024-03-08","https://findsmiley.dk/757647"],
 ["9280","792902","Daghjemmet Havehuset","Dokkedalsvej 18","Storvorde","29189420","DD.56.29.00",0,1,"2024-11-19",1,"2020-01-29",1,"2019-02-13",2,"2019-01-24","https://findsmiley.dk/792902"],
 ["9280","794649","Limfjords Danske Rodfrugter","Gadekærsvej 33","Storvorde","40230785","EE.46.30.88",0,1,"2026-11-18",1,"2025-10-08",1,"2025-01-24",4,"2024-09-12","https://findsmiley.dk/794649"],
-["9280","948755","Rune-Jakobsen.dk","Tiendemarken 14A","Storvorde","27029167","EB.20.16.99",0,1,"2024-12-05",1,"2023-03-21",1,"2022-02-18",1,"2020-09-04","https://findsmiley.dk/948755"],
 ["9280","951107","REMA 1000","Rødhøjvej 4","Storvorde","18117347","DD.47.10.99",0,1,"2024-08-27",1,"2021-11-19",1,"2021-10-29",1,"2020-10-16","https://findsmiley.dk/951107"],
 ["9280","953406","Mou Hallens Cafeteria v/Mads Kirch Jensen","Ny Høstemarkvej 28","Storvorde","41608617","DD.56.10.99",0,1,"2025-09-11",1,"2021-10-18",1,"2020-10-15",null,null,"https://findsmiley.dk/953406"],
 ["9280","981495","Limousine kød fra høstemark","Skovridervej 8","Storvorde","37393851","DD.47.10.99",0,1,"2023-09-25",1,"2021-07-02",1,"2021-04-12",1,"2021-04-12","https://findsmiley.dk/981495"],
@@ -46,5 +45,6 @@
 ["9280","1579928","Købmanden 24/7 Egense APS","Hybenvej 2","Storvorde","46173945","DD.47.10.99",0,2,"2026-10-01",1,"2026-07-06",null,null,null,null,"https://findsmiley.dk/1579928"],
 ["9280","1580942","La Birdy Pizza ApS","Tofthøjvej 17D","Storvorde","46247663","DD.56.10.99",0,1,"2026-09-22",null,null,null,null,null,null,"https://findsmiley.dk/1580942"],
 ["9280","1588310","Over Målet","Tofthøjvej 40 1","Storvorde","46300165","DD.56.29.00",0,1,"2026-09-22",2,"2026-08-26",null,null,null,null,"https://findsmiley.dk/1588310"],
-["9280","1603418","Tinghøj Biavl","Kildegårdsvej 5","Storvorde",null,"00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603418"]
+["9280","1603418","Tinghøj Biavl","Kildegårdsvej 5","Storvorde",null,"00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603418"],
+["9280","1798180","Rune-Jakobsen Design ApS.","Tiendemarken 14","Storvorde","46593359","DD.47.50.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798180"]
 ]}

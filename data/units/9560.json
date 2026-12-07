@@ -35,7 +35,6 @@
 ["9560","128970","Kattegat Strand Camping - butik og Grill","Dokkedalvej 100","Hadsund","25303784","DD.56.10.99",0,1,"2024-07-02",1,"2023-07-06",1,"2021-07-07",1,"2019-07-09","https://findsmiley.dk/128970"],
 ["9560","129184","Bod","Kystvejen 73","Hadsund",null,"DD.47.10.99",0,1,"2017-06-20",null,null,null,null,null,null,"https://findsmiley.dk/129184"],
 ["9560","500699","Visborg IF","Kjellerupsgade 18","Hadsund","47454859","DD.56.10.99",0,1,"2019-11-06",1,"2017-10-19",1,"2015-09-29",1,"2013-10-09","https://findsmiley.dk/500699"],
-["9560","503654","Lagerhotel","Plastvænget 3","Hadsund","29626731","EE.46.30.88",0,1,"2019-09-10",1,"2017-11-20",1,"2015-09-10",1,"2014-11-14","https://findsmiley.dk/503654"],
 ["9560","520921","Hedevejs Røgeri","Hedevej 8","Hadsund","39716038","DD.47.22.00",0,1,"2026-09-21",1,"2022-02-14",1,"2020-06-22",1,"2019-07-18","https://findsmiley.dk/520921"],
 ["9560","534591","Specialenheden Engros","Sverigesvej 3","Hadsund","29189455","EE.46.30.88",0,1,"2024-01-18",1,"2019-04-29",1,"2018-06-15",1,"2017-10-31","https://findsmiley.dk/534591"],
 ["9560","540188","Beauté Pacifique Detailsalg","Smedevænget 10-12","Hadsund","48311210","DD.47.10.99",0,1,"2024-05-23",1,"2021-12-09",null,null,null,null,"https://findsmiley.dk/540188"],
@@ -120,12 +119,11 @@
 ["9560","1466347","Børnehaven Krible-Bo","Korsbakken 9","Hadsund","29189455","DD.56.29.00",0,1,"2026-02-03",1,"2025-04-04",2,"2025-03-14",null,null,"https://findsmiley.dk/1466347"],
 ["9560","1479855","Terndrup Taxa&Turistbusser","Industrivej 1","Hadsund","27085202","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1479855"],
 ["9560","1481642","S/I Fonden Buddumhuse (Landlyst)","Buddumvej 40","Hadsund","27600646","DD.56.29.00",0,1,"2025-06-02",null,null,null,null,null,null,"https://findsmiley.dk/1481642"],
-["9560","1482136","REMA 1000","Jernbanegade 6","Hadsund","31750318","DD.47.10.99",0,1,"2025-05-27",null,null,null,null,null,null,"https://findsmiley.dk/1482136"],
+["9560","1482136","REMA 1000","Jernbanegade 6","Hadsund","31750318","DD.47.10.99",0,1,"2026-12-04",1,"2025-05-27",null,null,null,null,"https://findsmiley.dk/1482136"],
 ["9560","1486420","Rustik","Kystvejen 40A","Hadsund","45575942","DD.56.10.99",0,1,"2026-07-11",1,"2025-06-25",null,null,null,null,"https://findsmiley.dk/1486420"],
-["9560","1488211","Siam Thaifood","Thaliavej 1","Hadsund","44345382","DD.56.10.99",0,1,"2025-08-04",null,null,null,null,null,null,"https://findsmiley.dk/1488211"],
 ["9560","1488236","Øster Hurup Camping ApS","Kystvejen 70","Hadsund","44885786","DD.47.10.99",0,1,"2025-07-07",null,null,null,null,null,null,"https://findsmiley.dk/1488236"],
 ["9560","1491525","Fuglereden, Ringvejen","Ringvejen 1","Hadsund","29189455","DD.56.29.00",0,1,"2025-09-29",null,null,null,null,null,null,"https://findsmiley.dk/1491525"],
-["9560","1491706","Hadsund Bryghus ApS","Ringvejen 6","Hadsund","38567543","EB.11.00.00",0,1,"2025-11-13",1,"2025-02-27",1,"2024-10-09",1,"2024-08-29","https://findsmiley.dk/1491706"],
+["9560","1491706","Hadsund Bryghus ApS","Ringvejen 6","Hadsund","38567543","EB.11.00.00",0,1,"2026-11-30",1,"2025-11-13",1,"2025-02-27",1,"2024-10-09","https://findsmiley.dk/1491706"],
 ["9560","1492901","Villaen","Buddumvej 30","Hadsund","27600646","DD.56.29.00",0,1,"2025-09-29",null,null,null,null,null,null,"https://findsmiley.dk/1492901"],
 ["9560","1492902","Helberskovgården","Als Oddevej 18","Hadsund","27600646","DD.56.29.00",0,1,"2025-09-29",null,null,null,null,null,null,"https://findsmiley.dk/1492902"],
 ["9560","1507554","AKB Als ApS","Øster Hurupvej 1","Hadsund","45857573","DD.56.10.99",0,1,"2025-11-20",null,null,null,null,null,null,"https://findsmiley.dk/1507554"],
@@ -135,5 +133,6 @@
 ["9560","1580380","Let-Køb Veddum ApS","Veddum Hovedgade 26","Hadsund","46446437","DD.47.10.99",0,1,"2026-07-07",null,null,null,null,null,null,"https://findsmiley.dk/1580380"],
 ["9560","1581336","Havblik","Havnepladsen 1","Hadsund","46511298","DD.56.10.99",0,1,"2026-06-24",null,null,null,null,null,null,"https://findsmiley.dk/1581336"],
 ["9560","1584573","Ishuset Øster Hurup","Kystvejen 38","Hadsund","41971681","DD.47.20.99",0,1,"2026-07-14",null,null,null,null,null,null,"https://findsmiley.dk/1584573"],
-["9560","1601956","Café Mellemlanding","Jernbanegade 2","Hadsund","46681290","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601956"]
+["9560","1601956","Café Mellemlanding","Jernbanegade 2","Hadsund","46681290","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601956"],
+["9560","1797631","Zonefuel","Strandvej 15","Hadsund","45123804","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797631"]
 ]}

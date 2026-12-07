@@ -35,7 +35,6 @@
 ["9210","700451","Foreverbentenygaard","Bavnehøj 15","Aalborg SØ","27225268","DD.47.10.99",0,1,"2018-07-05",null,null,null,null,null,null,"https://findsmiley.dk/700451"],
 ["9210","701140","Vuggestuen Stjernestund","Sohngårdsholmsvej 64","Aalborg SØ","38357565","DD.56.29.00",0,1,"2023-09-20",1,"2022-09-05",1,"2019-02-08",1,"2018-03-15","https://findsmiley.dk/701140"],
 ["9210","714340","Børnehaven Korevej 2","Korevej 2","Aalborg SØ","29189420","DD.56.29.00",0,1,"2026-02-05",1,"2024-12-19",1,"2022-06-09",1,"2020-09-01","https://findsmiley.dk/714340"],
-["9210","717390","Spar Gug ApS","Nøhr Sørensens Vej 1k","Aalborg SØ","38952811","DD.47.10.99",0,1,"2026-02-05",1,"2024-07-15",1,"2023-08-22",1,"2023-04-20","https://findsmiley.dk/717390"],
 ["9210","718558","Knudsen Vine","Christmas Møllers Vej 5","Aalborg SØ","33234775","DD.47.10.99",0,1,"2018-12-13",2,"2017-10-17",null,null,null,null,"https://findsmiley.dk/718558"],
 ["9210","721910","365discount Gug","Pandoravej 1","Aalborg SØ","11517498","DD.47.10.99",0,1,"2026-07-07",1,"2025-09-17",1,"2024-07-30",1,"2023-09-27","https://findsmiley.dk/721910"],
 ["9210","747772","Vuggestuen Springbrættet","Thulevej 32 C","Aalborg SØ","29189420","DD.56.29.00",0,1,"2026-11-06",2,"2026-09-23",1,"2025-02-25",1,"2024-07-12","https://findsmiley.dk/747772"],
@@ -79,5 +78,6 @@
 ["9210","1581500","Frejas Kagelighed","Skovlykke 11","Aalborg SØ","46457269","DD.56.10.99",0,1,"2026-06-15",null,null,null,null,null,null,"https://findsmiley.dk/1581500"],
 ["9210","1583505","4062 UCN Aalborg Mylius Erichsens Vej","Mylius Erichsens Vej 137","Aalborg SØ","24997189","DD.56.10.99",0,1,"2026-08-28",null,null,null,null,null,null,"https://findsmiley.dk/1583505"],
 ["9210","1585297","Frugt og grørnt","Fridtjof Nansens Vej 2G st","Aalborg SØ","43294970","00.00.02.G",0,1,"2026-09-14",null,null,null,null,null,null,"https://findsmiley.dk/1585297"],
-["9210","1590066","Pizzatime - Aalborg","Fridtjof Nansens Vej 2F 1","Aalborg SØ","46293320","DD.56.10.99",0,1,"2026-10-29",2,"2026-09-22",null,null,null,null,"https://findsmiley.dk/1590066"]
+["9210","1590066","Pizzatime - Aalborg","Fridtjof Nansens Vej 2F 1","Aalborg SØ","46293320","DD.56.10.99",0,1,"2026-10-29",2,"2026-09-22",null,null,null,null,"https://findsmiley.dk/1590066"],
+["9210","1798321","Spar Gug","Nøhr Sørensens Vej 1K","Aalborg SØ","46849469","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798321"]
 ]}

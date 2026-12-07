@@ -1,6 +1,6 @@
 {"shard":"4370","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4370"],"rows":[
 ["4370","83713","Allindelille Idrætsforening v/Leon Petersen","Skeevej 23 B","Store Merløse","86135868","DD.47.10.99",0,1,"2021-12-03",1,"2012-05-21",null,null,null,null,"https://findsmiley.dk/83713"],
-["4370","84443","Skee Ismejeri Aps","Langebjergvej 101","Store Merløse","29419264","EB.10.30.99",0,1,"2026-09-17",1,"2025-11-14",1,"2025-04-11",1,"2024-10-21","https://findsmiley.dk/84443"],
+["4370","84443","Skee Ismejeri Aps","Langebjergvej 101","Store Merløse","29419264","EB.10.30.99",0,4,"2026-11-13",1,"2026-09-17",1,"2025-11-14",1,"2025-04-11","https://findsmiley.dk/84443"],
 ["4370","84722","Rudolf St. Børnehave","Bagmarken 58","Store Merløse","35185879","DD.56.29.00",0,1,"2025-02-19",1,"2024-07-31",1,"2022-01-31",1,"2019-10-15","https://findsmiley.dk/84722"],
 ["4370","85364","Brugsen","Ørnevej 3","Store Merløse","26259495","DD.47.10.99",0,1,"2023-01-20",1,"2021-02-12",1,"2020-02-07",1,"2019-10-15","https://findsmiley.dk/85364"],
 ["4370","85655","Skee Is, Butik","Langebjergvej 101","Store Merløse","29419264","DD.47.10.99",0,1,"2024-04-10",1,"2016-07-04",null,null,null,null,"https://findsmiley.dk/85655"],
@@ -18,6 +18,6 @@
 ["4370","1411757","HEINEMOSEGAARD ØKOLOGI A/S","Stestrupvej 250","Store Merløse","39928205","EB.10.30.99",0,1,"2026-07-03",1,"2026-02-18",1,"2025-07-24",1,"2024-11-12","https://findsmiley.dk/1411757"],
 ["4370","1466336","Steelwood Concept ApS","Stestrupvej 250","Store Merløse","43322397","EB.20.16.99",0,1,"2026-02-18",1,"2025-02-13",2,"2025-01-28",null,null,"https://findsmiley.dk/1466336"],
 ["4370","1578172","Møllevang","Ørnevej 50","Store Merløse","36497696","DD.56.29.00",0,1,"2026-05-13",null,null,null,null,null,null,"https://findsmiley.dk/1578172"],
-["4370","1578256","Huset","Holbækvej 36","Store Merløse","29189447","DD.56.29.00",0,2,"2026-11-05",4,"2026-09-11",2,"2026-06-15",2,"2026-04-23","https://findsmiley.dk/1578256"],
+["4370","1578256","Huset","Holbækvej 36","Store Merløse","29189447","DD.56.29.00",0,1,"2026-12-03",2,"2026-11-05",4,"2026-09-11",2,"2026-06-15","https://findsmiley.dk/1578256"],
 ["4370","1580477","Nyrødsgaard","Vanløsevej 12","Store Merløse","45878740","DD.47.10.99",0,1,"2026-06-04",null,null,null,null,null,null,"https://findsmiley.dk/1580477"]
 ]}

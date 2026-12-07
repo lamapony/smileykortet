@@ -1,5 +1,4 @@
 {"shard":"9982","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["9982"],"rows":[
-["9982","20239","BRØNDUMS HOTEL V/BENDT F JENSEN","Anchersvej 3","Ålbæk","43956515","DD.56.10.99",0,1,"2026-05-27",1,"2025-09-05",1,"2025-02-21",1,"2024-09-06","https://findsmiley.dk/20239"],
 ["9982","22760","Cafe/Butik Det Bette Ølhus","Skagensvej 30","Ålbæk","28264348","DD.56.10.99",0,1,"2025-07-15",1,"2019-10-18",1,"2017-10-27",1,"2016-02-24","https://findsmiley.dk/22760"],
 ["9982","24538","Strandcaféen v/Skiveren Camping A/S","Niels Skiverens Vej 5","Ålbæk","17017284","DD.56.10.99",0,1,"2026-07-02",1,"2024-07-11",1,"2023-07-20",1,"2021-07-02","https://findsmiley.dk/24538"],
 ["9982","24846","Farm Fun K/S","Jerupvej 155","Ålbæk","30953606","DD.56.10.99",0,1,"2023-06-07",1,"2022-07-13",1,"2021-10-22",1,"2019-08-12","https://findsmiley.dk/24846"],
@@ -14,13 +13,13 @@
 ["9982","757003","Tenax Sild A/S","Industrivej Nord 2","Ålbæk","26404584","EB.10.20.20",0,1,"2026-09-22",1,"2026-07-10",1,"2026-05-19",1,"2026-04-29","https://findsmiley.dk/757003"],
 ["9982","765932","REMA 1000","Sdr. Havnevej 4","Ålbæk","39698870","DD.47.10.99",0,1,"2024-07-02",1,"2022-02-25",1,"2018-12-05",1,"2018-04-09","https://findsmiley.dk/765932"],
 ["9982","925404","Ries Bette Galleri","Sdr. Havnevej 10B","Ålbæk","11348238","DD.23.00.99",0,1,"2019-12-19",null,null,null,null,null,null,"https://findsmiley.dk/925404"],
-["9982","935611","SPAR ÅLBÆK Delikatesse","Skagensvej 29","Ålbæk","27418503","DD.47.20.99",0,1,"2025-02-21",1,"2024-05-01",1,"2022-11-03",1,"2021-07-09","https://findsmiley.dk/935611"],
+["9982","935611","SPAR ÅLBÆK Slagterafdeling","Skagensvej 29","Ålbæk","27418503","DD.47.22.00",0,1,"2026-12-02",1,"2025-02-21",1,"2024-05-01",1,"2022-11-03","https://findsmiley.dk/935611"],
 ["9982","941069","Pers spisested","Sdr. Havnevej 62","Ålbæk","41003812","DD.56.10.99",0,1,"2026-02-10",1,"2025-05-13",1,"2024-07-02",1,"2022-05-31","https://findsmiley.dk/941069"],
 ["9982","955313","S N P - Transport","Søvej 3","Ålbæk","12962649","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/955313"],
 ["9982","983083","Skagen Sydstrand Købmand","Ålbækvej 288","Ålbæk","78188812","DD.47.10.99",0,1,"2025-07-16",1,"2022-06-02",1,"2021-05-12",null,null,"https://findsmiley.dk/983083"],
 ["9982","984762","DCU Camping Ålbæk Strand","Jerupvej 15","Ålbæk","43387014","DD.47.10.99",0,1,"2026-07-14",1,"2025-07-16",1,"2024-06-11",1,"2022-04-27","https://findsmiley.dk/984762"],
 ["9982","989435","Bedre Dage ApS","Elmevej 11","Ålbæk",null,"DD.56.10.99",0,1,"2021-06-10",null,null,null,null,null,null,"https://findsmiley.dk/989435"],
-["9982","1111108","Royal-Skagen ApS","Jennetvej 312","Ålbæk","42088927","EE.46.30.99",0,1,"2024-09-03",1,"2024-01-09",1,"2023-02-06",1,"2022-12-06","https://findsmiley.dk/1111108"],
+["9982","1111108","Royal-Skagen ApS","Jennetvej 312","Ålbæk","42088927","EE.46.30.99",0,1,"2026-11-25",1,"2024-09-03",1,"2024-01-09",1,"2023-02-06","https://findsmiley.dk/1111108"],
 ["9982","1218665","Forsvaret","Jennetvej 342","Ålbæk","16287180","DD.56.10.99",0,1,"2025-11-19",2,"2025-10-22",1,"2022-08-31",1,"2022-06-23","https://findsmiley.dk/1218665"],
 ["9982","1220349","Skagen Sydstrand Grill","Ålbækvej 288","Ålbæk","78188812","DD.56.10.99",0,1,"2022-05-04",null,null,null,null,null,null,"https://findsmiley.dk/1220349"],
 ["9982","1242377","FØLTVED ApS","Jerupvej 19","Ålbæk","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1242377"],
@@ -33,5 +32,5 @@
 ["9982","1480555","Hotel Hvide Klit ApS","Hvideklitvej 15","Ålbæk","45373142","DD.56.10.99",0,1,"2026-05-19",1,"2025-06-25",null,null,null,null,"https://findsmiley.dk/1480555"],
 ["9982","1494753","Forsorgshjemmet Odin ApS","Ndr. Strandvej 10","Ålbæk","39793547","DD.56.29.00",0,1,"2026-02-02",1,"2025-10-23",2,"2025-09-30",null,null,"https://findsmiley.dk/1494753"],
 ["9982","1592589","CNJ Transport ApS","Fiskervej 9","Ålbæk","45449327","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592589"],
-["9982","1602028","House of Art ApS","Sdr. Havnevej 7","Ålbæk","46059018","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602028"]
+["9982","1602028","House of Art ApS","Sdr. Havnevej 7","Ålbæk","46059018","DD.56.30.99",0,1,"2026-11-26",null,null,null,null,null,null,"https://findsmiley.dk/1602028"]
 ]}

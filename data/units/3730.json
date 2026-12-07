@@ -24,7 +24,7 @@
 ["3730","120255","Nexø Gamle Røgeri V/Troels Pedersen","Stenbrudsvej 22","Nexø","30019466","DD.56.10.99",0,1,"2025-07-01",1,"2024-05-15",1,"2022-08-30",1,"2020-07-23","https://findsmiley.dk/120255"],
 ["3730","120281","R 27, XP 6915, Hans William Eriksen","Nørregade 25","Nexø","25550064","DD.47.23.00",0,1,"2023-05-26",1,"2018-10-09",1,"2016-08-31",1,"2015-10-26","https://findsmiley.dk/120281"],
 ["3730","120287","Bornholms Familiecamping v/Jytte og Bjørn Bendtsen","Krogegårdsvejen 2","Nexø","30067541","DD.47.10.99",0,1,"2019-06-19",1,"2018-07-31",1,"2016-07-27",1,"2014-07-17","https://findsmiley.dk/120287"],
-["3730","120362","Lillemyr","Kannikegårdsvej 17","Nexø","25581776","DD.56.29.00",0,2,"2026-11-09",1,"2025-02-18",1,"2023-10-06",1,"2022-10-25","https://findsmiley.dk/120362"],
+["3730","120362","Lillemyr","Kannikegårdsvej 17","Nexø","25581776","DD.56.29.00",0,1,"2026-12-03",2,"2026-11-09",1,"2025-02-18",1,"2023-10-06","https://findsmiley.dk/120362"],
 ["3730","120376","Den Lille Havfrue V/Randi Bech Hansen","Hovedgade 5","Nexø","28945604","DD.56.10.99",0,1,"2023-07-17",1,"2020-07-31",1,"2018-07-31",1,"2016-08-08","https://findsmiley.dk/120376"],
 ["3730","123536","DeViKa Nexø Engros","Paradisvej 72","Nexø","26696348","DE.56.20.00",0,1,"2026-11-05",1,"2026-03-25",1,"2025-09-16",1,"2025-03-17","https://findsmiley.dk/123536"],
 ["3730","125354","Vores Børnehave","Hovedgade 51","Nexø","30327950","DD.56.29.00",0,1,"2024-01-22",1,"2023-01-16",1,"2022-05-12",1,"2019-02-07","https://findsmiley.dk/125354"],
@@ -42,7 +42,7 @@
 ["3730","659558","Bornholms Kildevand ApS","Piledamstræde 6","Nexø","36956399","EB.11.00.00",0,1,"2025-05-13",1,"2023-12-05",1,"2021-12-06",1,"2020-11-27","https://findsmiley.dk/659558"],
 ["3730","660811","MADAM STOLTZ ApS","Pilebrovej 1A","Nexø","26582199","EE.46.40.99",0,1,"2025-05-14",1,"2023-04-26",1,"2022-03-02",1,"2021-09-27","https://findsmiley.dk/660811"],
 ["3730","660832","Lidl - Butik 263 Nexø","Købmagergade 11","Nexø","26630797","DD.47.10.99",0,1,"2022-01-10",1,"2018-02-15",1,"2017-01-25",1,"2016-10-21","https://findsmiley.dk/660832"],
-["3730","663126","Netto Bageri 7302","Øster Flak 4","Nexø","35954716","EE.46.30.99",0,1,"2024-03-21",1,"2022-09-15",1,"2021-11-18",1,"2020-12-04","https://findsmiley.dk/663126"],
+["3730","663126","Netto Bageri 7302","Øster Flak 4","Nexø","35954716","EE.46.30.99",0,1,"2026-11-17",1,"2024-03-21",1,"2022-09-15",1,"2021-11-18","https://findsmiley.dk/663126"],
 ["3730","708446","Nymølle Brød","Mølleby 16A","Nexø","87906116","DD.10.71.20",0,1,"2024-07-24",1,"2023-09-15",1,"2023-07-21",1,"2023-05-26","https://findsmiley.dk/708446"],
 ["3730","708660","Dark Horse","Hovedgade 1E","Nexø","36286768","DD.56.10.99",0,1,"2023-06-12",1,"2021-05-31",1,"2020-09-10",2,"2020-08-06","https://findsmiley.dk/708660"],
 ["3730","709773","Chris & Mario","Torvet 4 B","Nexø","33023235","DD.47.20.99",0,1,"2022-07-18",1,"2021-07-19",1,"2019-07-24",1,"2017-07-19","https://findsmiley.dk/709773"],
@@ -121,12 +121,13 @@
 ["3730","1516684","Den Gyldne Hane","Brogade 9","Nexø","46255003","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1516684"],
 ["3730","1518654","Isfabrikken Bornholm","Havnen 2","Nexø","44044633","DD.47.20.99",0,1,"2026-03-26",2,"2026-02-26",null,null,null,null,"https://findsmiley.dk/1518654"],
 ["3730","1518743","Madsen’s Madbar","Toldbodgade 4","Nexø","26047463","DD.56.10.99",0,1,"2026-04-30",2,"2026-03-16",null,null,null,null,"https://findsmiley.dk/1518743"],
-["3730","1519867","Beyers Sushibar","Gl Rønnevej 17G","Nexø","39478447","DD.56.10.99",0,1,"2026-04-16",null,null,null,null,null,null,"https://findsmiley.dk/1519867"],
+["3730","1519867","Beyers Sushibar","Gl Rønnevej 17G","Nexø","39478447","DD.56.10.99",0,1,"2026-11-19",1,"2026-04-16",null,null,null,null,"https://findsmiley.dk/1519867"],
 ["3730","1521791","Ø-bid I/S","Toldbodgade 3","Nexø","46304187","DD.56.10.99",0,1,"2026-04-28",null,null,null,null,null,null,"https://findsmiley.dk/1521791"],
 ["3730","1577856","MASOGA ApS","Gl Rønnevej 17A","Nexø","33600232","DD.56.10.99",0,1,"2026-05-27",null,null,null,null,null,null,"https://findsmiley.dk/1577856"],
 ["3730","1580222","Nexø Apotek","Sdr Hammer 4A","Nexø","44977621","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1580222"],
 ["3730","1584227","Small Batch Brewpub","Ndr. Strandvej 6","Nexø","29849218","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584227"],
 ["3730","1585295","Dueodde Deli","Sirenevej 2","Nexø","43141694","DD.56.10.99",0,1,"2026-08-27",2,"2026-07-20",null,null,null,null,"https://findsmiley.dk/1585295"],
 ["3730","1587156","Bækker","Hovedgade 21","Nexø","46558677","DD.56.10.99",0,1,"2026-07-22",null,null,null,null,null,null,"https://findsmiley.dk/1587156"],
-["3730","1588452","Restaurant Selvhenter","Havnen 6","Nexø","46618122","DD.56.10.99",0,1,"2026-08-20",null,null,null,null,null,null,"https://findsmiley.dk/1588452"]
+["3730","1588452","Restaurant Selvhenter","Havnen 6","Nexø","46618122","DD.56.10.99",0,1,"2026-08-20",null,null,null,null,null,null,"https://findsmiley.dk/1588452"],
+["3730","1798244","Cafe Ø ApS","Skolevejen 2A","Nexø","42546429","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798244"]
 ]}

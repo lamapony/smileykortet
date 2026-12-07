@@ -1,5 +1,5 @@
 {"shard":"5631","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5631"],"rows":[
-["5631","79823","FIPROS A/S","Rybergsvej 1","Ebberup","14252398","EB.10.50.00",0,2,"2026-09-14",1,"2026-04-24",1,"2026-01-29",1,"2025-10-21","https://findsmiley.dk/79823"],
+["5631","79823","FIPROS A/S","Rybergsvej 1","Ebberup","14252398","EB.10.50.00",0,1,"2026-11-26",2,"2026-09-14",1,"2026-04-24",1,"2026-01-29","https://findsmiley.dk/79823"],
 ["5631","81449","JOHN MEIER ANDERSEN","Ebberupvej 118","Ebberup","75995318","DD.47.10.99",0,1,"2026-07-21",1,"2018-05-31",1,"2014-07-02",null,null,"https://findsmiley.dk/81449"],
 ["5631","81574","Helnæs Kro","Strandbakken 2","Ebberup","28264364","DD.56.10.99",0,1,"2025-08-01",1,"2025-05-03",1,"2024-09-20",2,"2024-08-01","https://findsmiley.dk/81574"],
 ["5631","81613","Sinatur Hotel Gl. Avernæs","Helnæsvej 9","Ebberup","55602816","DD.56.10.99",0,1,"2026-10-13",1,"2026-07-21",1,"2025-08-01",1,"2024-03-20","https://findsmiley.dk/81613"],
