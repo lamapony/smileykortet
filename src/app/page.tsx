@@ -7,7 +7,7 @@ import { SourceLine } from "@/components/SourceLine";
 import { Distribution } from "@/components/Distribution";
 import { AreaRemarksChart } from "@/components/AreaRemarksChart";
 import { areasFromPostcodes, areaSpread, remarkCount } from "@/lib/areas";
-import { canteenSummary, chainLabel, chains, manifest, postcodes, recent } from "@/lib/data";
+import { canteenSummary, chainExtraNames, chainLabel, chains, manifest, postcodes, recent } from "@/lib/data";
 import { share } from "@/lib/smiley-core.mjs";
 import { date, dateTime, num, pct } from "@/lib/format";
 import { CHAIN_MIN_UNITS, SOURCE } from "@/lib/constants";
@@ -21,7 +21,16 @@ export default function Home() {
   const rec = recent();
   const cant = canteenSummary();
   const list = chains()
-    .map((c) => ({ cvr: c.cvr, label: chainLabel(c), names: c.names.map((n) => n.name), units: c.units }))
+    .map((c) => {
+      const extraNames = chainExtraNames(c.cvr);
+      return {
+        cvr: c.cvr,
+        label: chainLabel(c),
+        names: c.names.map((n) => n.name),
+        ...(extraNames.length ? { extraNames } : {}),
+        units: c.units,
+      };
+    })
     .sort((a, b) => a.label.localeCompare(b.label, "da"));
   const largest = [...pcs]
     .sort((a, b) => b.units - a.units)

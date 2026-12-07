@@ -3,10 +3,20 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct } from "@/lib/format";
-import { filterChains } from "@/lib/chain-filter";
-import type { Counts } from "@/lib/types";
+import { filterChains, matchedFilterExtras } from "@/lib/chain-filter";
+import type { ChainName, Counts } from "@/lib/types";
 
-export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
+export type ChainRow = {
+  cvr: string;
+  label: string;
+  extraNames?: ChainName[];
+  units: number;
+  rated: number;
+  none: number;
+  counts: Counts;
+  share1: number | null;
+  postcodes: number;
+};
 type Sort = "units" | "share1" | "name";
 const SORTS: { key: Sort; label: string }[] = [
   { key: "units", label: "Flest enheder" },
@@ -94,12 +104,18 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
       <ol className="border-t border-rule empty:hidden" data-testid="chain-list">
         {sorted.map((c) => {
           const anm = c.counts[2] + c.counts[3] + c.counts[4];
+          const extra = filtering ? matchedFilterExtras(c, q) : [];
           return (
             <li key={c.cvr} className="crow" data-cvr={c.cvr}>
               {/* No prefetch: scrolling the 297 rows would fetch all 297 chain pages (3.6 MB on a phone). */}
               <Link href={`/kaede/${c.cvr}`} prefetch={false} className="tap font-bold">
                 {c.label}
               </Link>
+              {extra.length > 0 && (
+                <p className="meta" data-testid="chain-extra">
+                  Herunder: {extra.map((n) => `${n.name} (${num(n.count)})`).join(", ")}
+                </p>
+              )}
               <p className="meta">
                 CVR {c.cvr}: <span data-figure="units">{num(c.units)}</span> enheder i {num(c.postcodes)} postnumre.
               </p>

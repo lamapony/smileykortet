@@ -1,8 +1,9 @@
 // Build-time loaders for static pages (server components only). Reads the committed JSON in data/.
 import { readFileSync, existsSync } from "node:fs";
 import path from "node:path";
-import { fromRow } from "./smiley-core.mjs";
-import type { Chain, Manifest, PostcodeEntry, RecentUnit, Unit, Dist } from "./types";
+import { fromRow, leadingNames } from "./smiley-core.mjs";
+import { CHAIN_MIN_UNITS } from "./constants";
+import type { Chain, ChainName, Manifest, PostcodeEntry, RecentUnit, Unit, Dist } from "./types";
 
 const DATA = path.join(process.cwd(), "data");
 const cache = new Map<string, unknown>();
@@ -54,4 +55,33 @@ export function unitsOfChain(cvr: string): Unit[] {
 /** Display label for a chain: what its unit names most often start with, e.g. "Burger King" (the dump has no company name). */
 export function chainLabel(c: Pick<Chain, "names">): string {
   return c.names.map((n) => n.name).join(", ");
+}
+
+let extraByCvr: Map<string, ChainName[]> | null = null;
+/**
+ * Further leading unit-name groups beyond the top three in `chain.names` that carry at least `CHAIN_MIN_UNITS` (10)
+ * units under the same CVR — e.g. Salling (25), Starbucks (16), Carl's Jr. (16) under CVR 35954716 ("Netto, føtex,
+ * Bilka"), Coop (26) under CVR 26259495, or Herlev/Bispebjerg/Hvidovre/Gentofte Hospital under CVR 29190623.
+ */
+export function chainExtraNames(cvr: string): ChainName[] {
+  if (!extraByCvr) {
+    extraByCvr = new Map();
+    const byCvr = new Map<string, string[]>();
+    for (const u of allUnits()) {
+      if (!u.cvr) continue;
+      const list = byCvr.get(u.cvr);
+      if (list) list.push(u.name);
+      else byCvr.set(u.cvr, [u.name]);
+    }
+    for (const c of chains()) {
+      const names = byCvr.get(c.cvr);
+      if (!names) continue;
+      const shown = new Set(c.names.map((n) => n.name.toLocaleLowerCase("da")));
+      const extra = leadingNames(names, Infinity).filter(
+        (n) => n.count >= CHAIN_MIN_UNITS && !shown.has(n.name.toLocaleLowerCase("da")),
+      );
+      if (extra.length) extraByCvr.set(c.cvr, extra);
+    }
+  }
+  return extraByCvr.get(cvr) ?? [];
 }

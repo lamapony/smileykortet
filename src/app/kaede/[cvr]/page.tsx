@@ -8,11 +8,11 @@ import { IndustryTable } from "@/components/IndustryTable";
 import { SourceLine } from "@/components/SourceLine";
 import { UnitList } from "@/components/UnitList";
 import { UnitRow } from "@/components/UnitRow";
-import { chain, chainLabel, chains, manifest, unitsOfChain } from "@/lib/data";
+import { chain, chainExtraNames, chainLabel, chains, manifest, unitsOfChain } from "@/lib/data";
 import { recentRemarks } from "@/lib/smiley-core.mjs";
 import { longDate, num } from "@/lib/format";
 import { isWholesaleOnly } from "@/lib/labels";
-import { PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
+import { CHAIN_MIN_UNITS, PAGE_SIZE, RECENT_DAYS } from "@/lib/constants";
 import type { Unit } from "@/lib/types";
 
 export const dynamicParams = false;
@@ -41,6 +41,7 @@ export default async function ChainPage({ params }: Params) {
   );
   const m = manifest();
   const recent = recentRemarks(units, m.fetchDate, RECENT_DAYS) as Unit[];
+  const extra = chainExtraNames(c.cvr);
   return (
     <Page>
       <header className="grid max-w-[44rem] gap-2">
@@ -53,6 +54,14 @@ export default async function ChainPage({ params }: Params) {
         </p>
         <p className="text-small text-muted">
           Overskriften er det, enhedernes navne oftest begynder med ({c.names.map((n) => `${n.name}: ${num(n.count)}`).join(", ")}).
+          {extra.length > 0 && (
+            <>
+              {" "}
+              <span data-testid="chain-extra-names">
+                Mindst {CHAIN_MIN_UNITS} enheder begynder også med {extra.map((n) => `${n.name} (${num(n.count)})`).join(", ")}.
+              </span>
+            </>
+          )}{" "}
           Datasættet har ikke et kædenavn, kun CVR-nummeret.
         </p>
         <p>
