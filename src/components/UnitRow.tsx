@@ -1,4 +1,4 @@
-import type { Unit } from "@/lib/types";
+import type { Inspection, Unit } from "@/lib/types";
 import { date } from "@/lib/format";
 import { tone, unitResultText } from "@/lib/labels";
 import { ResultGlyph } from "./ResultGlyph";
@@ -31,31 +31,40 @@ export function UnitRow({ unit, showPostcode = true, compact = false }: { unit: 
       </div>
       <div className="actions">
         <ReportLink url={unit.url} name={unit.name} />
-        {earlier.length > 0 && (
-          <>
-            {/* The list is a sibling, shown by `.more[open] ~ .earlier`, so opening it never moves the toggle. */}
-            <details className="more">
-              <summary>
-                <span>
-                  Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
-                </span>
-              </summary>
-            </details>
-            <ul className="earlier meta" aria-label="Tidligere kontroller">
-              {earlier.map((i, k) => (
-                <li key={k}>
-                  <span className={`t-${tone(i.result)} bg-transparent`}>
-                    <ResultGlyph code={i.result} size={16} />
-                  </span>
-                  <span>
-                    {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, unit.type)}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </>
-        )}
+        <EarlierResults earlier={earlier} type={unit.type} />
       </div>
     </li>
+  );
+}
+
+/**
+ * "Tidligere (n)" and the earlier results, for the `.actions` line of a `.row`. Shared by the unit lists and the /seneste
+ * feed, so a remark reads as a first or a repeat in both. Renders nothing when there is no earlier inspection.
+ */
+export function EarlierResults({ earlier, type }: { earlier: Inspection[]; type: string }) {
+  if (earlier.length === 0) return null;
+  return (
+    <>
+      {/* The list is a sibling, shown by `.more[open] ~ .earlier`, so opening it never moves the toggle. */}
+      <details className="more">
+        <summary>
+          <span>
+            Tidligere<span className="sr-only"> kontroller</span> ({earlier.length})
+          </span>
+        </summary>
+      </details>
+      <ul className="earlier meta" aria-label="Tidligere kontroller">
+        {earlier.map((i, k) => (
+          <li key={k}>
+            <span className={`t-${tone(i.result)} bg-transparent`}>
+              <ResultGlyph code={i.result} size={16} />
+            </span>
+            <span>
+              {date(i.date) ?? "Ingen dato"}: {unitResultText(i.result, type)}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }

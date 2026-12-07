@@ -5,11 +5,18 @@ import { loadJson } from "@/lib/client-data";
 import { longDate, num } from "@/lib/format";
 import { reportUrl } from "@/lib/smiley-core.mjs";
 import { AREAS, areaLabel } from "@/lib/areas";
+import type { ResultCode } from "@/lib/constants";
 import { ReportLink, ResultBlock } from "./ResultBlock";
+import { EarlierResults } from "./UnitRow";
 import { PostcodeLink } from "./PostcodeLink";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
-type Row = [id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string];
+type Row = [
+  id: string, name: string, address: string, postcode: string, city: string, result: 2 | 3 | 4, date: string, url: string | null, type: string,
+  // Optional: /data/* is cached for an hour under the same snapshot path, so a new page can still get a file built
+  // before this field existed. Such a row shows no "Tidligere" instead of breaking the feed.
+  earlier?: [result: ResultCode | null, date: string | null][],
+];
 type Feed = { today: string; days: number; rows: Row[] };
 const STEP = 60;
 
@@ -57,15 +64,20 @@ export function RecentFeed() {
           <ul>
             {g.rows.map((r) => (
               <li key={r[0]} className="row" data-unit-id={r[0]} data-testid="recent-unit">
-                <div>
+                {/* Same layout as a unit row: report link and "Tidligere (n)" on the line under the name, so a remark in the
+                    feed reads as a first or a repeat, as it does on the postcode and chain pages. */}
+                <div className="info">
                   <h3>{r[1]}</h3>
                   <p className="meta">
                     {r[2]}, <PostcodeLink postcode={r[3]} city={r[4]} />
                   </p>
                 </div>
-                <div className="grid content-start gap-1">
+                <div className="block-area">
                   <ResultBlock inspection={{ result: r[5], date: r[6] }} type={r[8]} />
+                </div>
+                <div className="actions">
                   <ReportLink url={r[7] ?? reportUrl(r[0])} name={r[1]} />
+                  <EarlierResults earlier={(r[9] ?? []).map(([result, date]) => ({ result, date }))} type={r[8]} />
                 </div>
               </li>
             ))}

@@ -61,7 +61,7 @@ test("latest remarks: grouped by date, filter by postcode area", async ({ page }
   await page.goto("/seneste");
   await expect(page.getByTestId("recent-unit").first()).toBeVisible();
   await page.getByRole("button", { name: "2000-2999" }).click();
-  for (const t of (await page.getByTestId("recent-unit").locator(".meta").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
+  for (const t of (await page.getByTestId("recent-unit").locator(".info .meta").allTextContents()).slice(0, 30)) expect(t).toMatch(/, 2\d{3} /);
   for (const code of await page.locator('[data-figure="result"]').evaluateAll((els) => els.map((e) => e.getAttribute("data-code"))))
     expect(["2", "3", "4"]).toContain(code);
 });
