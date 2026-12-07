@@ -4,14 +4,18 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
 import { matchTowns } from "@/lib/search";
+import { findChains, type ChainOption } from "@/lib/chain-search";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
 
 type Pc = [postcode: string, city: string, units: number];
 
-/** Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash. */
-export function PostcodeSearch({ largest }: { largest: Pc[] }) {
+/**
+ * Home search: pick a postcode (or type a town), then filter its units by name. The choice lives in the URL hash.
+ * `chains` (the home chain list) lets a brand typed here ("Netto") point to its chain instead of a silent dead end.
+ */
+export function PostcodeSearch({ largest, chains = [] }: { largest: Pc[]; chains?: ChainOption[] }) {
   const [index, setIndex] = useState<Pc[] | null>(null);
   const [indexError, setIndexError] = useState<LoadFailure | null>(null);
   const [q, setQ] = useState("");
@@ -80,6 +84,10 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
   }, [turn]);
 
   const notFound = index && /^\d{4}$/.test(q.trim()) && !index.some((p) => p[0] === q.trim());
+  // Text that starts no town: usually a unit's name, a brand or a street. Queries with digits are postcodes (above).
+  const typed = q.trim();
+  const noTown = Boolean(index && typed && !/\d/.test(typed) && suggestions.length === 0 && !chosen);
+  const chainHits = noTown ? findChains(chains, typed, 3) : [];
 
   return (
     <div className="grid gap-4">
@@ -105,6 +113,7 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
             autoComplete="postal-code"
             placeholder="fx 2200 eller Aarhus"
             value={q}
+            aria-describedby="pc-nomatch"
             onFocus={() => loadIndex()}
             onChange={(e) => {
               setQ(e.target.value);
@@ -122,6 +131,35 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
         <p className="text-body" data-testid="pc-notfound">
           Der er ingen fødevarevirksomheder med postnummer {q.trim()} i datasættet.
         </p>
+      )}
+      {/* Always in the DOM so the text is announced when it appears; sr-only while empty, so it takes no grid gap. */}
+      <p id="pc-nomatch" className={noTown ? "text-body" : "sr-only"} role="status" data-testid="pc-nomatch">
+        {noTown
+          ? `Ingen by i datasættet begynder med “${typed}”. Søg på postnummer eller by, og filtrer derefter listen på navn eller adresse.`
+          : ""}
+      </p>
+      {chainHits.length > 0 && (
+        <div className="grid gap-1">
+          <p className="text-small text-muted" id="pc-chains-label">
+            Kæder med mindst 10 enheder, der matcher:
+          </p>
+          <ul className="grid gap-1" aria-labelledby="pc-chains-label" data-testid="pc-chain-hits">
+            {chainHits.map((c) => (
+              <li key={c.cvr}>
+                <Link
+                  href={`/kaede/${c.cvr}`}
+                  prefetch={false}
+                  className="flex min-h-[44px] w-full flex-wrap items-center justify-between gap-x-3 rounded-md border border-rule bg-surface px-3 py-2 text-body text-ink no-underline"
+                >
+                  <span className="font-bold">{c.label}</span>
+                  <span className="text-small text-muted">
+                    CVR {c.cvr}, {num(c.units)} enheder
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
       {suggestions.length > 0 && (
         <ul className="grid gap-1" aria-label="Forslag">

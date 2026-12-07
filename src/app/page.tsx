@@ -65,7 +65,7 @@ export default function Home() {
                 skriver, bliver i din browser.
               </p>
             </div>
-            <PostcodeSearch largest={largest} />
+            <PostcodeSearch largest={largest} chains={list} />
             <SourceLine />
           </section>
 
