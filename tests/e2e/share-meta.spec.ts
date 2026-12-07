@@ -71,3 +71,14 @@ test("the 404 page claims no canonical URL, so a missing address is never declar
   expect(t.ogUrl).toBeNull();
   expect(t.ogImage).toMatch(/\/og\.png$/);
 });
+
+test("the 404 page names itself, so a dead link never reads as the home page in the tab, history or a shared preview", () => {
+  const t = tags(readFileSync(path.join(OUT, "404.html"), "utf8"));
+  const home = tags(readFileSync(path.join(OUT, "index.html"), "utf8"));
+  expect(t.title).toBe("Siden findes ikke | Smileykortet");
+  expect(t.ogTitle).toBe("Siden findes ikke");
+  expect(t.twTitle).toBe("Siden findes ikke");
+  expect(t.description).not.toBe(home.description);
+  expect(t.ogDescription).toBe(t.description);
+  expect(t.twDescription).toBe(t.description);
+});
