@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { loadJson } from "@/lib/client-data";
 import { matchTowns } from "@/lib/search";
+import { keepListMemory } from "@/lib/list-memory";
 import { num } from "@/lib/format";
 import { UnitList } from "./UnitList";
 import { failure, LoadError, type LoadFailure } from "./LoadError";
@@ -63,7 +64,8 @@ export function PostcodeSearch({ largest }: { largest: Pc[] }) {
     setTurn((t) => t + 1);
     setChosen(p);
     setQ(p[0]);
-    history.replaceState(null, "", `#postnummer=${p[0]}`);
+    // Keep a saved list filter: after Back, the hash restore lands here before the list has read it.
+    history.replaceState(keepListMemory(), "", `#postnummer=${p[0]}`);
   };
 
   // Runs after the section exists in the DOM, also when `choose` was called from a promise (form submit, hash restore).
