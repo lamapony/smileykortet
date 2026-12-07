@@ -1,4 +1,4 @@
-import { NO_RESULT_TEXT, RESULT_TEXT, type ResultCode } from "./constants";
+import { NO_RESULT_REASON, NO_RESULT_REASON_WHOLESALE, NO_RESULT_TEXT, RESULT_TEXT, type ResultCode } from "./constants";
 
 /** Official text for a result code; null (no published result) gets the explicit "not published" wording. */
 export function resultText(code: ResultCode | null | undefined): string {
@@ -33,6 +33,17 @@ export function distributionText(code: ResultCode, wholesaleOnly: boolean): stri
 /** True when a non-empty population consists of wholesale (Engros) units only. */
 export function isWholesaleOnly(units: readonly { type: string }[]): boolean {
   return units.length > 0 && units.every((u) => u.type === "Engros");
+}
+
+/**
+ * Official explanation for a registered unit with no published result and no inspection date.
+ * findsmiley.dk publishes different wording for retail ("Detail") and wholesale ("Engros"): risk group "ultralav"
+ * applies to retail only. An unknown unit type gets null rather than guessing.
+ */
+export function noResultReason(type: string): string | null {
+  if (type === "Engros") return NO_RESULT_REASON_WHOLESALE;
+  if (type === "Detail") return NO_RESULT_REASON;
+  return null;
 }
 
 /** Short tone key for styling: r1..r4 or none. Never used without the text. */

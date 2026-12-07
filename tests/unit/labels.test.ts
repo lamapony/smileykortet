@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { distributionText, isWholesaleOnly, resultText, tone, unitResultText } from "@/lib/labels";
-import { CHAIN_MIN_UNITS, RECENT_DAYS } from "@/lib/constants";
+import { distributionText, isWholesaleOnly, noResultReason, resultText, tone, unitResultText } from "@/lib/labels";
+import { CHAIN_MIN_UNITS, NO_RESULT_REASON, NO_RESULT_REASON_WHOLESALE, RECENT_DAYS } from "@/lib/constants";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
@@ -32,6 +32,20 @@ describe("result wording per unit type (retail codes 2 and 3 are not verified)",
   it("an unknown type is treated like retail, and a missing result stays missing", () => {
     expect(unitResultText(2, "")).toBe("Resultatkode 2");
     expect(unitResultText(null, "Detail")).toBe("Intet kontrolresultat offentliggjort");
+  });
+});
+
+describe("no-result explanation per unit type (findsmiley.dk 'Det betyder ikonerne', verified 2026-11-30)", () => {
+  it("gives retail (Detail) the retail sentence including risk group ultralav", () => {
+    expect(noResultReason("Detail")).toBe(NO_RESULT_REASON);
+  });
+  it("gives wholesale (Engros) the wholesale sentence without risk group ultralav", () => {
+    expect(noResultReason("Engros")).toBe(NO_RESULT_REASON_WHOLESALE);
+    expect(noResultReason("Engros")).not.toContain("ultralav");
+  });
+  it("returns null for an unknown unit type rather than guessing", () => {
+    expect(noResultReason("")).toBeNull();
+    expect(noResultReason("Andet")).toBeNull();
   });
 });
 

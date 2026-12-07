@@ -84,7 +84,8 @@ export default function MethodPage() {
               <ResultGlyph code={null} />
               <span>
                 Intet kontrolresultat offentliggjort: enheden er registreret, men har ifølge findsmiley.dk &ldquo;enten endnu ikke fået kontrol,
-                eller også er virksomheden indplaceret i risikogruppe ultralav&rdquo;.
+                eller også er virksomheden indplaceret i risikogruppe ultralav&rdquo; (detailvirksomheder) eller &ldquo;endnu ikke fået
+                kontrol&rdquo; (engrosvirksomheder).
               </span>
             </li>
           </ul>
