@@ -89,7 +89,7 @@ export default async function PostcodePage({ params }: Params) {
             {recent.length ? (
               <>
                 <p className="text-small text-muted">
-                  Kontroller fra {RECENT_DAYS} dage op til {longDate(m.fetchDate)} med resultat 2, 3 eller 4. Nyeste først.
+                  Kontroller fra {RECENT_DAYS} dage op til {longDate(m.fetchDate)} med en anmærkning. Nyeste først.
                 </p>
                 <ul className="border-t border-rule">
                   {recent.map((u) => (

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { num, pct } from "@/lib/format";
 import { filterChains } from "@/lib/chain-filter";
+import { remarkBreakdown } from "@/lib/labels";
 import type { Counts } from "@/lib/types";
 
 export type ChainRow = { cvr: string; label: string; units: number; rated: number; none: number; counts: Counts; share1: number | null; postcodes: number };
@@ -94,6 +95,7 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
       <ol className="border-t border-rule empty:hidden" data-testid="chain-list">
         {sorted.map((c) => {
           const anm = c.counts[2] + c.counts[3] + c.counts[4];
+          const breakdown = anm ? remarkBreakdown(c.counts) : "";
           return (
             <li key={c.cvr} className="crow" data-cvr={c.cvr}>
               {/* No prefetch: scrolling the 297 rows would fetch all 297 chain pages (3.6 MB on a phone). */}
@@ -112,7 +114,7 @@ export function ChainTable({ rows, minUnits }: { rows: ChainRow[]; minUnits: num
                   af n = {num(c.rated)} med resultat
                 </span>
                 . Med anmærkning: {num(anm)}
-                {anm ? ` (2: ${num(c.counts[2])}, 3: ${num(c.counts[3])}, 4: ${num(c.counts[4])})` : ""}.
+                {breakdown ? ` (${breakdown})` : ""}.
                 {c.none ? <span className="text-muted"> Uden resultat: {num(c.none)}.</span> : null}
               </p>
             </li>

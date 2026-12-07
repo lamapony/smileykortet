@@ -69,13 +69,17 @@ Verbatim from https://www.findsmiley.dk/om-smiley/det-betyder-ikonerne (HTTP 200
 For retail (`Detail`) findsmiley.dk shows three smileys since the scale change ("Skalaen blev justeret fra fire til tre
 smiley'er … Det lille smil er udgået", https://www.findsmiley.dk/om-smiley): "Ingen anmærkninger", "Indskærpelse,
 påbud, forbud eller tvangsbøder", "Bødeforlæg, politianmeldelse, karantæne, autorisation eller registrering frataget".
-The dump still uses codes 1-4 for retail rows. No official page states how codes 2 and 3 map to the retail smileys, so
-the site never shows a smiley (the current smiley is in the report) and uses the numbered text only where it is verified:
+The dump still uses codes 1-4 for retail rows. The site never shows a smiley (the current smiley is in the report)
+and uses Fødevarestyrelsen's official plain-language wording for each scale:
 
-- One unit: wholesale units get the numbered text; retail or unknown-type units with code 2 or 3 show "Resultatkode 2" /
-  "Resultatkode 3" plus "Ordlyden står i kontrolrapporten". Codes 1 and 4 read the same on both scales.
-- Distributions (home, postcode, chain, canteens): codes 2 and 3 are "Resultatkode 2" / "Resultatkode 3" unless every
-  counted unit is wholesale (e.g. a wholesale-only chain), then the numbered text. See `distributionText()`.
+- One unit: wholesale (`Engros`) units get the numbered 1-4 wording; retail (`Detail`) or unknown-type units with
+  code 2 or 3 get the official retail middle-smiley wording ("Indskærpelse, påbud, forbud eller tvangsbøder") plus a
+  note that the exact sanction is in the report (with the dataset code in parentheses). Codes 1 and 4 read the same on
+  both scales.
+- Distributions (home, postcode, chain, canteens): mixed or retail populations use the three official smiley meanings
+  (combining codes 2 and 3 into "Indskærpelse, påbud, forbud eller tvangsbøder", with the dataset code 2 / code 3
+  counts in the footnote). Wholesale-only populations (e.g. wholesale-only chains or postcodes) use the four numbered
+  wholesale texts. See `Distribution` and `distributionText()`.
 
 ## Units with no inspection
 

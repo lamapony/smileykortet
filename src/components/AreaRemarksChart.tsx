@@ -1,4 +1,5 @@
 import { areaLabel, type AreaSummary } from "@/lib/areas";
+import { RETAIL_SMILEY_TEXT } from "@/lib/constants";
 import { num, pct } from "@/lib/format";
 
 type Props = {
@@ -11,9 +12,9 @@ type Props = {
 };
 
 /**
- * Static HTML comparison of remark share (codes 2, 3 and 4) across the nine Danish postcode areas.
+ * Static HTML comparison of remark share across the nine Danish postcode areas.
  * Axis starts at 0 % and fits the group ceiling; bar widths use exact published counts and colour keeps the
- * site's fixed result-tone meaning (r2, r3, r4). Zero client JS required.
+ * site's fixed result-tone meaning (r2 for middle-tier remarks, r4 for severe remarks). Zero client JS required.
  */
 export function AreaRemarksChart({
   areas,
@@ -33,7 +34,7 @@ export function AreaRemarksChart({
   return (
     <figure className="grid gap-3" data-testid="area-remarks-chart">
       <figcaption className="text-small text-pretty text-muted">
-        Andel med anmærkning (resultatkode 2, 3 eller 4) pr. postnummerområde. Skala 0&nbsp;% til {num(scaleMax)}&nbsp;%.
+        Andel med anmærkning pr. postnummerområde. Skala 0&nbsp;% til {num(scaleMax)}&nbsp;%.
         {nationalPos != null && (
           <>
             {" "}
@@ -61,8 +62,7 @@ export function AreaRemarksChart({
             const label = areaLabel(a.area);
             const shareText = pct(a.remarkShare) ?? "Ikke beregnet";
             const w = (count: number) => (a.rated ? Math.min(100, (((count / a.rated) * 100) / scaleMax) * 100) : 0);
-            const w2 = w(a.counts[2]);
-            const w3 = w(a.counts[3]);
+            const wMid = w(a.counts[2] + a.counts[3]);
             const w4 = w(a.counts[4]);
 
             return (
@@ -88,8 +88,7 @@ export function AreaRemarksChart({
                   aria-hidden="true"
                 >
                   <div className="flex h-full w-full">
-                    {w2 > 0 && <span className="bar-r2 h-full" style={{ width: `${w2}%` }} />}
-                    {w3 > 0 && <span className="bar-r3 h-full" style={{ width: `${w3}%` }} />}
+                    {wMid > 0 && <span className="bar-r2 h-full" style={{ width: `${wMid}%` }} />}
                     {w4 > 0 && <span className="bar-r4 h-full" style={{ width: `${w4}%` }} />}
                   </div>
                   {nationalPos != null && (
@@ -107,16 +106,12 @@ export function AreaRemarksChart({
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-tiny text-muted" aria-hidden="true">
         <span className="inline-flex items-center gap-1.5">
-          <span className="bar-r2 inline-block h-2.5 w-2.5 rounded-xs" />
-          Kode 2
+          <span className="bar-r2 inline-block h-2.5 w-2.5 shrink-0 rounded-xs" />
+          {RETAIL_SMILEY_TEXT[1]}
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="bar-r3 inline-block h-2.5 w-2.5 rounded-xs" />
-          Kode 3
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <span className="bar-r4 inline-block h-2.5 w-2.5 rounded-xs" />
-          Kode 4
+          <span className="bar-r4 inline-block h-2.5 w-2.5 shrink-0 rounded-xs" />
+          {RETAIL_SMILEY_TEXT[2]}
         </span>
       </div>
 

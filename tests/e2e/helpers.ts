@@ -37,13 +37,14 @@ export const RESULT_TEXT: Record<string, string> = {
   3: "Påbud, forbud eller tvangsbøder",
   4: "Bødeforlæg, politianmeldelse, karantæne, autorisation eller registrering frataget",
 };
+export const RETAIL_MIDDLE_TEXT = "Indskærpelse, påbud, forbud eller tvangsbøder";
 /**
- * Expected text for a unit's result, written out independently of src/lib/labels.ts: the numbered wording is verified
- * for wholesale only, so retail (and unknown type) codes 2 and 3 render as "Resultatkode N".
+ * Expected text for a unit's result, written out independently of src/lib/labels.ts: wholesale units use the numbered
+ * 1-4 wording; retail (and unknown type) codes 2 and 3 use the official retail middle-smiley wording.
  */
 export function expectedResultText(r: number | null, type: string): string {
   if (r == null) return "Intet kontrolresultat offentliggjort";
-  if ((r === 2 || r === 3) && type !== "Engros") return `Resultatkode ${r}`;
+  if ((r === 2 || r === 3) && type !== "Engros") return RETAIL_MIDDLE_TEXT;
   return RESULT_TEXT[r];
 }
 export const isoToDk = (iso: string) => iso.split("-").reverse().join(".");

@@ -1,7 +1,7 @@
 // Regression tests for the second-opinion reviews of PR #1 and PR #2 (postcode totals, retail wording, snapshot-pinned
 // data paths, aggregate labels, chain sort).
 import { expect, test } from "@playwright/test";
-import { committedUnits, expectedResultText, readData, RESULT_TEXT } from "./helpers";
+import { committedUnits, expectedResultText, readData, RESULT_TEXT, RETAIL_MIDDLE_TEXT } from "./helpers";
 
 type Pc = { postcode: string; units: number; rated: number };
 const postcodes = readData<Pc[]>("postcodes.json");
@@ -22,12 +22,12 @@ test("postcode page: the distribution total equals the header count and the bar 
   }
 });
 
-test("retail codes 2 and 3 show the published number with the report note; wholesale shows the numbered wording", async ({ page }) => {
+test("retail codes 2 and 3 show the official retail smiley wording with the report note; wholesale shows the numbered wording", async ({ page }) => {
   const all = committedUnits();
   const pick = (type: string, r: number) => all.find((u) => u.type === type && u.r1 === r && u.postcode === "2200") ?? all.find((u) => u.type === type && u.r1 === r)!;
   const cases = [pick("Detail", 2), pick("Detail", 3), pick("Detail", 1), pick("Engros", 2)];
-  expect(expectedResultText(2, "Detail")).toBe("Resultatkode 2");
-  expect(expectedResultText(3, "Detail")).toBe("Resultatkode 3");
+  expect(expectedResultText(2, "Detail")).toBe(RETAIL_MIDDLE_TEXT);
+  expect(expectedResultText(3, "Detail")).toBe(RETAIL_MIDDLE_TEXT);
   for (const u of cases) {
     const retail23 = u.type === "Detail" && (u.r1 === 2 || u.r1 === 3);
     await page.goto(`/postnummer/${u.postcode}`);
@@ -35,9 +35,13 @@ test("retail codes 2 and 3 show the published number with the report note; whole
     await expect(filter).toBeEnabled();
     await filter.fill(`${u.name} ${u.address}`.slice(0, 80));
     const row = page.locator(`[data-unit-id="${u.id}"]`).last();
-    await expect(row.locator('[data-figure="result"]'), `${u.type} ${u.id}`).toHaveText(retail23 ? `Resultatkode ${u.r1}` : RESULT_TEXT[u.r1!]);
-    if (retail23) await expect(row.getByTestId("wording-note")).toBeVisible();
-    else await expect(row.getByTestId("wording-note")).toHaveCount(0);
+    await expect(row.locator('[data-figure="result"]'), `${u.type} ${u.id}`).toHaveText(retail23 ? RETAIL_MIDDLE_TEXT : RESULT_TEXT[u.r1!]);
+    if (retail23) {
+      await expect(row.getByTestId("wording-note")).toBeVisible();
+      await expect(row.getByTestId("wording-note")).toContainText(`(kode ${u.r1})`);
+    } else {
+      await expect(row.getByTestId("wording-note")).toHaveCount(0);
+    }
     await expect(row.getByTestId("report-link")).toHaveAttribute("href", u.url);
   }
 });
@@ -81,22 +85,24 @@ test("a tab still open on an older snapshot fails explicitly for an uncached fil
   expect(outside).toEqual([]);
 });
 
-test("distribution labels: codes 2 and 3 are neutral for mixed populations, numbered only when all units are wholesale", async ({ page }) => {
-  const label = (c: number) => page.locator(`figure [data-figure="label-${c}"]`).first();
-  const neutral = async () => {
-    await expect(label(2)).toHaveText("Resultatkode 2");
-    await expect(label(3)).toHaveText("Resultatkode 3");
+test("distribution labels: mixed populations use plain-language three-smiley meanings with footnote codes; wholesale-only uses 1-4", async ({ page }) => {
+  const label = (key: string | number) => page.locator(`figure [data-figure="label-${key}"]`).first();
+  const threeSmiley = async () => {
     await expect(label(1)).toHaveText(RESULT_TEXT[1]);
+    await expect(label("23")).toHaveText(RETAIL_MIDDLE_TEXT);
     await expect(label(4)).toHaveText(RESULT_TEXT[4]);
+    await expect(page.locator("figure").first()).not.toContainText("Resultatkode");
+    await expect(page.locator("figure").first().getByTestId("codes-footnote")).toContainText(/kode 2.*og 3/);
   };
   const numbered = async () => {
     for (const c of [1, 2, 3, 4]) await expect(label(c)).toHaveText(RESULT_TEXT[c]);
+    await expect(page.locator("figure").first().getByTestId("codes-footnote")).toHaveCount(0);
   };
   const types = (pick: (u: ReturnType<typeof committedUnits>[number]) => boolean) => new Set(committedUnits().filter(pick).map((u) => u.type));
 
   for (const path of ["/", "/postnummer/2200", "/kantiner", "/kaede/35954716"]) {
     await page.goto(path);
-    await neutral();
+    await threeSmiley();
   }
   // Wholesale-only populations in the committed data (checked here, so the test notices if that changes).
   expect([...types((u) => u.postcode === "1409")]).toEqual(["Engros"]);

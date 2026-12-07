@@ -9,7 +9,7 @@ export const CODES_HELP = "/metode#betyder";
 
 /**
  * The current result as published: glyph + official wording + inspection date. `type` is the unit's Virksomhedstype;
- * retail codes 2 and 3 show the number only (see unitResultText) with a pointer to the report.
+ * retail codes 2 and 3 use the official retail middle-smiley wording with a note pointing to the exact report.
  */
 export function ResultBlock({ inspection, type }: { inspection: Inspection | undefined; type: string }) {
   const code = (inspection?.result ?? null) as ResultCode | null;
@@ -25,9 +25,9 @@ export function ResultBlock({ inspection, type }: { inspection: Inspection | und
           <>
             <br />
             <span data-testid="wording-note">
-              Ordlyden står i kontrolrapporten.{" "}
+              Den nøjagtige afgørelse står i kontrolrapporten (kode {code}).{" "}
               <a href={CODES_HELP} data-testid="codes-link">
-                Hvad betyder kode {code}?
+                Hvad betyder resultaterne?
               </a>
             </span>
           </>

@@ -89,7 +89,7 @@ export default async function ChainPage({ params }: Params) {
             {recent.length ? (
               <>
                 <p className="text-small text-muted">
-                  <span data-figure="recent">{num(recent.length)}</span> {recent.length === 1 ? "enhed" : "enheder"} under CVR {c.cvr} har som seneste resultat 2, 3 eller 4
+                  <span data-figure="recent">{num(recent.length)}</span> {recent.length === 1 ? "enhed" : "enheder"} under CVR {c.cvr} har som seneste resultat en anmærkning
                   fra en kontrol i de {RECENT_DAYS} dage op til {longDate(m.fetchDate)}. Nyeste først.
                 </p>
                 <ul className="border-t border-rule">
