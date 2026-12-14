@@ -32,11 +32,11 @@
 ["9320","754814","Pølsedrengene Aps BG 3127","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2022-10-31",1,"2019-07-19",1,"2018-08-20",1,"2017-06-26","https://findsmiley.dk/754814"],
 ["9320","754821","Pølsedrengene Aps EG 9478","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2024-11-18",1,"2022-10-31",1,"2021-10-25",2,"2021-06-17","https://findsmiley.dk/754821"],
 ["9320","754824","Pølsedrengene Aps BL 5181","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2024-10-23",1,"2021-10-25",1,"2018-08-20",1,"2017-06-26","https://findsmiley.dk/754824"],
-["9320","754834","Pølsedrengene Aps AJ 9454","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2025-10-01",1,"2024-10-23",1,"2020-08-10",1,"2018-08-20","https://findsmiley.dk/754834"],
+["9320","754834","Pølsedrengene Aps AJ 9454","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2026-12-09",1,"2025-10-01",1,"2024-10-23",1,"2020-08-10","https://findsmiley.dk/754834"],
 ["9320","754838","Pølsedrengene Aps MD 6018","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2025-09-23",1,"2024-10-23",1,"2018-10-29",1,"2016-12-09","https://findsmiley.dk/754838"],
 ["9320","755081","Pølsedrengene Aps BZ 4475","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2024-07-20",1,"2020-08-10",1,"2019-07-19",1,"2018-08-20","https://findsmiley.dk/755081"],
 ["9320","760216","Hjallerup Slagtehus v/Palle Panduro","Hornshøjvej 53","Hjallerup","26304385","DD.47.22.00",0,1,"2026-11-20",1,"2024-11-26",2,"2024-11-12",1,"2020-10-13","https://findsmiley.dk/760216"],
-["9320","903732","Pølsedrengene Aps CV 4400","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2019-08-26",null,null,null,null,null,null,"https://findsmiley.dk/903732"],
+["9320","903732","Pølsedrengene Aps CV 4400","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2026-12-07",1,"2019-08-26",null,null,null,null,"https://findsmiley.dk/903732"],
 ["9320","904037","Pølsedrengene Aps Pizzavogn CX 4016","Vestermarksvej 43","Hjallerup","38757539","DD.56.10.99",0,1,"2026-05-16",1,"2025-09-23",1,"2021-10-25",1,"2019-08-26","https://findsmiley.dk/904037"],
 ["9320","945313","FADØLSFORSYNINGEN NORD ApS","Bredkærsvej 42","Hjallerup","30235061","DD.47.10.99",0,1,"2022-08-25",1,"2020-06-24",null,null,null,null,"https://findsmiley.dk/945313"],
 ["9320","948680","Klokkerholm Dyrepark","Kærsigvej 2","Hjallerup","25703855","DD.56.10.99",0,1,"2026-06-30",null,null,null,null,null,null,"https://findsmiley.dk/948680"],
@@ -53,6 +53,8 @@
 ["9320","1515917","Sudergaard","Sudergårdsvej 5","Hjallerup","45842436","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1515917"],
 ["9320","1580763","MENY, Klokkerholm Dagligvarer","Bredkærsvej 7B","Hjallerup","46335007","DD.47.10.99",0,1,"2026-06-30",null,null,null,null,null,null,"https://findsmiley.dk/1580763"],
 ["9320","1580919","MENY, Klokkerholm Delikatesse","Bredkærsvej 7","Hjallerup","46335007","DD.47.20.99",0,1,"2026-06-30",null,null,null,null,null,null,"https://findsmiley.dk/1580919"],
+["9320","1599707","Østervangs Økologiske Kartofler","Hellevadvej 43","Hjallerup","21298832","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599707"],
 ["9320","1600598","REMA 1000","Skovglimt 2","Hjallerup","42994677","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600598"],
-["9320","1798601","VESTBJERG SMEDE OG MASKINVÆRKSTED ApS","Gørtlervej 22","Hjallerup","27383068","00.00.04.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798601"]
+["9320","1798601","VESTBJERG SMEDE OG MASKINVÆRKSTED ApS","Gørtlervej 22","Hjallerup","27383068","00.00.04.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798601"],
+["9320","1798862","Hjallerup Pizza & kebab house","Jernbanegade 1","Hjallerup","46337735","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798862"]
 ]}

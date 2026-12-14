@@ -6,7 +6,7 @@
 ["7680","39863","Fiskehallens Restaurant","Havnegade 5 A","Thyborøn","20550708","DD.56.10.99",0,1,"2025-04-24",1,"2022-10-10",1,"2020-06-04",1,"2019-04-10","https://findsmiley.dk/39863"],
 ["7680","40175","Thyborøn Apoteksudsalg","Bredgade 6","Thyborøn","27187064","DD.47.10.99",0,1,"2021-03-23",1,"2016-01-13",null,null,null,null,"https://findsmiley.dk/40175"],
 ["7680","40182","Havnekiosken","Havnegade 3","Thyborøn","30776143","DD.56.10.99",0,1,"2024-08-29",1,"2023-06-30",1,"2019-08-15",1,"2018-09-05","https://findsmiley.dk/40182"],
-["7680","41014","Danske Fiskeauktioner A/S, Thyborøn","Havnegade 15","Thyborøn","10026423","EB.10.20.20",0,2,"2026-11-16",1,"2026-05-11",1,"2026-03-09",1,"2025-10-17","https://findsmiley.dk/41014"],
+["7680","41014","Danske Fiskeauktioner A/S, Thyborøn","Havnegade 15","Thyborøn","10026423","EB.10.20.20",0,1,"2026-12-10",2,"2026-11-16",1,"2026-05-11",1,"2026-03-09","https://findsmiley.dk/41014"],
 ["7680","41105","La Mar","Havnegade 64","Thyborøn","34974993","DD.56.10.99",0,1,"2025-12-03",1,"2024-08-29",1,"2023-07-10",1,"2022-03-14","https://findsmiley.dk/41105"],
 ["7680","41406","Thyborøn Camping","Idrætsvej 3","Thyborøn","30642589","DD.47.10.99",0,1,"2025-06-04",1,"2024-06-11",1,"2023-10-05",1,"2023-08-03","https://findsmiley.dk/41406"],
 ["7680","41897","Thyborøn Børnecenter","Ærøvej 17","Thyborøn","29189935","DD.56.29.00",0,1,"2023-08-23",1,"2021-08-03",1,"2019-12-04",1,"2017-03-07","https://findsmiley.dk/41897"],
@@ -46,5 +46,5 @@
 ["7680","1579555","Spar Thyborøn, Delikatesse","Drejøvej 1","Thyborøn","46201760","DD.47.20.99",0,1,"2026-05-08",null,null,null,null,null,null,"https://findsmiley.dk/1579555"],
 ["7680","1579684","Ishytten Thyborøn","Havnegade 13B","Thyborøn","43165763","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1579684"],
 ["7680","1580334","Galleri Anna Fjord","De Røde Huse 2B","Thyborøn","44190443","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1580334"],
-["7680","1605597","Thyborøn Kebabhouse","Havnegade 30B","Thyborøn","37048976","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605597"]
+["7680","1605597","Thyborøn Kebabhouse","Havnegade 30B","Thyborøn","37048976","DD.56.10.99",0,1,"2026-12-11",null,null,null,null,null,null,"https://findsmiley.dk/1605597"]
 ]}

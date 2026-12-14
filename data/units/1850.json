@@ -21,7 +21,7 @@
 ["1850","576190","CTS ApS","Gammel Kongevej 163 st","Frederiksberg C","35024964","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/576190"],
 ["1850","659484","JOE & THE JUICE - Gl. Kongevej 2","Gammel Kongevej 98","Frederiksberg C","26589355","DD.56.10.99",0,1,"2025-09-08",1,"2025-04-03",1,"2023-10-12",1,"2023-08-08","https://findsmiley.dk/659484"],
 ["1850","660002","Wedofood Frederiksberg","Gammel Kongevej 176","Frederiksberg C","30506448","DD.56.10.99",0,1,"2025-09-29",1,"2024-10-31",1,"2024-03-27",1,"2024-02-28","https://findsmiley.dk/660002"],
-["1850","697680","Reinh. van Hauen Engros","Gammel Kongevej 177","Frederiksberg C","77209913","EB.10.30.99",0,1,"2026-07-22",1,"2026-06-16",2,"2026-05-07",1,"2026-04-27","https://findsmiley.dk/697680"],
+["1850","697680","Reinh. van Hauen Engros","Gammel Kongevej 177","Frederiksberg C","77209913","EB.10.30.99",0,1,"2026-12-08",1,"2026-07-22",1,"2026-06-16",2,"2026-05-07","https://findsmiley.dk/697680"],
 ["1850","714347","Kodan Fisk ApS","Gammel Kongevej 143","Frederiksberg C","36731389","DD.47.23.00",0,1,"2026-09-02",4,"2026-06-03",1,"2024-12-20",1,"2023-12-11","https://findsmiley.dk/714347"],
 ["1850","716850","OLIOLI - Frederiksberg","Gammel Kongevej 169","Frederiksberg C","38885081","DD.56.10.99",0,1,"2026-03-09",1,"2025-09-29",1,"2022-06-27",1,"2021-02-05","https://findsmiley.dk/716850"],
 ["1850","720637","Matas 14567","Gammel Kongevej 151","Frederiksberg C","27528430","DD.47.10.99",0,1,"2021-01-25",1,"2020-08-13",1,"2020-05-01",2,"2020-03-02","https://findsmiley.dk/720637"],
@@ -73,5 +73,6 @@
 ["1850","1600612","Glasscollective","Gammel Kongevej 152B kl","Frederiksberg C","46253361","DD.56.30.99",0,1,"2026-10-08",null,null,null,null,null,null,"https://findsmiley.dk/1600612"],
 ["1850","1602068","Ludo","Gammel Kongevej 107 st","Frederiksberg C","46774337","DD.56.10.99",0,1,"2026-11-02",null,null,null,null,null,null,"https://findsmiley.dk/1602068"],
 ["1850","1602112","N'age ApS","Gammel Kongevej 120","Frederiksberg C","26887054","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602112"],
-["1850","1605647","CPH Nicolai Chokolade","Gammel Kongevej 136 st","Frederiksberg C","43745069","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605647"]
+["1850","1605647","CPH Nicolai Chokolade","Gammel Kongevej 136 st","Frederiksberg C","43745069","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605647"],
+["1850","1798147","Rue No. 136 ApS","Gammel Kongevej 136 st","Frederiksberg C","46750446","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798147"]
 ]}

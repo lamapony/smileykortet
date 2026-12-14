@@ -31,7 +31,7 @@
 ["9600","24679","BRUGSEN HORNUM","Havbrovej 5","Aars","26259495","DD.47.10.99",0,1,"2025-02-26",1,"2025-02-25",1,"2024-03-18",1,"2022-01-31","https://findsmiley.dk/24679"],
 ["9600","24680","KLEMMEN V/DORTHE KRISTENSEN","Himmerlandsgade 46","Aars","60655618","DD.47.20.99",0,1,"2026-06-23",1,"2025-11-25",2,"2025-10-23",1,"2024-07-24","https://findsmiley.dk/24680"],
 ["9600","24709","Restauranten, Messecenter Aars v/Jørgen Odgaard","Messevej 1","Aars","27043550","DD.56.10.99",0,1,"2026-09-21",1,"2023-11-29",1,"2022-06-21",1,"2021-08-12","https://findsmiley.dk/24709"],
-["9600","25570","REMA 1000","Søndergade 36","Aars","20126299","DD.47.10.99",0,1,"2025-09-04",1,"2024-10-07",1,"2021-08-12",1,"2021-03-05","https://findsmiley.dk/25570"],
+["9600","25570","REMA 1000","Søndergade 36","Aars","20126299","DD.47.10.99",0,1,"2026-12-10",1,"2025-09-04",1,"2024-10-07",1,"2021-08-12","https://findsmiley.dk/25570"],
 ["9600","25685","Aars Stadions Klubhus","Lyngsøvej 6","Aars",null,"DD.56.10.99",0,1,"2018-07-03",1,"2016-06-27",1,"2014-08-28",1,"2013-06-06","https://findsmiley.dk/25685"],
 ["9600","25686","Aars Touring Klub","Markedsvej 12","Aars","98392556","DD.56.30.99",0,1,"2016-10-26",null,null,null,null,null,null,"https://findsmiley.dk/25686"],
 ["9600","25774","Aars Teater Bio","Himmerlandsgade 67","Aars","20029234","DD.47.10.99",0,1,"2021-12-21",1,"2016-10-17",null,null,null,null,"https://findsmiley.dk/25774"],
@@ -109,5 +109,6 @@
 ["9600","1519169","CafeEnzo ApS","Himmerlandsgade 40B","Aars","46292952","DD.56.10.99",0,1,"2026-04-23",2,"2026-03-26",null,null,null,null,"https://findsmiley.dk/1519169"],
 ["9600","1581863","FØLTVED ApS","Hjortkjærsvej 3","Aars","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581863"],
 ["9600","1584004","DANISH AGRO Aars","Hjortkjærsvej 10","Aars","59789317","EE.46.30.88",0,1,"2026-08-06",null,null,null,null,null,null,"https://findsmiley.dk/1584004"],
-["9600","1587451","Umama cafe shop","Aalborgvej 40","Aars","46538145","DD.56.10.99",0,1,"2026-08-20",null,null,null,null,null,null,"https://findsmiley.dk/1587451"]
+["9600","1587451","Umama cafe shop","Aalborgvej 40","Aars","46538145","DD.56.10.99",0,1,"2026-08-20",null,null,null,null,null,null,"https://findsmiley.dk/1587451"],
+["9600","1798707","Aars Pizza og Grill","Bymidten 9","Aars","39517221","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798707"]
 ]}

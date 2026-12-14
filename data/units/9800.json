@@ -120,7 +120,7 @@
 ["9800","512587","Bispegrillen ApS","Odinsvej 2","Hjørring","34608229","DD.56.10.99",0,1,"2026-09-16",1,"2024-04-10",1,"2022-03-31",1,"2020-08-12","https://findsmiley.dk/512587"],
 ["9800","512592","Badehotel Lønstruphus","Rubjergvej 2","Hjørring","32275893","DD.56.10.99",0,1,"2024-10-18",1,"2024-07-19",1,"2021-07-19",1,"2019-07-08","https://findsmiley.dk/512592"],
 ["9800","513261","La Maschera Di Ferro","Stokbrogade 5","Hjørring","34559228","DD.56.10.99",0,1,"2025-05-28",1,"2024-12-11",1,"2018-09-24",1,"2018-03-05","https://findsmiley.dk/513261"],
-["9800","515774","Min Hjørring ApS","Bispensgade 136","Hjørring","34483183","DD.56.10.99",0,1,"2026-01-08",1,"2025-09-23",1,"2024-08-28",1,"2024-06-03","https://findsmiley.dk/515774"],
+["9800","515774","Min Hjørring ApS","Bispensgade 136","Hjørring","34483183","DD.56.10.99",0,1,"2026-12-08",1,"2026-01-08",1,"2025-09-23",1,"2024-08-28","https://findsmiley.dk/515774"],
 ["9800","517302","Børnehuset ved Kilden","Skt. Knuds Allé 10","Hjørring","29189382","DD.56.29.00",0,1,"2023-12-13",1,"2019-02-25",1,"2017-11-17",1,"2017-01-23","https://findsmiley.dk/517302"],
 ["9800","521277","REMA 1000","Odinsvej 2","Hjørring","33869568","DD.47.10.99",0,1,"2025-10-24",1,"2024-11-19",1,"2024-09-04",2,"2024-07-22","https://findsmiley.dk/521277"],
 ["9800","522789","365discount Hjørring butik 865","Sct Olai Plads 5","Hjørring","11517498","DD.47.10.99",0,1,"2024-10-03",1,"2020-02-14",1,"2019-04-02",1,"2018-10-08","https://findsmiley.dk/522789"],
@@ -364,5 +364,6 @@
 ["9800","1601550","Pizza Bella Hjørring ApS","Skagensvej 173","Hjørring","46813146","DD.56.10.99",0,1,"2026-10-14",null,null,null,null,null,null,"https://findsmiley.dk/1601550"],
 ["9800","1601643","Delikatesse Falkenberg","Strandvejen 56A","Hjørring","46581628","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601643"],
 ["9800","1601973","MORFARS KØKKEN Park Vendia","Thomas Morilds Vej 11A","Hjørring","37882992","DD.56.10.99",0,1,"2026-10-19",1,"2026-10-09",null,null,null,null,"https://findsmiley.dk/1601973"],
-["9800","1605250","slik bøtten","Sæbyvej 53","Hjørring","45757080","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605250"]
+["9800","1605250","slik bøtten","Sæbyvej 53","Hjørring","45757080","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605250"],
+["9800","1798937","V. Ajstrup","Tangetvej 60","Hjørring","39732971","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798937"]
 ]}

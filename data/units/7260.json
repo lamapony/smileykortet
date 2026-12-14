@@ -1,6 +1,6 @@
 {"shard":"7260","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7260"],"rows":[
 ["7260","73755","Omme Plejehjem","Rahbæksvej 18","Sønder Omme","29189765","DD.56.29.00",0,1,"2024-03-14",1,"2023-01-16",1,"2022-05-18",1,"2021-12-09","https://findsmiley.dk/73755"],
-["7260","74790","Statsfængslet ved Sønder Omme","Holdgårdsvej 142","Sønder Omme","53383211","DE.56.20.00",0,1,"2026-04-24",1,"2026-03-20",1,"2025-11-26",1,"2025-06-20","https://findsmiley.dk/74790"],
+["7260","74790","Statsfængslet ved Sønder Omme","Holdgårdsvej 142","Sønder Omme","53383211","DE.56.20.00",0,1,"2026-12-07",1,"2026-04-24",1,"2026-03-20",1,"2025-11-26","https://findsmiley.dk/74790"],
 ["7260","74948","OK Plus","Vejlevej 5","Sønder Omme","10399696","DD.47.10.99",0,1,"2024-04-11",1,"2023-05-31",1,"2023-02-27",2,"2023-01-16","https://findsmiley.dk/74948"],
 ["7260","75846","Sønder Omme Bageri","Hovedgaden 11","Sønder Omme","30592093","DD.10.71.20",0,1,"2025-03-21",1,"2024-07-17",1,"2022-08-23",1,"2020-02-17","https://findsmiley.dk/75846"],
 ["7260","76247","Børnehuset Skovly","Skovvej 15","Sønder Omme","29189765","DD.56.29.00",0,1,"2025-02-21",1,"2022-07-07",1,"2018-05-23",1,"2017-05-05","https://findsmiley.dk/76247"],
@@ -16,6 +16,6 @@
 ["7260","1459973","Pubben","Hovedgaden 32","Sønder Omme","45174301","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1459973"],
 ["7260","1584975","The Jack ApS","Hovedgaden 6","Sønder Omme","46425146","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584975"],
 ["7260","1592500","Sdr. Omme Pizza & Grill ApS","Hovedgaden 35","Sønder Omme","46181956","DD.56.10.99",0,1,"2026-08-27",2,"2026-08-18",null,null,null,null,"https://findsmiley.dk/1592500"],
-["7260","1599854","Brugsen Sønder Omme","Holdgårdsvej 142","Sønder Omme","66668118","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599854"],
-["7260","1797690","Overgaard's Pattegris v/Sebastian Overgaard","Skovvang 8","Sønder Omme","45834719","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797690"]
+["7260","1599854","Brugsen Sønder Omme","Holdgårdsvej 142","Sønder Omme","66668118","DD.47.10.99",0,1,"2026-12-07",null,null,null,null,null,null,"https://findsmiley.dk/1599854"],
+["7260","1797690","Overgaard's Pattegris v/Sebastian Overgaard","Skovvang 8","Sønder Omme","45834719","DD.56.10.99",0,2,"2026-12-11",null,null,null,null,null,null,"https://findsmiley.dk/1797690"]
 ]}

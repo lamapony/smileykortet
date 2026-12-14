@@ -99,11 +99,6 @@
   "text": "Virksomhed, foreløbig: Fremstill./pakn. ud fra frugt og grønt",
   "type": "Engros"
  },
- "00.00.04.C": {
-  "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
-  "text": "Virksomhed, foreløbig: Fremstill./pakn. af mel, pasta, brød, bagværk og lignende",
-  "type": "Engros"
- },
  "00.00.04.E": {
   "industry": "Virksomheder, engrosbranche endnu ikke tildelt",
   "text": "Virksomhed, foreløbig: Fremstill./pakn. af konfekture, sukkervarer, marmelade, nødder, te,kaffe, mm.",

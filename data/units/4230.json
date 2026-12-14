@@ -24,7 +24,7 @@
 ["4230","525025","Enhed for Handicap - Botilbud - Park Alle 68, Køkken 1","Park Allé 68","Skælskør","29188505","DD.56.29.00",0,1,"2024-01-24",1,"2020-03-02",1,"2018-02-22",1,"2017-01-11","https://findsmiley.dk/525025"],
 ["4230","527021","Enhed for Handicap - Botilbud - Park Alle 68, Køkken 1 og 2.","Park Allé 68","Skælskør","29188505","DD.56.29.00",0,1,"2024-01-24",1,"2022-08-24",1,"2018-02-22",1,"2017-01-11","https://findsmiley.dk/527021"],
 ["4230","527446","Orkla Foods Danmark A/S","Lodshusvej 8","Skælskør","56548319","EB.10.30.99",0,1,"2026-10-26",1,"2026-06-03",1,"2026-04-30",1,"2025-11-27","https://findsmiley.dk/527446"],
-["4230","528896","Orkla Foods Danmark A/S - Kantine","Lodshusvej 8","Skælskør","56548319","DD.56.10.99",1,1,"2023-10-23",1,"2018-07-03",1,"2017-08-17",1,"2016-11-07","https://findsmiley.dk/528896"],
+["4230","528896","Orkla Foods Danmark A/S - Kantine","Lodshusvej 8","Skælskør","56548319","DD.56.10.99",1,1,"2026-12-10",1,"2023-10-23",1,"2018-07-03",1,"2017-08-17","https://findsmiley.dk/528896"],
 ["4230","551890","Matas 18600","Algade 13A","Skælskør","27528430","DD.47.10.99",0,1,"2020-06-22",1,"2018-08-23",null,null,null,null,"https://findsmiley.dk/551890"],
 ["4230","555585","Kosmorama","Algade 15","Skælskør","12647700","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/555585"],
 ["4230","569166","Circle K Danmark A/S","Næstvedvej 76","Skælskør","28142412","DD.56.10.99",0,1,"2025-02-18",1,"2024-09-19",1,"2024-03-13",1,"2023-06-29","https://findsmiley.dk/569166"],
@@ -49,8 +49,7 @@
 ["4230","993990","Skælskør Is & Brød","Skytteengen 41","Skælskør","29500053","DD.10.71.20",0,1,"2024-03-04",1,"2023-07-07",1,"2021-07-23",null,null,"https://findsmiley.dk/993990"],
 ["4230","1113212","Baconbixen","Magleby Ravnemark 29","Skælskør","28468423","DD.56.10.99",0,2,"2026-09-25",1,"2024-10-08",1,"2022-06-15",1,"2021-10-13","https://findsmiley.dk/1113212"],
 ["4230","1145307","Spar Skælskør ApS","Konge-Åsen 2","Skælskør","42548472","DD.47.10.99",0,1,"2025-03-25",1,"2024-04-04",1,"2024-02-13",1,"2023-07-11","https://findsmiley.dk/1145307"],
-["4230","1213243","Solsikken","Havnevej 6","Skælskør","40415246","DD.56.10.99",0,1,"2026-08-20",1,"2026-03-23",1,"2025-03-25",1,"2024-04-18","https://findsmiley.dk/1213243"],
-["4230","1222257","Baldersgaard","Næstved Landevej 145","Skælskør","38279009","DD.56.29.00",0,2,"2026-10-28",1,"2024-02-08",1,"2023-04-13",1,"2022-08-24","https://findsmiley.dk/1222257"],
+["4230","1222257","Baldersgaard","Næstved Landevej 145","Skælskør","38279009","DD.56.29.00",0,1,"2026-12-10",2,"2026-10-28",1,"2024-02-08",1,"2023-04-13","https://findsmiley.dk/1222257"],
 ["4230","1227615","Luxuslife","Maglehaven 36","Skælskør","26597358","EE.46.30.88",0,1,"2026-11-25",1,"2025-11-24",1,"2025-03-03",1,"2024-11-15","https://findsmiley.dk/1227615"],
 ["4230","1275166","Skælskørhallens Cafeteria v. Dennis Holm","Sorøvej 90","Skælskør","36134933","DD.56.10.99",0,1,"2023-01-24",null,null,null,null,null,null,"https://findsmiley.dk/1275166"],
 ["4230","1288526","Madentreprenøren ApS","Algade 43A st","Skælskør","43542192","DD.56.10.99",0,1,"2025-03-31",1,"2024-02-08",1,"2023-05-02",null,null,"https://findsmiley.dk/1288526"],
@@ -76,6 +75,5 @@
 ["4230","1580009","Nicolai Kaffe og Vinbar","Algade 7 st","Skælskør","46313941","DD.56.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1580009"],
 ["4230","1581841","HYLDETOFTEGAARD A/S","Råbjergvej 20","Skælskør","32099378","EB.10.30.99",0,1,"2026-08-27",null,null,null,null,null,null,"https://findsmiley.dk/1581841"],
 ["4230","1583201","Thorsbjerggaard A/S","Kanehøj-Møllevej 231","Skælskør","32099378","EE.46.30.88",0,1,"2026-08-27",null,null,null,null,null,null,"https://findsmiley.dk/1583201"],
-["4230","1602026","Lyra Frugt Galakse","Havnevej 22","Skælskør","46648293","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602026"],
-["4230","1798370","Restaurant solsikken Skælskør","Havnevej 6","Skælskør","44377195","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798370"]
+["4230","1798370","Restaurant solsikken Skælskør","Havnevej 6","Skælskør","44377195","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798370"]
 ]}

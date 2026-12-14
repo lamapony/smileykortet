@@ -66,7 +66,7 @@
 ["5500","124913","Barny Hansen Festival-bod","Hovedvejen 131","Middelfart","30053370","DD.56.10.99",0,1,"2019-06-21",1,"2017-08-01",1,"2015-08-06",1,"2013-12-16","https://findsmiley.dk/124913"],
 ["5500","130125","365discount Middelfart Butik 224","Jernbanegade 2 D","Middelfart","11517498","DD.47.10.99",0,1,"2025-08-20",1,"2025-05-22",4,"2025-04-10",2,"2025-03-04","https://findsmiley.dk/130125"],
 ["5500","501550","Nature Planet ApS","Barmstedt Alle 3F","Middelfart","28985118","EE.46.40.99",0,1,"2026-11-02",1,"2025-02-05",1,"2024-10-01",1,"2024-01-19","https://findsmiley.dk/501550"],
-["5500","503625","Stribonitten","Øster Alle 16","Middelfart","24192776","DD.56.29.00",0,1,"2022-06-20",1,"2018-02-07",1,"2016-11-17",1,"2015-10-19","https://findsmiley.dk/503625"],
+["5500","503625","Stribonitten","Øster Alle 16","Middelfart","24192776","DD.56.29.00",0,1,"2026-12-08",1,"2022-06-20",1,"2018-02-07",1,"2016-11-17","https://findsmiley.dk/503625"],
 ["5500","510120","Vejbod","Bogensevej 97","Middelfart",null,"DD.47.10.99",0,1,"2020-06-29",1,"2015-09-02",2,"2015-07-29",1,"2012-07-19","https://findsmiley.dk/510120"],
 ["5500","512259","Babylons Pizza","Brovejen 163 C","Middelfart","34237514","DD.56.10.99",0,1,"2026-05-12",2,"2026-03-18",1,"2023-10-19",1,"2023-07-18","https://findsmiley.dk/512259"],
 ["5500","512905","ScanStore Packaging A/S","Nyvang 7","Middelfart","25997956","EB.20.16.99",0,1,"2026-02-24",1,"2025-09-29",1,"2024-11-14",1,"2022-09-23","https://findsmiley.dk/512905"],
@@ -241,10 +241,11 @@
 ["5500","1588309","Skrillinge Strand Fisk ApS","Skrillinge Strand 22","Middelfart","46515420","DD.47.23.00",0,1,"2026-09-17",1,"2026-07-03",1,"2025-09-05",1,"2024-12-20","https://findsmiley.dk/1588309"],
 ["5500","1599431","Strandhuset","Østre Hougvej 124C","Middelfart","46007875","DD.56.10.99",0,1,"2026-10-14",null,null,null,null,null,null,"https://findsmiley.dk/1599431"],
 ["5500","1599723","Milles Gryder","Østre Hougvej 97","Middelfart","46758196","DD.56.10.99",0,1,"2026-10-27",null,null,null,null,null,null,"https://findsmiley.dk/1599723"],
-["5500","1600359","Fratelli Middelfart ApS","Algade 35","Middelfart","46299973","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600359"],
+["5500","1600359","Fratelli Middelfart ApS","Algade 35","Middelfart","46299973","DD.56.10.99",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1600359"],
 ["5500","1600516","Strand Pizza & Grill ApS","Gl Vestergade 20","Middelfart","46736079","DD.56.10.99",0,1,"2026-10-30",null,null,null,null,null,null,"https://findsmiley.dk/1600516"],
 ["5500","1600832","Fars Brød","Tyttebærkvisten 6","Middelfart","34326665","DD.10.71.20",0,1,"2026-10-27",null,null,null,null,null,null,"https://findsmiley.dk/1600832"],
 ["5500","1601334","Alwilda","Algade 30","Middelfart","38521950","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601334"],
 ["5500","1602285","Hansens Klub ApS","Havnegade 13","Middelfart","46110307","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602285"],
-["5500","1602844","LYKEN","Jernbanegade 57","Middelfart","46853636","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602844"]
+["5500","1602844","LYKEN","Jernbanegade 57","Middelfart","46853636","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602844"],
+["5500","1798565","Next Read","Jernbanegade 7 st","Middelfart","46742540","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798565"]
 ]}

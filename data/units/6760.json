@@ -2,7 +2,7 @@
 ["6760","47112","Udviklingscenter Ribe Hus 2","Farupvej 8E","Ribe","29189803","DD.56.29.00",0,1,"2026-01-08",1,"2020-01-13",1,"2019-10-01",1,"2019-06-13","https://findsmiley.dk/47112"],
 ["6760","47113","Udviklingscenter Ribe Hus 1","Farupvej 8E E","Ribe","29189803","DD.56.29.00",0,1,"2026-01-08",1,"2023-01-06",1,"2019-10-01",1,"2019-06-13","https://findsmiley.dk/47113"],
 ["6760","72967","QUEDENS GAARD","Overdammen 10","Ribe","13024871","DD.56.10.99",0,1,"2026-03-12",1,"2025-08-05",1,"2024-10-31",1,"2024-08-28","https://findsmiley.dk/72967"],
-["6760","73507","VADEHAVSBAGERIET ApS","Vester Vedsted Vej 145","Ribe","34459754","EB.10.30.99",0,1,"2025-11-11",1,"2025-09-16",1,"2025-05-28",1,"2024-11-27","https://findsmiley.dk/73507"],
+["6760","73507","VADEHAVSBAGERIET ApS","Vester Vedsted Vej 145","Ribe","34459754","EB.10.30.99",0,1,"2026-12-09",1,"2025-11-11",1,"2025-09-16",1,"2025-05-28","https://findsmiley.dk/73507"],
 ["6760","73524","Min Købmand Dagligvarer","Tangevej 28","Ribe","18425599","DD.47.10.99",0,1,"2025-04-09",2,"2025-02-18",1,"2024-02-06",1,"2023-06-15","https://findsmiley.dk/73524"],
 ["6760","74036","MANDØ BRUGSFORENING","Mandø Byvej 1","Ribe","63482528","DD.47.10.99",0,1,"2025-06-18",1,"2024-08-05",1,"2022-09-22",1,"2018-07-11","https://findsmiley.dk/74036"],
 ["6760","74229","Fonden For Vadehavscentret","Okholmvej 5","Ribe","24245861","DD.56.10.99",0,1,"2026-09-22",1,"2024-05-15",1,"2023-08-21",1,"2022-02-14","https://findsmiley.dk/74229"],
@@ -49,7 +49,7 @@
 ["6760","77192","Villebøl Hobby og Havecenter","Villebølvej 11","Ribe","14836594","DD.47.10.99",0,1,"2025-01-15",1,"2023-05-24",1,"2021-11-23",1,"2021-03-22","https://findsmiley.dk/77192"],
 ["6760","77219","Ribes Vikinger","Odins Plads 1","Ribe","63421715","DD.56.30.99",0,1,"2017-06-26",1,"2015-04-17",1,"2013-05-30",null,null,"https://findsmiley.dk/77219"],
 ["6760","121236","Ribe Kunstmuseum","Sct Nicolaj Gade 10","Ribe","10734312","DD.56.10.99",0,1,"2024-10-17",1,"2019-01-15",1,"2017-10-20",1,"2017-01-20","https://findsmiley.dk/121236"],
-["6760","121621","SøMælk Aps","Hundegade 6 st","Ribe","33079257","EE.46.17.00",0,1,"2026-10-15",1,"2025-11-25",1,"2025-11-18",1,"2024-12-17","https://findsmiley.dk/121621"],
+["6760","121621","SøMælk Aps","Hundegade 6 st","Ribe","33079257","EE.46.17.00",0,1,"2026-12-04",1,"2026-10-15",1,"2025-11-25",1,"2025-11-18","https://findsmiley.dk/121621"],
 ["6760","128370","Postgaarden Ribe","Nederdammen 36","Ribe","33498535","DD.56.10.99",0,1,"2026-05-07",1,"2025-08-19",1,"2025-03-03",1,"2024-11-15","https://findsmiley.dk/128370"],
 ["6760","500516","Cafe Sct. Peder Esbjerg Kommnune","Sct.Pedersgade 5","Ribe","29189803","DD.56.10.99",0,1,"2026-01-16",1,"2024-03-19",1,"2021-12-07",1,"2019-11-14","https://findsmiley.dk/500516"],
 ["6760","501962","Brugsen","Ribevej 64","Ribe","45757919","DD.47.10.99",0,1,"2024-04-18",1,"2023-11-16",1,"2021-09-26",1,"2021-06-25","https://findsmiley.dk/501962"],
@@ -85,7 +85,7 @@
 ["6760","758378","Imerco Ribe","Mellemdammen 19","Ribe","26572517","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/758378"],
 ["6760","792913","DLG Spandet","Spandetvej 8","Ribe","24246930","EE.46.30.88",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/792913"],
 ["6760","793691","STORKESØEN RIBE AF 1992 APS","Haulundvej 164","Ribe","16316199","DD.47.10.99",0,1,"2026-05-07",1,"2025-09-03",2,"2025-08-05",1,"2023-10-27","https://findsmiley.dk/793691"],
-["6760","795758","Kolvig - by Skovmose","Mellemdammen 13 kl","Ribe","39690969","DD.56.10.99",0,2,"2026-09-29",1,"2025-03-14",1,"2023-03-14",1,"2020-06-26","https://findsmiley.dk/795758"],
+["6760","795758","Kolvig - by Skovmose","Mellemdammen 13 kl","Ribe","39690969","DD.56.10.99",0,1,"2026-12-09",2,"2026-09-29",1,"2025-03-14",1,"2023-03-14","https://findsmiley.dk/795758"],
 ["6760","796407","Terpager & Co","Mellemdammen 18","Ribe","32681948","DD.56.10.99",0,1,"2026-03-18",2,"2026-03-12",1,"2025-08-05",1,"2025-01-17","https://findsmiley.dk/796407"],
 ["6760","803157","Mongolian Barbecue Ribe ApS","Sct Peders Gade 2","Ribe","40378731","DD.56.10.99",0,1,"2024-10-29",1,"2022-08-10",1,"2021-09-16",1,"2019-05-15","https://findsmiley.dk/803157"],
 ["6760","904826","Hviding pizzeria og restaurant","Ribevej 49A","Ribe","35525556","DD.56.10.99",0,1,"2026-05-07",2,"2026-03-24",1,"2025-04-15",1,"2024-07-11","https://findsmiley.dk/904826"],
@@ -102,7 +102,7 @@
 ["6760","943876","Søpavillionen","Haulundvej 164","Ribe","28957211","DD.56.10.99",0,1,"2025-04-15",1,"2024-04-29",1,"2020-06-08",null,null,"https://findsmiley.dk/943876"],
 ["6760","950036","Ribe Bryghus ApS","Seminarievej 16B","Ribe","28898495","DD.47.20.99",0,1,"2025-08-22",1,"2024-07-11",1,"2020-09-09",1,"2018-10-19","https://findsmiley.dk/950036"],
 ["6760","951907","Vingårdens Bord","V Vedsted Vej 64","Ribe","40332502","DD.56.10.99",0,1,"2026-09-04",1,"2023-06-27",1,"2021-09-15",1,"2020-09-25","https://findsmiley.dk/951907"],
-["6760","974505","Kaspers Kartofler","V Vedsted Vej 58","Ribe","39563932","EB.10.30.99",0,1,"2024-07-31",1,"2023-08-30",1,"2022-12-01",1,"2021-04-21","https://findsmiley.dk/974505"],
+["6760","974505","Kaspers Kartofler","V Vedsted Vej 58","Ribe","39563932","EB.10.30.99",0,1,"2026-12-09",1,"2024-07-31",1,"2023-08-30",1,"2022-12-01","https://findsmiley.dk/974505"],
 ["6760","982124","Moonshine Production - Destillery and Brewery","V Vedsted Vej 48","Ribe","40332502","EB.11.00.00",0,1,"2026-12-01",1,"2025-04-09",1,"2024-04-18",1,"2023-06-27","https://findsmiley.dk/982124"],
 ["6760","988500","Specialcentret RABU","Bøge Alle 11","Ribe","29189803","DD.56.29.00",0,1,"2026-05-07",1,"2025-09-03",2,"2025-08-05",1,"2024-02-05","https://findsmiley.dk/988500"],
 ["6760","1010222","Skovly Kursus og Event","Bakkevej 54","Ribe","39553546","DD.56.10.99",0,1,"2021-08-12",null,null,null,null,null,null,"https://findsmiley.dk/1010222"],
@@ -163,5 +163,6 @@
 ["6760","1586456","Skaftegaard I/S","Koldingvej 62","Ribe","45531163","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1586456"],
 ["6760","1600012","Vester Vedsted Vingård","V Vedsted Vej 64","Ribe","40332502","EB.11.00.00",0,1,"2026-12-01",null,null,null,null,null,null,"https://findsmiley.dk/1600012"],
 ["6760","1600015","Billy The Greek ApS","Gl Spandet Vej 11","Ribe","45159051","00.00.03.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600015"],
-["6760","1605480","Per H Jessen","Øster Vedsted Vej 1","Ribe","25457196","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605480"]
+["6760","1605480","Per H Jessen","Øster Vedsted Vej 1","Ribe","25457196","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605480"],
+["6760","1798946","Kaspers Kartofler ApS","Sdr Kirkevej 37","Ribe","46183045","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798946"]
 ]}

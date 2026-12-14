@@ -1,10 +1,9 @@
 {"shard":"4241","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4241"],"rows":[
 ["4241","84502","Brugsen","Akacievej 2","Vemmelev","26259495","DD.47.10.99",0,1,"2025-09-01",1,"2024-07-31",1,"2023-10-25",1,"2023-07-12","https://findsmiley.dk/84502"],
 ["4241","86803","Stig Hansen Transport","Forlevvej 9","Vemmelev","14656987","EE.49.41.00",0,1,"2020-08-14",1,"2017-01-04",1,"2016-12-15",1,"2015-11-09","https://findsmiley.dk/86803"],
-["4241","87632","Vemmelev Pizzaria v/Serkan","Stationsvej 2 A","Vemmelev","32184030","DD.56.10.99",0,1,"2023-09-06",1,"2023-05-24",1,"2023-03-15",2,"2023-01-25","https://findsmiley.dk/87632"],
-["4241","505291","Kødgrossisten","Industrivænget 16","Vemmelev","27626904","EB.10.10.13",0,1,"2026-11-03",2,"2026-08-19",1,"2026-03-25",1,"2026-01-14","https://findsmiley.dk/505291"],
+["4241","505291","Kødgrossisten","Industrivænget 16","Vemmelev","27626904","EB.10.10.13",0,1,"2026-12-04",1,"2026-11-03",2,"2026-08-19",1,"2026-03-25","https://findsmiley.dk/505291"],
 ["4241","506522","Kødgrossisten Kantinen","Industrivænget 16","Vemmelev","27626904","DD.56.10.99",1,1,"2025-12-01",1,"2023-09-06",1,"2019-12-05",1,"2017-06-22","https://findsmiley.dk/506522"],
-["4241","530366","Netto 7488","Borgergade 1 A","Vemmelev","35954716","DD.47.10.99",0,2,"2026-11-04",1,"2024-01-16",1,"2022-06-23",1,"2019-09-11","https://findsmiley.dk/530366"],
+["4241","530366","Netto 7488","Borgergade 1 A","Vemmelev","35954716","DD.47.10.99",0,1,"2026-12-10",2,"2026-11-04",1,"2024-01-16",1,"2022-06-23","https://findsmiley.dk/530366"],
 ["4241","542204","LLP Vemmelev ApS","Industrikrogen 3","Vemmelev","33637683","EB.20.16.99",0,1,"2025-01-10",1,"2023-01-11",1,"2021-04-21",1,"2019-07-26","https://findsmiley.dk/542204"],
 ["4241","550310","Enhed for Handicap - Botilbud - Vejsgård Alle 1, Køkken 3","Vejsgård Alle 3","Vemmelev","29188505","DD.56.29.00",0,1,"2023-01-25",1,"2019-09-11",1,"2018-09-21",1,"2017-11-13","https://findsmiley.dk/550310"],
 ["4241","550311","Enhed for Handicap - Botilbud - Vejsgård Alle 1, Køkken 5","Vejsgård Alle 5","Vemmelev","29188505","DD.56.29.00",0,1,"2024-04-03",1,"2023-01-25",1,"2019-09-11",1,"2018-09-21","https://findsmiley.dk/550311"],
@@ -22,6 +21,6 @@
 ["4241","1241139","Langebjerggaard","Ormeslevvej 14","Vemmelev","38279009","DD.56.29.00",0,1,"2023-07-20",1,"2022-07-07",null,null,null,null,"https://findsmiley.dk/1241139"],
 ["4241","1259302","FiskeLogistk Gruppen","Slagelse Landevej 131","Vemmelev","28099886","EE.46.30.99",0,1,"2026-08-10",1,"2025-03-26",1,"2024-06-28",1,"2023-06-01","https://findsmiley.dk/1259302"],
 ["4241","1352071","Cool Drinks & Event ApS","Industrivej 18C","Vemmelev","44085240","DD.47.10.99",0,1,"2025-09-09",1,"2024-10-15",1,"2023-09-06",null,null,"https://findsmiley.dk/1352071"],
-["4241","1480241","Bonanza ApS Café & Bar","Stationsvej 1","Vemmelev","43613782","DD.56.10.99",0,2,"2026-11-04",1,"2025-06-04",null,null,null,null,"https://findsmiley.dk/1480241"],
-["4241","1798148","Vemmelev Pizzeria ApS","Stationsvej 2A","Vemmelev","46586808","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798148"]
+["4241","1480241","Bonanza ApS Café & Bar","Stationsvej 1","Vemmelev","43613782","DD.56.10.99",0,4,"2026-12-10",2,"2026-11-04",1,"2025-06-04",null,null,"https://findsmiley.dk/1480241"],
+["4241","1798148","Vemmelev Pizzeria ApS","Stationsvej 2A","Vemmelev","46586808","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798148"]
 ]}

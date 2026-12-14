@@ -1,8 +1,6 @@
 {"shard":"1250","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1250"],"rows":[
 ["1250","112739","Sankt Annæ Restaurant","Sankt Annæ Plads 12","København K","21513938","DD.56.10.99",0,1,"2026-10-27",1,"2025-08-27",1,"2024-09-06",1,"2022-05-19","https://findsmiley.dk/112739"],
-["1250","115799","Scandic Restaurant","Sankt Annæ Plads 21","København K","12596774","DD.56.10.99",0,1,"2025-08-27",1,"2024-11-29",1,"2024-06-18",1,"2023-08-28","https://findsmiley.dk/115799"],
 ["1250","117474","Meyers, Dansk Sygeplejeråd","Sankt Annæ Plads 30","København K","26631521","DD.56.10.99",0,1,"2026-02-16",1,"2024-11-29",1,"2023-06-29",1,"2022-12-08","https://findsmiley.dk/117474"],
-["1250","118494","Scandic Lobby Shop","Sankt Annæ Plads 21 7","København K","12596774","DD.47.10.99",0,1,"2019-11-21",1,"2017-04-18",1,"2015-08-06",1,"2014-12-15","https://findsmiley.dk/118494"],
 ["1250","542686","Den Gamle Købmand","Sankt Annæ Plads 22","København K","35226672","DD.47.10.99",0,1,"2026-03-06",1,"2025-09-25",2,"2025-08-18",1,"2024-04-18","https://findsmiley.dk/542686"],
 ["1250","567739","No 11","Sankt Annæ Plads 11","København K","26816572","DD.56.10.99",0,1,"2024-05-24",1,"2021-02-09",1,"2020-11-20",1,"2019-02-21","https://findsmiley.dk/567739"],
 ["1250","698420","JOE & THE JUICE - Sankt Annæ Plads","Sankt Annæ Plads 13","København K","26589355","DD.56.10.99",0,1,"2024-02-09",1,"2023-01-30",1,"2021-02-09",1,"2020-11-24","https://findsmiley.dk/698420"],

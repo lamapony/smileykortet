@@ -32,7 +32,6 @@
 ["9460","646288","Restaurant Alanya","Stationsvej 4","Brovst","37561029","DD.56.10.99",0,1,"2025-04-08",1,"2023-06-02",1,"2022-11-23",1,"2022-07-22","https://findsmiley.dk/646288"],
 ["9460","665811","Stiftelsen Købmandsgården","Prinsensgade 14","Brovst","72654714","DD.56.10.99",0,1,"2026-01-06",1,"2025-05-07",1,"2024-04-22",1,"2023-05-24","https://findsmiley.dk/665811"],
 ["9460","671726","Ønskeland","Hammershøj 29","Brovst","38264826","DD.56.29.00",0,1,"2026-03-10",1,"2024-05-16",1,"2023-10-25",1,"2020-10-02","https://findsmiley.dk/671726"],
-["9460","697754","Råd & Dåd","Blushøj 4","Brovst","29611823","DE.46.39.99",0,1,"2026-11-02",1,"2025-06-17",1,"2024-12-10",1,"2024-05-31","https://findsmiley.dk/697754"],
 ["9460","698290","CANADA MASKINSTATION V/NIELS CHR JENSEN","Torslev Eng 23","Brovst","71810518","DD.47.10.99",0,1,"2022-05-06",1,"2021-07-22",2,"2021-06-08",null,null,"https://findsmiley.dk/698290"],
 ["9460","699295","Naturbruget Tranum","Ejstrupvej 12","Brovst","12016433","DD.47.20.99",0,1,"2026-11-04",1,"2025-06-17",1,"2024-05-31",1,"2023-05-17","https://findsmiley.dk/699295"],
 ["9460","701234","Jammerbugtens Fodboldgolf","Strandvejen 78","Brovst","26345561","DD.56.30.99",0,1,"2023-06-06",1,"2018-05-18",null,null,null,null,"https://findsmiley.dk/701234"],
@@ -87,6 +86,6 @@
 ["9460","1584298","Pattegris til perfektion","Ålested 11","Brovst",null,"00.00.02.T",0,1,"2026-09-25",4,"2026-06-19",null,null,null,null,"https://findsmiley.dk/1584298"],
 ["9460","1590090","Aagaard's Wineconsult","Kirkegade 73","Brovst","26624010","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1590090"],
 ["9460","1605083","Knakkergaard","Thyvej 32","Brovst",null,"00.00.02.T",0,1,"2026-12-02",2,"2026-11-07",null,null,null,null,"https://findsmiley.dk/1605083"],
-["9460","1798017","Råd og Dåd Gartneri","Blushøj 4","Brovst","32023304","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798017"],
+["9460","1798017","Råd og Dåd Gartneri","Blushøj 4","Brovst","32023304","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798017"],
 ["9460","1798566","Skovsgård Hotel","Hovedgaden 26","Brovst","32023304","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798566"]
 ]}

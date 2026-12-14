@@ -38,7 +38,7 @@
 ["5600","125289","Avernakø Landhotel","Hovedvejen 10","Faaborg","29735395","DD.56.10.99",0,1,"2025-10-15",1,"2024-07-10",1,"2023-06-19",1,"2022-12-02","https://findsmiley.dk/125289"],
 ["5600","129001","Ristorante Roma v/Tatiana A. Berardino","Mellemgade 11 A","Faaborg","33674260","DD.56.10.99",0,1,"2024-07-30",1,"2022-07-13",1,"2019-06-25",1,"2018-10-18","https://findsmiley.dk/129001"],
 ["5600","132062","Korinth Pizza og Grill","Reventlowsvej 34","Faaborg","25490517","DD.56.10.99",0,1,"2025-09-25",1,"2021-03-10",1,"2019-11-06",1,"2018-10-18","https://findsmiley.dk/132062"],
-["5600","520736","V. Åby Slagterforretning","Svendborgvej 412 A","Faaborg","35286276","DD.47.22.00",0,4,"2026-11-03",2,"2026-09-03",1,"2025-12-04",1,"2024-10-24","https://findsmiley.dk/520736"],
+["5600","520736","V. Åby Slagterforretning","Svendborgvej 412 A","Faaborg","35286276","DD.47.22.00",0,1,"2026-12-08",4,"2026-11-03",2,"2026-09-03",1,"2025-12-04","https://findsmiley.dk/520736"],
 ["5600","521189","Lars Schroll Andersen","Odensevej 210","Faaborg","14001239","DD.47.10.99",0,1,"2023-06-14",1,"2018-05-09",1,"2015-08-14",1,"2013-11-06","https://findsmiley.dk/521189"],
 ["5600","529173","Sundbrinkens Børnehus","Sundbrinken 1","Faaborg","29188645","DD.56.29.00",0,1,"2025-01-06",1,"2022-01-21",1,"2019-11-06",1,"2018-10-04","https://findsmiley.dk/529173"],
 ["5600","532164","V.Åby Slagterforretning Slagteri","Svendborgvej 412","Faaborg","35286276","EB.10.10.99",0,1,"2026-09-30",1,"2026-08-31",1,"2026-07-31",1,"2026-06-30","https://findsmiley.dk/532164"],
@@ -135,7 +135,6 @@
 ["5600","1481280","First Camp Bøjden Strand - Fyn","Bøjdenlandevej 12","Faaborg","41026413","DD.56.10.99",0,1,"2026-07-08",1,"2025-06-30",null,null,null,null,"https://findsmiley.dk/1481280"],
 ["5600","1483423","Ikosda","Torvet 9","Faaborg","39576813","DD.56.10.99",0,1,"2026-03-18",1,"2025-06-03",null,null,null,null,"https://findsmiley.dk/1483423"],
 ["5600","1484467","SPAR Horne Dagligvarer","Hornelandevej 25A","Faaborg","45595935","DD.47.10.99",0,1,"2025-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1484467"],
-["5600","1485093","Magasingaardens salgsvogn","Havnegade 1","Faaborg","33360916","DD.56.10.99",0,1,"2025-06-25",null,null,null,null,null,null,"https://findsmiley.dk/1485093"],
 ["5600","1485117","Kig Ind","Østergade 34","Faaborg","41277343","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1485117"],
 ["5600","1485185","SPAR Horne Delikatesse","Hornelandevej 25A","Faaborg","45595935","DD.47.20.99",0,1,"2025-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1485185"],
 ["5600","1486685","Gåsetorvet's Gjæstgiveri","Østerbrogade 29","Faaborg","45676404","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1486685"],
@@ -157,13 +156,11 @@
 ["5600","1520884","Umbria Vine","Nyborgvej 73","Faaborg","30682726","DD.47.10.99",0,1,"2026-08-28",2,"2026-07-15",null,null,null,null,"https://findsmiley.dk/1520884"],
 ["5600","1521003","Det Blå Ishus","Torvet 11","Faaborg","46300084","DD.47.20.99",0,1,"2026-05-02",null,null,null,null,null,null,"https://findsmiley.dk/1521003"],
 ["5600","1523453","Faaborg Røgeri Café ApS","Vestkaj 3","Faaborg","46184866","DD.47.23.00",0,1,"2026-09-30",1,"2026-07-20",2,"2026-06-09",1,"2026-04-14","https://findsmiley.dk/1523453"],
-["5600","1523785","Økobo Gårdbutik Faaborg","Torvegade 23","Faaborg","43111345","DD.47.10.99",0,1,"2026-05-29",null,null,null,null,null,null,"https://findsmiley.dk/1523785"],
 ["5600","1577860","Pølsemutter","Mellemgade 22","Faaborg","34998736","DD.56.10.99",0,1,"2026-06-08",2,"2026-05-08",null,null,null,null,"https://findsmiley.dk/1577860"],
 ["5600","1580476","K-POP","Torvet 3 st","Faaborg","39890194","DD.56.10.99",0,1,"2026-07-22",2,"2026-06-17",null,null,null,null,"https://findsmiley.dk/1580476"],
 ["5600","1581031","Jordbærhuset","Assensvej 104","Faaborg","29359156","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581031"],
 ["5600","1581071","Foodtruck Restaurant Klinten af 2014 ApS","Havnegade 3","Faaborg","36038071","DD.56.10.99",0,1,"2026-06-25",null,null,null,null,null,null,"https://findsmiley.dk/1581071"],
 ["5600","1581402","Dang ved Havnen","Havnegade 3","Faaborg","30884507","DD.56.10.99",0,1,"2026-07-14",null,null,null,null,null,null,"https://findsmiley.dk/1581402"],
-["5600","1583790","Fysaan ApS","Odensevej 155","Faaborg","42844543","EE.46.17.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1583790"],
 ["5600","1584115","Coop SuperBrugsen Faaborg","Mellemgade 22","Faaborg","26259495","DD.47.10.99",0,1,"2026-10-28",1,"2026-08-25",null,null,null,null,"https://findsmiley.dk/1584115"],
 ["5600","1584520","Haastrup Friskole S/I","Bygaden 14","Faaborg","16131679","DD.56.29.00",0,1,"2026-10-26",2,"2026-08-25",null,null,null,null,"https://findsmiley.dk/1584520"],
 ["5600","1584988","Coop SuperBrugsen Faaborg Slagter","Mellemgade 22","Faaborg","26259495","DD.47.22.00",0,1,"2026-10-13",2,"2026-08-25",null,null,null,null,"https://findsmiley.dk/1584988"],
@@ -172,5 +169,6 @@
 ["5600","1588099","KANDIBAR","Østergade 5","Faaborg","44618052","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1588099"],
 ["5600","1592531","Faaborg Pizza","Østergade 50","Faaborg","46555198","DD.56.10.99",0,1,"2026-10-15",null,null,null,null,null,null,"https://findsmiley.dk/1592531"],
 ["5600","1601325","Hos Nette","Strandgade 2","Faaborg","34507236","DD.56.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1601325"],
-["5600","1601882","Faaborg Vandrerhjem","Grønnegade 71","Faaborg","29735395","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601882"]
+["5600","1601882","Faaborg Vandrerhjem","Grønnegade 71","Faaborg","29735395","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601882"],
+["5600","1798703","Velsmag","Østergade 7","Faaborg","43111345","00.00.02.G",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798703"]
 ]}

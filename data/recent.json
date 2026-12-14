@@ -1,7 +1,957 @@
 {
- "today": "2026-12-07",
+ "today": "2026-12-14",
  "days": 30,
  "units": [
+  {
+   "id": "113741",
+   "name": "Fridas v/Lene Palmberg",
+   "address": "Gammel Kongevej 5",
+   "postcode": "1610",
+   "city": "København V",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/113741"
+  },
+  {
+   "id": "1247811",
+   "name": "FE Catering / Claudias",
+   "address": "Blegdamsvej 23",
+   "postcode": "2100",
+   "city": "København Ø",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1247811"
+  },
+  {
+   "id": "1453639",
+   "name": "Doing Zero ApS",
+   "address": "Strandvejen 84 1.",
+   "postcode": "2900",
+   "city": "Hellerup",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1453639"
+  },
+  {
+   "id": "1011467",
+   "name": "Østerlandsk 1889 Copenhagen",
+   "address": "Ordrupvej 19",
+   "postcode": "4540",
+   "city": "Fårevejle",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1011467"
+  },
+  {
+   "id": "1416202",
+   "name": "AT Event",
+   "address": "Maglemølle 95",
+   "postcode": "4700",
+   "city": "Næstved",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1416202"
+  },
+  {
+   "id": "1430137",
+   "name": "Vestfrugt.dk ApS",
+   "address": "Stærevej 4",
+   "postcode": "6705",
+   "city": "Esbjerg Ø",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1430137"
+  },
+  {
+   "id": "127249",
+   "name": "Monjasa A/S",
+   "address": "Strevelinsvej 34",
+   "postcode": "7000",
+   "city": "Fredericia",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/127249"
+  },
+  {
+   "id": "756688",
+   "name": "Urbania ApS",
+   "address": "Gothersgade 32",
+   "postcode": "7000",
+   "city": "Fredericia",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/756688"
+  },
+  {
+   "id": "1797690",
+   "name": "Overgaard's Pattegris v/Sebastian Overgaard",
+   "address": "Skovvang 8",
+   "postcode": "7260",
+   "city": "Sønder Omme",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1797690"
+  },
+  {
+   "id": "1584661",
+   "name": "Aarhus smash burger ApS",
+   "address": "Immervad 5B st",
+   "postcode": "8000",
+   "city": "Aarhus C",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1584661"
+  },
+  {
+   "id": "562481",
+   "name": "Dagrofa Foodservice Cash & Carry Brabrand",
+   "address": "Edwin Rahrs Vej 68",
+   "postcode": "8220",
+   "city": "Brabrand",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/562481"
+  },
+  {
+   "id": "1490677",
+   "name": "Highway 51 ApS",
+   "address": "Graceland Randers Vej 3",
+   "postcode": "8960",
+   "city": "Randers SØ",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1490677"
+  },
+  {
+   "id": "1215062",
+   "name": "Amor pizza",
+   "address": "Stationsvej 31",
+   "postcode": "9400",
+   "city": "Nørresundby",
+   "result": 2,
+   "date": "2026-12-11",
+   "url": "https://findsmiley.dk/1215062"
+  },
+  {
+   "id": "1222088",
+   "name": "Laus",
+   "address": "Falkoner Allé 24",
+   "postcode": "2000",
+   "city": "Frederiksberg",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1222088"
+  },
+  {
+   "id": "741801",
+   "name": "Yum",
+   "address": "Alliancevej 22 st",
+   "postcode": "2450",
+   "city": "København SV",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/741801"
+  },
+  {
+   "id": "960585",
+   "name": "Nam nam",
+   "address": "Gammel Køge Landevej 22S",
+   "postcode": "2500",
+   "city": "Valby",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/960585"
+  },
+  {
+   "id": "1593026",
+   "name": "Danfoods ApS",
+   "address": "Vejleåvej 54",
+   "postcode": "2635",
+   "city": "Ishøj",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1593026"
+  },
+  {
+   "id": "1277887",
+   "name": "Hvidovre Pizza",
+   "address": "Sognegårds Alle 32 st",
+   "postcode": "2650",
+   "city": "Hvidovre",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1277887"
+  },
+  {
+   "id": "90075",
+   "name": "365discount Hillerød",
+   "address": "Frederiksværksgade 6",
+   "postcode": "3400",
+   "city": "Hillerød",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/90075"
+  },
+  {
+   "id": "1480241",
+   "name": "Bonanza ApS Café & Bar",
+   "address": "Stationsvej 1",
+   "postcode": "4241",
+   "city": "Vemmelev",
+   "result": 4,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1480241"
+  },
+  {
+   "id": "1584435",
+   "name": "Grej & Fritid, Café",
+   "address": "Ebberupvej 67",
+   "postcode": "5631",
+   "city": "Ebberup",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1584435"
+  },
+  {
+   "id": "1516621",
+   "name": "Gadens Gastronomer ApS",
+   "address": "Skolegade 41",
+   "postcode": "6700",
+   "city": "Esbjerg",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1516621"
+  },
+  {
+   "id": "566003",
+   "name": "Hjortshøj Party Service",
+   "address": "Jeppe Skovgaards Vej 7",
+   "postcode": "6800",
+   "city": "Varde",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/566003"
+  },
+  {
+   "id": "1798029",
+   "name": "Cafe Castello ApS",
+   "address": "Nørregade 69",
+   "postcode": "7100",
+   "city": "Vejle",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1798029"
+  },
+  {
+   "id": "551086",
+   "name": "MOESGAARD MUSEUM",
+   "address": "Moesgård Alle 15",
+   "postcode": "8270",
+   "city": "Højbjerg",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/551086"
+  },
+  {
+   "id": "44583",
+   "name": "Hou Maritime Idrætsefterskole",
+   "address": "Villavej 13-17",
+   "postcode": "8300",
+   "city": "Odder",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/44583"
+  },
+  {
+   "id": "42140",
+   "name": "Mozami A/S",
+   "address": "Ved Milepælen 4 A",
+   "postcode": "8361",
+   "city": "Hasselager",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/42140"
+  },
+  {
+   "id": "1488209",
+   "name": "Liba Ost",
+   "address": "Spørringvej 36",
+   "postcode": "8530",
+   "city": "Hjortshøj",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1488209"
+  },
+  {
+   "id": "1601419",
+   "name": "Den muntre gris/norsoe",
+   "address": "Vestergade 32B",
+   "postcode": "9300",
+   "city": "Sæby",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1601419"
+  },
+  {
+   "id": "1473346",
+   "name": "Jerslev Pizza",
+   "address": "Voldgade 3 st",
+   "postcode": "9740",
+   "city": "Jerslev J",
+   "result": 2,
+   "date": "2026-12-10",
+   "url": "https://findsmiley.dk/1473346"
+  },
+  {
+   "id": "132175",
+   "name": "Le bistro",
+   "address": "Østergade 59",
+   "postcode": "1100",
+   "city": "København K",
+   "result": 4,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/132175"
+  },
+  {
+   "id": "115449",
+   "name": "Mama Rosa",
+   "address": "Østergade 57",
+   "postcode": "1100",
+   "city": "København K",
+   "result": 4,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/115449"
+  },
+  {
+   "id": "577387",
+   "name": "Kokkenes Køkken Vibenhus Kantine",
+   "address": "Lyngbyvej 2",
+   "postcode": "2100",
+   "city": "København Ø",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/577387"
+  },
+  {
+   "id": "909493",
+   "name": "Brøndby Stadion v/Jespers Torvekøkken ApS",
+   "address": "Brøndby Stadion 28",
+   "postcode": "2605",
+   "city": "Brøndby",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/909493"
+  },
+  {
+   "id": "1602226",
+   "name": "Mina Stenovns Pizza & Grill ApS",
+   "address": "Egelundsvej 1",
+   "postcode": "2620",
+   "city": "Albertslund",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1602226"
+  },
+  {
+   "id": "803859",
+   "name": "Grano & Luppolo ApS",
+   "address": "Vasevej 78",
+   "postcode": "3460",
+   "city": "Birkerød",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/803859"
+  },
+  {
+   "id": "88906",
+   "name": "LIDL",
+   "address": "Sorøvej 2-6",
+   "postcode": "4200",
+   "city": "Slagelse",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/88906"
+  },
+  {
+   "id": "1260236",
+   "name": "Pizza Factory",
+   "address": "Korsørvej 57A",
+   "postcode": "4200",
+   "city": "Slagelse",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1260236"
+  },
+  {
+   "id": "1601570",
+   "name": "Kulturhuset Udby Forsamlings hus",
+   "address": "udbyvej 37",
+   "postcode": "4300",
+   "city": "Holbæk",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1601570"
+  },
+  {
+   "id": "1602949",
+   "name": "Smart Shop Danmark ApS",
+   "address": "Theilgaards Torv 1A",
+   "postcode": "4600",
+   "city": "Køge",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1602949"
+  },
+  {
+   "id": "89622",
+   "name": "FONDEN FOR KFUM'S SOLDATERMISSION I DANMARK",
+   "address": "Vestervej 3",
+   "postcode": "4760",
+   "city": "Vordingborg",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/89622"
+  },
+  {
+   "id": "722155",
+   "name": "Snitgrønt.dk ApS",
+   "address": "Holkebjergvej 100",
+   "postcode": "5250",
+   "city": "Odense SV",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/722155"
+  },
+  {
+   "id": "1601211",
+   "name": "pizza top",
+   "address": "Torvet 9",
+   "postcode": "6100",
+   "city": "Haderslev",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1601211"
+  },
+  {
+   "id": "1603321",
+   "name": "ODP Sønderborg ApS",
+   "address": "Rådhustorvet 4A",
+   "postcode": "6400",
+   "city": "Sønderborg",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1603321"
+  },
+  {
+   "id": "79686",
+   "name": "Kultur- og Idrætscenter i Fynshav",
+   "address": "Gyden 100",
+   "postcode": "6440",
+   "city": "Augustenborg",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/79686"
+  },
+  {
+   "id": "1398961",
+   "name": "Højslev pizza og Grill",
+   "address": "Østerrisvej 8A st",
+   "postcode": "7840",
+   "city": "Højslev",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1398961"
+  },
+  {
+   "id": "1293737",
+   "name": "Monk",
+   "address": "Bernhardt Jensens Boulevard 75",
+   "postcode": "8000",
+   "city": "Aarhus C",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1293737"
+  },
+  {
+   "id": "1113072",
+   "name": "Jörd International A/S",
+   "address": "Sønderhøj 14",
+   "postcode": "8260",
+   "city": "Viby J",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1113072"
+  },
+  {
+   "id": "505906",
+   "name": "Gartneriet Marienlyst",
+   "address": "Tåstrupvej 86",
+   "postcode": "8462",
+   "city": "Harlev J",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/505906"
+  },
+  {
+   "id": "634359",
+   "name": "GRAND fromage",
+   "address": "Erhvervsparken Klank 19 st.",
+   "postcode": "8464",
+   "city": "Galten",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/634359"
+  },
+  {
+   "id": "72343",
+   "name": "Brugsen",
+   "address": "Haldrupvej 1",
+   "postcode": "8700",
+   "city": "Horsens",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/72343"
+  },
+  {
+   "id": "26927",
+   "name": "Arla Foods Amba Rødkærsbro Mejeri",
+   "address": "Århusvej 15",
+   "postcode": "8840",
+   "city": "Rødkærsbro",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/26927"
+  },
+  {
+   "id": "1590032",
+   "name": "Triple A Indian Kitchen",
+   "address": "Sankelmarksgade 9E",
+   "postcode": "9000",
+   "city": "Aalborg",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1590032"
+  },
+  {
+   "id": "1605331",
+   "name": "Nibe Pizza & Steak House",
+   "address": "Toften 5",
+   "postcode": "9240",
+   "city": "Nibe",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/1605331"
+  },
+  {
+   "id": "529976",
+   "name": "365discount Sønderport",
+   "address": "Østerbrogade 54",
+   "postcode": "9400",
+   "city": "Nørresundby",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/529976"
+  },
+  {
+   "id": "24996",
+   "name": "Aavangs Fiskehus I/S v/Ole Mose Sørensen og Gitte Kruse",
+   "address": "Fiskehuskajen 1",
+   "postcode": "9990",
+   "city": "Skagen",
+   "result": 2,
+   "date": "2026-12-09",
+   "url": "https://findsmiley.dk/24996"
+  },
+  {
+   "id": "1798767",
+   "name": "Frey og Nordberg ApS",
+   "address": "Oehlenschlægersgade 36 st.",
+   "postcode": "1663",
+   "city": "København V",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1798767"
+  },
+  {
+   "id": "115360",
+   "name": "Cafe Viggo",
+   "address": "Værnedamsvej 15",
+   "postcode": "1819",
+   "city": "Frederiksberg C",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/115360"
+  },
+  {
+   "id": "113588",
+   "name": "Det rene Brød",
+   "address": "Rosenvængets Allé 17",
+   "postcode": "2100",
+   "city": "København Ø",
+   "result": 4,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/113588"
+  },
+  {
+   "id": "117780",
+   "name": "Pixie",
+   "address": "Løgstørgade 2",
+   "postcode": "2100",
+   "city": "København Ø",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/117780"
+  },
+  {
+   "id": "1294070",
+   "name": "SejerRask ApS",
+   "address": "Odensegade 12 st",
+   "postcode": "2100",
+   "city": "København Ø",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1294070"
+  },
+  {
+   "id": "1599117",
+   "name": "Melin Vin ApS",
+   "address": "Hejrevej 37",
+   "postcode": "2400",
+   "city": "København NV",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1599117"
+  },
+  {
+   "id": "113375",
+   "name": "Sydhavnens Frysehus",
+   "address": "Bådehavnsgade 48",
+   "postcode": "2450",
+   "city": "København SV",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/113375"
+  },
+  {
+   "id": "1599722",
+   "name": "Smagssans A/S - afd. 15",
+   "address": "Ringager 4B st",
+   "postcode": "2605",
+   "city": "Brøndby",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1599722"
+  },
+  {
+   "id": "1429772",
+   "name": "POST PAKKER",
+   "address": "Hedevej 15",
+   "postcode": "2640",
+   "city": "Hedehusene",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1429772"
+  },
+  {
+   "id": "1483209",
+   "name": "Bechs Vine Engros",
+   "address": "Tjærebyvej 19",
+   "postcode": "3400",
+   "city": "Hillerød",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1483209"
+  },
+  {
+   "id": "95245",
+   "name": "Sandholmlejren, Bygning II Køkken",
+   "address": "Sandholmgårdsvej 40",
+   "postcode": "3450",
+   "city": "Allerød",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/95245"
+  },
+  {
+   "id": "119643",
+   "name": "Klintebo, Kridthuset køkken",
+   "address": "Klintebovej 2-12",
+   "postcode": "3720",
+   "city": "Aakirkeby",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/119643"
+  },
+  {
+   "id": "1588571",
+   "name": "Grøn Pack ApS",
+   "address": "Industrivænget 22B",
+   "postcode": "4622",
+   "city": "Havdrup",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1588571"
+  },
+  {
+   "id": "128509",
+   "name": "EASYFOOD A/S",
+   "address": "Albuen 39",
+   "postcode": "6000",
+   "city": "Kolding",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/128509"
+  },
+  {
+   "id": "1481946",
+   "name": "The Food Central",
+   "address": "Jernbanegade 52",
+   "postcode": "6000",
+   "city": "Kolding",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1481946"
+  },
+  {
+   "id": "1599909",
+   "name": "Manzoyto Creations",
+   "address": "Krügersvej 53",
+   "postcode": "6541",
+   "city": "Bevtoft",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1599909"
+  },
+  {
+   "id": "1483545",
+   "name": "Nordic Ingredients ApS",
+   "address": "Industrivej 36",
+   "postcode": "6580",
+   "city": "Vamdrup",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1483545"
+  },
+  {
+   "id": "41784",
+   "name": "Østergaards Hotel",
+   "address": "Silkeborgvej 94",
+   "postcode": "7400",
+   "city": "Herning",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/41784"
+  },
+  {
+   "id": "925484",
+   "name": "Rømer Vegan Product ApS",
+   "address": "Vrinners Bygade 45",
+   "postcode": "8420",
+   "city": "Knebel",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/925484"
+  },
+  {
+   "id": "47405",
+   "name": "Falengreen A/S",
+   "address": "Niels Bohrs Vej 45",
+   "postcode": "8660",
+   "city": "Skanderborg",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/47405"
+  },
+  {
+   "id": "1204373",
+   "name": "FarsKokken",
+   "address": "Adelgade 99",
+   "postcode": "8660",
+   "city": "Skanderborg",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1204373"
+  },
+  {
+   "id": "1350750",
+   "name": "Rhenus Warehousing Solutions Denmark A/S",
+   "address": "Lille Gedved 1",
+   "postcode": "8700",
+   "city": "Horsens",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/1350750"
+  },
+  {
+   "id": "989658",
+   "name": "NORevent ApS - Kantine",
+   "address": "Normansvej 1",
+   "postcode": "8920",
+   "city": "Randers NV",
+   "result": 2,
+   "date": "2026-12-08",
+   "url": "https://findsmiley.dk/989658"
+  },
+  {
+   "id": "772770",
+   "name": "H. J. Hansen Vin A/S, Kgs. Nytorv",
+   "address": "Kongens Nytorv 13",
+   "postcode": "1050",
+   "city": "København K",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/772770"
+  },
+  {
+   "id": "568192",
+   "name": "KLUB ApS",
+   "address": "Linnésgade 25",
+   "postcode": "1361",
+   "city": "København K",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/568192"
+  },
+  {
+   "id": "114884",
+   "name": "Asanio & Amadeus V/Elida Milivojevic",
+   "address": "Jagtvej 35",
+   "postcode": "2200",
+   "city": "København N",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/114884"
+  },
+  {
+   "id": "983041",
+   "name": "Dronning Louises Asyl",
+   "address": "Bjelkes Allé 45",
+   "postcode": "2200",
+   "city": "København N",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/983041"
+  },
+  {
+   "id": "982774",
+   "name": "Sorrento Import ApS",
+   "address": "Meterbuen 6-12",
+   "postcode": "2740",
+   "city": "Skovlunde",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/982774"
+  },
+  {
+   "id": "1602405",
+   "name": "Kastrup Grillen ApS",
+   "address": "Saltværksvej 75",
+   "postcode": "2770",
+   "city": "Kastrup",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/1602405"
+  },
+  {
+   "id": "114120",
+   "name": "Vuggestuen Tårnbyparken",
+   "address": "Tårnbypark Alle 18",
+   "postcode": "2770",
+   "city": "Kastrup",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/114120"
+  },
+  {
+   "id": "1489738",
+   "name": "Cafe Vejlen Reersø ApS",
+   "address": "Strandvejen 79",
+   "postcode": "4281",
+   "city": "Gørlev",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/1489738"
+  },
+  {
+   "id": "1401202",
+   "name": "Papa Cucina Kongensgade",
+   "address": "Kongensgade 59 st",
+   "postcode": "5000",
+   "city": "Odense C",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/1401202"
+  },
+  {
+   "id": "789571",
+   "name": "Danish Agro. A.M.B.A. Egtved",
+   "address": "Verstvej 1",
+   "postcode": "6040",
+   "city": "Egtved",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/789571"
+  },
+  {
+   "id": "1599998",
+   "name": "Pizza Verona 1",
+   "address": "Perlegade 68",
+   "postcode": "6400",
+   "city": "Sønderborg",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/1599998"
+  },
+  {
+   "id": "975883",
+   "name": "FS DK ApS",
+   "address": "Prinsessens Kvarter 5D",
+   "postcode": "7000",
+   "city": "Fredericia",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/975883"
+  },
+  {
+   "id": "1520331",
+   "name": "EASYWATER",
+   "address": "Norgesvej 14",
+   "postcode": "8450",
+   "city": "Hammel",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/1520331"
+  },
+  {
+   "id": "1601893",
+   "name": "Pizza Hub",
+   "address": "Nørregade 3A",
+   "postcode": "8850",
+   "city": "Bjerringbro",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/1601893"
+  },
+  {
+   "id": "24486",
+   "name": "Brugsen Kongerslev Dagligvarer",
+   "address": "Danmarksgade 21",
+   "postcode": "9293",
+   "city": "Kongerslev",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/24486"
+  },
+  {
+   "id": "22725",
+   "name": "Lykkesminde Kongerslev Plejecenter",
+   "address": "Jernbanegade 11",
+   "postcode": "9293",
+   "city": "Kongerslev",
+   "result": 2,
+   "date": "2026-12-07",
+   "url": "https://findsmiley.dk/22725"
+  },
   {
    "id": "1282799",
    "name": "KFT Jylland Lager KBH",
@@ -113,14 +1063,24 @@
    "url": "https://findsmiley.dk/1253247"
   },
   {
-   "id": "794155",
-   "name": "fra Winther ApS",
-   "address": "Gummersmarkvej 7A",
-   "postcode": "4632",
-   "city": "Bjæverskov",
-   "result": 2,
+   "id": "1402159",
+   "name": "Restaurant Nora Hedehusene ApS",
+   "address": "Hovedgaden 506",
+   "postcode": "2640",
+   "city": "Hedehusene",
+   "result": 4,
    "date": "2026-12-03",
-   "url": "https://findsmiley.dk/794155"
+   "url": "https://findsmiley.dk/1402159"
+  },
+  {
+   "id": "1493906",
+   "name": "HBC Cafeteria Tasty Table",
+   "address": "Bibliotekvej 62",
+   "postcode": "2650",
+   "city": "Hvidovre",
+   "result": 4,
+   "date": "2026-12-03",
+   "url": "https://findsmiley.dk/1493906"
   },
   {
    "id": "73850",
@@ -135,7 +1095,7 @@
   {
    "id": "1491042",
    "name": "U-poke Esbjerg",
-   "address": "kongensgade 34",
+   "address": "Kongensgade 34",
    "postcode": "6700",
    "city": "Esbjerg",
    "result": 4,
@@ -193,16 +1153,6 @@
    "url": "https://findsmiley.dk/43681"
   },
   {
-   "id": "1402855",
-   "name": "Dangrow Convenience A/S",
-   "address": "Skovhøjvej 8",
-   "postcode": "8752",
-   "city": "Østbirk",
-   "result": 4,
-   "date": "2026-12-03",
-   "url": "https://findsmiley.dk/1402855"
-  },
-  {
    "id": "1463950",
    "name": "Candy Love ApS",
    "address": "Gammel Kongevej 135B kl",
@@ -213,6 +1163,16 @@
    "url": "https://findsmiley.dk/1463950"
   },
   {
+   "id": "951518",
+   "name": "EatDrink ApS",
+   "address": "Jens Jessens Vej 20",
+   "postcode": "2000",
+   "city": "Frederiksberg",
+   "result": 4,
+   "date": "2026-12-02",
+   "url": "https://findsmiley.dk/951518"
+  },
+  {
    "id": "1602942",
    "name": "Pho Viet",
    "address": "Mørk Hansens Vej 2",
@@ -221,6 +1181,16 @@
    "result": 2,
    "date": "2026-12-02",
    "url": "https://findsmiley.dk/1602942"
+  },
+  {
+   "id": "1483236",
+   "name": "Le Bab",
+   "address": "Ørestads Boulevard 21",
+   "postcode": "2300",
+   "city": "København S",
+   "result": 4,
+   "date": "2026-12-02",
+   "url": "https://findsmiley.dk/1483236"
   },
   {
    "id": "1488114",
@@ -261,6 +1231,16 @@
    "result": 4,
    "date": "2026-12-02",
    "url": "https://findsmiley.dk/1583502"
+  },
+  {
+   "id": "1250829",
+   "name": "Restaurant Green Chili ApS",
+   "address": "Islevhusvej 33B",
+   "postcode": "2700",
+   "city": "Brønshøj",
+   "result": 4,
+   "date": "2026-12-02",
+   "url": "https://findsmiley.dk/1250829"
   },
   {
    "id": "930337",
@@ -313,6 +1293,16 @@
    "url": "https://findsmiley.dk/1479302"
   },
   {
+   "id": "1513576",
+   "name": "Nordisk Frugt ApS",
+   "address": "Hans Knudsens Plads 1 5",
+   "postcode": "2100",
+   "city": "København Ø",
+   "result": 4,
+   "date": "2026-12-01",
+   "url": "https://findsmiley.dk/1513576"
+  },
+  {
    "id": "130756",
    "name": "emmerys",
    "address": "Trekronergade 147B",
@@ -331,6 +1321,16 @@
    "result": 2,
    "date": "2026-12-01",
    "url": "https://findsmiley.dk/1580742"
+  },
+  {
+   "id": "1600613",
+   "name": "Hi Five A/S",
+   "address": "Ejby Industrivej 25",
+   "postcode": "2600",
+   "city": "Glostrup",
+   "result": 4,
+   "date": "2026-12-01",
+   "url": "https://findsmiley.dk/1600613"
   },
   {
    "id": "719386",
@@ -363,6 +1363,16 @@
    "url": "https://findsmiley.dk/796472"
   },
   {
+   "id": "1798374",
+   "name": "Marco Polo",
+   "address": "Bygaden 21 st.",
+   "postcode": "4070",
+   "city": "Kirke Hyllinge",
+   "result": 2,
+   "date": "2026-12-01",
+   "url": "https://findsmiley.dk/1798374"
+  },
+  {
    "id": "931251",
    "name": "RESTAURANT AKKO",
    "address": "Risingsvej 132",
@@ -371,6 +1381,16 @@
    "result": 4,
    "date": "2026-12-01",
    "url": "https://findsmiley.dk/931251"
+  },
+  {
+   "id": "73241",
+   "name": "BF Kiosken V/Loganathan Nagamany",
+   "address": "Grejsdalsvej 12",
+   "postcode": "7100",
+   "city": "Vejle",
+   "result": 4,
+   "date": "2026-12-01",
+   "url": "https://findsmiley.dk/73241"
   },
   {
    "id": "1493411",
@@ -473,16 +1493,6 @@
    "url": "https://findsmiley.dk/907435"
   },
   {
-   "id": "529395",
-   "name": "The Danish Butter Export Union A/S",
-   "address": "Broenge 11",
-   "postcode": "2635",
-   "city": "Ishøj",
-   "result": 2,
-   "date": "2026-11-30",
-   "url": "https://findsmiley.dk/529395"
-  },
-  {
    "id": "116183",
    "name": "WFS Cargocenter",
    "address": "Kystvejen 32",
@@ -511,6 +1521,16 @@
    "result": 2,
    "date": "2026-11-30",
    "url": "https://findsmiley.dk/79742"
+  },
+  {
+   "id": "70274",
+   "name": "AARSTIDERNE A/S",
+   "address": "Barritskovvej 34",
+   "postcode": "7150",
+   "city": "Barrit",
+   "result": 4,
+   "date": "2026-11-30",
+   "url": "https://findsmiley.dk/70274"
   },
   {
    "id": "45418",
@@ -551,26 +1571,6 @@
    "result": 2,
    "date": "2026-11-30",
    "url": "https://findsmiley.dk/555633"
-  },
-  {
-   "id": "1603331",
-   "name": "Rødegaard på Mols",
-   "address": "Karlshøjvej 5",
-   "postcode": "8420",
-   "city": "Knebel",
-   "result": 2,
-   "date": "2026-11-30",
-   "url": "https://findsmiley.dk/1603331"
-  },
-  {
-   "id": "1798101",
-   "name": "STENDERUP FORSAMLINGSHUS",
-   "address": "Bråvej 1",
-   "postcode": "8781",
-   "city": "Stenderup",
-   "result": 2,
-   "date": "2026-11-30",
-   "url": "https://findsmiley.dk/1798101"
   },
   {
    "id": "756684",
@@ -653,14 +1653,14 @@
    "url": "https://findsmiley.dk/1603341"
   },
   {
-   "id": "1578249",
-   "name": "Ambar Food ApS",
-   "address": "Vejlegårdsvej 55",
-   "postcode": "2665",
-   "city": "Vallensbæk Strand",
+   "id": "546539",
+   "name": "Frisksnit",
+   "address": "Hedelykken 14",
+   "postcode": "2640",
+   "city": "Hedehusene",
    "result": 2,
    "date": "2026-11-27",
-   "url": "https://findsmiley.dk/1578249"
+   "url": "https://findsmiley.dk/546539"
   },
   {
    "id": "1601504",
@@ -721,16 +1721,6 @@
    "result": 2,
    "date": "2026-11-27",
    "url": "https://findsmiley.dk/1493853"
-  },
-  {
-   "id": "1600741",
-   "name": "Cafe Anker ApS",
-   "address": "Havneplads 13",
-   "postcode": "8500",
-   "city": "Grenaa",
-   "result": 2,
-   "date": "2026-11-27",
-   "url": "https://findsmiley.dk/1600741"
   },
   {
    "id": "114790",
@@ -903,16 +1893,6 @@
    "url": "https://findsmiley.dk/512654"
   },
   {
-   "id": "1488151",
-   "name": "Spyddet",
-   "address": "Strandbygade 29",
-   "postcode": "6700",
-   "city": "Esbjerg",
-   "result": 4,
-   "date": "2026-11-26",
-   "url": "https://findsmiley.dk/1488151"
-  },
-  {
    "id": "564295",
    "name": "Refborg A/S",
    "address": "Buen 6",
@@ -971,16 +1951,6 @@
    "result": 2,
    "date": "2026-11-26",
    "url": "https://findsmiley.dk/27450"
-  },
-  {
-   "id": "44627",
-   "name": "Cafe Faust A/S",
-   "address": "Åboulevarden 38",
-   "postcode": "8000",
-   "city": "Aarhus C",
-   "result": 2,
-   "date": "2026-11-26",
-   "url": "https://findsmiley.dk/44627"
   },
   {
    "id": "44825",
@@ -1191,6 +2161,16 @@
    "result": 2,
    "date": "2026-11-25",
    "url": "https://findsmiley.dk/91986"
+  },
+  {
+   "id": "90393",
+   "name": "Quality Pellets A/S",
+   "address": "Grimstrupvej 101",
+   "postcode": "3310",
+   "city": "Ølsted",
+   "result": 4,
+   "date": "2026-11-25",
+   "url": "https://findsmiley.dk/90393"
   },
   {
    "id": "732793",
@@ -1493,6 +2473,16 @@
    "url": "https://findsmiley.dk/1357939"
   },
   {
+   "id": "91552",
+   "name": "Kohberg Bakery Group A/S",
+   "address": "Taastrupgårdsvej 24",
+   "postcode": "2630",
+   "city": "Taastrup",
+   "result": 4,
+   "date": "2026-11-24",
+   "url": "https://findsmiley.dk/91552"
+  },
+  {
    "id": "1509996",
    "name": "Frokostordningen i dagtilbud",
    "address": "Egehegnet 16",
@@ -1553,6 +2543,16 @@
    "url": "https://findsmiley.dk/1272253"
   },
   {
+   "id": "947679",
+   "name": "R.N Company ApS",
+   "address": "Fælledvej 70",
+   "postcode": "8723",
+   "city": "Løsning",
+   "result": 2,
+   "date": "2026-11-24",
+   "url": "https://findsmiley.dk/947679"
+  },
+  {
    "id": "1505139",
    "name": "Bodegaen Ørsted ApS",
    "address": "Rougsøvej 128",
@@ -1571,6 +2571,26 @@
    "result": 2,
    "date": "2026-11-24",
    "url": "https://findsmiley.dk/707865"
+  },
+  {
+   "id": "522447",
+   "name": "Ram's Nærbutik",
+   "address": "Brøndbyøster Torv 55",
+   "postcode": "2605",
+   "city": "Brøndby",
+   "result": 3,
+   "date": "2026-11-23",
+   "url": "https://findsmiley.dk/522447"
+  },
+  {
+   "id": "97161",
+   "name": "Miss Bagel",
+   "address": "Aa.Louis-Hansens Alle 2",
+   "postcode": "3060",
+   "city": "Espergærde",
+   "result": 4,
+   "date": "2026-11-23",
+   "url": "https://findsmiley.dk/97161"
   },
   {
    "id": "1411778",
@@ -1651,6 +2671,16 @@
    "result": 2,
    "date": "2026-11-23",
    "url": "https://findsmiley.dk/1251244"
+  },
+  {
+   "id": "1584365",
+   "name": "Hakkohuset",
+   "address": "Irma Pedersens Gade 180G",
+   "postcode": "8000",
+   "city": "Aarhus C",
+   "result": 4,
+   "date": "2026-11-23",
+   "url": "https://findsmiley.dk/1584365"
   },
   {
    "id": "1592641",
@@ -1763,16 +2793,6 @@
    "url": "https://findsmiley.dk/25703"
   },
   {
-   "id": "1601880",
-   "name": "Jagtstuen Sindal",
-   "address": "Nørregade 4B st",
-   "postcode": "9870",
-   "city": "Sindal",
-   "result": 2,
-   "date": "2026-11-23",
-   "url": "https://findsmiley.dk/1601880"
-  },
-  {
    "id": "1505948",
    "name": "PIZZARATI",
    "address": "Gærumvej 62 st",
@@ -1813,36 +2833,6 @@
    "url": "https://findsmiley.dk/1285934"
   },
   {
-   "id": "1489738",
-   "name": "Cafe Vejlen Reersø ApS",
-   "address": "Strandvejen 79",
-   "postcode": "4281",
-   "city": "Gørlev",
-   "result": 4,
-   "date": "2026-11-21",
-   "url": "https://findsmiley.dk/1489738"
-  },
-  {
-   "id": "132175",
-   "name": "Le bistro",
-   "address": "Østergade 59",
-   "postcode": "1100",
-   "city": "København K",
-   "result": 2,
-   "date": "2026-11-20",
-   "url": "https://findsmiley.dk/132175"
-  },
-  {
-   "id": "115449",
-   "name": "Mama Rosa",
-   "address": "Østergade 57",
-   "postcode": "1100",
-   "city": "København K",
-   "result": 4,
-   "date": "2026-11-20",
-   "url": "https://findsmiley.dk/115449"
-  },
-  {
    "id": "114286",
    "name": "Dubliner-NO5",
    "address": "Amagertorv 5",
@@ -1853,6 +2843,16 @@
    "url": "https://findsmiley.dk/114286"
   },
   {
+   "id": "1586422",
+   "name": "Vandpusher",
+   "address": "Otto Brandenburgs Vej 26 2",
+   "postcode": "2450",
+   "city": "København SV",
+   "result": 4,
+   "date": "2026-11-20",
+   "url": "https://findsmiley.dk/1586422"
+  },
+  {
    "id": "113757",
    "name": "Netto 7797",
    "address": "Toftegårds Allé 30",
@@ -1861,16 +2861,6 @@
    "result": 2,
    "date": "2026-11-20",
    "url": "https://findsmiley.dk/113757"
-  },
-  {
-   "id": "1391201",
-   "name": "Ottoman Brønshøj ApS",
-   "address": "Frederikssundsvej 123E",
-   "postcode": "2700",
-   "city": "Brønshøj",
-   "result": 3,
-   "date": "2026-11-20",
-   "url": "https://findsmiley.dk/1391201"
   },
   {
    "id": "736220",
@@ -1983,16 +2973,6 @@
    "url": "https://findsmiley.dk/46519"
   },
   {
-   "id": "957214",
-   "name": "Kantinen - Gyvelhøjskole",
-   "address": "Røddikvej 20A",
-   "postcode": "8464",
-   "city": "Galten",
-   "result": 2,
-   "date": "2026-11-20",
-   "url": "https://findsmiley.dk/957214"
-  },
-  {
    "id": "43479",
    "name": "POUL ERIK WÜRTZ Ålemanden",
    "address": "Gødvad Mælkevej 12",
@@ -2033,16 +3013,6 @@
    "url": "https://findsmiley.dk/558551"
   },
   {
-   "id": "1520004",
-   "name": "Sørenbager Group A ApS",
-   "address": "Frederiksborgvej 180",
-   "postcode": "2400",
-   "city": "København NV",
-   "result": 2,
-   "date": "2026-11-19",
-   "url": "https://findsmiley.dk/1520004"
-  },
-  {
    "id": "1416994",
    "name": "Refsmosegaard Vuggestue",
    "address": "Møllevej 10",
@@ -2061,26 +3031,6 @@
    "result": 2,
    "date": "2026-11-19",
    "url": "https://findsmiley.dk/1605342"
-  },
-  {
-   "id": "94019",
-   "name": "Susandwich Pølsebod, P -Pladsen",
-   "address": "Jerismosevej 4A",
-   "postcode": "2670",
-   "city": "Greve",
-   "result": 2,
-   "date": "2026-11-19",
-   "url": "https://findsmiley.dk/94019"
-  },
-  {
-   "id": "1351741",
-   "name": "La Passione DM ApS",
-   "address": "Øverødvej 79 st",
-   "postcode": "2840",
-   "city": "Holte",
-   "result": 4,
-   "date": "2026-11-19",
-   "url": "https://findsmiley.dk/1351741"
   },
   {
    "id": "1279457",
@@ -2333,16 +3283,6 @@
    "url": "https://findsmiley.dk/1478247"
   },
   {
-   "id": "1520919",
-   "name": "Ølstauan",
-   "address": "Havnegade 15",
-   "postcode": "3770",
-   "city": "Allinge",
-   "result": 2,
-   "date": "2026-11-18",
-   "url": "https://findsmiley.dk/1520919"
-  },
-  {
    "id": "92167",
    "name": "Valsemøllen af 1899 A/S",
    "address": "Sandvadsvej 14",
@@ -2473,16 +3413,6 @@
    "url": "https://findsmiley.dk/1288452"
   },
   {
-   "id": "1797505",
-   "name": "BØRNEHUSET LILLEKILDE ApS",
-   "address": "Trekronergade 120",
-   "postcode": "2500",
-   "city": "Valby",
-   "result": 2,
-   "date": "2026-11-17",
-   "url": "https://findsmiley.dk/1797505"
-  },
-  {
    "id": "1388007",
    "name": "Green Veggie ApS",
    "address": "Litauen Alle 13",
@@ -2543,26 +3473,6 @@
    "url": "https://findsmiley.dk/73509"
   },
   {
-   "id": "1251432",
-   "name": "Nutrinic ApS",
-   "address": "Andkærvej 17",
-   "postcode": "7100",
-   "city": "Vejle",
-   "result": 2,
-   "date": "2026-11-17",
-   "url": "https://findsmiley.dk/1251432"
-  },
-  {
-   "id": "39716",
-   "name": "Jensens Foods A/S",
-   "address": "Energivej 5",
-   "postcode": "7600",
-   "city": "Struer",
-   "result": 2,
-   "date": "2026-11-17",
-   "url": "https://findsmiley.dk/39716"
-  },
-  {
    "id": "1277700",
    "name": "Fogt TRADING ApS",
    "address": "Skt. Pauls Gade 27G 3",
@@ -2571,6 +3481,16 @@
    "result": 2,
    "date": "2026-11-17",
    "url": "https://findsmiley.dk/1277700"
+  },
+  {
+   "id": "951515",
+   "name": "Søften v/ Jespers Torvekøkken ApS",
+   "address": "Rho 16",
+   "postcode": "8382",
+   "city": "Hinnerup",
+   "result": 4,
+   "date": "2026-11-17",
+   "url": "https://findsmiley.dk/951515"
   },
   {
    "id": "1248459",
@@ -2603,6 +3523,16 @@
    "url": "https://findsmiley.dk/19858"
   },
   {
+   "id": "1242980",
+   "name": "Spisebordet Brønderslev Gymnasium",
+   "address": "Islands Alle 20",
+   "postcode": "9700",
+   "city": "Brønderslev",
+   "result": 4,
+   "date": "2026-11-17",
+   "url": "https://findsmiley.dk/1242980"
+  },
+  {
    "id": "1513653",
    "name": "Hirtshals Røgeri ApS",
    "address": "Skovvejen 9",
@@ -2621,16 +3551,6 @@
    "result": 2,
    "date": "2026-11-17",
    "url": "https://findsmiley.dk/757528"
-  },
-  {
-   "id": "21225",
-   "name": "Slagter Munch Aps v/Jens Munch",
-   "address": "Sct. Laurentii Vej 1",
-   "postcode": "9990",
-   "city": "Skagen",
-   "result": 2,
-   "date": "2026-11-17",
-   "url": "https://findsmiley.dk/21225"
   },
   {
    "id": "1583879",
@@ -2763,16 +3683,6 @@
    "url": "https://findsmiley.dk/1797520"
   },
   {
-   "id": "41014",
-   "name": "Danske Fiskeauktioner A/S, Thyborøn",
-   "address": "Havnegade 15",
-   "postcode": "7680",
-   "city": "Thyborøn",
-   "result": 2,
-   "date": "2026-11-16",
-   "url": "https://findsmiley.dk/41014"
-  },
-  {
    "id": "26451",
    "name": "DRAGSBÆK A/S",
    "address": "Simons Bakke 46",
@@ -2871,976 +3781,6 @@
    "result": 2,
    "date": "2026-11-16",
    "url": "https://findsmiley.dk/990227"
-  },
-  {
-   "id": "1581728",
-   "name": "SLAGTERBOBS KØDOUTLET",
-   "address": "Industrigrenen 21",
-   "postcode": "2635",
-   "city": "Ishøj",
-   "result": 2,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/1581728"
-  },
-  {
-   "id": "1605563",
-   "name": "DIATOM A/S",
-   "address": "Industriholmen 51",
-   "postcode": "2650",
-   "city": "Hvidovre",
-   "result": 2,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/1605563"
-  },
-  {
-   "id": "84443",
-   "name": "Skee Ismejeri Aps",
-   "address": "Langebjergvej 101",
-   "postcode": "4370",
-   "city": "Store Merløse",
-   "result": 4,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/84443"
-  },
-  {
-   "id": "532855",
-   "name": "Hotel Kong Valdemar - Vordingborg ApS",
-   "address": "Algade 101",
-   "postcode": "4760",
-   "city": "Vordingborg",
-   "result": 4,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/532855"
-  },
-  {
-   "id": "974761",
-   "name": "Sværdborg Festlokaler",
-   "address": "Hasbjergvej 34",
-   "postcode": "4760",
-   "city": "Vordingborg",
-   "result": 4,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/974761"
-  },
-  {
-   "id": "80124",
-   "name": "Kvickly Dagligvarer",
-   "address": "Gerritsgade 33",
-   "postcode": "5700",
-   "city": "Svendborg",
-   "result": 2,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/80124"
-  },
-  {
-   "id": "1294931",
-   "name": "Kurt Hummerklo",
-   "address": "Aftensang 12A",
-   "postcode": "6040",
-   "city": "Egtved",
-   "result": 2,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/1294931"
-  },
-  {
-   "id": "1492892",
-   "name": "Kollerup Mølle",
-   "address": "Bavnehøjvej 2",
-   "postcode": "8370",
-   "city": "Hadsten",
-   "result": 2,
-   "date": "2026-11-13",
-   "url": "https://findsmiley.dk/1492892"
-  },
-  {
-   "id": "652607",
-   "name": "Admiralgade 26 Stuen ApS",
-   "address": "Admiralgade 26",
-   "postcode": "1066",
-   "city": "København K",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/652607"
-  },
-  {
-   "id": "1603109",
-   "name": "SASAA Roots & Market",
-   "address": "Frederiksborggade 21",
-   "postcode": "1360",
-   "city": "København K",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1603109"
-  },
-  {
-   "id": "1443925",
-   "name": "Kiosk 88",
-   "address": "Nordre Frihavnsgade 88",
-   "postcode": "2100",
-   "city": "København Ø",
-   "result": 4,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1443925"
-  },
-  {
-   "id": "113486",
-   "name": "Det Islamiske Trossamfund Restaurant",
-   "address": "Dortheavej 45",
-   "postcode": "2400",
-   "city": "København NV",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/113486"
-  },
-  {
-   "id": "1412367",
-   "name": "India",
-   "address": "Jyllingevej 2",
-   "postcode": "2720",
-   "city": "Vanløse",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1412367"
-  },
-  {
-   "id": "1605481",
-   "name": "ChenLotus ApS",
-   "address": "Fensmarks Alle 6",
-   "postcode": "3520",
-   "city": "Farum",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1605481"
-  },
-  {
-   "id": "519970",
-   "name": "Tappernøje Dagskole",
-   "address": "Hovedvejen 18A",
-   "postcode": "4733",
-   "city": "Tappernøje",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/519970"
-  },
-  {
-   "id": "1578958",
-   "name": "Sliced pizza",
-   "address": "Mageløs 10 kl",
-   "postcode": "5000",
-   "city": "Odense C",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1578958"
-  },
-  {
-   "id": "1486811",
-   "name": "Dalos Bazar",
-   "address": "Østergade 36 st",
-   "postcode": "5500",
-   "city": "Middelfart",
-   "result": 4,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1486811"
-  },
-  {
-   "id": "1420925",
-   "name": "Kandi Bar",
-   "address": "Algade 32",
-   "postcode": "5500",
-   "city": "Middelfart",
-   "result": 4,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1420925"
-  },
-  {
-   "id": "1472510",
-   "name": "Shahi Dhaba",
-   "address": "Østergade 41 st",
-   "postcode": "5500",
-   "city": "Middelfart",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1472510"
-  },
-  {
-   "id": "1518319",
-   "name": "Skårup Pizza & Kebab House I/S",
-   "address": "Østergade 20",
-   "postcode": "5881",
-   "city": "Skårup Fyn",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1518319"
-  },
-  {
-   "id": "1464344",
-   "name": "Restaurant Den Gyldne Hane ApS",
-   "address": "Christian 4 Vej 23",
-   "postcode": "6000",
-   "city": "Kolding",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1464344"
-  },
-  {
-   "id": "1493620",
-   "name": "Daddys Pizza Engros",
-   "address": "Kærgårdsvej 25",
-   "postcode": "7860",
-   "city": "Spøttrup",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1493620"
-  },
-  {
-   "id": "511707",
-   "name": "Lundsøe Køl og Frys",
-   "address": "Oceanvej 8A og 8B",
-   "postcode": "8000",
-   "city": "Aarhus C",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/511707"
-  },
-  {
-   "id": "1601572",
-   "name": "Mama Africa Restuarant",
-   "address": "Edwin rahrs vej 32F st.",
-   "postcode": "8220",
-   "city": "Brabrand",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1601572"
-  },
-  {
-   "id": "1480454",
-   "name": "BEKVEM",
-   "address": "Norringholmsvej 32",
-   "postcode": "8260",
-   "city": "Viby J",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1480454"
-  },
-  {
-   "id": "47567",
-   "name": "Hospice Djursland",
-   "address": "Strandbakken 1",
-   "postcode": "8410",
-   "city": "Rønde",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/47567"
-  },
-  {
-   "id": "46619",
-   "name": "Kaløvig Kursuscenter A/S Kantinen",
-   "address": "Præstekravevej 46",
-   "postcode": "8410",
-   "city": "Rønde",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/46619"
-  },
-  {
-   "id": "1477750",
-   "name": "Restaurant Zorba",
-   "address": "Hovedgaden 72 st",
-   "postcode": "8410",
-   "city": "Rønde",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1477750"
-  },
-  {
-   "id": "1488200",
-   "name": "Gammel Løgten Strandkro ApS",
-   "address": "Strandvejen 210 1",
-   "postcode": "8543",
-   "city": "Hornslet",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1488200"
-  },
-  {
-   "id": "962292",
-   "name": "Banesvinget 20",
-   "address": "Banesvinget 20",
-   "postcode": "8963",
-   "city": "Auning",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/962292"
-  },
-  {
-   "id": "979230",
-   "name": "Kumar Marked",
-   "address": "Danmarksgade 29 st",
-   "postcode": "9000",
-   "city": "Aalborg",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/979230"
-  },
-  {
-   "id": "1421051",
-   "name": "Løkken Bryghus",
-   "address": "Vrenstedvej 12",
-   "postcode": "9480",
-   "city": "Løkken",
-   "result": 2,
-   "date": "2026-11-12",
-   "url": "https://findsmiley.dk/1421051"
-  },
-  {
-   "id": "564194",
-   "name": "La Perla",
-   "address": "Landemærket 27 st",
-   "postcode": "1119",
-   "city": "København K",
-   "result": 4,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/564194"
-  },
-  {
-   "id": "1287937",
-   "name": "Sans Souci 1902 ApS",
-   "address": "Madvigs Alle 15",
-   "postcode": "1829",
-   "city": "Frederiksberg C",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1287937"
-  },
-  {
-   "id": "574085",
-   "name": "SuperBrugsen",
-   "address": "Søndre Ringvej 45A",
-   "postcode": "2605",
-   "city": "Brøndby",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/574085"
-  },
-  {
-   "id": "1205517",
-   "name": "Høkeren i Brede",
-   "address": "I.C.Modewegs Vej 13",
-   "postcode": "2800",
-   "city": "Kongens Lyngby",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1205517"
-  },
-  {
-   "id": "1226357",
-   "name": "RESTAURANT ATLANTICO APS",
-   "address": "Bymidten 11",
-   "postcode": "3500",
-   "city": "Værløse",
-   "result": 4,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1226357"
-  },
-  {
-   "id": "1504759",
-   "name": "Nøddebazaren ApS",
-   "address": "Bygmarken 25",
-   "postcode": "3520",
-   "city": "Farum",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1504759"
-  },
-  {
-   "id": "1494881",
-   "name": "Piffany Copenhagen",
-   "address": "Bygmarken 25",
-   "postcode": "3520",
-   "city": "Farum",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1494881"
-  },
-  {
-   "id": "916670",
-   "name": "Farendløse Mosteri ApS",
-   "address": "Farendløsevej 103",
-   "postcode": "4100",
-   "city": "Ringsted",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/916670"
-  },
-  {
-   "id": "87953",
-   "name": "Ferdinands Catering",
-   "address": "Køgevej 21",
-   "postcode": "4652",
-   "city": "Hårlev",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/87953"
-  },
-  {
-   "id": "79963",
-   "name": "OVODAN FOODS A/S",
-   "address": "Havnegade 31-35, 36",
-   "postcode": "5000",
-   "city": "Odense C",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/79963"
-  },
-  {
-   "id": "780865",
-   "name": "Gormsen Gourmet ApS",
-   "address": "Stenhuggervej 12",
-   "postcode": "5230",
-   "city": "Odense M",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/780865"
-  },
-  {
-   "id": "81200",
-   "name": "FÆLLESHUSET DET GAMLE POSTHUS",
-   "address": "Stationsvej 2",
-   "postcode": "5750",
-   "city": "Ringe",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/81200"
-  },
-  {
-   "id": "980857",
-   "name": "Fishmaster Butik ApS",
-   "address": "Lihmevej 5",
-   "postcode": "7183",
-   "city": "Randbøl",
-   "result": 4,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/980857"
-  },
-  {
-   "id": "1412164",
-   "name": "Fishmaster Engros ApS",
-   "address": "Lihmevej 5",
-   "postcode": "7183",
-   "city": "Randbøl",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1412164"
-  },
-  {
-   "id": "549188",
-   "name": "Byens Cafe, Jelling Aps",
-   "address": "Møllegade 10 B",
-   "postcode": "7300",
-   "city": "Jelling",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/549188"
-  },
-  {
-   "id": "790770",
-   "name": "Danish Agro Samoavej",
-   "address": "Samoavej 4",
-   "postcode": "8000",
-   "city": "Aarhus C",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/790770"
-  },
-  {
-   "id": "44605",
-   "name": "Østens Sol ApS Abbass Ali Yazdani",
-   "address": "Blomstervej 74",
-   "postcode": "8381",
-   "city": "Tilst",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/44605"
-  },
-  {
-   "id": "646598",
-   "name": "Aspendos ApS",
-   "address": "Allegade 67",
-   "postcode": "8700",
-   "city": "Horsens",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/646598"
-  },
-  {
-   "id": "1600768",
-   "name": "brasseriet fængslet",
-   "address": "Fussingsvej 8F",
-   "postcode": "8700",
-   "city": "Horsens",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1600768"
-  },
-  {
-   "id": "1459160",
-   "name": "Hygge Sushi",
-   "address": "Kattesund 17 st",
-   "postcode": "8700",
-   "city": "Horsens",
-   "result": 2,
-   "date": "2026-11-11",
-   "url": "https://findsmiley.dk/1459160"
-  },
-  {
-   "id": "1343820",
-   "name": "Almalek shawarma",
-   "address": "Jagtvej 109",
-   "postcode": "2200",
-   "city": "København N",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1343820"
-  },
-  {
-   "id": "115910",
-   "name": "Bellahøj Gastronomia Italiana Quattro",
-   "address": "Frederikssundsvej 110",
-   "postcode": "2400",
-   "city": "København NV",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/115910"
-  },
-  {
-   "id": "501675",
-   "name": "Grøndalsvænge Centralkøkken",
-   "address": "Rabarbervej 6",
-   "postcode": "2400",
-   "city": "København NV",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/501675"
-  },
-  {
-   "id": "94833",
-   "name": "Daginstitutionen Bøgeskoven",
-   "address": "Bøgeskoven 203",
-   "postcode": "2600",
-   "city": "Glostrup",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/94833"
-  },
-  {
-   "id": "126265",
-   "name": "Kvickly Dagligvarer",
-   "address": "Nygårds Plads 29",
-   "postcode": "2605",
-   "city": "Brøndby",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/126265"
-  },
-  {
-   "id": "540296",
-   "name": "Profumo Di Pane",
-   "address": "Runddyssen 1B",
-   "postcode": "2730",
-   "city": "Herlev",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/540296"
-  },
-  {
-   "id": "1601808",
-   "name": "Jin Yuan ApS",
-   "address": "Kastruplundgade 22",
-   "postcode": "2770",
-   "city": "Kastrup",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1601808"
-  },
-  {
-   "id": "772769",
-   "name": "Netto 7376",
-   "address": "Trørødvej 54",
-   "postcode": "2950",
-   "city": "Vedbæk",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/772769"
-  },
-  {
-   "id": "1593078",
-   "name": "Gepard gårdbutik",
-   "address": "Svovlsbjergvej 7",
-   "postcode": "4300",
-   "city": "Holbæk",
-   "result": 4,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1593078"
-  },
-  {
-   "id": "89615",
-   "name": "Tappernøje Forsamlingshus v/ Mikael Pedersen",
-   "address": "Smidstrupvej 2",
-   "postcode": "4733",
-   "city": "Tappernøje",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/89615"
-  },
-  {
-   "id": "663143",
-   "name": "Organic Nature aps",
-   "address": "Strandvejen 2 stuen",
-   "postcode": "5500",
-   "city": "Middelfart",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/663143"
-  },
-  {
-   "id": "1477833",
-   "name": "Meier's Køkken",
-   "address": "Skolevej 6",
-   "postcode": "5540",
-   "city": "Ullerslev",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1477833"
-  },
-  {
-   "id": "83155",
-   "name": "Cremo Ingredients A/S",
-   "address": "Toftegårdsvej 3",
-   "postcode": "5620",
-   "city": "Glamsbjerg",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/83155"
-  },
-  {
-   "id": "83498",
-   "name": "Ryttervej, Botilbud",
-   "address": "Ryttervej 51",
-   "postcode": "5700",
-   "city": "Svendborg",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/83498"
-  },
-  {
-   "id": "1601494",
-   "name": "Hylkedal Øst Nordgående ApS",
-   "address": "Sønderjyske Motorvej 649",
-   "postcode": "6000",
-   "city": "Kolding",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1601494"
-  },
-  {
-   "id": "124472",
-   "name": "Holms Bageri ApS",
-   "address": "Søndergade 19",
-   "postcode": "7830",
-   "city": "Vinderup",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/124472"
-  },
-  {
-   "id": "990083",
-   "name": "Zanders ApS",
-   "address": "Klostertorvet 5",
-   "postcode": "8000",
-   "city": "Aarhus C",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/990083"
-  },
-  {
-   "id": "1605234",
-   "name": "Lion Sandwich",
-   "address": "Skelagervej 7",
-   "postcode": "8200",
-   "city": "Aarhus N",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1605234"
-  },
-  {
-   "id": "1485348",
-   "name": "Somalisk Kultur Forening",
-   "address": "Klamsagervej 24",
-   "postcode": "8230",
-   "city": "Åbyhøj",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1485348"
-  },
-  {
-   "id": "1466595",
-   "name": "Støtteforeningen Tinas Køkken",
-   "address": "K.Bordings vej 6",
-   "postcode": "8723",
-   "city": "Løsning",
-   "result": 2,
-   "date": "2026-11-10",
-   "url": "https://findsmiley.dk/1466595"
-  },
-  {
-   "id": "1223386",
-   "name": "Kantine 408",
-   "address": "Slotsholmsgade 12",
-   "postcode": "1216",
-   "city": "København K",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1223386"
-  },
-  {
-   "id": "661790",
-   "name": "Tante T Torvehal 2, Stade B2",
-   "address": "Linnésgade 17",
-   "postcode": "1361",
-   "city": "København K",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/661790"
-  },
-  {
-   "id": "645950",
-   "name": "Send flere Krydderier",
-   "address": "Nørre Allé 7",
-   "postcode": "2200",
-   "city": "København N",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/645950"
-  },
-  {
-   "id": "1466561",
-   "name": "Shahs Halal Food",
-   "address": "Nørrebrogade 29",
-   "postcode": "2200",
-   "city": "København N",
-   "result": 4,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1466561"
-  },
-  {
-   "id": "698930",
-   "name": "Lagkagehuset A/S Kædekontrolhovedkontor",
-   "address": "Dortheavej 10",
-   "postcode": "2400",
-   "city": "København NV",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/698930"
-  },
-  {
-   "id": "1508204",
-   "name": "Vibes Energy ApS",
-   "address": "Voldumvej 71 1",
-   "postcode": "2610",
-   "city": "Rødovre",
-   "result": 4,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1508204"
-  },
-  {
-   "id": "1588477",
-   "name": "CakeTales CPH",
-   "address": "Gildbrovej 23 3",
-   "postcode": "2635",
-   "city": "Ishøj",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1588477"
-  },
-  {
-   "id": "699413",
-   "name": "Clarion Hotel Copenhagen Airport A/S",
-   "address": "Ellehammersvej 20",
-   "postcode": "2770",
-   "city": "Kastrup",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/699413"
-  },
-  {
-   "id": "993188",
-   "name": "Seanery / Seating / Bar 11. sal / 1. sal / stuen",
-   "address": "Amager Strandvej 401",
-   "postcode": "2770",
-   "city": "Kastrup",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/993188"
-  },
-  {
-   "id": "552092",
-   "name": "Egedal Rådhus Kantine",
-   "address": "Dronning Dagmars Vej 200",
-   "postcode": "3650",
-   "city": "Ølstykke",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/552092"
-  },
-  {
-   "id": "1605345",
-   "name": "Boblebyen ApS",
-   "address": "Slagelsevej 53",
-   "postcode": "4200",
-   "city": "Slagelse",
-   "result": 3,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1605345"
-  },
-  {
-   "id": "85917",
-   "name": "J G Coldstores ApS",
-   "address": "Elmedalsvej 5",
-   "postcode": "4200",
-   "city": "Slagelse",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/85917"
-  },
-  {
-   "id": "1249386",
-   "name": "BHS Logistics A/S",
-   "address": "Egedesvej 40",
-   "postcode": "4600",
-   "city": "Køge",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1249386"
-  },
-  {
-   "id": "1352955",
-   "name": "Dhaba-Walla Køge ApS",
-   "address": "Torvebyen 10",
-   "postcode": "4600",
-   "city": "Køge",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1352955"
-  },
-  {
-   "id": "511737",
-   "name": "føtex 1390 Dagligvarer",
-   "address": "Ørbækvej 75",
-   "postcode": "5220",
-   "city": "Odense SØ",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/511737"
-  },
-  {
-   "id": "79959",
-   "name": "Good Food Group A/S",
-   "address": "Rønnevej 24",
-   "postcode": "5580",
-   "city": "Nørre Aaby",
-   "result": 4,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/79959"
-  },
-  {
-   "id": "1603298",
-   "name": "Mikkelborg Kro Kulturcenter",
-   "address": "Mikkelborg Bygade 5",
-   "postcode": "6630",
-   "city": "Rødding",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1603298"
-  },
-  {
-   "id": "706977",
-   "name": "Kronehøj",
-   "address": "Thygesminde Allé 3",
-   "postcode": "7000",
-   "city": "Fredericia",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/706977"
-  },
-  {
-   "id": "1271761",
-   "name": "Vores Grill",
-   "address": "Ny Boder 2",
-   "postcode": "7080",
-   "city": "Børkop",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1271761"
-  },
-  {
-   "id": "70312",
-   "name": "HOTEL HEDEGÅRDEN A/S",
-   "address": "Valdemar Poulsensvej 4",
-   "postcode": "7100",
-   "city": "Vejle",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/70312"
-  },
-  {
-   "id": "39329",
-   "name": "Kostområde Struer Kommune",
-   "address": "Anlægsvej 8",
-   "postcode": "7600",
-   "city": "Struer",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/39329"
-  },
-  {
-   "id": "47258",
-   "name": "Børnehuset",
-   "address": "Jægergårdsgade 68 1",
-   "postcode": "8000",
-   "city": "Aarhus C",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/47258"
-  },
-  {
-   "id": "646306",
-   "name": "Caldic Ingredients Denmark A/S",
-   "address": "Mimersvej 1",
-   "postcode": "8722",
-   "city": "Hedensted",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/646306"
-  },
-  {
-   "id": "1344345",
-   "name": "Børnehaven Regnbuen",
-   "address": "Sortebakken 7",
-   "postcode": "9610",
-   "city": "Nørager",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/1344345"
-  },
-  {
-   "id": "23471",
-   "name": "Motorvejsgrillen v/Karina Tvede",
-   "address": "Industriparken 1",
-   "postcode": "9610",
-   "city": "Nørager",
-   "result": 2,
-   "date": "2026-11-09",
-   "url": "https://findsmiley.dk/23471"
   }
  ]
 }

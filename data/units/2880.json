@@ -52,7 +52,7 @@
 ["2880","569884","Bagsværd Skoleklub","Møllemarken 27","Bagsværd","62761113","DD.56.29.00",0,1,"2025-07-03",1,"2024-04-19",1,"2023-11-09",1,"2022-11-01","https://findsmiley.dk/569884"],
 ["2880","638759","Thassos","Skovbrynet 49","Bagsværd","37530905","DD.47.10.99",0,1,"2023-03-23",1,"2022-05-25",1,"2020-07-29",1,"2019-06-06","https://findsmiley.dk/638759"],
 ["2880","660448","MENY Bagsværd Dagligvarer","Bagsværd Hovedgade 130A","Bagsværd","37810851","DD.47.10.99",0,1,"2026-01-12",1,"2023-11-23",1,"2023-08-30",2,"2023-07-26","https://findsmiley.dk/660448"],
-["2880","660449","MENY Bagsværd Delikatesse","Bagsværd Hovedgade 130A","Bagsværd","37810851","DD.47.20.99",0,1,"2024-10-09",1,"2024-06-25",2,"2024-05-23",1,"2023-06-27","https://findsmiley.dk/660449"],
+["2880","660449","MENY Bagsværd Delikatesse","Bagsværd Hovedgade 130A","Bagsværd","37810851","DD.47.20.99",0,1,"2026-12-07",1,"2024-10-09",1,"2024-06-25",2,"2024-05-23","https://findsmiley.dk/660449"],
 ["2880","660450","MENY Bagsværd Slagter","Bagsværd Hovedgade 130A","Bagsværd","37810851","DD.47.22.00",0,1,"2025-05-19",1,"2025-02-04",4,"2024-12-16",1,"2024-10-09","https://findsmiley.dk/660450"],
 ["2880","665567","Lagkagehuset A/S","Bagsværd Hovedgade 128","Bagsværd","20213094","DD.10.71.20",0,1,"2023-11-23",1,"2021-10-19",1,"2019-07-10",1,"2017-09-07","https://findsmiley.dk/665567"],
 ["2880","667862","Normal A/S Bagsværd","Bagsværd Hovedgade 106","Bagsværd","34883793","DD.47.10.99",0,1,"2022-12-13",1,"2022-09-08",4,"2022-07-06",1,"2021-09-20","https://findsmiley.dk/667862"],
@@ -148,5 +148,5 @@
 ["2880","1593076","Søndergårdens PakkeShop ApS","Bagsværd Hovedgade 43D","Bagsværd","46604083","DD.47.10.99",0,1,"2026-09-14",null,null,null,null,null,null,"https://findsmiley.dk/1593076"],
 ["2880","1602081","SINTH","Bondemarken 14","Bagsværd","43871285","EE.46.17.00",0,1,"2026-11-05",null,null,null,null,null,null,"https://findsmiley.dk/1602081"],
 ["2880","1605509","Blue Log Nordic A/S","Brudelysvej 23","Bagsværd","45490823","00.00.03.L",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605509"],
-["2880","1798453","Kort og godt Bagsværd station","Bagsværd Hovedgade 142","Bagsværd","46274075","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798453"]
+["2880","1798453","Kort og godt Bagsværd station","Bagsværd Hovedgade 142","Bagsværd","46274075","DD.47.10.99",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1798453"]
 ]}

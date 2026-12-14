@@ -1,6 +1,6 @@
 {"shard":"5330","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["5330"],"rows":[
 ["5330","80094","Netto 7534","Bycentret 205","Munkebo","35954716","DD.47.10.99",0,1,"2025-08-12",1,"2024-10-22",1,"2024-03-18",1,"2023-09-15","https://findsmiley.dk/80094"],
-["5330","81140","MUNKEBO SEAFOOD A/S","Fiskeløkken 1","Munkebo","20015640","EB.10.20.20",0,1,"2026-06-24",2,"2026-04-29",1,"2025-10-22",1,"2025-05-16","https://findsmiley.dk/81140"],
+["5330","81140","MUNKEBO SEAFOOD A/S","Fiskeløkken 1","Munkebo","20015640","EB.10.20.20",0,1,"2026-12-09",1,"2026-06-24",2,"2026-04-29",1,"2025-10-22","https://findsmiley.dk/81140"],
 ["5330","82794","Alternativ Behandling i Munkebo","Stenvænget 11","Munkebo","95102468","DD.47.10.99",0,1,"2017-09-25",1,"2013-10-22",null,null,null,null,"https://findsmiley.dk/82794"],
 ["5330","82956","Munkebo Skole","Fjordvej 162","Munkebo","29189706","DD.56.29.00",0,1,"2025-11-07",1,"2024-09-10",1,"2019-11-01",1,"2019-03-07","https://findsmiley.dk/82956"],
 ["5330","83066","KLM Trading Center ApS","Oldager 8","Munkebo","15369973","EE.46.17.00",0,1,"2026-07-08",1,"2023-10-18",1,"2022-11-16",1,"2020-09-01","https://findsmiley.dk/83066"],
@@ -40,5 +40,5 @@
 ["5330","1478973","Den Lille Gryde","Bycentret 201","Munkebo","44824299","DD.56.10.99",0,1,"2025-05-02",null,null,null,null,null,null,"https://findsmiley.dk/1478973"],
 ["5330","1503472","Mad magi Munkebo","Bycentret 201","Munkebo","40305084","DD.56.10.99",0,1,"2026-12-01",1,"2025-10-17",null,null,null,null,"https://findsmiley.dk/1503472"],
 ["5330","1523233","Munkebo Apotek","Bycentret 103","Munkebo","42848336","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1523233"],
-["5330","1605079","MUNKEBO SEAFOOD A/S","Fiskeløkken 8","Munkebo","20015640","00.00.03.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605079"]
+["5330","1605079","MUNKEBO SEAFOOD A/S","Fiskeløkken 8","Munkebo","20015640","EE.46.30.88",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1605079"]
 ]}
