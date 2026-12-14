@@ -40,7 +40,7 @@
 ["2980","925698","Byens Madhus","Brønsholm Kongevej 11","Kokkedal","40764577","DD.56.10.99",0,1,"2025-03-31",1,"2024-12-03",1,"2024-03-08",1,"2023-01-30","https://findsmiley.dk/925698"],
 ["2980","930616","Stark Hørsholm","Kokkedal Industripark 7","Kokkedal","55828415","DD.47.10.99",0,1,"2022-03-08",1,"2020-02-17",null,null,null,null,"https://findsmiley.dk/930616"],
 ["2980","990564","Winetribe Aps","Fasanvænget 425","Kokkedal","42343161","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/990564"],
-["2980","1206823","Kantinen Kokkedal Skole Vest","Holmegårdsvej 102","Kokkedal","29188335","DD.56.29.00",1,2,"2026-11-03",1,"2026-09-10",1,"2025-10-03",2,"2025-09-09","https://findsmiley.dk/1206823"],
+["2980","1206823","Kantinen Kokkedal Skole Vest","Holmegårdsvej 102","Kokkedal","29188335","DD.56.29.00",1,1,"2026-12-08",2,"2026-11-03",1,"2026-09-10",1,"2025-10-03","https://findsmiley.dk/1206823"],
 ["2980","1240572","Cafe-Valens","Egevangen 6","Kokkedal","41626070","DD.56.10.99",0,1,"2025-03-31",1,"2024-03-08",1,"2023-04-21",1,"2022-06-30","https://findsmiley.dk/1240572"],
 ["2980","1257767","MENY Vin","Kokkedal Industripark 10","Kokkedal","38714295","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1257767"],
 ["2980","1281313","Karlebo Kro","Karlebovej 10","Kokkedal","42540218","DD.56.10.99",0,1,"2026-06-10",1,"2025-03-21",1,"2024-03-26",1,"2023-03-13","https://findsmiley.dk/1281313"],
@@ -62,7 +62,7 @@
 ["2980","1515494","Fish'n'Ships v/John Dragsholm","Karlebovej 10","Kokkedal","25963989","DD.56.10.99",0,1,"2026-06-10",null,null,null,null,null,null,"https://findsmiley.dk/1515494"],
 ["2980","1579707","Filipino Cakes DK","Blåbærhaven 17 1","Kokkedal","46468708","DD.10.71.20",0,1,"2026-05-27",null,null,null,null,null,null,"https://findsmiley.dk/1579707"],
 ["2980","1599289","Sahan Slagter og Kebab ApS","Højengen 3B","Kokkedal","46738411","DD.47.22.00",0,1,"2026-09-10",null,null,null,null,null,null,"https://findsmiley.dk/1599289"],
-["2980","1601734","From my kitchen to your table","Bronzealdervej 38","Kokkedal","46822811","00.00.02.T",0,2,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1601734"],
-["2980","1602753","Kokkedal Skole Café Øst","Holmegårdsvej 101","Kokkedal","29188335","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602753"],
+["2980","1601734","From my kitchen to your table","Bronzealdervej 38","Kokkedal","46822811","DD.56.10.99",0,1,"2026-12-08",2,"2026-10-22",null,null,null,null,"https://findsmiley.dk/1601734"],
+["2980","1602753","Kokkedal Skole Café Øst","Holmegårdsvej 101","Kokkedal","29188335","DD.56.10.99",0,1,"2026-12-08",null,null,null,null,null,null,"https://findsmiley.dk/1602753"],
 ["2980","1798365","Grand Cru ApS","Vibe Alle 4","Kokkedal","42696153","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798365"]
 ]}

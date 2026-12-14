@@ -58,14 +58,14 @@
 ["9500","25081","Arla Foods Amba Hobro Mejeri","Skivevej 39","Hobro","25313763","EB.10.50.00",0,1,"2026-11-25",1,"2026-11-04",1,"2026-05-08",1,"2026-02-19","https://findsmiley.dk/25081"],
 ["9500","25149","Biecentret","Nordvestvej 4","Hobro","15982705","DD.56.29.00",0,1,"2026-04-13",1,"2024-01-11",1,"2022-02-16",1,"2020-08-10","https://findsmiley.dk/25149"],
 ["9500","25201","PLEJEHJEMMET SOLGAVEN","Amerikavej 21","Hobro","29189455","DD.56.29.00",0,1,"2024-10-29",1,"2022-02-16",1,"2020-11-04",1,"2019-02-01","https://findsmiley.dk/25201"],
-["9500","25235","Jørn Saaby Transport APS, frysehuset","Humlemarken 20","Hobro","57854014","EB.52.10.99",0,1,"2026-05-26",1,"2026-02-27",3,"2026-02-12",3,"2025-12-08","https://findsmiley.dk/25235"],
+["9500","25235","Jørn Saaby Transport APS, frysehuset","Humlemarken 20","Hobro","57854014","EB.52.10.99",0,1,"2026-12-07",1,"2026-05-26",1,"2026-02-27",3,"2026-02-12","https://findsmiley.dk/25235"],
 ["9500","25261","Vognhjulet v/Peder Bech Nielsen","Adelgade 5","Hobro","27775462","DD.56.10.99",0,1,"2020-07-15",1,"2019-09-17",1,"2017-07-11",1,"2015-09-15","https://findsmiley.dk/25261"],
 ["9500","25369","KNAUF A/S","Kløvermarksvej 6","Hobro","54050313","DD.56.10.99",0,1,"2026-10-06",1,"2023-02-28",1,"2022-10-27",1,"2021-06-09","https://findsmiley.dk/25369"],
 ["9500","25596","Hotel Amerika v/Ove Rasmussen","Amerikavej 48","Hobro","27223443","DD.56.10.99",0,1,"2025-07-29",1,"2023-05-22",1,"2022-12-02",1,"2021-01-29","https://findsmiley.dk/25596"],
 ["9500","25602","føtex 1311 Bagerudsalg","Adelgade 39","Hobro","35954716","DD.47.10.99",0,1,"2025-12-08",1,"2024-02-06",1,"2022-08-03",1,"2018-10-31","https://findsmiley.dk/25602"],
 ["9500","25643","Vognmand Finn Nielsen","Chr Thisteds Vej 19","Hobro","10065771","EE.49.41.00",0,1,"2022-11-28",1,"2022-09-12",1,"2021-09-29",1,"2016-06-01","https://findsmiley.dk/25643"],
-["9500","25806","BHJ A/S","Kornvej 1","Hobro","11423418","EB.10.10.13",0,2,"2026-10-31",1,"2026-09-30",1,"2026-08-31",1,"2026-07-31","https://findsmiley.dk/25806"],
-["9500","26055","Constellation Cold Logistics Denmark A/S","Skivevej 43","Hobro","43718711","EB.52.10.99",0,1,"2026-10-31",1,"2026-09-30",1,"2026-08-31",1,"2026-07-31","https://findsmiley.dk/26055"],
+["9500","25806","BHJ A/S","Kornvej 1","Hobro","11423418","EB.10.10.13",0,1,"2026-11-30",2,"2026-10-31",1,"2026-09-30",1,"2026-08-31","https://findsmiley.dk/25806"],
+["9500","26055","Constellation Cold Logistics Denmark A/S","Skivevej 43","Hobro","43718711","EB.52.10.99",0,1,"2026-11-30",1,"2026-10-31",1,"2026-09-30",1,"2026-08-31","https://findsmiley.dk/26055"],
 ["9500","26185","Hobro Sejlklub v/Ole Holst Nielsen","Nedre Strandvej 75","Hobro","61623728","DD.56.30.99",0,1,"2021-10-26",null,null,null,null,null,null,"https://findsmiley.dk/26185"],
 ["9500","26312","Blå Kors Hjemmet - Minibo","Rørholmsgade 25","Hobro","38859811","DD.56.29.00",0,1,"2026-05-11",2,"2026-04-16",1,"2024-04-12",1,"2018-06-18","https://findsmiley.dk/26312"],
 ["9500","26351","Røgeriet - Ålekisten Klejtrup Mølle V/ Kim Busted","Brovej 14","Hobro","82502556","DD.47.23.00",0,1,"2026-11-06",1,"2024-03-20",1,"2023-11-29",1,"2023-08-23","https://findsmiley.dk/26351"],
@@ -256,5 +256,6 @@
 ["9500","1586740","Moka Sushi ApS","Adelgade 25E","Hobro","46285581","DD.56.10.99",0,1,"2026-07-24",null,null,null,null,null,null,"https://findsmiley.dk/1586740"],
 ["9500","1588353","BRØDR. EWERS A/S","Sjællandsvej 23","Hobro","45484815","EE.46.30.88",0,1,"2026-08-06",null,null,null,null,null,null,"https://findsmiley.dk/1588353"],
 ["9500","1601288","Vin- & Kaffehuset ApS","Adelgade 36","Hobro","43314017","DD.56.10.99",0,1,"2026-11-26",2,"2026-10-20",null,null,null,null,"https://findsmiley.dk/1601288"],
-["9500","1601524","Shawarmamesteren","Adelgade 28B","Hobro",null,"DD.56.10.99",0,1,"2026-10-20",null,null,null,null,null,null,"https://findsmiley.dk/1601524"]
+["9500","1601524","Shawarmamesteren","Adelgade 28B","Hobro",null,"DD.56.10.99",0,1,"2026-10-20",null,null,null,null,null,null,"https://findsmiley.dk/1601524"],
+["9500","1798150","Pizza Viking ApS","Vester Alle 1","Hobro","46794060","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798150"]
 ]}

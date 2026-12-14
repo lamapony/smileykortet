@@ -57,7 +57,7 @@
 ["7800","28399","LIDL","Marius Jensens Vej 1 B","Skive","26630797","DD.47.10.99",0,1,"2025-02-11",1,"2024-01-16",1,"2020-12-17",1,"2020-06-09","https://findsmiley.dk/28399"],
 ["7800","28563","Palettens Vuggestue","H C Ørsteds Vej 6","Skive","29189579","DD.56.29.00",0,1,"2026-03-12",2,"2026-01-21",1,"2025-11-26",1,"2023-05-08","https://findsmiley.dk/28563"],
 ["7800","28574","Danske Fragtmænd Skive/Viborg (Skive)","Engvej 8","Skive","30611756","EE.49.41.00",0,1,"2024-02-14",null,null,null,null,null,null,"https://findsmiley.dk/28574"],
-["7800","28577","DEIF A/S Kantinen","Frisenborgvej 33","Skive","15798416","DD.56.10.99",1,1,"2025-06-03",1,"2024-08-26",1,"2023-04-04",1,"2022-11-08","https://findsmiley.dk/28577"],
+["7800","28577","DEIF A/S Kantinen","Frisenborgvej 33","Skive","15798416","DD.56.10.99",1,1,"2026-12-11",1,"2025-06-03",1,"2024-08-26",1,"2023-04-04","https://findsmiley.dk/28577"],
 ["7800","28584","Vikan A/S","Rævevej 1","Skive","10290147","EB.20.16.99",0,1,"2026-02-27",1,"2025-02-24",2,"2025-01-13",1,"2023-02-22","https://findsmiley.dk/28584"],
 ["7800","28591","PEDERSBORG VIN ApS","Hindborgvej 56","Skive","32283446","DD.47.10.99",0,1,"2026-03-24",2,"2025-11-18",1,"2025-10-30",1,"2024-09-25","https://findsmiley.dk/28591"],
 ["7800","28604","Pit Stop","Torvegade 15","Skive","26723590","DD.56.30.99",0,1,"2026-03-06",2,"2025-12-23",1,"2022-03-16",1,"2020-07-07","https://findsmiley.dk/28604"],
@@ -158,7 +158,7 @@
 ["7800","1145718","Chefs Table / KC Skive","Skyttevej 12","Skive","29743789","DD.56.10.99",0,1,"2026-09-24",1,"2026-05-28",1,"2025-06-04",1,"2025-04-03","https://findsmiley.dk/1145718"],
 ["7800","1149496","Kaffemøllen Skive","Frederiksgade 2B","Skive","33801165","DD.56.10.99",0,1,"2026-02-04",1,"2025-07-23",2,"2025-04-03",2,"2025-01-21","https://findsmiley.dk/1149496"],
 ["7800","1202442","Potten Øl og vinstuen","Torvestræde 2","Skive","40613838","DD.56.30.99",0,1,"2022-06-22",1,"2022-04-06",4,"2022-02-09",2,"2021-11-18","https://findsmiley.dk/1202442"],
-["7800","1202801","STYKGODSCENTRET SKIVE A/S","Færøvej 5","Skive","18964090","EE.46.30.88",0,1,"2025-11-13",1,"2024-12-12",1,"2023-01-25",1,"2022-05-04","https://findsmiley.dk/1202801"],
+["7800","1202801","STYKGODSCENTRET SKIVE A/S","Færøvej 5","Skive","18964090","EE.46.30.88",0,1,"2026-12-11",1,"2025-11-13",1,"2024-12-12",1,"2023-01-25","https://findsmiley.dk/1202801"],
 ["7800","1205514","Nordic Food Partners A/S Skive","Bjørnevej 8","Skive","26171369","EE.46.30.88",0,1,"2026-11-17",1,"2025-10-28",1,"2024-11-20",1,"2023-05-11","https://findsmiley.dk/1205514"],
 ["7800","1208184","Børnehuset Åkanden","Pilkærvej 71","Skive","29189846","DD.56.29.00",0,1,"2024-09-10",1,"2023-09-12",1,"2022-06-08",null,null,"https://findsmiley.dk/1208184"],
 ["7800","1208752","Mybite Productions A/S","Jegstrupvej 6A","Skive","21788740","EB.10.30.99",0,1,"2026-05-27",1,"2025-02-24",1,"2024-08-22",1,"2024-06-28","https://findsmiley.dk/1208752"],
@@ -205,7 +205,6 @@
 ["7800","1479533","Mondelez Europe GmbH c/o Box No2 - port A","Frisenborgvej 8B","Skive","32044409","EE.46.30.88",0,1,"2025-06-23",null,null,null,null,null,null,"https://findsmiley.dk/1479533"],
 ["7800","1480679","Min Købmand Hem","Ballingvej 62B","Skive","45525775","DD.47.10.99",0,1,"2025-05-16",null,null,null,null,null,null,"https://findsmiley.dk/1480679"],
 ["7800","1481259","KASPER & CO. ApS","Gemsevej 4","Skive","27438407","EE.46.30.88",0,1,"2025-06-12",null,null,null,null,null,null,"https://findsmiley.dk/1481259"],
-["7800","1481534","Jo-Ella","Flyvej 2","Skive","42132543","DD.56.10.99",0,1,"2026-02-20",1,"2025-05-28",null,null,null,null,"https://findsmiley.dk/1481534"],
 ["7800","1488227","Skive College - Kantine hos SOSU","Arvikavej 7","Skive","37273317","DD.56.29.00",1,1,"2025-08-07",null,null,null,null,null,null,"https://findsmiley.dk/1488227"],
 ["7800","1490872","Viet Kitchen Restaurant","Adelgade 14B st","Skive","45732223","DD.56.10.99",0,1,"2026-06-04",1,"2026-05-05",2,"2026-03-06",1,"2025-11-13","https://findsmiley.dk/1490872"],
 ["7800","1491324","Kantine Dantherm v/Lene Vinther","Marienlystvej 65","Skive","16526401","DD.56.10.99",1,1,"2026-03-13",2,"2026-01-20",1,"2025-09-05",null,null,"https://findsmiley.dk/1491324"],
@@ -228,6 +227,6 @@
 ["7800","1587846","What The Fish Go ApS","Kirke Alle 95","Skive","45858847","DD.56.10.99",0,1,"2026-08-12",null,null,null,null,null,null,"https://findsmiley.dk/1587846"],
 ["7800","1592201","Shawarma & Grill","Skyttevej 12","Skive","45521133","DD.56.10.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1592201"],
 ["7800","1592922","Vinkraes","Nørregade 19C","Skive","46623444","DD.47.20.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1592922"],
-["7800","1602677","Ponykiosken - Skive Travbane","Flyvej 2","Skive","37728217","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602677"],
+["7800","1602677","Ponykiosken - Skive Travbane","Flyvej 2","Skive","37728217","DD.56.10.99",0,1,"2026-12-11",null,null,null,null,null,null,"https://findsmiley.dk/1602677"],
 ["7800","1603380","Skive Stenovn Pizza ApS","Thinggade 28","Skive","46725727","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603380"]
 ]}

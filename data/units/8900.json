@@ -166,7 +166,7 @@
 ["8900","1448168","Marqus Pizza 2024","Østervold 28","Randers C","28143826","DD.56.10.99",0,1,"2026-01-20",1,"2025-03-20",1,"2025-01-14",2,"2024-12-19","https://findsmiley.dk/1448168"],
 ["8900","1449080","Kylling Pizza","Mariagervej 37B st","Randers C","44933373","DD.56.10.99",0,1,"2026-02-12",1,"2025-05-15",2,"2025-04-14",2,"2025-03-19","https://findsmiley.dk/1449080"],
 ["8900","1449247","Søstrene Grene Randers C","Dytmærsken 9","Randers C","36954574","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1449247"],
-["8900","1452967","Fødekæden","Slotsgade 4","Randers C","45067793","DD.47.10.99",0,2,"2026-09-30",1,"2024-10-03",null,null,null,null,"https://findsmiley.dk/1452967"],
+["8900","1452967","Fødekæden","Slotsgade 4","Randers C","45067793","DD.47.10.99",0,1,"2026-09-30",1,"2024-10-03",null,null,null,null,"https://findsmiley.dk/1452967"],
 ["8900","1454051","Vinhuset Randers I/S","Kirketorvet 4","Randers C","45018792","DD.56.30.99",0,1,"2024-11-05",null,null,null,null,null,null,"https://findsmiley.dk/1454051"],
 ["8900","1456292","Jalsa Indisk Restaurant","Storegade 13","Randers C","45056260","DD.56.10.99",0,1,"2026-06-11",1,"2024-12-16",null,null,null,null,"https://findsmiley.dk/1456292"],
 ["8900","1456708","RANDERS STATSSKOLE","Rådmands Boulevard 20","Randers C","29548269","DD.56.10.99",0,1,"2026-01-14",1,"2024-11-13",null,null,null,null,"https://findsmiley.dk/1456708"],
@@ -227,5 +227,6 @@
 ["8900","1605085","Skøjtebanen - Vorup Fb","Jens Otto Kraghs Plads 0","Randers C","18792419","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605085"],
 ["8900","1605270","Vestergades Cafe ApS","Vestergade 8","Randers C","42855960","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605270"],
 ["8900","1798131","Sukkerchok ApS","Østervold 17","Randers C","46776097","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798131"],
-["8900","1798153","Holy Moly & Sons","Kirkegade 7 st","Randers C","34985731","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798153"]
+["8900","1798153","Holy Moly & Sons","Kirkegade 7 st","Randers C","34985731","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798153"],
+["8900","1798761","Ølkælderen by Randers Bryghus","Rådhustorvet 4 kl","Randers C","46915496","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798761"]
 ]}

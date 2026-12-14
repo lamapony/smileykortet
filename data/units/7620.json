@@ -60,6 +60,7 @@
 ["7620","646016","Vilhelmsborg kro","Ringkøbingvej 139","Lemvig","28419864","DD.56.10.99",0,1,"2025-10-10",1,"2022-03-11",1,"2020-10-29",1,"2019-06-04","https://findsmiley.dk/646016"],
 ["7620","654078","STOKHOLM MASKINFABRIK ApS","Engdalvej 2","Lemvig","26364957","EB.20.16.99",0,1,"2025-04-02",1,"2023-02-01",1,"2021-05-21",1,"2019-01-16","https://findsmiley.dk/654078"],
 ["7620","660248","Scandic Salmon A/S","Lemvigvej 36","Lemvig","37643734","EB.10.20.20",0,1,"2026-11-09",1,"2026-10-23",1,"2026-06-02",1,"2026-04-28","https://findsmiley.dk/660248"],
+["7620","696513","Restaurant Isværket","Havnen 62","Lemvig","29925291","DD.56.10.99",0,1,"2025-08-28",1,"2024-12-11",1,"2024-09-11",1,"2022-12-02","https://findsmiley.dk/696513"],
 ["7620","698509","Gartneriet","Sønderbjerg 6","Lemvig","35571329","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/698509"],
 ["7620","699054","Engens grill","Andrupsgade 5A","Lemvig","31124964","DD.56.10.99",0,1,"2023-05-02",1,"2020-09-14",1,"2020-05-04",2,"2020-02-27","https://findsmiley.dk/699054"],
 ["7620","699652","Nr. Nissum Håndbryg","Pilgårdvej 12","Lemvig","38365576","EB.11.00.00",0,1,"2026-03-03",1,"2025-03-18",1,"2024-09-17",1,"2023-02-16","https://findsmiley.dk/699652"],
@@ -127,8 +128,7 @@
 ["7620","1512235","Schuberts køkken","Løkkevej 40","Lemvig","37982326","DD.56.10.99",0,1,"2026-01-28",null,null,null,null,null,null,"https://findsmiley.dk/1512235"],
 ["7620","1515467","Dinos Lemvig ApS","Andrupsgade 3","Lemvig","45524809","DD.56.10.99",0,1,"2026-02-18",null,null,null,null,null,null,"https://findsmiley.dk/1515467"],
 ["7620","1515748","Homemade by Stovby I/S","Pletvej 18","Lemvig","45184110","DD.10.71.20",0,1,"2026-03-03",null,null,null,null,null,null,"https://findsmiley.dk/1515748"],
-["7620","1584194","Kammersgaard Ismejeri Engros","Sønderbyvej 32","Lemvig","43165763","EB.10.50.00",0,1,"2026-09-01",null,null,null,null,null,null,"https://findsmiley.dk/1584194"],
+["7620","1584194","Kammersgaard Ismejeri Engros","Sønderbyvej 32","Lemvig","43165763","EB.10.50.00",0,1,"2026-12-08",1,"2026-09-01",null,null,null,null,"https://findsmiley.dk/1584194"],
 ["7620","1600098","Min Købmand Nr. Nissum","Seminarievej 9 st","Lemvig","46549007","DD.47.10.99",0,1,"2026-11-04",null,null,null,null,null,null,"https://findsmiley.dk/1600098"],
-["7620","1603511","Prop og Pagne","Vestergade 19","Lemvig","46849752","00.00.02.G",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603511"],
-["7620","1603889","Restaurant Isværket I/S","Havnen 62","Lemvig","29925291","00.00.02.H",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603889"]
+["7620","1603511","Prop og Pagne","Vestergade 19","Lemvig","46849752","00.00.02.G",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603511"]
 ]}

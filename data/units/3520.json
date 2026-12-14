@@ -31,7 +31,6 @@
 ["3520","95347","Plejecenter Lillevang Syrenhaven 3","Lillevænget 1","Farum","29188327","DD.56.29.00",0,1,"2026-03-24",1,"2025-05-14",1,"2024-05-15",1,"2024-02-01","https://findsmiley.dk/95347"],
 ["3520","96502","Kvickly Slagter","Farum Bytorv 2","Farum","26259495","DD.47.22.00",0,1,"2026-07-07",1,"2025-09-01",1,"2024-08-13",1,"2023-06-28","https://findsmiley.dk/96502"],
 ["3520","97535","Sofie Grill & Pizza","Farum Hovedgade 15","Farum","26450594","DD.56.10.99",0,1,"2025-10-07",1,"2025-06-24",1,"2025-03-13",1,"2024-08-07","https://findsmiley.dk/97535"],
-["3520","97593","Farum Center Kiosk","Farum Bytorv 3","Farum","20757299","DD.47.10.99",0,1,"2023-11-17",1,"2023-01-03",1,"2020-06-03",1,"2018-08-10","https://findsmiley.dk/97593"],
 ["3520","97603","Alun ApS","Hestetangsvej 58","Farum","26725771","DD.47.10.99",0,1,"2022-06-28",1,"2021-10-11",1,"2021-05-04",1,"2021-03-02","https://findsmiley.dk/97603"],
 ["3520","97747","FC Nordsjælland Bod A4","Farum Park 2","Farum","24257703","DD.56.10.99",0,1,"2024-09-17",1,"2023-04-26",1,"2022-11-15",1,"2020-02-23","https://findsmiley.dk/97747"],
 ["3520","97749","FC Nordsjælland Kiosk B3","Farum Park 2","Farum","24257703","DD.56.30.99",0,1,"2024-09-16",1,"2023-04-26",1,"2020-02-23",2,"2019-11-03","https://findsmiley.dk/97749"],
@@ -82,7 +81,7 @@
 ["3520","542661","Meyers, Aasted","Bygmarken 9","Farum","26631521","DD.56.10.99",0,1,"2026-10-08",1,"2026-03-13",1,"2025-05-14",1,"2024-11-19","https://findsmiley.dk/542661"],
 ["3520","545994","JOE & THE JUICE - Farum","Farum Bytorv 5","Farum","26589355","DD.56.10.99",0,1,"2025-05-12",1,"2024-08-13",1,"2023-01-03",1,"2018-06-21","https://findsmiley.dk/545994"],
 ["3520","555018","BOXON A/S","Ryttermarken 7","Farum","29207437","EE.46.40.99",0,1,"2022-03-04",1,"2021-11-15",2,"2021-09-24",1,"2016-04-13","https://findsmiley.dk/555018"],
-["3520","560853","CASA ITALIA A/S","Bygmarken 25","Farum","29169373","EE.46.17.00",0,1,"2026-02-24",1,"2025-03-11",1,"2024-09-09",1,"2023-05-23","https://findsmiley.dk/560853"],
+["3520","560853","CASA ITALIA A/S","Bygmarken 25","Farum","29169373","EE.46.17.00",0,1,"2026-12-09",1,"2026-02-24",1,"2025-03-11",1,"2024-09-09","https://findsmiley.dk/560853"],
 ["3520","562726","Svanepunktet Plejeboligerne Nord","Paltholmterrasserne 35","Farum","29188327","DD.56.29.00",0,1,"2026-08-31",1,"2024-05-15",1,"2023-01-09",1,"2022-03-28","https://findsmiley.dk/562726"],
 ["3520","562754","Svanepunktet Rehabilitering Syd","Paltholmterrasserne 35 1","Farum","29188327","DD.56.29.00",0,1,"2026-08-31",1,"2024-11-19",1,"2024-05-15",1,"2023-01-09","https://findsmiley.dk/562754"],
 ["3520","562797","Svanepunktet Rehabilitering Nord","Paltholmterrasserne 35 1","Farum","29188327","DD.56.29.00",0,1,"2026-07-01",2,"2026-05-11",1,"2025-05-12",1,"2024-05-15","https://findsmiley.dk/562797"],
@@ -198,6 +197,7 @@
 ["3520","1601300","Elmelund Skov & Landbrug","Farumvej 145","Farum","34967857","DD.47.10.99",0,1,"2026-11-18",2,"2026-09-30",null,null,null,null,"https://findsmiley.dk/1601300"],
 ["3520","1601642","Farum B&B Asiatiske Marked ApS","Akacietorvet 11","Farum","46764080","DD.47.10.99",0,1,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1601642"],
 ["3520","1602823","Five Taps ApS","Kielshøj 50","Farum","46028120","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602823"],
-["3520","1605481","ChenLotus ApS","Fensmarks Alle 6","Farum","42608432","00.00.03.C",0,2,"2026-11-12",null,null,null,null,null,null,"https://findsmiley.dk/1605481"],
-["3520","1798575","Farum Centerkiosk","Farum Bytorv 3","Farum","27441270","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798575"]
+["3520","1605333","PenSam Pension","Jørgen Knudsens Vej 2","Farum","14638903","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605333"],
+["3520","1605481","ChenLotus ApS","Fensmarks Alle 6","Farum","42608432","EE.46.30.99",0,1,"2026-12-10",2,"2026-11-12",null,null,null,null,"https://findsmiley.dk/1605481"],
+["3520","1798575","Farum Centerkiosk","Farum Bytorv 3","Farum","27441270","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798575"]
 ]}

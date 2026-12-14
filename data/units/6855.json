@@ -1,6 +1,6 @@
 {"shard":"6855","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6855"],"rows":[
 ["6855","73508","Norlax A/S","Gartnervænget 31 og 42","Outrup","10702437","EB.10.20.20",0,1,"2026-10-13",1,"2026-08-26",1,"2026-06-23",1,"2026-04-09","https://findsmiley.dk/73508"],
-["6855","74147","KonditorBager","Storegade 21","Outrup","21530271","DD.10.71.20",0,4,"2026-10-23",1,"2025-12-11",1,"2025-08-20",4,"2025-06-24","https://findsmiley.dk/74147"],
+["6855","74147","KonditorBager","Storegade 21","Outrup","21530271","DD.10.71.20",0,1,"2026-12-10",4,"2026-10-23",1,"2025-12-11",1,"2025-08-20","https://findsmiley.dk/74147"],
 ["6855","74414","Shell","Storegade 39","Outrup","16848875","DD.47.10.99",0,1,"2026-04-23",1,"2023-01-10",1,"2019-02-05",1,"2017-10-06","https://findsmiley.dk/74414"],
 ["6855","74617","Outrup Golfbane ApS","Rottarpvej 40","Outrup","28891644","DD.56.30.99",0,1,"2018-05-03",1,"2016-06-02",1,"2014-07-09",1,"2012-05-22","https://findsmiley.dk/74617"],
 ["6855","75127","Jørn Krogh","Nymindegabvej 147","Outrup",null,"DD.47.10.99",0,1,"2015-07-03",null,null,null,null,null,null,"https://findsmiley.dk/75127"],

@@ -1,9 +1,8 @@
 {"shard":"2920","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["2920"],"rows":[
-["2920","82761","A/S CONSERVES-TEKNIK","Berlingsbakke 8","Charlottenlund","18778432","EE.46.40.99",0,1,"2021-11-08",1,"2016-11-15",1,"2014-11-19",1,"2012-10-03","https://findsmiley.dk/82761"],
 ["2920","90380","Gentofte Rådhus Kantine","Bernstorffsvej 161","Charlottenlund","19438414","DD.56.10.99",1,1,"2026-10-27",1,"2024-04-24",1,"2023-02-14",1,"2022-03-21","https://findsmiley.dk/90380"],
 ["2920","90943","365discount Ordrupvej butik 316","Ordrupvej 95-101","Charlottenlund","11517498","DD.47.10.99",0,1,"2025-10-13",1,"2025-09-01",1,"2025-07-04",1,"2024-12-12","https://findsmiley.dk/90943"],
 ["2920","90946","365discount Charlottenlund, Jægersborg","Jægersborg Alle 14","Charlottenlund","11517498","DD.47.10.99",0,1,"2025-09-12",1,"2024-11-01",2,"2024-10-17",1,"2023-10-20","https://findsmiley.dk/90946"],
-["2920","91078","Dansk Økologi Agentur","Jensløvs Tværvej 6 st.","Charlottenlund","12855745","EE.46.17.00",0,1,"2026-07-02",1,"2025-12-15",1,"2024-11-28",1,"2023-11-23","https://findsmiley.dk/91078"],
+["2920","91078","Dansk Økologi Agentur","Jensløvs Tværvej 6 st.","Charlottenlund","12855745","EE.46.17.00",0,1,"2026-12-08",1,"2026-07-02",1,"2025-12-15",1,"2024-11-28","https://findsmiley.dk/91078"],
 ["2920","91247","Børnehuset Elverhøj","Kirkevej 7A","Charlottenlund","19438414","DD.56.29.00",0,1,"2026-10-27",1,"2025-04-04",1,"2023-08-08",1,"2022-10-26","https://findsmiley.dk/91247"],
 ["2920","91252","Vuggestuen Åkanden","Ordrup Jagtvej 181","Charlottenlund","17533800","DD.56.29.00",0,1,"2023-12-08",1,"2022-07-15",1,"2020-09-07",1,"2019-08-30","https://findsmiley.dk/91252"],
 ["2920","91397","Tea Club Chaya ApS","Jægersborg Alle 37","Charlottenlund","66111717","DD.47.10.99",0,1,"2024-04-11",1,"2023-09-14",1,"2022-06-22",1,"2020-05-25","https://findsmiley.dk/91397"],
@@ -93,7 +92,6 @@
 ["2920","973046","Emil","Kavalergården 1","Charlottenlund","41653329","DD.56.10.99",0,1,"2026-07-28",1,"2025-07-01",1,"2022-08-12",1,"2021-04-15","https://findsmiley.dk/973046"],
 ["2920","985045","7-Eleven Butik 407","Bernstorffsvej 186","Charlottenlund","42198633","DD.56.10.99",0,1,"2025-07-28",2,"2025-05-27",1,"2024-11-04",1,"2024-05-21","https://findsmiley.dk/985045"],
 ["2920","988153","KR 178 Pia","Skovshoved Havn 4","Charlottenlund","37908320","DD.47.23.00",0,1,"2026-07-02",1,"2025-08-08",1,"2023-05-22",1,"2021-06-30","https://findsmiley.dk/988153"],
-["2920","993524","CCBACH ApS","Jægersborg Alle 1d","Charlottenlund","42383155","EE.46.40.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/993524"],
 ["2920","1119973","Familieinstitutionen Ordruphøjvej","Ordruphøjvej 1","Charlottenlund","19438414","DD.56.29.00",0,1,"2025-08-13",1,"2024-11-27",1,"2022-10-31",1,"2021-11-24","https://findsmiley.dk/1119973"],
 ["2920","1202475","Il Connubio ApS","Maglemosevej 63","Charlottenlund","42291986","EE.46.17.00",0,1,"2026-11-17",1,"2024-06-07",1,"2023-04-18",null,null,"https://findsmiley.dk/1202475"],
 ["2920","1206907","Senay agishe","Broholms Alle 21B 1","Charlottenlund",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1206907"],
@@ -141,7 +139,6 @@
 ["2920","1448848","Ps Gastro Aps","Ejgårds Tværvej 16","Charlottenlund","42605980","DD.56.10.99",0,1,"2026-10-29",1,"2025-07-29",2,"2025-06-24",1,"2025-02-10","https://findsmiley.dk/1448848"],
 ["2920","1450759","Mpcatering","Ejgårds Tværvej 16","Charlottenlund","43090739","DD.56.10.99",0,1,"2025-02-10",null,null,null,null,null,null,"https://findsmiley.dk/1450759"],
 ["2920","1453423","Sweet Alabama ApS","Ordrupvej 78","Charlottenlund","42946729","DD.47.10.99",0,1,"2025-01-20",2,"2024-11-26",null,null,null,null,"https://findsmiley.dk/1453423"],
-["2920","1458157","Fonseca & Bøving I/S","Ellinorsvej 7","Charlottenlund","45160939","EE.46.40.99",0,1,"2025-06-16",null,null,null,null,null,null,"https://findsmiley.dk/1458157"],
 ["2920","1460882","Plejeboliger, Adelaide (Gentofte Kommune)","Ejgårdsvej 5 st","Charlottenlund","19438414","DD.56.10.99",0,1,"2024-12-02",null,null,null,null,null,null,"https://findsmiley.dk/1460882"],
 ["2920","1461561","Center for Rehabilitering og Forebyggelse (Gentofte Kommune) Afdeling for Aflastning H0","Hyldegårds Tværvej 12","Charlottenlund","19438414","DD.56.29.00",0,1,"2025-01-24",2,"2024-12-04",null,null,null,null,"https://findsmiley.dk/1461561"],
 ["2920","1462481","Center for Rehabilitering og Forebyggelse (Gentofte Kommune) Afdeling for Aflastning H1","Hyldegårds Tværvej 12 1","Charlottenlund","19438414","DD.56.29.00",0,1,"2025-01-24",null,null,null,null,null,null,"https://findsmiley.dk/1462481"],
@@ -192,5 +189,6 @@
 ["2920","1603845","LundenLiive","Traverbanevej 10","Charlottenlund","42959243","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603845"],
 ["2920","1604003","PaperMind Nordic ApS","Strandhøjsvej 31B","Charlottenlund","35402438","EE.46.17.00",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1604003"],
 ["2920","1605506","Fit50","Hovmarksvej 72","Charlottenlund","46442687","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605506"],
-["2920","1798154","Sushi Lovers Charlottenlund","Ordrupvej 66","Charlottenlund","46933222","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798154"]
+["2920","1798154","Sushi Lovers Charlottenlund","Ordrupvej 66","Charlottenlund","46933222","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798154"],
+["2920","1798765","Bakery by Hermann Charlottenlund","Jægersborg Alle 37","Charlottenlund","45718778","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798765"]
 ]}

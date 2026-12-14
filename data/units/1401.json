@@ -1,6 +1,6 @@
 {"shard":"1401","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["1401"],"rows":[
 ["1401","112291","Zebra A/S","Strandgade 71","København K","15690488","EE.46.17.00",0,1,"2026-09-22",1,"2026-08-05",2,"2026-07-14",1,"2026-01-22","https://findsmiley.dk/112291"],
-["1401","523739","Christianshavns Færgecafé","Strandgade 50","København K","34691665","DD.56.10.99",0,1,"2026-05-04",1,"2025-07-21",1,"2024-04-08",1,"2022-10-05","https://findsmiley.dk/523739"],
+["1401","523739","Christianshavns Færgecafé","Strandgade 50","København K","34691665","DD.56.10.99",0,1,"2026-12-10",1,"2026-05-04",1,"2025-07-21",1,"2024-04-08","https://findsmiley.dk/523739"],
 ["1401","528011","Nordatlantens Brygge","Strandgade 91","København K","25643445","DD.56.10.99",0,1,"2023-03-14",1,"2020-11-12",1,"2019-01-29",2,"2018-11-27","https://findsmiley.dk/528011"],
 ["1401","531972","Sankt Annæ 8","Wildersgade 52","København K","35400303","DD.56.10.99",0,1,"2023-03-27",1,"2018-02-27",1,"2016-10-19",1,"2015-05-07","https://findsmiley.dk/531972"],
 ["1401","545299","Strandgade 98 ApS","Strandgade 98 st.","København K","35817573","DD.56.10.99",0,1,"2026-08-20",2,"2026-06-11",1,"2026-05-04",1,"2025-09-26","https://findsmiley.dk/545299"],
@@ -43,6 +43,5 @@
 ["1401","1490602","Produktionskøkken, Pendanten","Strandgade 25B","København K","10683548","DE.56.20.00",0,1,"2026-11-02",1,"2026-09-21",1,"2026-05-04",1,"2026-01-20","https://findsmiley.dk/1490602"],
 ["1401","1519810","Abrikos ApS","Strandgade 95","København K","43951548","DD.56.10.99",0,1,"2026-04-13",null,null,null,null,null,null,"https://findsmiley.dk/1519810"],
 ["1401","1581523","Restaurant BARR","Strandgade 93","København K","38506595","DD.56.10.99",0,1,"2026-07-03",null,null,null,null,null,null,"https://findsmiley.dk/1581523"],
-["1401","1601126","Meyers, Flying Tiger","Strandgade 71","København K","26631521","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601126"],
-["1401","1798095","Finca Colibri Coffee ApS","Strandgade 36D","København K","46342836","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798095"]
+["1401","1601126","Meyers, Flying Tiger","Strandgade 71","København K","26631521","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601126"]
 ]}

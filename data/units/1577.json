@@ -9,6 +9,7 @@
 ["1577","126380","Restaurant Angelini","Bernstorffsgade 4","København V","32302610","DD.56.10.99",0,1,"2025-11-27",1,"2025-10-31",1,"2024-07-25",1,"2023-02-22","https://findsmiley.dk/126380"],
 ["1577","126382","Library Bar / Hotel Plaza","Bernstorffsgade 4","København V","32302610","DD.56.30.99",0,1,"2025-11-27",1,"2024-12-11",1,"2023-09-20",1,"2023-08-04","https://findsmiley.dk/126382"],
 ["1577","131512","Lagkagehuset, Hovedbanegården","Bernstorffsgade 16-20","København V","20213094","DD.10.71.20",0,1,"2026-01-12",1,"2023-05-10",1,"2021-07-21",1,"2020-05-25","https://findsmiley.dk/131512"],
+["1577","524616","DESSERTCIRKUS ApS","Posten 4","København V","27137830","EE.46.17.00",0,1,"2026-05-21",1,"2025-05-08",1,"2024-07-04",1,"2023-01-27","https://findsmiley.dk/524616"],
 ["1577","534336","ISS Facility Services, SEB Bank Tårn 1 Kantine","Bernstorffsgade 50","København V","14406042","DD.56.10.99",1,1,"2023-06-27",1,"2022-01-19",1,"2021-06-09",1,"2019-03-21","https://findsmiley.dk/534336"],
 ["1577","535576","Nimb, Bar & Banquet, Hovedkøkken","Bernstorffsgade 5","København V","10404916","DD.56.10.99",0,1,"2023-06-09",1,"2022-08-03",1,"2021-09-21",1,"2019-02-12","https://findsmiley.dk/535576"],
 ["1577","551591","JOE & THE JUICE - Hovedbanegården KBH","Bernstorffsgade 16","København V","26589355","DD.56.10.99",0,1,"2022-05-02",1,"2021-02-11",1,"2018-05-04",1,"2016-08-17","https://findsmiley.dk/551591"],
@@ -68,5 +69,6 @@
 ["1577","1515480","OCP The Arrival Cafe","Bernstorffsgade 40","København V","46157664","DD.56.10.99",0,1,"2026-02-18",null,null,null,null,null,null,"https://findsmiley.dk/1515480"],
 ["1577","1515484","Food Hall Grillen","Bernstorffsgade 3","København V","10404916","DD.56.10.99",0,1,"2026-03-04",null,null,null,null,null,null,"https://findsmiley.dk/1515484"],
 ["1577","1578022","Kala","Posten 2 2","København V","46320522","DD.56.10.99",0,1,"2026-10-09",4,"2026-10-06",1,"2026-09-10",null,null,"https://findsmiley.dk/1578022"],
-["1577","1587406","Potzilla","Posten 2","København V","46115449","DD.56.10.99",0,1,"2026-10-26",1,"2026-10-09",4,"2026-10-06",1,"2026-08-13","https://findsmiley.dk/1587406"]
+["1577","1587406","Potzilla","Posten 2","København V","46115449","DD.56.10.99",0,1,"2026-10-26",1,"2026-10-09",4,"2026-10-06",1,"2026-08-13","https://findsmiley.dk/1587406"],
+["1577","1797945","7-Eleven Metro Vending 371","Bernstorffsgade 16","København V","42524735","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797945"]
 ]}

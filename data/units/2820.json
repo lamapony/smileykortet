@@ -90,7 +90,7 @@
 ["2820","710261","Green Mango Gentofte","Gentoftegade 49 st","Gentofte","36944021","DD.56.10.99",0,1,"2026-02-23",1,"2025-10-17",1,"2025-03-13",1,"2024-07-11","https://findsmiley.dk/710261"],
 ["2820","720720","Matas 11746","Gentoftegade 52","Gentofte","27528430","DD.47.10.99",0,1,"2018-10-05",null,null,null,null,null,null,"https://findsmiley.dk/720720"],
 ["2820","736024","Tutten","C L Ibsens Vej 70","Gentofte","39313103","DD.56.10.99",0,1,"2026-12-01",1,"2025-09-23",1,"2024-08-15",1,"2023-10-10","https://findsmiley.dk/736024"],
-["2820","761628","Sweetspot A/S","Nybrovej 97","Gentofte","39712423","EE.46.17.00",0,1,"2026-09-15",1,"2025-04-04",1,"2024-09-19",1,"2024-04-10","https://findsmiley.dk/761628"],
+["2820","761628","Sweetspot A/S","Nybrovej 97","Gentofte","39712423","EE.46.17.00",0,1,"2026-12-08",1,"2026-09-15",1,"2025-04-04",1,"2024-09-19","https://findsmiley.dk/761628"],
 ["2820","768250","PureGym Kildeskovshallen","Adolphsvej 25","Gentofte","25652991","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/768250"],
 ["2820","788995","The Wine Store","Gentoftegade 32","Gentofte","39113945","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/788995"],
 ["2820","789203","Camillehusene Hus 7","Bank-Mikkelsens Vej 13","Gentofte","19438414","DD.56.29.00",0,1,"2026-10-28",2,"2026-08-04",2,"2026-05-21",1,"2025-08-07","https://findsmiley.dk/789203"],
@@ -202,5 +202,6 @@
 ["2820","1602223","DTALES ApS","Maltevangen 11","Gentofte","27320325","00.00.03.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602223"],
 ["2820","1602284","VINT ApS","Vemmetofte Alle 23","Gentofte","46736575","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602284"],
 ["2820","1602395","Alma Madmarked A/S","Vindestræde 3","Gentofte","44892723","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602395"],
-["2820","1603562","Parcelle ApS","Ibstrupvej 40","Gentofte","46292006","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603562"]
+["2820","1603562","Parcelle ApS","Ibstrupvej 40","Gentofte","46292006","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603562"],
+["2820","1798753","Boka ApS","Mosegårdsvej 1","Gentofte","46833619","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798753"]
 ]}

@@ -16,7 +16,7 @@
 ["7860","542600","Skive Offset ApS","Buen 2","Spøttrup","49635311","EB.20.16.99",0,1,"2026-01-27",1,"2024-04-22",1,"2022-02-22",1,"2020-01-28","https://findsmiley.dk/542600"],
 ["7860","547178","Cafe Pulsen","Stadion alle 3","Spøttrup","32593410","DD.56.10.99",0,1,"2026-03-20",1,"2025-05-20",2,"2025-03-20",1,"2024-03-08","https://findsmiley.dk/547178"],
 ["7860","553752","I/S RØDDING VOGNMANDSFORRETNING V/Leif & Søren Søndergaard","Nymøllevej 66","Spøttrup","18928671","EE.49.41.00",0,1,"2015-11-03",1,"2014-10-23",null,null,null,null,"https://findsmiley.dk/553752"],
-["7860","557707","TKC MAD A/S","Holstebrovej 482","Spøttrup","36478616","DD.56.10.99",0,1,"2025-04-09",1,"2024-08-07",1,"2024-04-30",1,"2023-12-01","https://findsmiley.dk/557707"],
+["7860","557707","TKC MAD A/S","Holstebrovej 482","Spøttrup","36478616","DD.56.10.99",0,1,"2026-12-09",1,"2025-04-09",1,"2024-08-07",1,"2024-04-30","https://findsmiley.dk/557707"],
 ["7860","559097","Skive Kran og Transport ApS","Nørregade 26","Spøttrup","39580551","EE.49.41.00",0,1,"2015-10-01",null,null,null,null,null,null,"https://findsmiley.dk/559097"],
 ["7860","564915","Landevejs Boden","Landevejen 23","Spøttrup",null,"DD.47.10.99",0,1,"2021-10-21",null,null,null,null,null,null,"https://findsmiley.dk/564915"],
 ["7860","647613","Lykkebo grill","Posthusvej 18","Spøttrup","17220187","DD.56.10.99",0,1,"2025-05-20",1,"2024-06-21",2,"2024-03-08",2,"2023-12-01","https://findsmiley.dk/647613"],
@@ -47,5 +47,6 @@
 ["7860","1581047","Riisgaard Velfærd, Slagterbutik","Norvej 8","Spøttrup","30965531","DD.47.22.00",0,1,"2026-07-08",null,null,null,null,null,null,"https://findsmiley.dk/1581047"],
 ["7860","1581231","Limfjordens kiosk","Ålbæk Strandvej 5A","Spøttrup","46355261","DD.47.10.99",0,1,"2026-07-03",2,"2026-05-29",null,null,null,null,"https://findsmiley.dk/1581231"],
 ["7860","1600774","Langagergaards Gårdbutik og Smediestue","Borgen 11","Spøttrup","39687763","DD.47.20.99",0,1,"2026-10-16",null,null,null,null,null,null,"https://findsmiley.dk/1600774"],
-["7860","1603395","Min Købmand Oddense","Gravene 1","Spøttrup","46805909","DD.56.10.99",0,1,"2026-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1603395"]
+["7860","1603395","Min Købmand Oddense","Gravene 1","Spøttrup","46805909","DD.56.10.99",0,1,"2026-12-04",null,null,null,null,null,null,"https://findsmiley.dk/1603395"],
+["7860","1605325","Pavillonen Knud Strand ApS","Knud Strandvej 5","Spøttrup","43783882","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605325"]
 ]}

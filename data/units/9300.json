@@ -68,7 +68,7 @@
 ["9300","761536","SKIOLD A/S","Kjeldgaardsvej 3","Sæby","57081112","DD.56.10.99",0,1,"2026-10-01",1,"2024-04-09",1,"2022-03-22",1,"2021-10-18","https://findsmiley.dk/761536"],
 ["9300","793238","Netto 7688","Nordens Alle 1","Sæby","35954716","DD.47.10.99",0,1,"2026-01-15",1,"2024-07-26",1,"2023-11-08",1,"2019-03-13","https://findsmiley.dk/793238"],
 ["9300","794108","Sanne C","Vestergade 31","Sæby","26504449","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/794108"],
-["9300","913530","REMA 1000","Sophus Falcks Vej 2","Sæby","31597919","DD.47.10.99",0,1,"2025-02-20",2,"2025-01-07",1,"2023-01-17",1,"2022-06-02","https://findsmiley.dk/913530"],
+["9300","913530","REMA 1000","Sophus Falcks Vej 2","Sæby","31597919","DD.47.10.99",0,1,"2026-12-07",1,"2025-02-20",2,"2025-01-07",1,"2023-01-17","https://findsmiley.dk/913530"],
 ["9300","920427","Highway 69 ApS","Frederikshavnsvej 69","Sæby","40595643","DD.56.10.99",0,1,"2025-06-13",1,"2023-12-15",1,"2021-03-10",1,"2019-11-22","https://findsmiley.dk/920427"],
 ["9300","921661","SPEDBIDAS","Hattemagervej 1","Sæby","37442453","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/921661"],
 ["9300","932593","KB Metal ApS","Energivej 9","Sæby","10061350","EB.20.16.99",0,1,"2026-08-10",1,"2024-05-29",1,"2023-01-11",1,"2022-03-17","https://findsmiley.dk/932593"],
@@ -123,9 +123,11 @@
 ["9300","1581538","FØLTVED ApS","Frederikshavnsvej 108","Sæby","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581538"],
 ["9300","1581539","FØLTVED ApS","Ålborgvej 60","Sæby","36543302","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581539"],
 ["9300","1584106","Diet Heaven Sæby","Vestergade 51","Sæby","44733005","DD.56.10.99",0,1,"2026-08-04",2,"2026-07-13",null,null,null,null,"https://findsmiley.dk/1584106"],
-["9300","1587975","Sæby Grill Og Cafe","Stationsvej 2","Sæby","46141377","DD.56.10.99",0,2,"2026-10-19",2,"2026-08-27",null,null,null,null,"https://findsmiley.dk/1587975"],
+["9300","1587975","Sæby Grill Og Cafe","Stationsvej 2","Sæby","46141377","DD.56.10.99",0,1,"2026-12-10",2,"2026-10-19",2,"2026-08-27",null,null,"https://findsmiley.dk/1587975"],
 ["9300","1592790","S/I Sæby Friskole","Rådhusvej 1","Sæby","39285479","DD.56.29.00",0,1,"2026-09-16",null,null,null,null,null,null,"https://findsmiley.dk/1592790"],
 ["9300","1600606","Diet Heaven Foodtrailer","Vestergade 51","Sæby","44733005","DD.56.10.99",0,1,"2026-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1600606"],
-["9300","1601419","Den muntre gris/norsoe","Vestergade 32B","Sæby","38260367","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601419"],
-["9300","1798436","Boelsmindevej Bagværk","Boelsmindevej 3","Sæby","42112321","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798436"]
+["9300","1601419","Den muntre gris/norsoe","Vestergade 32B","Sæby","38260367","DD.56.10.99",0,2,"2026-12-10",null,null,null,null,null,null,"https://findsmiley.dk/1601419"],
+["9300","1603485","Boelsmindevejens Bagværk","Boelsmindevej 3","Sæby","42112321","DD.10.71.20",0,1,"2026-12-07",2,"2026-10-29",null,null,null,null,"https://findsmiley.dk/1603485"],
+["9300","1798436","Boelsmindevej Bagværk","Boelsmindevej 3","Sæby","42112321","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798436"],
+["9300","1798936","Boelsminedevej Bagværk","Boelsmindevej 3","Sæby",null,"00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798936"]
 ]}

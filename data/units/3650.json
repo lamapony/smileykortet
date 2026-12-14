@@ -67,7 +67,6 @@
 ["3650","1205352","JB Metalindustri A/S","Svalehøjvej 17","Ølstykke","17588397","EB.20.16.99",0,1,"2025-06-24",1,"2024-02-26",1,"2023-03-09",1,"2022-06-20","https://findsmiley.dk/1205352"],
 ["3650","1216133","Mit job","Rådhusvænget 6 St","Ølstykke",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1216133"],
 ["3650","1239283","REMA 1000","Rådhus Alle 22","Ølstykke","43191969","DD.47.10.99",0,1,"2026-10-29",1,"2023-07-04",1,"2022-09-26",1,"2022-09-19","https://findsmiley.dk/1239283"],
-["3650","1239903","Ressourcer","Jens Grands Vej 1 st","Ølstykke","43285076","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1239903"],
 ["3650","1248625","Ecodiverse ApS","Skatskærvej 4","Ølstykke","39622769","EE.46.30.99",0,1,"2026-08-24",1,"2025-08-11",1,"2024-02-23",null,null,"https://findsmiley.dk/1248625"],
 ["3650","1257737","Broholm ApS","Ahornvej 12","Ølstykke","42435864","DD.47.50.99",0,1,"2025-06-24",1,"2024-12-11",null,null,null,null,"https://findsmiley.dk/1257737"],
 ["3650","1268641","Spoelsbjerg Gaard","Svestrupvej 12","Ølstykke","17270672","DD.56.29.00",0,1,"2022-12-20",null,null,null,null,null,null,"https://findsmiley.dk/1268641"],
@@ -99,8 +98,8 @@
 ["3650","1599149","MRK LOGISTIK Aps","Harmonivej 7","Ølstykke","46654013","00.00.03.L",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1599149"],
 ["3650","1600308","Dansk Erhvervs Vinklub ApS","Provst Beckers Vej 8","Ølstykke","41916575","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600308"],
 ["3650","1601467","Sendr ApS","Hvedemarken 7A","Ølstykke","45047873","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601467"],
-["3650","1602678","ByMattsson","Rugmarken 10 byg.","Ølstykke","46531876","EB.10.10.13",0,2,"2026-10-20",null,null,null,null,null,null,"https://findsmiley.dk/1602678"],
-["3650","1602782","Merlins Brew","Solsikkevej 13","Ølstykke","45657337","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602782"],
+["3650","1602678","ByMattsson","Rugmarken 10 byg.","Ølstykke","46531876","EB.10.10.13",0,1,"2026-12-08",2,"2026-10-20",null,null,null,null,"https://findsmiley.dk/1602678"],
+["3650","1602782","Merlins Brew","Solsikkevej 13","Ølstykke","45657337","DD.47.20.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602782"],
 ["3650","1603089","REMA 1000","Niels Olsens Vej 2","Ølstykke","46771567","DD.47.10.99",0,1,"2026-12-03",null,null,null,null,null,null,"https://findsmiley.dk/1603089"],
 ["3650","1603304","Manna ApS","Svestrupvej 3A","Ølstykke","44332280","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603304"],
 ["3650","1798025","Bittencph","Svalehøjvej 5","Ølstykke","37269417","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798025"]
