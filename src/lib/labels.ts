@@ -1,4 +1,5 @@
 import { NO_RESULT_TEXT, RESULT_TEXT, type ResultCode } from "./constants";
+import { num } from "./format";
 
 /** Official text for a result code; null (no published result) gets the explicit "not published" wording. */
 export function resultText(code: ResultCode | null | undefined): string {
@@ -6,28 +7,28 @@ export function resultText(code: ResultCode | null | undefined): string {
 }
 
 /**
- * Result wording for one named unit. The numbered wording (RESULT_TEXT) is published for wholesale (Engros) units.
- * For retail and unknown types FVST does not state how codes 2 and 3 map to the three retail smileys, so those two
- * codes are shown as the published number only ("Resultatkode 2"); the official wording is in the report.
- * Codes 1 and 4 have the same wording on both scales.
+ * Result wording for one named unit. Fødevarestyrelsen confirms (both on findsmiley.dk "Det betyder ikonerne" and on
+ * foedevarestyrelsen.dk "Hvilke sanktioner må Fødevarestyrelsen bruge") that codes 1-4 mean the same sanctions on both
+ * retail and wholesale inspection reports (retail displays codes 2 and 3 under the same straight-mouth smiley).
  */
-export function unitResultText(code: ResultCode | null | undefined, type: string): string {
-  if (code && !wordingVerified(code, type)) return `Resultatkode ${code}`;
+export function unitResultText(code: ResultCode | null | undefined, _type?: string): string {
+  void _type;
   return resultText(code);
 }
 
-/** True when the code's numbered wording is verified for this unit type (see unitResultText). */
-export function wordingVerified(code: ResultCode, type: string): boolean {
-  return type === "Engros" || code === 1 || code === 4;
+/** Plain-language label for a result code in a distribution over many units. */
+export function distributionText(code: ResultCode, _wholesaleOnly?: boolean): string {
+  void _wholesaleOnly;
+  return RESULT_TEXT[code];
 }
 
-/**
- * Label for a code in a distribution over many units. The numbered wording is the wholesale list, so it is used only when
- * every counted unit is Engros; any retail or unknown-type unit in the population makes codes 2 and 3 neutral
- * ("Resultatkode 2"), the same rule as for a single unit (unitResultText).
- */
-export function distributionText(code: ResultCode, wholesaleOnly: boolean): string {
-  return unitResultText(code, wholesaleOnly ? "Engros" : "");
+/** Plain-language summary of remark counts (codes 2, 3 and 4), omitting zero buckets. */
+export function remarkBreakdown(counts: { 2: number; 3: number; 4: number }): string {
+  const parts: string[] = [];
+  if (counts[2]) parts.push(`indskærpelse: ${num(counts[2])}`);
+  if (counts[3]) parts.push(`påbud, forbud eller tvangsbøder: ${num(counts[3])}`);
+  if (counts[4]) parts.push(`bødeforlæg m.v.: ${num(counts[4])}`);
+  return parts.join(", ");
 }
 
 /** True when a non-empty population consists of wholesale (Engros) units only. */

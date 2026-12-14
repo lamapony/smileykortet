@@ -18,6 +18,9 @@ export const RESULT_TEXT: Record<ResultCode, string> = {
   4: "Bødeforlæg, politianmeldelse, karantæne, autorisation eller registrering frataget",
 };
 export const RESULT_TEXT_SOURCE = "https://www.findsmiley.dk/om-smiley/det-betyder-ikonerne";
+/** Official Fødevarestyrelsen sanctions page confirming codes 2, 3 and 4 on both retail and wholesale reports. */
+export const SANCTIONS_SOURCE =
+  "https://www.foedevarestyrelsen.dk/kost-og-foedevarer/kontrol/kontrollens-virkemidler/hvilke-sanktioner-maa-foedevarestyrelsen-bruge";
 
 /** Retail (detail) units: findsmiley.dk shows three smileys; their official wording. */
 export const RETAIL_SMILEY_TEXT = [
@@ -54,9 +57,9 @@ export const CONSTANTS: Constant[] = [
   {
     name: "Resultattekster 1 til 4",
     value: Object.entries(RESULT_TEXT).map(([k, v]) => `${k}: ${v}`).join("; "),
-    source: "findsmiley.dk, Det betyder ikonerne",
+    source: "findsmiley.dk (Det betyder ikonerne) og Fødevarestyrelsen (Hvilke sanktioner må Fødevarestyrelsen bruge)",
     sourceUrl: RESULT_TEXT_SOURCE,
-    verifiedOn: "2026-11-18",
+    verifiedOn: "2026-12-01",
   },
   {
     name: "Mindste antal enheder for en kæde",
@@ -66,7 +69,7 @@ export const CONSTANTS: Constant[] = [
   },
   {
     name: "Seneste anmærkninger",
-    value: `Seneste kontrol inden for ${RECENT_DAYS} dage til og med hentedatoen, resultat 2, 3 eller 4`,
+    value: `Seneste kontrol inden for ${RECENT_DAYS} dage til og med hentedatoen med anmærkning (indskærpelse, påbud, forbud eller bødeforlæg m.v.; kode 2, 3 eller 4)`,
     source: "Smileykortets eget valg",
     verifiedOn: "2026-11-18",
   },

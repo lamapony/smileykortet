@@ -59,7 +59,7 @@ wrong. findsmiley.dk says "Elitesmiley'en udgik, og er ikke længere en del af s
 
 ## What the result codes mean
 
-Verbatim from https://www.findsmiley.dk/om-smiley/det-betyder-ikonerne (HTTP 200), list for wholesale (numbered):
+Verbatim from https://www.findsmiley.dk/om-smiley/det-betyder-ikonerne (HTTP 200, verified 2026-11-18 and 2026-12-01), numbered list:
 
 1. "Ingen anmærkninger"
 2. "Indskærpelse"
@@ -69,13 +69,18 @@ Verbatim from https://www.findsmiley.dk/om-smiley/det-betyder-ikonerne (HTTP 200
 For retail (`Detail`) findsmiley.dk shows three smileys since the scale change ("Skalaen blev justeret fra fire til tre
 smiley'er … Det lille smil er udgået", https://www.findsmiley.dk/om-smiley): "Ingen anmærkninger", "Indskærpelse,
 påbud, forbud eller tvangsbøder", "Bødeforlæg, politianmeldelse, karantæne, autorisation eller registrering frataget".
-The dump still uses codes 1-4 for retail rows. No official page states how codes 2 and 3 map to the retail smileys, so
-the site never shows a smiley (the current smiley is in the report) and uses the numbered text only where it is verified:
+The dump still uses codes 1-4 for retail rows, and Fødevarestyrelsen's official sanctions page
+(https://www.foedevarestyrelsen.dk/kost-og-foedevarer/kontrol/kontrollens-virkemidler/hvilke-sanktioner-maa-foedevarestyrelsen-bruge,
+HTTP 200, verified live 2026-12-01) confirms how the report numbers map to both retail and wholesale:
 
-- One unit: wholesale units get the numbered text; retail or unknown-type units with code 2 or 3 show "Resultatkode 2" /
-  "Resultatkode 3" plus "Ordlyden står i kontrolrapporten". Codes 1 and 4 read the same on both scales.
-- Distributions (home, postcode, chain, canteens): codes 2 and 3 are "Resultatkode 2" / "Resultatkode 3" unless every
-  counted unit is wholesale (e.g. a wholesale-only chain), then the numbered text. See `distributionText()`.
+- Code 2 = "Indskærpelse": "En indskærpelse resulterer i, at der på kontrolrapporten står et 2-tal. For restauranter og fødevarebutikker betyder en indskærpelse en smiley med lige mund på kontrolrapporten."
+- Code 3 = "Påbud, forbud eller tvangsbøder": "Et påbud resulterer i, at der på kontrolrapporten står et 3-tal. For restauranter og fødevarebutikker betyder et påbud en smiley med en lige mund." (Same for "Forbud".)
+- Code 4 = "Bødeforlæg, politianmeldelse, karantæne, autorisation eller registrering frataget": "står et 4-tal ... en smiley med en sur mund."
+
+Because all four codes have official plain-language meanings, the site uses Fødevarestyrelsen's exact wording in every
+summary, distribution, chart and unit row (never unexplained "Resultatkode 2/3"). Mixed/retail distributions carry a
+short footnote noting that findsmiley.dk groups codes 2 and 3 under the middle retail smiley and linking to `/metode#betyder`.
+The site never shows official smiley artwork; the current smiley is always in the linked report on findsmiley.dk.
 
 ## Units with no inspection
 
