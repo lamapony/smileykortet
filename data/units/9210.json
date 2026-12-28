@@ -27,7 +27,7 @@
 ["9210","530552","Aalborg kommune Cafe i Aktivitetscentret Grønlands Torv","Grønlands Torv 1","Aalborg SØ","29189420","DD.56.10.99",0,1,"2024-10-21",1,"2022-07-19",1,"2019-04-29",1,"2019-01-04","https://findsmiley.dk/530552"],
 ["9210","541255","Scanico A/S Kantinen","Gugvej 152 C","Aalborg SØ","32153372","DD.56.10.99",1,1,"2025-02-10",1,"2024-07-04",1,"2022-06-20",1,"2019-01-11","https://findsmiley.dk/541255"],
 ["9210","548327","Lidl Aalborg Grønlands Torv","Diskovej 11","Aalborg SØ","26630797","DD.47.10.99",0,1,"2024-11-05",2,"2024-10-21",1,"2022-06-13",1,"2020-06-15","https://findsmiley.dk/548327"],
-["9210","567652","MUMS v/Charlotte Blak Frost","Gugvej 184","Aalborg SØ","30483308","DD.47.10.99",0,1,"2026-08-27",4,"2026-04-13",1,"2024-10-15",1,"2023-01-03","https://findsmiley.dk/567652"],
+["9210","567652","MUMS v/Charlotte Blak Frost","Gugvej 184","Aalborg SØ","30483308","DD.47.10.99",0,1,"2026-12-17",1,"2026-08-27",4,"2026-04-13",1,"2024-10-15","https://findsmiley.dk/567652"],
 ["9210","570258","Børnehaven Hans Egede","Grønlands Torv 2","Aalborg SØ","29189420","DD.56.29.00",0,1,"2025-01-20",1,"2023-01-04",1,"2018-03-06",1,"2017-09-14","https://findsmiley.dk/570258"],
 ["9210","572038","sk transport","Solhøjsvej 44","Aalborg SØ","25101804","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/572038"],
 ["9210","572040","Henrik Dige Jørgensen","Beatesmindevej 20 1","Aalborg SØ","27116787","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/572040"],
@@ -42,7 +42,7 @@
 ["9210","763081","Gug Plejehjem, afdeling C","Fortunavej 2","Aalborg SØ","29189420","DD.56.29.00",0,1,"2026-03-17",1,"2025-05-27",1,"2024-11-11",1,"2023-04-20","https://findsmiley.dk/763081"],
 ["9210","767798","PureGym Gugvej, Aalborg","Gugvej 124","Aalborg SØ","25652991","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/767798"],
 ["9210","771154","BRDR OLSENS VOGNMANDSFORRETNING AALBORG APS","Ådalsvej 10","Aalborg SØ","15242930","EE.49.41.00",0,1,"2023-04-03",null,null,null,null,null,null,"https://findsmiley.dk/771154"],
-["9210","805971","Madservice Aalborg Gug","Fortunavej 2","Aalborg SØ","29189420","DE.56.20.00",0,1,"2026-09-04",1,"2026-02-13",1,"2025-11-24",1,"2025-06-17","https://findsmiley.dk/805971"],
+["9210","805971","Madservice Aalborg Gug","Fortunavej 2","Aalborg SØ","29189420","DE.56.20.00",0,1,"2026-12-07",1,"2026-09-04",1,"2026-02-13",1,"2025-11-24","https://findsmiley.dk/805971"],
 ["9210","806527","Børnehaven Frydendal","Mylius Erichsens Vej 7","Aalborg SØ","29189420","DD.56.29.00",0,1,"2023-09-26",1,"2022-11-15",1,"2020-10-01",1,"2020-07-03","https://findsmiley.dk/806527"],
 ["9210","909146","PM TRANSPORT","Beatesmindevej 36 2","Aalborg SØ","40594477","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/909146"],
 ["9210","914317","Nordjysk Express IVS","Gustav Thostrups Vej 34","Aalborg SØ","40444262","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/914317"],
@@ -79,5 +79,5 @@
 ["9210","1583505","4062 UCN Aalborg Mylius Erichsens Vej","Mylius Erichsens Vej 137","Aalborg SØ","24997189","DD.56.10.99",0,1,"2026-08-28",null,null,null,null,null,null,"https://findsmiley.dk/1583505"],
 ["9210","1585297","Frugt og grørnt","Fridtjof Nansens Vej 2G st","Aalborg SØ","43294970","00.00.02.G",0,1,"2026-09-14",null,null,null,null,null,null,"https://findsmiley.dk/1585297"],
 ["9210","1590066","Pizzatime - Aalborg","Fridtjof Nansens Vej 2F 1","Aalborg SØ","46293320","DD.56.10.99",0,1,"2026-10-29",2,"2026-09-22",null,null,null,null,"https://findsmiley.dk/1590066"],
-["9210","1798321","Spar Gug","Nøhr Sørensens Vej 1K","Aalborg SØ","46849469","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798321"]
+["9210","1798321","Spar Gug","Nøhr Sørensens Vej 1K","Aalborg SØ","46849469","DD.47.10.99",0,1,"2026-12-18",null,null,null,null,null,null,"https://findsmiley.dk/1798321"]
 ]}

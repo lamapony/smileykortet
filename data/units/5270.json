@@ -48,9 +48,9 @@
 ["5270","1272029","Puneet Semi","Bjørnekæret 14","Odense N",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1272029"],
 ["5270","1285404","Indian Mahal","Banevænget 1B","Odense N","30269942","DD.56.10.99",0,1,"2026-06-16",1,"2025-02-27",1,"2023-04-20",null,null,"https://findsmiley.dk/1285404"],
 ["5270","1356346","Den Rullende Frokost","Smedebakken 50","Odense N","38157647","DD.56.10.99",0,1,"2026-02-03",1,"2024-09-26",1,"2024-06-04",2,"2024-04-18","https://findsmiley.dk/1356346"],
-["5270","1482102","føtex food 1212 Bagerudsalg","Karlavej 1","Odense N","35954716","DD.10.71.20",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1482102"],
-["5270","1482103","føtex food 1212 Dagligvarer","Karlavej 1","Odense N","35954716","DD.47.10.99",0,1,"2026-04-15",null,null,null,null,null,null,"https://findsmiley.dk/1482103"],
-["5270","1482106","føtex food 1212 Slagter / Delikatesse","Karlavej 1","Odense N","35954716","DD.47.22.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1482106"],
+["5270","1482102","føtex 1212 Bagerudsalg og Express","Karlavej 1","Odense N","35954716","DD.10.71.20",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1482102"],
+["5270","1482103","føtex 1212 Dagligvarer, Frugt og Grønt","Karlavej 1","Odense N","35954716","DD.47.10.99",0,1,"2026-04-15",null,null,null,null,null,null,"https://findsmiley.dk/1482103"],
+["5270","1482106","føtex 1212 Køkken","Karlavej 1","Odense N","35954716","DD.47.22.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1482106"],
 ["5270","1489640","Netto 7604","Bogensevej 2","Odense N","35954716","DD.47.10.99",0,1,"2026-02-19",null,null,null,null,null,null,"https://findsmiley.dk/1489640"],
 ["5270","1490679","Perronen","Banevænget 1B","Odense N","45702650","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1490679"],
 ["5270","1493378","REMA 1000","Anderupvej 132","Odense N","45797155","DD.47.10.99",0,1,"2025-10-06",null,null,null,null,null,null,"https://findsmiley.dk/1493378"],
@@ -66,5 +66,6 @@
 ["5270","1600607","VÆRNA","Bogensevej 377","Odense N","46638271","DD.47.50.99",0,1,"2026-12-02",null,null,null,null,null,null,"https://findsmiley.dk/1600607"],
 ["5270","1603078","Asian Food Denmark ApS","Langkærgårdvænget 41","Odense N","46853814","00.00.03.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603078"],
 ["5270","1603126","Sidesporet ApS","Engdraget 11","Odense N","38288903","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603126"],
-["5270","1797923","MaaltidOdense","Stigevej 252","Odense N","45697282","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797923"]
+["5270","1797923","MaaltidOdense","Stigevej 252","Odense N","45697282","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797923"],
+["5270","1799776","MaaltidOdense","Stigevej 252","Odense N","45697282","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799776"]
 ]}

@@ -1,7 +1,7 @@
 {"shard":"4440","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4440"],"rows":[
 ["4440","85016","Knabstrup Slagterbutik","Holbækvej 328","Mørkøv","17207598","DD.47.22.00",0,1,"2026-11-25",2,"2026-09-30",1,"2026-03-19",2,"2026-02-05","https://findsmiley.dk/85016"],
 ["4440","85321","ROSENVÆNGET ÆLDRECENTRE Café køkken","Rosenvænget 100","Mørkøv","29189447","DD.56.29.00",0,1,"2022-02-25",1,"2021-06-02",1,"2019-05-13",1,"2018-09-04","https://findsmiley.dk/85321"],
-["4440","85382","OMK Knabstrup ApS Slagteri","Holbækvej 328","Mørkøv","17207598","EB.10.10.99",0,1,"2026-10-31",1,"2026-09-30",1,"2026-08-31",1,"2026-07-31","https://findsmiley.dk/85382"],
+["4440","85382","OMK Knabstrup ApS Slagteri","Holbækvej 328","Mørkøv","17207598","EB.10.10.99",0,1,"2026-11-30",1,"2026-10-31",1,"2026-09-30",1,"2026-08-31","https://findsmiley.dk/85382"],
 ["4440","85726","EFTERSKOLEN SMEDEDAL","Nykøbingvej 15B","Mørkøv","22739328","DD.56.10.99",0,1,"2026-11-25",1,"2023-03-22",1,"2022-02-25",1,"2021-06-02","https://findsmiley.dk/85726"],
 ["4440","86494","Kino Kiosk","Holbækvej 249","Mørkøv","30637259","DD.47.10.99",0,1,"2018-05-25",1,"2015-11-19",null,null,null,null,"https://findsmiley.dk/86494"],
 ["4440","87175","Brugsen","Ringstedvej 7","Mørkøv","26259495","DD.47.10.99",0,1,"2026-02-05",1,"2023-02-21",1,"2022-10-28",1,"2021-10-20","https://findsmiley.dk/87175"],

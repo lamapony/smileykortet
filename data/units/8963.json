@@ -12,7 +12,7 @@
 ["8963","46055","Øster Alling IF Klubhuset","Stadionvænget 5","Auning","26210410","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/46055"],
 ["8963","46398","Netto 7520","Centervej 12","Auning","35954716","DD.47.10.99",0,1,"2025-03-19",1,"2024-04-11",1,"2023-02-16",1,"2020-09-15","https://findsmiley.dk/46398"],
 ["8963","46399","Museumsbutikken Det Grønne Museum","Randersvej 4","Auning","82269118","DD.47.10.99",0,1,"2018-05-14",1,"2016-04-20",1,"2014-06-17",1,"2012-04-30","https://findsmiley.dk/46399"],
-["8963","47010","SuperBrugsen Slagter og delikatesse","Centervej 6","Auning","10609216","DD.47.22.00",0,1,"2026-11-12",1,"2025-05-02",1,"2025-03-19",1,"2024-03-19","https://findsmiley.dk/47010"],
+["8963","47010","SuperBrugsen Slagter og delikatesse","Centervej 6","Auning","10609216","DD.47.22.00",0,1,"2025-05-02",1,"2025-03-19",1,"2024-03-19",1,"2023-07-03","https://findsmiley.dk/47010"],
 ["8963","47246","Auning Camping","Reimersvej 13","Auning","26788722","DD.47.10.99",0,1,"2022-05-05",1,"2017-06-26",1,"2015-08-05",1,"2014-06-20","https://findsmiley.dk/47246"],
 ["8963","47264","SuperBrugsen Bake-off, Kiosk","Centervej 6","Auning","10609216","DD.56.10.99",0,1,"2024-03-19",1,"2023-07-03",1,"2019-06-24",1,"2018-02-23","https://findsmiley.dk/47264"],
 ["8963","121989","BAADER Food Systems A/S","Løvenholmvej 17","Auning","19189511","EB.20.16.99",0,1,"2025-02-06",1,"2023-04-18",1,"2021-08-30",1,"2019-09-25","https://findsmiley.dk/121989"],
@@ -30,7 +30,7 @@
 ["8963","736521","Lille Fod ApS","Vestergade 60","Auning","39107473","DD.56.29.00",0,1,"2026-04-27",1,"2023-02-16",1,"2022-05-05",1,"2019-08-06","https://findsmiley.dk/736521"],
 ["8963","954047","BetterFeast","Industrivej 27","Auning","40165894","DD.47.20.99",0,1,"2026-06-12",1,"2025-11-19",1,"2025-08-21",1,"2025-05-28","https://findsmiley.dk/954047"],
 ["8963","959183","AC Auning","Banesvinget 22","Auning","29189986","DD.56.29.00",0,1,"2026-04-07",1,"2023-06-01",1,"2022-05-05",1,"2020-11-18","https://findsmiley.dk/959183"],
-["8963","962292","Banesvinget 20","Banesvinget 20","Auning","29189986","DD.56.29.00",0,2,"2026-11-12",1,"2023-07-03",1,"2021-11-17",1,"2020-11-18","https://findsmiley.dk/962292"],
+["8963","962292","Banesvinget 20","Banesvinget 20","Auning","29189986","DD.56.29.00",0,1,"2026-12-15",2,"2026-11-12",1,"2023-07-03",1,"2021-11-17","https://findsmiley.dk/962292"],
 ["8963","962293","Banesvinget 18","Banesvinget 18","Auning","29189986","DD.56.29.00",0,1,"2023-07-03",1,"2022-07-27",1,"2020-11-18",null,null,"https://findsmiley.dk/962293"],
 ["8963","984008","Forrådskammeret ApS","Centervej 6A","Auning","42107611","DD.56.10.99",0,1,"2026-10-09",1,"2026-05-21",1,"2025-09-03",1,"2025-03-19","https://findsmiley.dk/984008"],
 ["8963","1390011","Danish Agro Auning","Århusvej 34","Auning","59789317","EE.46.30.88",0,1,"2025-11-05",1,"2023-11-27",null,null,null,null,"https://findsmiley.dk/1390011"],
@@ -41,5 +41,6 @@
 ["8963","1494627","Auning Pita & Burger","Centervej 15","Auning","36273682","DD.56.10.99",0,1,"2026-09-29",2,"2026-09-22",1,"2025-10-27",null,null,"https://findsmiley.dk/1494627"],
 ["8963","1587083","Danish Ago Auning Gl. Estrup","Århusvej 23A","Auning","59789317","EE.46.30.88",0,1,"2026-08-27",null,null,null,null,null,null,"https://findsmiley.dk/1587083"],
 ["8963","1592785","byens smørbrød og sandwich bar","Østergade 6C","Auning","45748782","DD.56.29.00",0,1,"2026-10-09",null,null,null,null,null,null,"https://findsmiley.dk/1592785"],
-["8963","1599078","Ali baba","Vestergade 14","Auning","46608852","DD.56.10.99",0,1,"2026-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1599078"]
+["8963","1599078","Ali baba","Vestergade 14","Auning","46608852","DD.56.10.99",0,1,"2026-10-21",null,null,null,null,null,null,"https://findsmiley.dk/1599078"],
+["8963","1798568","Asian Fusion","Østergade 11","Auning","46177096","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798568"]
 ]}

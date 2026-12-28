@@ -1,6 +1,6 @@
 {"shard":"4390","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4390"],"rows":[
 ["4390","84662","ARNAKKE VINIMPORT V/ERIK STEFANSEN","Maglestenen 25","Vipperød","10202140","DD.47.10.99",0,1,"2026-03-16",1,"2025-02-10",1,"2024-02-05",1,"2023-01-23","https://findsmiley.dk/84662"],
-["4390","86865","Henrik Hansen Slagteri","Nybyvej 15","Vipperød","15555084","EB.10.10.99",0,1,"2026-10-31",1,"2026-09-30",1,"2026-08-31",1,"2026-07-31","https://findsmiley.dk/86865"],
+["4390","86865","Henrik Hansen Slagteri","Nybyvej 15","Vipperød","15555084","EB.10.10.99",0,1,"2026-11-30",1,"2026-10-31",1,"2026-09-30",1,"2026-08-31","https://findsmiley.dk/86865"],
 ["4390","88024","Henrik Hansen Detail","Nybyvej 15","Vipperød","15555084","DD.47.22.00",0,1,"2021-10-11",1,"2020-09-18",1,"2019-09-23",1,"2017-10-23","https://findsmiley.dk/88024"],
 ["4390","88249","Primoreels A/S","Skimmedevej 10","Vipperød","31933692","EE.46.40.99",0,1,"2026-11-09",1,"2026-09-17",1,"2025-11-13",1,"2024-10-30","https://findsmiley.dk/88249"],
 ["4390","89202","Scanfoil Aps.","Malthesminde 16","Vipperød","27923771","EE.46.40.99",0,1,"2021-12-01",1,"2015-10-01",1,"2013-12-23",1,"2012-10-10","https://findsmiley.dk/89202"],
@@ -13,7 +13,7 @@
 ["4390","707689","Pomona Aps","Roskildevej 319","Vipperød","38532995","DD.56.10.99",0,1,"2025-04-02",1,"2023-09-18",1,"2023-05-04",2,"2023-03-07","https://findsmiley.dk/707689"],
 ["4390","712701","Carlsen Vin v/Jesper Carlsen","Arnakkegårds Alle 4","Vipperød","26585082","DD.47.10.99",0,1,"2019-12-09",null,null,null,null,null,null,"https://findsmiley.dk/712701"],
 ["4390","915465","Vipperød Børnegård","Centervænget 4","Vipperød","29189447","DD.56.29.00",0,1,"2026-10-15",1,"2025-04-02",1,"2024-07-02",1,"2023-03-07","https://findsmiley.dk/915465"],
-["4390","989188","Birthesminde Salg ApS","Tempelvej 14","Vipperød","42070092","EB.10.10.13",0,1,"2026-05-19",1,"2026-02-19",1,"2025-11-24",1,"2025-10-22","https://findsmiley.dk/989188"],
+["4390","989188","Birthesminde Salg ApS","Tempelvej 14","Vipperød","42070092","EB.10.10.13",0,1,"2026-12-08",1,"2026-09-25",1,"2026-05-19",1,"2026-02-19","https://findsmiley.dk/989188"],
 ["4390","990321","Birthesminde Salg ApS Gårdbutik","Tempelvej 14","Vipperød","42070092","DD.47.22.00",0,1,"2026-02-19",1,"2025-07-07",1,"2025-03-11",1,"2024-11-07","https://findsmiley.dk/990321"],
 ["4390","1269387","Angel -levering","Skovlyvej 6","Vipperød",null,"EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1269387"],
 ["4390","1440809","First Camp Tempelkrogen - Holbæk","Krogvejen 2","Vipperød","41026413","DD.56.10.99",0,1,"2025-08-22",2,"2025-07-06",1,"2024-07-02",null,null,"https://findsmiley.dk/1440809"],

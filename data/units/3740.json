@@ -61,8 +61,8 @@
 ["3740","1484927","Årsdale Mølle","Gaden 44","Svaneke","42436755","DD.56.10.99",0,1,"2026-06-10",1,"2025-07-01",null,null,null,null,"https://findsmiley.dk/1484927"],
 ["3740","1518301","B s Fiskeværksted","Gruset 2","Svaneke","35045708","DD.56.10.99",0,1,"2026-08-31",1,"2026-04-20",null,null,null,null,"https://findsmiley.dk/1518301"],
 ["3740","1518303","Restaurant Pakhuset Svaneke","Brænderigænget 3","Svaneke","35045708","DD.56.10.99",0,1,"2026-05-07",null,null,null,null,null,null,"https://findsmiley.dk/1518303"],
-["3740","1518853","Havnebryggen 5 ApS","Havnebryggen 5 kl","Svaneke","46018567","00.00.02.T",0,1,"2026-05-07",null,null,null,null,null,null,"https://findsmiley.dk/1518853"],
-["3740","1520254","Siemsens Gaard","Havnebryggen 9","Svaneke","46183150","00.00.02.T",0,1,"2026-05-08",null,null,null,null,null,null,"https://findsmiley.dk/1520254"],
+["3740","1518853","Havnebryggen 5 ApS","Havnebryggen 5 kl","Svaneke","46018567","DD.56.10.99",0,1,"2026-05-07",null,null,null,null,null,null,"https://findsmiley.dk/1518853"],
+["3740","1520254","Siemsens Gaard","Havnebryggen 9","Svaneke","46183150","DD.56.10.99",0,1,"2026-05-08",null,null,null,null,null,null,"https://findsmiley.dk/1520254"],
 ["3740","1521089","Hullehavn Camping","Sydskovvej 9","Svaneke","45732916","DD.56.10.99",0,1,"2026-04-20",null,null,null,null,null,null,"https://findsmiley.dk/1521089"],
 ["3740","1521616","Gastrohuset","Skolebakken 5","Svaneke","41251131","DD.56.10.99",0,1,"2026-09-29",1,"2026-04-20",null,null,null,null,"https://findsmiley.dk/1521616"]
 ]}

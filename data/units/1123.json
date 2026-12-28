@@ -31,7 +31,7 @@
 ["1123","1240812","WIENERWALTZ ApS","Gothersgade 11 2.","København K","29533172","EE.46.17.00",0,1,"2024-01-22",1,"2023-08-02",1,"2022-07-06",null,null,"https://findsmiley.dk/1240812"],
 ["1123","1260351","Lundgren VIP 2 Vin & Tapas","Gothersgade 89 st","København K","43557769","DD.56.10.99",0,1,"2023-01-18",null,null,null,null,null,null,"https://findsmiley.dk/1260351"],
 ["1123","1277883","PremiumBottles","Gothersgade 135 kl","København K","42527246","DD.47.10.99",0,1,"2026-06-29",2,"2026-01-28",1,"2025-06-02",1,"2023-03-16","https://findsmiley.dk/1277883"],
-["1123","1286935","Superkiosk","Gothersgade 21B","København K","43600982","DD.47.10.99",0,4,"2026-10-06",1,"2026-05-21",1,"2026-05-05",3,"2026-03-19","https://findsmiley.dk/1286935"],
+["1123","1286935","Superkiosk","Gothersgade 21B","København K","43600982","DD.47.10.99",0,1,"2026-05-21",1,"2026-05-05",3,"2026-03-19",1,"2025-07-30","https://findsmiley.dk/1286935"],
 ["1123","1402739","Bada Bing","Gothersgade 19 st","København K","38969404","DD.56.30.99",0,1,"2024-05-17",null,null,null,null,null,null,"https://findsmiley.dk/1402739"],
 ["1123","1423028","Camping Boltensgård","Gothersgade 8 ST","København K","41266112","DD.56.10.99",0,1,"2024-05-14",null,null,null,null,null,null,"https://findsmiley.dk/1423028"],
 ["1123","1424748","Original Slice ApS","Gothersgade 12","København K","44555247","DD.56.10.99",0,1,"2026-08-12",1,"2026-04-27",1,"2026-01-22",4,"2025-12-01","https://findsmiley.dk/1424748"],
@@ -56,6 +56,8 @@
 ["1123","1588576","Vendsyssel Gourmet Lager","Gothersgade 135 kl","København K","45023338","EE.46.30.99",0,1,"2026-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1588576"],
 ["1123","1599628","Liams Irish Pub","Gothersgade 15 st","København K","19044734","DD.56.30.99",0,1,"2026-10-08",null,null,null,null,null,null,"https://findsmiley.dk/1599628"],
 ["1123","1600536","Fuglene ApS","Gothersgade 55","København K","46757238","DD.56.10.99",0,1,"2026-10-08",null,null,null,null,null,null,"https://findsmiley.dk/1600536"],
+["1123","1602444","Prudence Davis ApS","Gothersgade 137 2.","København K","43536435","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602444"],
 ["1123","1602655","Boucherie","Gothersgade 3","København K","34877742","DD.56.10.99",0,1,"2026-11-11",null,null,null,null,null,null,"https://findsmiley.dk/1602655"],
-["1123","1797490","German Döner Kebab","Gothersgade 7","København K","46672739","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797490"]
+["1123","1797490","German Döner Kebab","Gothersgade 7","København K","46672739","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797490"],
+["1123","1798698","Oase Gothersgade","Gothersgade 58 kld","København K","46319079","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798698"]
 ]}

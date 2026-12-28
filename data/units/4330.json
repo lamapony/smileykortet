@@ -19,7 +19,7 @@
 ["4330","549460","Børnehuset Den Grønne Kile","Søvej 11","Hvalsø","29188548","DD.56.29.00",0,1,"2026-10-23",1,"2025-09-09",1,"2023-02-28",1,"2022-10-11","https://findsmiley.dk/549460"],
 ["4330","549575","Hvalsø Apotek","Roskildevej 4","Hvalsø","35423893","DD.47.10.99",0,1,"2021-10-11",null,null,null,null,null,null,"https://findsmiley.dk/549575"],
 ["4330","567665","SKOVVEJENS BØRNEHAVE","Skovvej 14","Hvalsø","29188548","DD.56.29.00",0,1,"2026-10-23",1,"2024-11-26",1,"2019-03-15",1,"2018-08-20","https://findsmiley.dk/567665"],
-["4330","646119","Sonnerupgaard Gods","Tølløsevej 53","Hvalsø","34445877","DD.56.10.99",0,2,"2026-11-03",1,"2025-10-16",1,"2018-08-14",1,"2016-05-02","https://findsmiley.dk/646119"],
+["4330","646119","Sonnerupgaard Gods","Tølløsevej 53","Hvalsø","34445877","DD.56.10.99",0,1,"2026-12-18",2,"2026-11-03",1,"2025-10-16",1,"2018-08-14","https://findsmiley.dk/646119"],
 ["4330","652606","D S PROMOTION ApS","Horseager 4","Hvalsø","81635218","EE.49.41.00",0,1,"2020-01-29",1,"2019-10-04",1,"2019-04-08",1,"2019-02-05","https://findsmiley.dk/652606"],
 ["4330","736211","metaX GmbH Institut für Diätetik","Stensager 18","Hvalsø","30409655","EE.46.17.00",0,1,"2026-09-01",1,"2025-09-30",1,"2023-02-10",1,"2022-09-22","https://findsmiley.dk/736211"],
 ["4330","749618","Bofællesskabet Cecilie marie","Cecilie Marie Vej 1","Hvalsø","35934065","DD.56.29.00",0,1,"2026-11-06",1,"2023-05-17",1,"2023-01-18",1,"2021-09-14","https://findsmiley.dk/749618"],
@@ -44,9 +44,11 @@
 ["4330","1450190","Hvalsø Børnehus","Jerndals Møllevej 1","Hvalsø","29188548","DD.56.29.00",0,1,"2025-03-24",1,"2024-09-02",null,null,null,null,"https://findsmiley.dk/1450190"],
 ["4330","1461837","REMA 1000","Søtorvet 20","Hvalsø","35212892","DD.47.10.99",0,1,"2025-01-28",null,null,null,null,null,null,"https://findsmiley.dk/1461837"],
 ["4330","1503135","Thai Family Take Away v MJ service","Hovedgaden 8 1","Hvalsø","44914506","DD.56.10.99",0,1,"2025-11-13",2,"2025-10-11",null,null,null,null,"https://findsmiley.dk/1503135"],
-["4330","1507244","Hvalsø pizzeria","Gl Ringstedvej 2A","Hvalsø","45758168","DD.56.10.99",0,1,"2026-08-28",1,"2026-01-22",1,"2025-12-08",3,"2025-12-05","https://findsmiley.dk/1507244"],
+["4330","1507244","Hvalsø pizzeria","Gl Ringstedvej 2A","Hvalsø","45758168","DD.56.10.99",0,2,"2026-12-18",1,"2026-08-28",1,"2026-01-22",1,"2025-12-08","https://findsmiley.dk/1507244"],
 ["4330","1578423","Den rullende smag","Jernbanevej 14","Hvalsø","46007743","DD.56.10.99",0,1,"2026-06-03",null,null,null,null,null,null,"https://findsmiley.dk/1578423"],
 ["4330","1588480","Havsmosegaard","Anemonevænget 4","Hvalsø","39711427","EB.11.00.00",0,1,"2026-11-19",null,null,null,null,null,null,"https://findsmiley.dk/1588480"],
 ["4330","1589802","Luma Keramik","Liljevej 11","Hvalsø","45603148","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1589802"],
-["4330","1603693","Nøddekompagniet","Bentsensvej 2 1","Hvalsø","32590772","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603693"]
+["4330","1601132","Nordic Quinoa ApS","Raunsbjergvej 24","Hvalsø","38017365","00.00.03.B",0,1,"2026-12-15",null,null,null,null,null,null,"https://findsmiley.dk/1601132"],
+["4330","1603693","Nøddekompagniet","Bentsensvej 2 1","Hvalsø","32590772","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603693"],
+["4330","1799848","Hvalsø Krostue","Hovedgaden 21","Hvalsø","45878031","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799848"]
 ]}

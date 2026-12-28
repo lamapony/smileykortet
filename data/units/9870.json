@@ -23,7 +23,7 @@
 ["9870","700460","Soltorv pizza","Tårsvej 2","Sindal","38498592","DD.56.10.99",0,1,"2026-05-27",1,"2025-05-20",1,"2024-09-03",1,"2024-07-23","https://findsmiley.dk/700460"],
 ["9870","758474","REMA 1000","Ved Banen 5","Sindal","33508042","DD.47.10.99",0,1,"2025-09-08",1,"2024-11-27",2,"2024-10-28",1,"2024-04-29","https://findsmiley.dk/758474"],
 ["9870","764273","Vognmand John Jensen Aps","Baggesvognsvej 341","Sindal","39679388","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/764273"],
-["9870","793082","Kildespring A/S","Jerupvej 726","Sindal","34804869","EB.10.10.13",0,1,"2026-10-01",1,"2026-08-25",1,"2026-06-02",1,"2026-02-05","https://findsmiley.dk/793082"],
+["9870","793082","Kildespring A/S","Jerupvej 726","Sindal","34804869","EB.10.10.13",0,1,"2026-12-18",1,"2026-10-01",1,"2026-08-25",1,"2026-06-02","https://findsmiley.dk/793082"],
 ["9870","794356","Tolne Gjæstgivergaard I/S","Kirkevej 300","Sindal","34313342","DD.23.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/794356"],
 ["9870","805758","Mammas Food ApS","Nørregade 18","Sindal","40260382","DD.56.10.99",0,1,"2026-05-19",1,"2025-09-02",2,"2025-07-15",1,"2023-11-01","https://findsmiley.dk/805758"],
 ["9870","913655","Den Gode Gård","Kirkemosevej 153","Sindal","34529051","DD.47.10.99",0,1,"2020-08-21",1,"2019-09-25",null,null,null,null,"https://findsmiley.dk/913655"],
@@ -37,7 +37,6 @@
 ["9870","1143873","Sindal Undervisningssted","Islandsgade 21","Sindal","29189382","DD.56.29.00",0,1,"2022-03-30",1,"2020-03-09",1,"2019-12-11",1,"2018-01-16","https://findsmiley.dk/1143873"],
 ["9870","1147065","Hammerholt ApS","Hammerholtvej 16","Sindal","41198184","DD.56.29.00",0,1,"2026-02-10",1,"2025-01-13",1,"2024-04-04",1,"2022-05-30","https://findsmiley.dk/1147065"],
 ["9870","1223307","Vendsyssel Naturunivers","Pladsen 1","Sindal","33548036","DD.56.29.00",0,1,"2024-10-09",1,"2024-06-11",2,"2024-04-15",1,"2023-05-03","https://findsmiley.dk/1223307"],
-["9870","1229058","Den Gamle Præstegård ApS","Tårsvej 39","Sindal","38433059","EB.11.00.00",0,1,"2025-09-10",1,"2024-09-19",1,"2024-02-22",1,"2023-05-16","https://findsmiley.dk/1229058"],
 ["9870","1250431","Trinbrættet","Ved Banen 1","Sindal","41886153","DD.56.10.99",0,1,"2026-05-19",1,"2025-01-13",1,"2024-06-11",1,"2023-05-03","https://findsmiley.dk/1250431"],
 ["9870","1269692","PMU","Nørregade 8A","Sindal","25235282","DD.47.10.99",0,1,"2022-12-14",null,null,null,null,null,null,"https://findsmiley.dk/1269692"],
 ["9870","1290361","Jeans Vaffel Is","Tolnevej 114","Sindal","40469966","DD.47.20.99",0,1,"2023-06-02",null,null,null,null,null,null,"https://findsmiley.dk/1290361"],
@@ -59,6 +58,6 @@
 ["9870","1579921","Bolleholt En smag af oplevelser.","Baggesvognsvej 195","Sindal","46465083","DD.56.10.99",0,1,"2026-07-14",null,null,null,null,null,null,"https://findsmiley.dk/1579921"],
 ["9870","1592601","Hvims Transport","Stokholmvej 80","Sindal","46403592","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592601"],
 ["9870","1600775","Katsig selskaber","Kammervej 14","Sindal","34129622","DD.56.10.99",0,1,"2026-10-16",null,null,null,null,null,null,"https://findsmiley.dk/1600775"],
-["9870","1601880","Jagtstuen Sindal","Nørregade 4B st","Sindal","46649931","DD.56.10.99",0,2,"2026-11-23",null,null,null,null,null,null,"https://findsmiley.dk/1601880"],
+["9870","1601880","Jagtstuen Sindal","Nørregade 4B st","Sindal","46649931","DD.56.10.99",0,1,"2026-12-10",2,"2026-11-23",null,null,null,null,"https://findsmiley.dk/1601880"],
 ["9870","1601987","ManGrade MSOH Capital Group I/S C/O Oliver Hesselbæk","Nejstvej 137","Sindal","46400992","00.00.02.S",0,2,"2026-10-26",null,null,null,null,null,null,"https://findsmiley.dk/1601987"]
 ]}

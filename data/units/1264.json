@@ -19,7 +19,7 @@
 ["1264","720594","Matas 14414","Store Kongensgade 47","København K","27528430","DD.47.10.99",0,1,"2022-01-20",1,"2021-03-22",null,null,null,null,"https://findsmiley.dk/720594"],
 ["1264","741798","7-Eleven Butik 89","Store Kongensgade 84","København K","39437651","DD.56.10.99",0,1,"2026-08-31",1,"2026-07-03",1,"2025-01-21",1,"2024-06-10","https://findsmiley.dk/741798"],
 ["1264","754131","Netto 7330","Store Kongensgade 49","København K","35954716","DD.47.10.99",0,1,"2025-10-15",2,"2025-09-08",1,"2024-05-30",1,"2024-04-23","https://findsmiley.dk/754131"],
-["1264","757297","føtex City 1409 Bagerudsalg og Dagligvarer","Store Kongensgade 47","København K","35954716","DD.47.10.99",0,1,"2022-01-20",1,"2021-02-12",1,"2020-07-29",1,"2019-04-24","https://findsmiley.dk/757297"],
+["1264","757297","føtex 1409 City","Store Kongensgade 47","København K","35954716","DD.47.10.99",0,1,"2022-01-20",1,"2021-02-12",1,"2020-07-29",1,"2019-04-24","https://findsmiley.dk/757297"],
 ["1264","798052","Ambra","Store Kongensgade 59","København K","29826633","DD.56.10.99",0,1,"2026-06-17",1,"2024-05-16",1,"2024-03-19",1,"2020-11-20","https://findsmiley.dk/798052"],
 ["1264","905870","Dagbladet Information V/ Cheval Blanc","Store Kongensgade 40C","København K","26107911","DD.56.10.99",0,1,"2026-10-30",1,"2025-09-01",1,"2023-03-23",1,"2022-12-12","https://findsmiley.dk/905870"],
 ["1264","913113","WY ApS","Store Kongensgade 60 st","København K","40635009","DD.56.10.99",0,1,"2026-01-14",1,"2022-10-18",1,"2022-08-23",1,"2022-04-05","https://findsmiley.dk/913113"],
@@ -69,7 +69,7 @@
 ["1264","1584789","smørrebrødsælderen","Store Kongensgade 59G","København K","45730131","DD.56.10.99",0,1,"2026-08-17",null,null,null,null,null,null,"https://findsmiley.dk/1584789"],
 ["1264","1600346","JOE & THE JUICE - Store Kongensgade 69B","Store Kongensgade 69B","København K","26589355","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600346"],
 ["1264","1601121","Coccoline ApS","Store Kongensgade 62 st","København K","46052773","00.00.02.T",0,1,"2026-11-30",null,null,null,null,null,null,"https://findsmiley.dk/1601121"],
-["1264","1601507","Stillehavet ApS","Store Kongensgade 118","København K","45991385","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601507"],
-["1264","1603784","Hanoi Alley","Store Kongensgade 24 st","København K","42907340","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603784"],
+["1264","1601507","Stillehavet ApS","Store Kongensgade 118","København K","45991385","DD.47.50.99",0,1,"2026-12-18",null,null,null,null,null,null,"https://findsmiley.dk/1601507"],
+["1264","1603784","Hanoi Alley","Store Kongensgade 24 st","København K","42907340","DD.56.10.99",0,1,"2026-12-07",null,null,null,null,null,null,"https://findsmiley.dk/1603784"],
 ["1264","1603786","Khmer Cuisine","Store Kongensgade 92 kl","København K","42907340","DD.56.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603786"]
 ]}

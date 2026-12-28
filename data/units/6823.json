@@ -1,6 +1,6 @@
 {"shard":"6823","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["6823"],"rows":[
 ["6823","74505","Skovlund Efterskole","Bygvænget 4","Ansager","19028208","DD.56.29.00",0,1,"2024-05-15",1,"2022-06-22",1,"2021-10-05",1,"2020-06-11","https://findsmiley.dk/74505"],
-["6823","74512","Flensted Food Group A/S","Adelvej 9","Ansager","16242799","EB.10.30.99",0,1,"2026-08-11",1,"2026-06-25",1,"2026-06-09",1,"2026-05-27","https://findsmiley.dk/74512"],
+["6823","74512","Flensted Food Group A/S","Adelvej 9","Ansager","16242799","EB.10.30.99",0,1,"2026-12-08",1,"2026-08-11",1,"2026-06-25",1,"2026-06-09","https://findsmiley.dk/74512"],
 ["6823","74519","Musik galleriet","Søndergade 20","Ansager","14815082","DD.56.10.99",0,1,"2025-06-12",1,"2023-07-12",1,"2018-10-26",1,"2017-11-29","https://findsmiley.dk/74519"],
 ["6823","74675","Brugsen","Stationsvej 1 B","Ansager","35714618","DD.47.10.99",0,2,"2026-11-27",1,"2023-11-29",1,"2019-01-10",1,"2017-02-17","https://findsmiley.dk/74675"],
 ["6823","75167","Flensted Food Group A/S Kantine","Adelvej 9","Ansager","16242799","DD.56.10.99",1,1,"2025-02-06",1,"2019-05-21",1,"2017-12-13",1,"2016-12-01","https://findsmiley.dk/75167"],
@@ -18,12 +18,12 @@
 ["6823","984608","Krygermeier Road Freight ApS","Østergade 13","Ansager","41745754","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/984608"],
 ["6823","1110008","Cafeen","Nørregade 1","Ansager","42389102","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1110008"],
 ["6823","1223056","Multimarketing Food & Packaging","Åvænget 9","Ansager","40619887","EE.46.30.88",0,2,"2026-12-03",1,"2025-11-03",1,"2025-04-09",1,"2024-06-19","https://findsmiley.dk/1223056"],
-["6823","1350776","Mums Kager ApS","Nørremarken 8","Ansager","44148587","EB.10.30.99",0,1,"2025-11-25",1,"2025-07-09",1,"2025-03-19",1,"2025-02-12","https://findsmiley.dk/1350776"],
+["6823","1350776","Mums Kager ApS","Nørremarken 8","Ansager","44148587","EB.10.30.99",0,1,"2026-12-09",1,"2025-11-25",1,"2025-07-09",1,"2025-03-19","https://findsmiley.dk/1350776"],
 ["6823","1391392","Smagsgalleriet ApS","Torvet 3","Ansager","44006154","DD.47.22.00",0,1,"2026-09-24",1,"2025-12-03",1,"2025-09-12",2,"2025-06-12","https://findsmiley.dk/1391392"],
 ["6823","1402248","Kølstrup Transport","Østre Alle 11","Ansager","44404532","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1402248"],
 ["6823","1404613","SA Hallen Cafeteria","Lærkevej 16","Ansager","16263680","DD.56.30.99",0,1,"2024-01-31",null,null,null,null,null,null,"https://findsmiley.dk/1404613"],
 ["6823","1449663","Faldhøje Plantage","Søndergade 2","Ansager","30433106","DD.56.10.99",0,1,"2025-06-12",1,"2024-09-30",null,null,null,null,"https://findsmiley.dk/1449663"],
-["6823","1523687","Matr Foods Skovlund","Nørremarken 4","Ansager","42362093","EB.10.30.99",0,1,"2026-08-31",null,null,null,null,null,null,"https://findsmiley.dk/1523687"],
+["6823","1523687","Matr Foods Skovlund","Nørremarken 4","Ansager","42362093","EB.10.30.99",0,1,"2026-12-08",1,"2026-08-31",null,null,null,null,"https://findsmiley.dk/1523687"],
 ["6823","1580861","Min købmand Skovlund","Hovedgaden 30","Ansager","46464540","DD.47.10.99",0,1,"2026-06-09",null,null,null,null,null,null,"https://findsmiley.dk/1580861"],
 ["6823","1601800","Ferm Food ApS","Nørremarken 23","Ansager","40251561","EB.10.30.99",0,1,"2026-11-03",null,null,null,null,null,null,"https://findsmiley.dk/1601800"]
 ]}

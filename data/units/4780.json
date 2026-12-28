@@ -20,7 +20,7 @@
 ["4780","87238","Ulvsundcentret Afdelingskøkkener i Demensafdelingen","Kornvej 40","Stege","29189676","DD.56.10.99",0,1,"2025-02-26",1,"2023-08-23",1,"2019-11-13",1,"2019-07-04","https://findsmiley.dk/87238"],
 ["4780","87856","Hjelm vingård","Baunehøjvej 32","Stege","28831668","DD.47.20.99",0,1,"2025-10-02",1,"2024-10-22",1,"2023-11-15",1,"2018-11-07","https://findsmiley.dk/87856"],
 ["4780","87886","Netto 7805","Ved Stranden 32","Stege","35954716","DD.47.10.99",0,1,"2025-02-05",1,"2023-03-03",1,"2022-12-02",1,"2022-11-23","https://findsmiley.dk/87886"],
-["4780","88288","Møn is","Hovgårdsvej 4","Stege","19605280","DD.47.20.99",0,2,"2026-09-24",1,"2026-01-29",1,"2024-11-29",1,"2023-06-02","https://findsmiley.dk/88288"],
+["4780","88288","Møn is","Hovgårdsvej 4","Stege","19605280","DD.47.20.99",0,1,"2026-12-17",2,"2026-09-24",1,"2026-01-29",1,"2024-11-29","https://findsmiley.dk/88288"],
 ["4780","88745","Bo og Naboskab Møn","Topasvænget 10","Stege","29189676","DD.56.29.00",0,1,"2023-02-23",1,"2019-01-07",1,"2018-01-04",1,"2016-06-13","https://findsmiley.dk/88745"],
 ["4780","89295","Nordic Sugar, Dansukker Stege","Kostervej 2","Stege","29781834","EE.46.30.88",0,1,"2025-09-25",1,"2024-11-14",1,"2023-10-18",1,"2019-06-19","https://findsmiley.dk/89295"],
 ["4780","89540","Bo og Naboskab Møn","Topasvænget 12","Stege","29189676","DD.56.29.00",0,1,"2026-03-16",1,"2024-11-27",2,"2024-10-15",1,"2023-10-25","https://findsmiley.dk/89540"],
@@ -112,6 +112,6 @@
 ["4780","1580438","FUNGA HABITAT","Provstegårdsvej 3","Stege","46453301","DD.47.10.99",0,1,"2026-10-01",null,null,null,null,null,null,"https://findsmiley.dk/1580438"],
 ["4780","1581721","Fabrikken Kaffe & vinyl","Kostervej 2 E","Stege","25987748","DD.47.20.99",0,1,"2026-08-18",2,"2026-07-16",null,null,null,null,"https://findsmiley.dk/1581721"],
 ["4780","1586421","Keldbylille Gaardbutik","Søndersognsvej 169","Stege","46586026","DD.47.10.99",0,1,"2026-09-01",null,null,null,null,null,null,"https://findsmiley.dk/1586421"],
-["4780","1602585","Møn Øl & Vinbar ApS","Kostervej 2E","Stege","46562739","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602585"],
-["4780","1798099","MadFabrikken","Kostervej 2","Stege","46254155","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798099"]
+["4780","1602585","Møn Øl & Vinbar ApS","Kostervej 2E","Stege","46562739","DD.56.10.99",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1602585"],
+["4780","1798099","MadFabrikken","Kostervej 2","Stege","46254155","DD.56.10.99",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1798099"]
 ]}

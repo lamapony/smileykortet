@@ -26,7 +26,6 @@
 ["2765","665590","BØRNEHUSET JORDBÆRVANGEN","Jordbærvangen 1","Smørum","29188386","DD.56.29.00",0,1,"2022-03-07",1,"2019-08-06",1,"2018-05-23",1,"2017-02-06","https://findsmiley.dk/665590"],
 ["2765","665597","BØRNEHUSET MARIEHØNEN","Ledøje Søndre Gade 7","Smørum","29188386","DD.56.29.00",0,1,"2025-06-10",1,"2023-02-06",1,"2019-08-06",1,"2018-07-19","https://findsmiley.dk/665597"],
 ["2765","669835","Restaurant Eagle IVS","Skebjergvej 46","Smørum","38172174","DD.56.10.99",0,1,"2025-12-03",1,"2025-05-28",1,"2024-02-26",1,"2023-10-16","https://findsmiley.dk/669835"],
-["2765","672309","Lille Smørum Økologi","Råbrovej 17","Smørum","19050270","EE.46.30.99",0,1,"2026-07-16",1,"2022-05-06",1,"2022-01-18",2,"2021-10-22","https://findsmiley.dk/672309"],
 ["2765","760827","HKH Gartneri","Overdrevsvej 48","Smørum","35085475","EE.49.41.00",0,1,"2018-11-05",null,null,null,null,null,null,"https://findsmiley.dk/760827"],
 ["2765","768543","NS Filtration ApS","Hindbærvangen 111","Smørum","33393121","EE.46.40.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/768543"],
 ["2765","768840","Service Kiosken Kukuret","Flodvej 75C","Smørum","38055453","DD.47.10.99",0,1,"2025-09-22",1,"2025-03-04",1,"2022-08-09",1,"2021-06-08","https://findsmiley.dk/768840"],
@@ -58,5 +57,6 @@
 ["2765","1468582","Frontmatec Tandslet A/S","Hassellunden 9","Smørum","14307184","EB.20.16.99",0,1,"2025-06-11",1,"2024-11-15",1,"2022-12-20",1,"2020-09-01","https://findsmiley.dk/1468582"],
 ["2765","1509792","BJ UDLEJNING S.M.B.A.","Lundevej 4","Smørum","32839274","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1509792"],
 ["2765","1600016","Pure-Living ApS","Lyngkær 36","Smørum","46412656","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600016"],
-["2765","1601493","LEDØJE-SMØRUM RIDESKOLE V/LIS BLOM JENSEN","Margrethelund 3","Smørum","15861045","DD.56.10.99",0,1,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1601493"]
+["2765","1601493","LEDØJE-SMØRUM RIDESKOLE V/LIS BLOM JENSEN","Margrethelund 3","Smørum","15861045","DD.56.10.99",0,1,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1601493"],
+["2765","1799882","HOVHOLM/LARS THYGESEN","Nonnemosen 10","Smørum","16698040","00.00.03.L",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799882"]
 ]}

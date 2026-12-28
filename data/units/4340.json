@@ -6,7 +6,6 @@
 ["4340","85578","Brugsen","Østergårdsvej 2","Tølløse","70369419","DD.47.10.99",0,1,"2025-02-19",1,"2024-04-26",1,"2022-09-22",1,"2021-11-01","https://findsmiley.dk/85578"],
 ["4340","85608","Frode Laursen A/S","Stengårdsvej 32","Tølløse","29482713","EE.46.30.88",0,1,"2024-11-12",1,"2023-05-10",1,"2021-01-19",1,"2018-02-15","https://findsmiley.dk/85608"],
 ["4340","86804","SuperBrugsen Slagter/delikatesse","Vestergade 70","Tølløse","10831717","DD.47.22.00",0,1,"2026-01-22",1,"2024-03-20",1,"2022-09-16",1,"2021-08-10","https://findsmiley.dk/86804"],
-["4340","87043","Hvalsø apotek's Apoteksudsalg i Tølløse","Jernbanevej 18","Tølløse","35423893","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/87043"],
 ["4340","87594","B.M.P Transport Aps","Højvangsvej 17","Tølløse","29325855","EE.49.41.00",0,1,"2017-08-21",1,"2012-11-23",null,null,null,null,"https://findsmiley.dk/87594"],
 ["4340","501807","EUROMILLING A/S","Højvangsvej 8","Tølløse","17731947","EB.20.16.99",0,1,"2026-06-04",1,"2024-09-25",1,"2022-11-14",1,"2019-02-11","https://findsmiley.dk/501807"],
 ["4340","504036","Kennet Jensen","Solhøjen 7","Tølløse","30152956","EE.49.41.00",0,1,"2014-09-16",null,null,null,null,null,null,"https://findsmiley.dk/504036"],
@@ -51,5 +50,6 @@
 ["4340","1583016","Salinas Slik ApS","Fristrupvej 57","Tølløse","42292109","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1583016"],
 ["4340","1588573","Tølløse Pizza House","Tølløsevej 49","Tølløse","46266889","DD.56.10.99",0,1,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1588573"],
 ["4340","1592418","Orient & Co ApS","Søndermarken 270","Tølløse","46702999","00.00.03.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592418"],
-["4340","1602078","Bagerinden","Bukkerupvej 89","Tølløse",null,"00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602078"]
+["4340","1602078","Bagerinden","Bukkerupvej 89","Tølløse","41050675","DD.10.71.20",0,1,"2026-12-21",null,null,null,null,null,null,"https://findsmiley.dk/1602078"],
+["4340","1798689","Gastro Rebels ApS","Fristrupvej 57","Tølløse","46531876","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798689"]
 ]}
