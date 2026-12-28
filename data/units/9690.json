@@ -26,7 +26,6 @@
 ["9690","128062","Thorupstrand Fiskebod","Thorupstrandvej 250","Fjerritslev","84906417","DD.47.23.00",0,1,"2026-07-01",1,"2025-04-03",1,"2022-04-13",1,"2019-06-24","https://findsmiley.dk/128062"],
 ["9690","539008","Solkrogen, Enkeltmandsprojekt","Solkrogen 21","Fjerritslev","29189439","DD.56.29.00",0,1,"2025-10-07",1,"2024-05-07",1,"2024-01-16",2,"2023-10-25","https://findsmiley.dk/539008"],
 ["9690","551192","I/S Kirstinesminde v/Maren K. S. Jensen & Jesper S. Jensen Gårdbutik","Holmsøvej 96","Fjerritslev","30972619","DD.47.10.99",0,1,"2026-12-03",1,"2025-12-08",1,"2023-11-15",1,"2019-10-01","https://findsmiley.dk/551192"],
-["9690","554415","Torvekøbmanden","Skræmvej 5","Fjerritslev","29611823","DD.47.10.99",0,1,"2024-10-23",1,"2023-10-05",1,"2021-07-07",1,"2018-01-31","https://findsmiley.dk/554415"],
 ["9690","570053","SUPERBRUGSEN Bager","Østergade 23","Fjerritslev","24247031","DD.10.71.20",0,1,"2026-11-19",1,"2025-09-29",1,"2025-01-15",1,"2024-09-04","https://findsmiley.dk/570053"],
 ["9690","635065","Thorupstrand Røgeri ApS Detail","Toftholmvej 43","Fjerritslev","36911468","DD.47.23.00",0,1,"2026-02-04",2,"2025-11-25",2,"2025-09-08",1,"2025-04-30","https://findsmiley.dk/635065"],
 ["9690","645212","Jammerbugt Camping og Motel (Jamcamp) Restaurant","Thistedvej 546","Fjerritslev","37571652","DD.56.10.99",0,1,"2026-07-22",1,"2021-07-15",1,"2019-06-18",1,"2018-06-06","https://findsmiley.dk/645212"],
@@ -88,5 +87,6 @@
 ["9690","1515721","Centergrillen","Søgade 13","Fjerritslev","25885902","DD.56.10.99",0,1,"2026-04-29",null,null,null,null,null,null,"https://findsmiley.dk/1515721"],
 ["9690","1518230","Café HYGG","Vestergade 11","Fjerritslev","31099706","DD.56.10.99",0,1,"2026-07-01",2,"2026-04-29",null,null,null,null,"https://findsmiley.dk/1518230"],
 ["9690","1523258","First Camp Klim Strand - Nordvestkysten Bistro","Havvejen 167","Fjerritslev","41026413","DD.56.10.99",0,1,"2026-06-30",null,null,null,null,null,null,"https://findsmiley.dk/1523258"],
-["9690","1523263","First Camp Klim - Nordvestkysten Butik Butik","Havvejen 167","Fjerritslev","41026413","DD.56.10.99",0,1,"2026-04-29",null,null,null,null,null,null,"https://findsmiley.dk/1523263"]
+["9690","1523263","First Camp Klim - Nordvestkysten Butik Butik","Havvejen 167","Fjerritslev","41026413","DD.56.10.99",0,1,"2026-04-29",null,null,null,null,null,null,"https://findsmiley.dk/1523263"],
+["9690","1798503","Råd og Dåd Torvekøbmandsbutik","Skræmvej 5","Fjerritslev","32023304","00.00.02.G",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798503"]
 ]}

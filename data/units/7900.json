@@ -1,7 +1,7 @@
 {"shard":"7900","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["7900"],"rows":[
 ["7900","25779","Jesperhus Blomsterpark ApS Jesperhus Bowlingcenter (F2)","Legindvej 32","Nykøbing M","10268893","DD.56.10.99",0,1,"2025-07-18",1,"2023-05-02",1,"2022-09-05",1,"2022-05-20","https://findsmiley.dk/25779"],
 ["7900","26277","Jesperhus Blomsterpark ApS Piratkroen (P1)","Legindvej 13","Nykøbing M","10268893","DD.56.10.99",0,1,"2025-07-30",1,"2024-06-20",1,"2023-05-02",1,"2022-10-19","https://findsmiley.dk/26277"],
-["7900","26343","Vilsund Blue A/S","Food Parken 1","Nykøbing M","10314038","EB.10.20.20",0,1,"2026-10-29",1,"2026-04-14",1,"2025-11-12",1,"2025-06-10","https://findsmiley.dk/26343"],
+["7900","26343","Vilsund Blue A/S","Food Parken 1","Nykøbing M","10314038","EB.10.20.20",0,1,"2026-12-07",1,"2026-10-29",1,"2026-04-14",1,"2025-11-12","https://findsmiley.dk/26343"],
 ["7900","26513","SALLINGSUND FÆRGEKRO","Sallingsundvej 104","Nykøbing M","14910638","DD.56.10.99",0,1,"2026-04-30",1,"2025-07-30",1,"2024-04-04",1,"2023-12-04","https://findsmiley.dk/26513"],
 ["7900","26577","Vilsund Blue A/S","Øroddevej 100","Nykøbing M","10314038","EB.10.20.20",0,1,"2026-10-29",1,"2026-10-13",1,"2025-11-12",1,"2025-09-17","https://findsmiley.dk/26577"],
 ["7900","26593","Jesperhus Blomsterpark ApS Pandekagehuset (P6 A)","Legindvej 13","Nykøbing M","10268893","DD.56.10.99",0,1,"2024-06-20",1,"2023-07-05",1,"2020-07-15",1,"2018-06-21","https://findsmiley.dk/26593"],
@@ -33,7 +33,7 @@
 ["7900","27798","Seafood Flavours A/S","Food Parken 7","Nykøbing M","33962371","EB.10.20.20",0,1,"2026-10-29",1,"2026-07-08",2,"2026-04-14",1,"2025-11-12","https://findsmiley.dk/27798"],
 ["7900","27911","Løvbjerg Supermarked Slagter","Vestergade 15","Nykøbing M","17888749","DD.47.22.00",0,1,"2026-02-10",1,"2025-02-06",1,"2024-06-20",1,"2024-02-08","https://findsmiley.dk/27911"],
 ["7900","27917","Feggesund Kro v/ Preben Pedersen","Feggesundvej 81","Nykøbing M","26505984","DD.56.10.99",0,1,"2025-07-31",1,"2024-03-20",1,"2022-04-08",1,"2021-09-29","https://findsmiley.dk/27917"],
-["7900","27918","Min Købmand Dagligvarer","Fjordgade 6","Nykøbing M","69253814","DD.47.10.99",0,1,"2023-01-26",1,"2022-03-15",1,"2022-02-14",1,"2020-08-19","https://findsmiley.dk/27918"],
+["7900","27918","Min Købmand Dagligvarer","Fjordgade 6","Nykøbing M","69253814","DD.47.10.99",0,1,"2026-12-09",1,"2023-01-26",1,"2022-03-15",1,"2022-02-14","https://findsmiley.dk/27918"],
 ["7900","27922","KPK Døre og Vinduer A/S Nykøbing Mors","Rogalandsvej 3","Nykøbing M","15646101","DD.56.10.99",0,1,"2025-08-12",1,"2024-03-07",1,"2018-04-24",1,"2016-06-23","https://findsmiley.dk/27922"],
 ["7900","27923","Arresthuset i Nykøbing Mors","Tinghusvej 2","Nykøbing M","53383211","DD.56.10.99",0,1,"2024-05-14",1,"2024-01-30",2,"2023-11-16",1,"2021-10-27","https://findsmiley.dk/27923"],
 ["7900","27947","Jesperhus Blomsterpark ApS Skattekisten (P24)","Legindvej 13","Nykøbing M","10268893","DD.47.20.99",0,1,"2025-07-30",1,"2019-07-24",1,"2018-07-20",1,"2016-07-14","https://findsmiley.dk/27947"],
@@ -112,7 +112,7 @@
 ["7900","964775","Tødsø Mad og Grill","Karetmagervej 50","Nykøbing M","36629436","DD.56.10.99",0,1,"2025-08-08",1,"2021-09-23",1,"2021-02-08",2,"2020-12-03","https://findsmiley.dk/964775"],
 ["7900","974756","Duelund","Riis Alle 33","Nykøbing M","41333014","DD.56.29.00",0,1,"2024-01-16",1,"2021-03-22",null,null,null,null,"https://findsmiley.dk/974756"],
 ["7900","975760","GVB Aloe Vera","Bysvinget 8","Nykøbing M","42021946","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/975760"],
-["7900","985510","Steenbergs Hotel og Brasserie A/S","Toldbodgade 10-12","Nykøbing M","41818832","DD.56.10.99",0,1,"2024-11-01",1,"2024-01-25",1,"2023-10-20",1,"2023-07-07","https://findsmiley.dk/985510"],
+["7900","985510","Steenbergs Hotel og Brasserie A/S","Toldbodgade 10-12","Nykøbing M","41818832","DD.56.10.99",0,1,"2026-12-09",1,"2024-11-01",1,"2024-01-25",1,"2023-10-20","https://findsmiley.dk/985510"],
 ["7900","1013764","Jonas Odgaard Transport ApS","Elsøvej 217","Nykøbing M","42011452","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1013764"],
 ["7900","1111361","Sole Mio","Havnegade 6","Nykøbing M","38939777","DD.56.10.99",0,1,"2026-09-24",1,"2026-02-24",1,"2025-06-24",2,"2025-05-20","https://findsmiley.dk/1111361"],
 ["7900","1111376","Mollerup Mølle Markedsgade","Markedsgade 93","Nykøbing M","51658817","EE.46.30.88",0,1,"2025-10-21",1,"2023-02-14",1,"2022-02-11",2,"2021-11-04","https://findsmiley.dk/1111376"],
@@ -147,7 +147,6 @@
 ["7900","1481040","Sukkerblomsten","Legindvej 13","Nykøbing M","10268893","DD.47.10.99",0,1,"2025-07-30",null,null,null,null,null,null,"https://findsmiley.dk/1481040"],
 ["7900","1483331","Kaffescooter","Legindvej 32","Nykøbing M","10268893","DD.56.30.99",0,1,"2025-07-18",null,null,null,null,null,null,"https://findsmiley.dk/1483331"],
 ["7900","1489527","SIF Food Solutions","Vestmorsvej 56","Nykøbing M","39931699","EB.20.59.99",0,1,"2026-07-02",1,"2026-03-10",1,"2026-01-15",1,"2025-07-22","https://findsmiley.dk/1489527"],
-["7900","1491427","Cafe Jespersen ApS","Algade 26","Nykøbing M","45744159","DD.56.10.99",0,1,"2025-08-26",null,null,null,null,null,null,"https://findsmiley.dk/1491427"],
 ["7900","1491902","Draumur Nordic Shop","Raadhustorvet 6A","Nykøbing M","34025444","DD.47.20.99",0,1,"2025-09-10",2,"2025-08-20",null,null,null,null,"https://findsmiley.dk/1491902"],
 ["7900","1493040","Vinhuset ApS","Industrivej 24","Nykøbing M","42692832","DD.47.10.99",0,1,"2025-11-13",null,null,null,null,null,null,"https://findsmiley.dk/1493040"],
 ["7900","1493943","AKTIVITETSCENTRET Klub Paraplyen","Fyrvejen 65","Nykøbing M","44610116","DD.56.10.99",0,1,"2025-10-28",null,null,null,null,null,null,"https://findsmiley.dk/1493943"],
@@ -164,6 +163,6 @@
 ["7900","1582971","Nexus bar & natklub","Havnegade 14","Nykøbing M","46285573","DD.56.30.99",0,1,"2026-07-29",null,null,null,null,null,null,"https://findsmiley.dk/1582971"],
 ["7900","1591122","Kulturmanegen","Gammel Landevej 31","Nykøbing M","46484576","DD.56.10.99",0,1,"2026-11-25",null,null,null,null,null,null,"https://findsmiley.dk/1591122"],
 ["7900","1591125","VOGNMAND TORBEN LADEFOGED ApS","Råghøj 61","Nykøbing M","35659943","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1591125"],
-["7900","1603952","Mors sushi ApS","Algade 26","Nykøbing M","46850629","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603952"],
+["7900","1603952","Mors sushi ApS","Algade 26","Nykøbing M","46850629","DD.56.10.99",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1603952"],
 ["7900","1605081","Mors Madbiks ApS","Nygade 9 st","Nykøbing M","45777561","DD.56.10.99",0,1,"2026-11-19",null,null,null,null,null,null,"https://findsmiley.dk/1605081"]
 ]}

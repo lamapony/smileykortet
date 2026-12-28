@@ -22,7 +22,7 @@
 ["2660","94552","Ældrecenter Æblehaven, Hus 1","Guldborgvej 6","Brøndby Strand","65113015","DD.56.29.00",0,1,"2024-02-09",1,"2019-01-23",1,"2017-03-01",1,"2015-08-12","https://findsmiley.dk/94552"],
 ["2660","94553","Ældrecenter Æblehaven, Hus 3","Guldborgvej 6","Brøndby Strand","65113015","DD.56.29.00",0,1,"2026-01-14",1,"2024-02-09",1,"2022-03-16",1,"2021-12-01","https://findsmiley.dk/94553"],
 ["2660","95234","Børneinstitution Svanen","Svanholm Alle 1","Brøndby Strand","65113015","DD.56.29.00",0,1,"2025-03-26",2,"2025-02-19",1,"2023-08-08",1,"2021-03-17","https://findsmiley.dk/95234"],
-["2660","95325","Netto 7828","Brøndby Strand Centrum 15","Brøndby Strand","35954716","DD.47.10.99",0,2,"2026-10-21",1,"2025-11-07",1,"2024-08-06",1,"2023-05-17","https://findsmiley.dk/95325"],
+["2660","95325","Netto 7828","Brøndby Strand Centrum 15","Brøndby Strand","35954716","DD.47.10.99",0,1,"2026-12-14",2,"2026-10-21",1,"2025-11-07",1,"2024-08-06","https://findsmiley.dk/95325"],
 ["2660","95465","Brøndby Strand Dartklub","Tranumparken 3","Brøndby Strand","32748902","DD.56.30.99",0,1,"2018-12-03",1,"2016-12-05",null,null,null,null,"https://findsmiley.dk/95465"],
 ["2660","96051","Hyggeklubben Kort og Godt","Maglelund 20 kld","Brøndby Strand","14757791","DD.56.30.99",0,1,"2018-11-29",1,"2013-06-25",null,null,null,null,"https://findsmiley.dk/96051"],
 ["2660","96628","Børnehaven Uglebo","Strandesplanaden 99","Brøndby Strand","65113015","DD.56.29.00",0,1,"2025-06-16",1,"2023-01-25",1,"2021-04-14",1,"2020-11-16","https://findsmiley.dk/96628"],
@@ -100,5 +100,6 @@
 ["2660","1580916","Keziahs Kitchen & Event","Daruplund 17A 2","Brøndby Strand","46476190","00.00.02.S",0,3,"2026-10-22",null,null,null,null,null,null,"https://findsmiley.dk/1580916"],
 ["2660","1587353","MissCookies","Dyringparken 108 2","Brøndby Strand",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1587353"],
 ["2660","1600900","Job & Aktivitetscenter Vestegnen, Langbjerg","Tybjergparken 2","Brøndby Strand","65113015","00.00.03.L",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1600900"],
-["2660","1601633","Mar Mari ApS","Gammel Køge Landevej 778E","Brøndby Strand","46566629","DD.56.10.99",0,1,"2026-12-03",2,"2026-11-10",null,null,null,null,"https://findsmiley.dk/1601633"]
+["2660","1601633","Mar Mari ApS","Gammel Køge Landevej 778E","Brøndby Strand","46566629","DD.56.10.99",0,1,"2026-12-03",2,"2026-11-10",null,null,null,null,"https://findsmiley.dk/1601633"],
+["2660","1799891","Bondefars Bageri","Lindevang 18","Brøndby Strand","46908325","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799891"]
 ]}

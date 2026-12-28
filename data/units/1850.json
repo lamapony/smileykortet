@@ -17,12 +17,12 @@
 ["1850","527317","Lou restaurant Ktdfood ApS","Gammel Kongevej 170","Frederiksberg C","34717036","DD.56.10.99",0,1,"2026-03-25",1,"2025-11-19",1,"2024-11-12",1,"2024-02-28","https://findsmiley.dk/527317"],
 ["1850","538896","Letz Shop Frederiksberg ApS","Gammel Kongevej 72A st.","Frederiksberg C","35470107","DD.56.10.99",0,1,"2021-07-08",1,"2020-05-29",1,"2019-10-14",1,"2018-03-16","https://findsmiley.dk/538896"],
 ["1850","552825","Ipsen & co. Kaffebar / Café","Gammel Kongevej 108","Frederiksberg C","36014822","DD.56.10.99",0,1,"2026-06-17",2,"2026-04-10",1,"2025-04-02",1,"2024-09-23","https://findsmiley.dk/552825"],
-["1850","573995","Helsam Frederiksberg Butik","Gammel Kongevej 113","Frederiksberg C","17444387","DD.47.10.99",0,1,"2020-06-25",1,"2019-03-05",1,"2018-05-15",1,"2017-10-17","https://findsmiley.dk/573995"],
+["1850","573995","Helsam Frederiksberg Butik","Gammel Kongevej 113","Frederiksberg C","17444387","DD.47.10.99",0,1,"2026-12-18",1,"2020-06-25",1,"2019-03-05",1,"2018-05-15","https://findsmiley.dk/573995"],
 ["1850","576190","CTS ApS","Gammel Kongevej 163 st","Frederiksberg C","35024964","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/576190"],
 ["1850","659484","JOE & THE JUICE - Gl. Kongevej 2","Gammel Kongevej 98","Frederiksberg C","26589355","DD.56.10.99",0,1,"2025-09-08",1,"2025-04-03",1,"2023-10-12",1,"2023-08-08","https://findsmiley.dk/659484"],
 ["1850","660002","Wedofood Frederiksberg","Gammel Kongevej 176","Frederiksberg C","30506448","DD.56.10.99",0,1,"2025-09-29",1,"2024-10-31",1,"2024-03-27",1,"2024-02-28","https://findsmiley.dk/660002"],
-["1850","697680","Reinh. van Hauen Engros","Gammel Kongevej 177","Frederiksberg C","77209913","EB.10.30.99",0,1,"2026-07-22",1,"2026-06-16",2,"2026-05-07",1,"2026-04-27","https://findsmiley.dk/697680"],
-["1850","714347","Kodan Fisk ApS","Gammel Kongevej 143","Frederiksberg C","36731389","DD.47.23.00",0,1,"2026-09-02",4,"2026-06-03",1,"2024-12-20",1,"2023-12-11","https://findsmiley.dk/714347"],
+["1850","697680","Reinh. van Hauen Engros","Gammel Kongevej 177","Frederiksberg C","77209913","EB.10.30.99",0,1,"2026-12-08",1,"2026-07-22",1,"2026-06-16",2,"2026-05-07","https://findsmiley.dk/697680"],
+["1850","714347","Kodan Fisk ApS","Gammel Kongevej 143","Frederiksberg C","36731389","DD.47.23.00",0,1,"2026-12-17",1,"2026-09-02",4,"2026-06-03",1,"2024-12-20","https://findsmiley.dk/714347"],
 ["1850","716850","OLIOLI - Frederiksberg","Gammel Kongevej 169","Frederiksberg C","38885081","DD.56.10.99",0,1,"2026-03-09",1,"2025-09-29",1,"2022-06-27",1,"2021-02-05","https://findsmiley.dk/716850"],
 ["1850","720637","Matas 14567","Gammel Kongevej 151","Frederiksberg C","27528430","DD.47.10.99",0,1,"2021-01-25",1,"2020-08-13",1,"2020-05-01",2,"2020-03-02","https://findsmiley.dk/720637"],
 ["1850","737406","Mash Frederiksberg","Gammel Kongevej 116","Frederiksberg C","38922963","DD.56.10.99",0,1,"2025-12-09",1,"2023-10-24",1,"2022-10-31",1,"2019-11-29","https://findsmiley.dk/737406"],
@@ -73,5 +73,6 @@
 ["1850","1600612","Glasscollective","Gammel Kongevej 152B kl","Frederiksberg C","46253361","DD.56.30.99",0,1,"2026-10-08",null,null,null,null,null,null,"https://findsmiley.dk/1600612"],
 ["1850","1602068","Ludo","Gammel Kongevej 107 st","Frederiksberg C","46774337","DD.56.10.99",0,1,"2026-11-02",null,null,null,null,null,null,"https://findsmiley.dk/1602068"],
 ["1850","1602112","N'age ApS","Gammel Kongevej 120","Frederiksberg C","26887054","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602112"],
-["1850","1605647","CPH Nicolai Chokolade","Gammel Kongevej 136 st","Frederiksberg C","43745069","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605647"]
+["1850","1605647","CPH Nicolai Chokolade","Gammel Kongevej 136 st","Frederiksberg C","43745069","DD.56.10.99",0,1,"2026-12-17",null,null,null,null,null,null,"https://findsmiley.dk/1605647"],
+["1850","1798147","Rue No. 136 ApS","Gammel Kongevej 136 st","Frederiksberg C","46750446","DD.56.10.99",0,2,"2026-12-17",null,null,null,null,null,null,"https://findsmiley.dk/1798147"]
 ]}

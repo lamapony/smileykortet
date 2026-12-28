@@ -14,10 +14,10 @@
 ["3060","94770","Q8 8078","Hovvej 26","Espergærde","61082913","DD.56.10.99",0,1,"2024-03-12",1,"2021-07-05",1,"2020-07-14",1,"2019-03-20","https://findsmiley.dk/94770"],
 ["3060","95386","Plejehjemmet Strandhøj Boenhed A, Stuen","Gylfesvej 17A","Espergærde","64502018","DD.56.29.00",0,1,"2024-03-22",1,"2023-12-19",2,"2023-10-31",1,"2022-01-06","https://findsmiley.dk/95386"],
 ["3060","96108","Børnehuset Søbæk","Vestermarken 12","Espergærde","26428513","DD.56.29.00",0,1,"2026-05-26",1,"2024-02-20",1,"2023-05-16",1,"2022-02-04","https://findsmiley.dk/96108"],
-["3060","97161","Miss Bagel","Aa.Louis-Hansens Alle 2","Espergærde","25918371","EB.10.30.99",0,1,"2026-11-02",1,"2026-07-09",1,"2026-03-25",2,"2025-12-11","https://findsmiley.dk/97161"],
+["3060","97161","Miss Bagel","Aa.Louis-Hansens Alle 2","Espergærde","25918371","EB.10.30.99",0,4,"2026-11-23",1,"2026-11-02",1,"2026-07-09",1,"2026-03-25","https://findsmiley.dk/97161"],
 ["3060","98292","Café Divino","Mørdrupvej 1A","Espergærde","31449146","DD.56.10.99",0,1,"2025-10-02",1,"2025-06-19",4,"2025-05-15",2,"2025-03-25","https://findsmiley.dk/98292"],
 ["3060","108304","Cofradex ApS","Aa.Louis-Hansens Alle 6","Espergærde","54528914","EB.10.30.99",0,1,"2026-10-02",1,"2026-06-11",1,"2025-10-27",1,"2025-10-22","https://findsmiley.dk/108304"],
-["3060","108437","Strandgaarden Wine & Spirits A/S","Aa.Louis-Hansens Alle 5","Espergærde","28161212","EE.46.30.88",0,1,"2026-03-20",1,"2025-02-20",1,"2024-01-22",1,"2023-03-28","https://findsmiley.dk/108437"],
+["3060","108437","Strandgaarden Wine & Spirits A/S","Aa.Louis-Hansens Alle 5","Espergærde","28161212","EE.46.30.88",0,1,"2026-12-17",1,"2026-03-20",1,"2025-02-20",1,"2024-01-22","https://findsmiley.dk/108437"],
 ["3060","109129","Espergærde Vinhandel ApS","Vester Torv 21","Espergærde","31056292","DD.56.30.99",0,1,"2025-02-19",1,"2020-10-28",1,"2018-07-06",1,"2018-04-12","https://findsmiley.dk/109129"],
 ["3060","500202","GJ Transport ApS","Hovvej 79","Espergærde","10081750","EE.49.41.00",0,1,"2015-12-18",null,null,null,null,null,null,"https://findsmiley.dk/500202"],
 ["3060","503656","Ørskov & Co. A/S","Bybjergvej 5","Espergærde","58803316","EE.46.40.99",0,1,"2025-06-26",1,"2024-05-29",1,"2021-06-23",1,"2019-12-20","https://findsmiley.dk/503656"],
@@ -75,5 +75,5 @@
 ["3060","1601812","DK1175 - Espergærde, Espergærde Centret","Vester Torv 4","Espergærde","34883793","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1601812"],
 ["3060","1603072","Motherbox","Toftevej 3C","Espergærde","39816792","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1603072"],
 ["3060","1605095","Côte Nord","Strandvejen 356A","Espergærde","46667182","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1605095"],
-["3060","1798473","Elipsen Holding APS","Bybjergvej 13","Espergærde","31583470","00.00.02.S",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1798473"]
+["3060","1605251","Elipsen Holding APS","Bybjergvej 13","Espergærde","31583470","DD.47.10.99",0,1,"2026-12-14",2,"2026-11-06",null,null,null,null,"https://findsmiley.dk/1605251"]
 ]}

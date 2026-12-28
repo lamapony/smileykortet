@@ -88,7 +88,7 @@
 ["6715","806319","ART Service A/S Next Step City","Edison Park 4","Esbjerg N","31757177","DD.56.10.99",0,1,"2022-08-25",1,"2021-11-22",1,"2020-02-19",1,"2019-07-08","https://findsmiley.dk/806319"],
 ["6715","905066","Slagter Theilgaard Stor Bod","Oddesundvej 25","Esbjerg N","19639797","DD.56.10.99",0,1,"2019-06-25",null,null,null,null,null,null,"https://findsmiley.dk/905066"],
 ["6715","921998","Stoppestedet","Storstrømsvej 30P","Esbjerg N","40912622","DD.56.10.99",0,1,"2025-12-02",1,"2023-07-10",1,"2022-02-23",1,"2019-11-25","https://findsmiley.dk/921998"],
-["6715","931020","Guldager Highland Cattle ApS","Tarp Byvej 6F","Esbjerg N","41117060","DD.47.22.00",0,1,"2026-10-01",1,"2025-05-01",1,"2024-05-24",1,"2024-02-08","https://findsmiley.dk/931020"],
+["6715","931020","Guldager Highland Cattle ApS","Tarp Byvej 6F","Esbjerg N","41117060","DD.47.22.00",0,1,"2026-12-18",1,"2026-10-01",1,"2025-05-01",1,"2024-05-24","https://findsmiley.dk/931020"],
 ["6715","943443","Sunset Boulevard","Gl Vardevej 230","Esbjerg N","41220961","DD.56.10.99",0,1,"2026-09-03",1,"2024-09-18",1,"2022-08-26",1,"2022-07-11","https://findsmiley.dk/943443"],
 ["6715","945602","Power Esbjerg","Stormgade 155","Esbjerg N","25380088","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/945602"],
 ["6715","951713","REMA 1000","Tarp Byvej 30","Esbjerg N","41563532","DD.47.10.99",0,1,"2024-01-09",1,"2022-09-28",1,"2022-07-13",1,"2022-04-26","https://findsmiley.dk/951713"],
@@ -116,10 +116,9 @@
 ["6715","1288792","Zeppelin","Øresundsvej 9","Esbjerg N","40649247","DD.56.29.00",0,1,"2024-05-29",1,"2023-05-08",null,null,null,null,"https://findsmiley.dk/1288792"],
 ["6715","1354712","Troldehulen","Landsbytoften 3B","Esbjerg N","32142176","DD.56.29.00",0,1,"2026-08-31",1,"2025-10-28",1,"2024-12-16",1,"2024-08-14","https://findsmiley.dk/1354712"],
 ["6715","1412401","Netto 7190","Østervangsvej 1B","Esbjerg N","35954716","DD.47.10.99",0,1,"2025-03-17",1,"2024-05-29",1,"2024-03-25",null,null,"https://findsmiley.dk/1412401"],
-["6715","1414539","Dansk Plast A/S","Oddesundvej 24","Esbjerg N","31253098","EB.20.16.99",0,1,"2025-01-17",1,"2024-03-12",null,null,null,null,"https://findsmiley.dk/1414539"],
 ["6715","1418718","Søstrene Grene Esbjerg Storcenter","Gl Vardevej 230","Esbjerg N","36954574","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1418718"],
 ["6715","1425325","ELGIGANTEN Esbjerg","Kjersing Ringvej 26","Esbjerg N","17237977","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1425325"],
-["6715","1428605","Mel fra Forum","Alslevvej 10","Esbjerg N","44777630","DD.10.71.20",0,1,"2025-09-26",1,"2025-09-19",1,"2025-03-12",1,"2024-11-27","https://findsmiley.dk/1428605"],
+["6715","1428605","Mel fra Forum","Alslevvej 10","Esbjerg N","44777630","DD.10.71.20",0,1,"2026-12-15",1,"2025-09-26",1,"2025-09-19",1,"2025-03-12","https://findsmiley.dk/1428605"],
 ["6715","1429423","Honningkrukken Esbjerg Storcenter","Gl Vardevej 230","Esbjerg N","42946443","DD.47.10.99",0,1,"2025-01-23",2,"2024-11-07",1,"2024-10-07",null,null,"https://findsmiley.dk/1429423"],
 ["6715","1430139","Made in Spain.dk v/Jose Mateos","Lillebæltsvej 20","Esbjerg N","30433122","DD.56.10.99",0,1,"2026-10-26",1,"2026-08-24",1,"2026-01-15",2,"2025-11-13","https://findsmiley.dk/1430139"],
 ["6715","1433256","Bryndum Forsamlingshus","Bryndumvej 113","Esbjerg N","44772884","DD.56.10.99",0,1,"2025-10-03",1,"2024-06-21",null,null,null,null,"https://findsmiley.dk/1433256"],
@@ -137,5 +136,6 @@
 ["6715","1580198","Gjesing bistro","Gl Vardevej 230D","Esbjerg N","46074734","DD.56.10.99",0,1,"2026-07-24",2,"2026-05-27",null,null,null,null,"https://findsmiley.dk/1580198"],
 ["6715","1581759","kathrinelund gårdbutik","Kjersing Ringvej 26","Esbjerg N","90908057","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1581759"],
 ["6715","1582989","PL Pack ApS","Lillebæltsvej 47","Esbjerg N","34711836","EB.20.00.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1582989"],
-["6715","1587066","Bryndum Forsamlingshus","Bryndumvej 113","Esbjerg N","46620038","DD.56.10.99",0,1,"2026-09-25",null,null,null,null,null,null,"https://findsmiley.dk/1587066"]
+["6715","1587066","Bryndum Forsamlingshus","Bryndumvej 113","Esbjerg N","46620038","DD.56.10.99",0,1,"2026-09-25",null,null,null,null,null,null,"https://findsmiley.dk/1587066"],
+["6715","1800001","Gjesing Bistro ApS","Gl Vardevej 230D","Esbjerg N","47030080","00.00.02.B",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1800001"]
 ]}

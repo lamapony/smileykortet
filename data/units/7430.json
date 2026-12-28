@@ -15,8 +15,8 @@
 ["7430","40774","Isenvad Skoles Skolemadsordning v/ Familie og Samfund","Bygaden 41","Ikast","29189617","DD.56.29.00",0,1,"2025-09-25",1,"2024-10-31",1,"2018-09-14",1,"2017-11-03","https://findsmiley.dk/40774"],
 ["7430","40815","Folkekirkens Dagligstue","Møllegade 22 A","Ikast","26540259","DD.56.10.99",0,1,"2025-05-07",2,"2025-03-12",1,"2021-02-18",1,"2020-02-26","https://findsmiley.dk/40815"],
 ["7430","40816","Jørgen Jensen Distribution A/S","Uhregårds Alle 2","Ikast","15113197","EE.49.41.00",0,1,"2021-10-19",1,"2020-06-26",1,"2019-07-17",1,"2017-06-01","https://findsmiley.dk/40816"],
-["7430","41172","føtex 1353 Dagligvarer med bagerudsalg","Rådhusstrædet 2","Ikast","35954716","DD.47.10.99",0,1,"2025-08-19",1,"2025-03-14",1,"2023-09-27",1,"2023-06-19","https://findsmiley.dk/41172"],
-["7430","41174","føtex 1353 Slagter / delikatesse","Rådhusstrædet 2","Ikast","35954716","DD.47.22.00",0,1,"2026-09-01",1,"2025-03-14",1,"2024-06-13",1,"2023-12-01","https://findsmiley.dk/41174"],
+["7430","41172","føtex 1353 Bagerudsalg og Express","Rådhusstrædet 2","Ikast","35954716","DD.47.10.99",0,1,"2025-08-19",1,"2025-03-14",1,"2023-09-27",1,"2023-06-19","https://findsmiley.dk/41172"],
+["7430","41174","føtex 1353 Køkken","Rådhusstrædet 2","Ikast","35954716","DD.47.22.00",0,1,"2026-09-01",1,"2025-03-14",1,"2024-06-13",1,"2023-12-01","https://findsmiley.dk/41174"],
 ["7430","41337","Grønneparken","Nørregade 30","Ikast","38660918","DD.56.10.99",0,1,"2026-03-11",1,"2025-03-12",1,"2022-08-31",1,"2020-10-12","https://findsmiley.dk/41337"],
 ["7430","41455","Olivers Kaffevogn","Nørregade 7","Ikast","20418095","DD.56.10.99",0,1,"2026-01-14",1,"2024-04-04",1,"2021-05-03",1,"2020-09-22","https://findsmiley.dk/41455"],
 ["7430","41807","Plejecenter Rolighedsparken","Rolighedsvej 1","Ikast","29189617","DD.56.29.00",0,1,"2024-07-24",1,"2023-11-13",1,"2018-02-27",1,"2017-01-18","https://findsmiley.dk/41807"],
@@ -111,7 +111,7 @@
 ["7430","1405228","Ikast Stenovn","Østergade 45","Ikast","44492865","DD.56.10.99",0,1,"2026-04-22",1,"2025-04-23",1,"2024-01-23",null,null,"https://findsmiley.dk/1405228"],
 ["7430","1411823","Pappas Pizza","E Christensens Vej 6","Ikast","44435942","DD.56.10.99",0,1,"2026-06-04",1,"2025-06-19",1,"2024-03-04",null,null,"https://findsmiley.dk/1411823"],
 ["7430","1420263","Vognmand Brian G Madsen","Bangsvej 32","Ikast","44543079","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1420263"],
-["7430","1423204","Mycoffee ApS","Industrivej 12","Ikast","44241595","DD.47.20.99",0,1,"2026-04-28",2,"2026-03-09",1,"2025-12-22",1,"2025-11-05","https://findsmiley.dk/1423204"],
+["7430","1423204","Mycoffee ApS","Industrivej 12","Ikast","44241595","DD.47.20.99",0,2,"2026-12-15",1,"2026-04-28",2,"2026-03-09",1,"2025-12-22","https://findsmiley.dk/1423204"],
 ["7430","1427109","Kafe Kolonihaven I/S","Strøget 27B st","Ikast","44368552","DD.56.10.99",0,1,"2024-05-30",null,null,null,null,null,null,"https://findsmiley.dk/1427109"],
 ["7430","1431366","Kantine på Ikast-Brande Gymnasie - Madtjansen","Bøgildvej 6","Ikast","39116596","DD.56.10.99",1,1,"2024-06-06",null,null,null,null,null,null,"https://findsmiley.dk/1431366"],
 ["7430","1454218","Superkiosken Ikast","Grønlandsgade 9","Ikast","43446436","DD.47.10.99",0,1,"2025-10-01",1,"2025-02-28",null,null,null,null,"https://findsmiley.dk/1454218"],
@@ -144,5 +144,8 @@
 ["7430","1584838","Nordmarks Vejbod","Nordmark 7","Ikast",null,"DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1584838"],
 ["7430","1586449","4070 Ikast Gymnasium v. Jespers Torvekøkken ApS","Bøgildvej 6","Ikast","24997189","DD.56.10.99",0,1,"2026-08-18",null,null,null,null,null,null,"https://findsmiley.dk/1586449"],
 ["7430","1602030","Bygvraa Transport Ikast ApS","Irisparken 1","Ikast","43401750","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1602030"],
-["7430","1797488","Rosleff&Thorndahl6","Industrivej 19","Ikast","46850203","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1797488"]
+["7430","1799406","Top Market","Thrigesvej 37C","Ikast","45219151","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799406"],
+["7430","1799414","Restaurant glashuset","Østergade 1A","Ikast","45705145","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799414"],
+["7430","1799554","Rosleff&Thorndahl","Industrivej 10","Ikast","46850203","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799554"],
+["7430","1799675","Top Market","Thrigesvej 37C","Ikast","45219151","00.00.02.T",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1799675"]
 ]}

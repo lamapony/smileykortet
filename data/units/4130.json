@@ -1,7 +1,7 @@
 {"shard":"4130","fields":["postcode","id","name","address","city","cvr","industryCode","canteen","r1","d1","r2","d2","r3","d3","r4","d4","url"],"postcodes":["4130"],"rows":[
 ["4130","90657","Ørsted Fisk & Golf ApS Kantine","Åbakkevej 13","Viby Sjælland","29630038","DD.56.10.99",1,1,"2025-06-27",1,"2022-07-26",1,"2019-10-23",1,"2017-09-07","https://findsmiley.dk/90657"],
 ["4130","91178","Børnehuset Stjernen","Assendløsevejen 95","Viby Sjælland","29189404","DD.56.29.00",0,1,"2026-02-05",1,"2025-10-10",1,"2024-06-07",1,"2023-10-10","https://findsmiley.dk/91178"],
-["4130","92195","Viby Pizzabar","Søndergade 19","Viby Sjælland","17168878","DD.56.10.99",0,1,"2026-02-05",1,"2025-06-25",1,"2019-12-16",1,"2019-10-23","https://findsmiley.dk/92195"],
+["4130","92195","Viby Pizzabar","Søndergade 19","Viby Sjælland","17168878","DD.56.10.99",0,1,"2026-12-09",1,"2026-02-05",1,"2025-06-25",1,"2019-12-16","https://findsmiley.dk/92195"],
 ["4130","93943","Madservice Viby, Toftehøjen Køkken","Tofthøjvej 20","Viby Sjælland","29189404","DE.56.20.00",0,1,"2026-12-03",1,"2026-10-16",2,"2026-09-16",1,"2026-04-22","https://findsmiley.dk/93943"],
 ["4130","94091","MENY Delikatesse","Tofthøjvej 8","Viby Sjælland","71137619","DD.47.20.99",0,1,"2025-03-12",1,"2024-11-08",1,"2023-09-29",1,"2021-07-07","https://findsmiley.dk/94091"],
 ["4130","94745","Børnehuset Blomstergården","Bodsbjerggårdsvej 48","Viby Sjælland","29189404","DD.56.29.00",0,1,"2026-10-22",1,"2025-04-09",1,"2024-08-20",1,"2024-06-03","https://findsmiley.dk/94745"],
@@ -27,7 +27,6 @@
 ["4130","904029","Skovgaard Pack","Hjortevænget 3","Viby Sjælland","29885907","EE.46.40.99",0,1,"2026-11-16",1,"2019-08-16",null,null,null,null,"https://findsmiley.dk/904029"],
 ["4130","904721","Matts.dk ApS","Toftevangen 55","Viby Sjælland","40141480","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/904721"],
 ["4130","915422","MMFOOD","Vestergade 1","Viby Sjælland","39911795","DD.56.10.99",0,1,"2026-10-26",1,"2026-02-05",1,"2023-09-29",1,"2019-10-23","https://findsmiley.dk/915422"],
-["4130","915456","Disolut Danmark","Margrethevej 3","Viby Sjælland","40798447","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/915456"],
 ["4130","960683","Viksjø ApS","Hjortevænget 2 1","Viby Sjælland","30907965","DD.47.10.99",0,1,"2025-11-12",1,"2024-12-12",1,"2023-10-12",1,"2023-03-08","https://findsmiley.dk/960683"],
 ["4130","1115697","KulturCosmos","Søndergade 11","Viby Sjælland","34649251","DD.56.10.99",0,1,"2022-09-13",1,"2021-12-01",1,"2019-10-23",1,"2017-06-20","https://findsmiley.dk/1115697"],
 ["4130","1222221","AZ Consult ApS Vaniljen.dk - hjortevænget","Hjortevænget 2","Viby Sjælland","37469645","DD.47.10.99",0,1,"2026-09-15",1,"2025-11-12",1,"2024-12-20",1,"2024-12-12","https://findsmiley.dk/1222221"],
@@ -38,11 +37,11 @@
 ["4130","1428920","Viby Fadølsudlejning v/ Oliver Larsen","Søster Svenstrup Byvej 21","Viby Sjælland","44091844","DD.56.30.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1428920"],
 ["4130","1442984","Toms Gruppen A/S Byens Lager, Viby Sjælland","Grønningen 11","Viby Sjælland","56759328","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1442984"],
 ["4130","1465405","Blomstersnedkeriet","Søndergade 1A","Viby Sjælland","45268225","DD.47.10.99",0,1,"2025-11-11",2,"2025-09-14",null,null,null,null,"https://findsmiley.dk/1465405"],
-["4130","1480141","Byens Pizza Viby I/S","Søndergade 12","Viby Sjælland","45463583","DD.56.10.99",0,1,"2026-02-05",1,"2025-05-06",null,null,null,null,"https://findsmiley.dk/1480141"],
+["4130","1480141","Byens Pizza Viby I/S","Søndergade 12","Viby Sjælland","45463583","DD.56.10.99",0,1,"2026-12-09",1,"2026-02-05",1,"2025-05-06",null,null,"https://findsmiley.dk/1480141"],
 ["4130","1480324","Peder syv Aftenskole","Tofthøjvej 11","Viby Sjælland","42867829","DD.56.29.00",0,1,"2025-09-05",null,null,null,null,null,null,"https://findsmiley.dk/1480324"],
 ["4130","1482321","Foodinyaface ApS","Åbakkevej 22","Viby Sjælland","44127393","DD.56.10.99",0,1,"2026-06-15",1,"2025-11-07",null,null,null,null,"https://findsmiley.dk/1482321"],
 ["4130","1483339","Den Gamle Skole i Valore I/S","Valorevej 59","Viby Sjælland","45457591","DD.56.10.99",0,1,"2025-05-28",null,null,null,null,null,null,"https://findsmiley.dk/1483339"],
 ["4130","1508006","Gaverummet","Hjortevænget 2","Viby Sjælland","30947053","DD.47.10.99",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1508006"],
 ["4130","1508501","IHB Transport ApS","Ternevej 21","Viby Sjælland","44621592","EE.49.41.00",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1508501"],
-["4130","1592800","Viben","Søndergade 6D st","Viby Sjælland","45371948","00.00.02.A",0,null,null,null,null,null,null,null,null,"https://findsmiley.dk/1592800"]
+["4130","1592800","Viben","Søndergade 6D st","Viby Sjælland","45371948","DD.56.10.99",0,1,"2026-12-09",null,null,null,null,null,null,"https://findsmiley.dk/1592800"]
 ]}
